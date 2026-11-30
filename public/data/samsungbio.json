@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:51:53.992Z",
+  "generatedAt": "2026-11-30T19:50:34.023Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -9,18 +9,128 @@
   },
   "dailyBrief": "오늘은 투자 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "삼성바이오로직스, 6공장보다 중요한 것은 수주…성장 공식 바뀌나",
-    "나란히 5조 시대… 삼성바이오·셀트리온, K바이오 새 이정표 세운다",
-    "곳간 비어가는 삼성바이오…새 먹거리 확보 '과제' |"
+    "[증권言言] 키움증권 \"삼성E&A, 삼성그룹 투자 확대 수혜 본격화\"",
+    "[마감분석] 삼성바이오로직스 소폭 내림세 134만원 마감",
+    "평균 보수 1억1400만원…삼성바이오 노사협상 5개월째 난항"
   ],
   "articles": [
+    {
+      "id": "930ed495b971fae8",
+      "title": "[증권言言] 키움증권 \"삼성E&A, 삼성그룹 투자 확대 수혜 본격화\"",
+      "source": "마일드경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fRmJ4dUNPOXQtWEllcUc5S3hOZE0tcDlSOVljbF9laVFfUGRpVHFqR1JWX1lkdlpPWGpQOFRNdXRsN05YdndJVFo0WVNkRDhPR2dIV1VTV1BZeGVXWEtoMVJvQmJWc1JWTFIw?oc=5",
+      "publishedAt": "2026-11-30T10:16:00.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
+      "stockId": "samsungbio",
+      "stock": "삼성바이오로직스",
+      "ticker": "207940",
+      "relatedStocks": [
+        {
+          "id": "samsungbio",
+          "name": "삼성바이오로직스",
+          "ticker": "207940"
+        }
+      ],
+      "summary": "[증권言言] 키움증권 \"삼성E&A, 삼성그룹 투자 확대 수혜 본격화\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "confidence": 0.63,
+        "positiveTerms": [
+          "투자 확대"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "cc35f576e66a3101",
+      "title": "[마감분석] 삼성바이오로직스 소폭 내림세 134만원 마감",
+      "source": "شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWOC1aZzF5enlNNmszeVIzeU50X1E2YUdwYXU1ekgtbnVZYnpNRmdyT09ydnZkamVTZm8wNnJMa3dlOEdydzlDaC05MmdIWXI4TkI4?oc=5",
+      "publishedAt": "2026-11-30T09:58:01.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
+      "stockId": "samsungbio",
+      "stock": "삼성바이오로직스",
+      "ticker": "207940",
+      "relatedStocks": [
+        {
+          "id": "samsungbio",
+          "name": "삼성바이오로직스",
+          "ticker": "207940"
+        }
+      ],
+      "summary": "[마감분석] 삼성바이오로직스 소폭 내림세 134만원 마감 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "3ddce2100524b638",
+      "title": "평균 보수 1억1400만원…삼성바이오 노사협상 5개월째 난항",
+      "source": "쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EZHFRVEFnVno2eEdSemdxN3pvZm9WTzF0TXh3WEJrUW1WdGRobVFuYjR3RDNoOU5NdkRPRU5rZGg1NnQ1MDI4MllDTTY5c2F4OHVzVGxyMFVlM2t2VkZDSnQ0WQ?oc=5",
+      "publishedAt": "2026-11-30T02:42:34.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
+      "stockId": "samsungbio",
+      "stock": "삼성바이오로직스",
+      "ticker": "207940",
+      "relatedStocks": [
+        {
+          "id": "samsungbio",
+          "name": "삼성바이오로직스",
+          "ticker": "207940"
+        }
+      ],
+      "summary": "평균 보수 1억1400만원…삼성바이오 노사협상 5개월째 난항 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "756de404f91f67cd",
+      "title": "삼성바이오로직스, 유럽 제약사와 3508억원 CMO 계약…2033년까지 공급",
+      "source": "쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBub1RHU2luZ0VxNnY0RXR4Q3lRbXRhaW1WZUU3SmE2b0hXMnNpOE9KQ21FcU9ia0FmWks2NHlZajlfNXFMV3hPSTZTWkJQMXc1MTlBaDdhQ1FpTjNjUTNxZ2xtWQ?oc=5",
+      "publishedAt": "2026-11-29T18:14:28.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
+      "stockId": "samsungbio",
+      "stock": "삼성바이오로직스",
+      "ticker": "207940",
+      "relatedStocks": [
+        {
+          "id": "samsungbio",
+          "name": "삼성바이오로직스",
+          "ticker": "207940"
+        }
+      ],
+      "summary": "삼성바이오로직스, 유럽 제약사와 3508억원 CMO 계약…2033년까지 공급 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "5081b544886c00d6",
       "title": "삼성바이오로직스, 6공장보다 중요한 것은 수주…성장 공식 바뀌나",
       "source": "메디파나뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsdTBXZGdVcUo4Mnd2WEVCVWxYLVpzRmFSS1ZWUUxRWlVicGU2dTNveE1vblZ4VW4wMjVNVU1JcFcwUXo2ZThHU3lqQnQyNUxITngwX3pJSVRJUVl4Yzd5allPeHF3Q053TVJj?oc=5",
       "publishedAt": "2026-11-29T00:42:15.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -44,12 +154,12 @@
       }
     },
     {
-      "id": "15dc0dbe7f61a3fd",
-      "title": "나란히 5조 시대… 삼성바이오·셀트리온, K바이오 새 이정표 세운다",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUNV9BZE1fRlBaUmEtcTMwS2pZZENfWXRydGJMVkl1LTc3LWVfTm1qQXVEYzZSWGoyUnJFYTBFRTdiOEZaV1puWmF2ZERlYW5vaFJFSjF3LXhLZlJEdGpFUm1USXRYRVFtNWtmMGI0WlFnS29D0gF0QVVfeXFMUFQ1X0FkTV9GUFpSYS1xMzBLallkQ19ZdHJ0YkxWSXUtNzctZV9ObWpBdURjNlJYajJSckVhMEVFN2I4RlpXWm5aYXZkRGVhbm9oUkVKMXcteEtmUkR0akVSbVRJdFhFUW01a2YwYjRaUWdLb0M?oc=5",
-      "publishedAt": "2026-11-27T22:00:00.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "id": "54449b6b1e108b61",
+      "title": "삼성증권, 11월 넷째주 에이피알 등 5종목 매수 추천",
+      "source": "빅터뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zcHRaeGNRNm5udl9jLWhLOFZKZjc3QkNJSENhWlhiTkZ1Vnd5dW9MTmlCdmg5TlVVdGFEeG94TVI3b3lTbVpUVHVTOS1DeVk4bUtueHB2bE4yTVlYNzRHUU8xMnpQWHc?oc=5",
+      "publishedAt": "2026-11-28T00:10:03.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -58,11 +168,33 @@
           "id": "samsungbio",
           "name": "삼성바이오로직스",
           "ticker": "207940"
-        },
+        }
+      ],
+      "summary": "삼성증권, 11월 넷째주 에이피알 등 5종목 매수 추천 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "dbf44b5b365e4317",
+      "title": "나란히 5조 시대… 삼성바이오·셀트리온, K바이오 새 이정표 세운다",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15SGVDRmN6OGpTb2N1a0lfT1Foak9MT3ZrWWw2UVZSMTJoZGlTTmhOSVB5bU1mN05EdGIweUx5cWljcDYzdV85NXJ6TS1wdTU5c29uckNKb3k5SER1c2dyaXAwWHRKcTVYSkpDaVd4OUjSAXRBVV95cUxQVDVfQWRNX0ZQWlJhLXEzMEtqWWRDX1l0cnRiTFZJdS03Ny1lX05takF1RGM2UlhqMlJyRWEwRUU3YjhGWldablphdmREZWFub2hSRUoxdy14S2ZSRHRqRVJtVEl0WEVRbTVrZjBiNFpRZ0tvQw?oc=5",
+      "publishedAt": "2026-11-27T22:00:00.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
+      "stockId": "samsungbio",
+      "stock": "삼성바이오로직스",
+      "ticker": "207940",
+      "relatedStocks": [
         {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
+          "id": "samsungbio",
+          "name": "삼성바이오로직스",
+          "ticker": "207940"
         }
       ],
       "summary": "나란히 5조 시대… 삼성바이오·셀트리온, K바이오 새 이정표 세운다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
@@ -76,12 +208,71 @@
       }
     },
     {
+      "id": "71f04acf61937cb7",
+      "title": "美 생물보안법 연말 분수령…주춤했던 K-CDMO 수주 살아날까",
+      "source": "메디파나뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yaGVlTzFhOTlzQkRkeDJ4SzJYVkU4T1pETzlsMjJsejlIeDEyVEpqMFFqN1ZzWnRqdHlUS0RFN1ppTXZwUWdhcDBrRXYwX0h2ZTRwazNDRk13VXNFOGs4LVI4Z3puMTZtYi13?oc=5",
+      "publishedAt": "2026-11-27T05:43:33.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
+      "stockId": "samsungbio",
+      "stock": "삼성바이오로직스",
+      "ticker": "207940",
+      "relatedStocks": [
+        {
+          "id": "samsungbio",
+          "name": "삼성바이오로직스",
+          "ticker": "207940"
+        }
+      ],
+      "summary": "美 생물보안법 연말 분수령…주춤했던 K-CDMO 수주 살아날까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "수주"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "6bba44b78adc1e3f",
+      "title": "넥사다이내믹스, AI 서버 755억원 추가 수주…실적 개선 기대",
+      "source": "톱데일리",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11SVNEckd2YUF5Tk8tMUlQU2F1VWl4RUFBamxqNDdaV0tPQzRSOGhMMnJFLWF3M0l5Y0swbHhhTHdubG9BZWN0M3pna21ZWUpR?oc=5",
+      "publishedAt": "2026-11-27T00:36:00.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
+      "stockId": "samsungbio",
+      "stock": "삼성바이오로직스",
+      "ticker": "207940",
+      "relatedStocks": [
+        {
+          "id": "samsungbio",
+          "name": "삼성바이오로직스",
+          "ticker": "207940"
+        }
+      ],
+      "summary": "넥사다이내믹스, AI 서버 755억원 추가 수주…실적 개선 기대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8,
+        "confidence": 0.88,
+        "positiveTerms": [
+          "실적 개선",
+          "수주"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "e70a647c55f087ef",
       "title": "곳간 비어가는 삼성바이오…새 먹거리 확보 '과제' |",
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZMDY0NkRtSm9LMk1OQlA5Q1d0Qy1PdG5hVEs3OUZjZDhSaDFMcUdESTM1YXJsb2xfaGpuUklIZVVpNDF6emsydmx4cVZsM0k2bi1vTlhsUjU2blo1OENSQ3NCY0wwXzlqaVZJWFRDUnlUV2ky?oc=5",
       "publishedAt": "2026-11-26T23:52:23.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -108,7 +299,7 @@
       "source": "톱데일리",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NTmFvQ3JhZDJEdUFpRWpsWDdTVk5jaEwybU1JNHlKTGt2c3FCeWJQVG5zVXhKenhDX3dvMERJXzhMWDZiSGV0c21DUlhKMk1M?oc=5",
       "publishedAt": "2026-11-26T06:00:00.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -130,66 +321,12 @@
       }
     },
     {
-      "id": "733ba8c0145f1bc9",
-      "title": "코스피 내릴 때 고개 든 제약株…'바이오 역습' 시작되나",
-      "source": "글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFhRT0pJUldqaktxd3VUX3pTV0lZRkV2TUhRQUNaTUZKOWU1eUlpaGVLeFJkMGh1el9IVG9RcVVLT0htT29KclpOb0otZWFZQmpWcmF3aDhqS2hiS0xlV2RkYV9Zb3BBZ2ptSWFzaHRuSGhfandyWVBwVGJkcklrcllwZDhTbzg0?oc=5",
-      "publishedAt": "2026-11-26T04:59:20.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
-      "stockId": "samsungbio",
-      "stock": "삼성바이오로직스",
-      "ticker": "207940",
-      "relatedStocks": [
-        {
-          "id": "samsungbio",
-          "name": "삼성바이오로직스",
-          "ticker": "207940"
-        }
-      ],
-      "summary": "코스피 내릴 때 고개 든 제약株…'바이오 역습' 시작되나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "6d91e7402611057d",
-      "title": "'AI 인버스'가 된 제약·바이오...내년은 바이오시밀러 개화기?",
-      "source": "오피니언뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51aWl1LVhYMHp1bkp6M1htNjZFTVJVY0xnb1d5OHhFR1c4c3ZzSHpvUUJlVEJVOUxZODVKQkdMbHZ0SGFyX0EycHVhUGNoemdJUjZ3UjAtZ05RNlNzcnhVNi1jamtueng3YTVGdU41QTZaQQ?oc=5",
-      "publishedAt": "2026-11-26T04:44:17.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
-      "stockId": "samsungbio",
-      "stock": "삼성바이오로직스",
-      "ticker": "207940",
-      "relatedStocks": [
-        {
-          "id": "samsungbio",
-          "name": "삼성바이오로직스",
-          "ticker": "207940"
-        }
-      ],
-      "summary": "'AI 인버스'가 된 제약·바이오...내년은 바이오시밀러 개화기? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "7b1616604d11bed6",
       "title": "롯데지주, 바이오 성과와 성장 전략 공개",
       "source": "중소기업신문",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2dUdMUHY1QlJnS25XdnpWalJFZi1yaW5BNGY0cGZ4M041VUotOExwUzdzYmRMUktGSW9TcXZwQ0Racnc3eEZZY1A0aHd4U0Jhay16Rkt6eG9qTjRCRzBva0RHUk5ud3JXWkJmdlZ3?oc=5",
       "publishedAt": "2026-11-26T01:37:47.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -216,7 +353,7 @@
       "source": "쿠키메디",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BVGxCNFlUaU50ajRMUDR3Wk1nVXpYTklSNDJBSWhnZ2Q1bnhKODk5R05HQmtIS0NjTGk3Q3VFdDZUaGdOZ2ZNeEppM2FoV1Y5NGFRTDFUNHpZbmEwTno4cE51bw?oc=5",
       "publishedAt": "2026-11-25T08:10:02.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -245,7 +382,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUVzBqRDJrMXY0cDdRVTlybnhqMGNLZm1Zbm5URk0yM0Ita1M1VGVVT0xJZkpaQS1WdW44U3g3WjhEZkUwQTkxQnF1QkRFY1c1b1BGS1EzUFRhbEVz?oc=5",
       "publishedAt": "2026-11-25T05:57:00.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -272,7 +409,7 @@
       "source": "메디코파마",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DamtjWm1TVkxjYXJYeUNNa0dvdEdzTnFONWdoUlplbHQwY3VXUE1PMmJzakoySUZzYjJJQ1lWMDNGaGxGX3dLcG9aRUFQZTNELVdQT3ZVaVlxcVNUOFM2QWZIQkJlSFpzRzk3aGh4dzc5dw?oc=5",
       "publishedAt": "2026-11-25T01:13:49.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -294,12 +431,66 @@
       }
     },
     {
+      "id": "1db3acd591d875a5",
+      "title": "초격차 잇는다… 삼성바이오 '투톱' 유임",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVYzBscnlzNkJwM3A1cDRObnhsN3FQbVc2VFI2aEpDRDRBbDlqT3piTjJhSUM3LWdGdEhqV1RQR05ZZjdFcHZoNGdMUEdOZE1pb0wzNHdncGpkTThXc1Z4OVhFa3ZkekdEaHfSAW9BVV95cUxNOHNQal93QUpqeE1lNVI3cWExRjZSTFF2Ulplck9iTmVicFBpcUtpeFkxVXQwQjZuaUVPUE1JZTlTQXpCb01QdWZaWDRwNGl5a2ZkY0JVN1RRWVo1M19yc1ZlakNhVnNwQjZZWEpJT28?oc=5",
+      "publishedAt": "2026-11-24T19:05:00.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
+      "stockId": "samsungbio",
+      "stock": "삼성바이오로직스",
+      "ticker": "207940",
+      "relatedStocks": [
+        {
+          "id": "samsungbio",
+          "name": "삼성바이오로직스",
+          "ticker": "207940"
+        }
+      ],
+      "summary": "초격차 잇는다… 삼성바이오 '투톱' 유임 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "ce046ac882cf63b2",
+      "title": "[삼성바이오 인사]① 분할 1년, 법인 관리 보강·본업 전문가 중용",
+      "source": "블로터",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XZ0Zpalp1R2R1SFdQckpiR2Q1LUppMWNHTmxJRUQ3d0dYam44Z1BSb3FFOFBCUW1TczBfOUx1NUdYeTE5UGxCM1pJSFd4MUlsVHlDcHB3eHdock9nZzZIMFBIc19idWts0gFsQVVfeXFMT3ktdHhhUE5GQjJSUXh4Q2RpV0hJOW4zenJIckc5SlFTSXpmdzNsS2FlUHgzQ242MEVYaXk3WGRGb2NWdzRuNTNOZFU5RUw4MjdzUW1NbTB4THZ4d095My1UVXotQXF2TURmV0Et?oc=5",
+      "publishedAt": "2026-11-24T12:32:33.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
+      "stockId": "samsungbio",
+      "stock": "삼성바이오로직스",
+      "ticker": "207940",
+      "relatedStocks": [
+        {
+          "id": "samsungbio",
+          "name": "삼성바이오로직스",
+          "ticker": "207940"
+        }
+      ],
+      "summary": "[삼성바이오 인사]① 분할 1년, 법인 관리 보강·본업 전문가 중용 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "bdbc9c8ebfd2906b",
       "title": "삼성바이오로직스, 임원 7명 승진…30대 여성·외국인 임원 발탁",
       "source": "히트뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yUHF1SzFNVW5rdDYtUHJhcV9adVlwY0dHLW9DWnNjUGlKTXl4UDJuTDVOMkVnZFVBTllMdS02cU9HWXlPV3g0Yk1zVjI4YVZ0dmhEeXU4ZG9CU3N2RWlpRFVxLTlvS3BSdGNB?oc=5",
       "publishedAt": "2026-11-24T08:07:44.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -326,7 +517,7 @@
       "source": "동아일보",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lQVdCVGdIRXdqUDFPbG5VaGZCcjV0VFppd2NmckRVek95Xzk3Qi12d1F0WmJHRkYzUWstUUhFWk5qbXNYcUtic3JtWHZhSDVlbU01SDlDTUdHbFRkZ3ZpbVZ3cF9uSklIbW9oN2QzM3UwNHpUVkHSAWZBVV95cUxNWmR4T0gwd2RyUG82N1lQNGhFbTFkNm5ZT3pJVHp3emdEVUU1OFlFVmRFeldWMVptRkNaV1VOV1lHRUlqbzJPcW9wN3pvRnh5T2paN1BNa3A4bXo4dXZ6VUZnY2FTVWc?oc=5",
       "publishedAt": "2026-11-24T07:26:26.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -348,12 +539,12 @@
       }
     },
     {
-      "id": "e65e4adc96e4f401",
-      "title": "[인사] 삼성바이오에피스",
-      "source": "뷰어스",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2WGlfVUZETkltVUgwa3ZmZERLVERQSDBUWDQyYlVZeDRvT0JsaWVyNjd2d0RQaVZrakpKellTMFhOMDZlOEVaMndndDgwSWtxOGZxcG1IeUc?oc=5",
-      "publishedAt": "2026-11-24T06:18:25.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "id": "4f6172b84c5cac32",
+      "title": "삼성바이오로직스, 2027년 정기 임원인사 단행…부사장 2명·상무 5명 승진",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYXg2V0lENDV0Qkt5Q0JGSkstbGlqRDdPd2h1QjJManJDekpJTG1tZ2hfZVpleGNPdHlGQlplM0cwR3dHd3pscTN5dVpWYUl1M0pVZmxZcDVXUTlwNklLNE1VS05BSnNvNlVfVnhJQzNmZWJuRlU2b0lTREVpRFItQ1Zfa0R1RWsw?oc=5",
+      "publishedAt": "2026-11-24T05:53:56.000Z",
+      "collectedAt": "2026-11-30T19:50:34.023Z",
       "stockId": "samsungbio",
       "stock": "삼성바이오로직스",
       "ticker": "207940",
@@ -364,196 +555,7 @@
           "ticker": "207940"
         }
       ],
-      "summary": "[인사] 삼성바이오에피스 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "1f2e23d179201ffe",
-      "title": "삼성바이오로직스, 존림 체제 유지…임원 7명 승진",
-      "source": "1코노미뉴스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fWU9RNk9xOGFSQlUzSHFXM21BRExldTJrWWo3dHN5U1FiTGwzMEI1dThKbFUyRkFXOEl4V2Z1cXQ0aERidnFuc2d3SjdTUUNIMHF1U1Q4ZVV1eC1Yc3dHbE4ycURiZEpHUUV4bFk1MzQ?oc=5",
-      "publishedAt": "2026-11-24T05:07:42.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
-      "stockId": "samsungbio",
-      "stock": "삼성바이오로직스",
-      "ticker": "207940",
-      "relatedStocks": [
-        {
-          "id": "samsungbio",
-          "name": "삼성바이오로직스",
-          "ticker": "207940"
-        }
-      ],
-      "summary": "삼성바이오로직스, 존림 체제 유지…임원 7명 승진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0d70e7fc12223a53",
-      "title": "[인사] 삼성바이오로직스 By EBN",
-      "source": "Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OUnB3SldfbWhpZVNBdmZSZS01Z1E5cjVabkFxQUVVQnBwX043czBDMG45LW5DdmlRSG10eFpCOVFjanB3UkJoUlZJckI3b3A4a2JkYlgxQjBpSkExb3ZGY1ZmRHdhS2pDZlBhNnJ3Rk8?oc=5",
-      "publishedAt": "2026-11-24T04:56:00.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
-      "stockId": "samsungbio",
-      "stock": "삼성바이오로직스",
-      "ticker": "207940",
-      "relatedStocks": [
-        {
-          "id": "samsungbio",
-          "name": "삼성바이오로직스",
-          "ticker": "207940"
-        }
-      ],
-      "summary": "[인사] 삼성바이오로직스 By EBN 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "8059cb8b90331814",
-      "title": "삼성바이오로직스, 임원 7명 발탁…여성 임원 2명 배출",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RbUREamtEYmRMQjloVEppWWN0NlV6MmhEVEhyY1dibzN1UmFOdGNwX0NzUVJkell2dkw0VzU5N0M2bUNkUERjakxWZ1ZfUQ?oc=5",
-      "publishedAt": "2026-11-24T03:24:19.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
-      "stockId": "samsungbio",
-      "stock": "삼성바이오로직스",
-      "ticker": "207940",
-      "relatedStocks": [
-        {
-          "id": "samsungbio",
-          "name": "삼성바이오로직스",
-          "ticker": "207940"
-        }
-      ],
-      "summary": "삼성바이오로직스, 임원 7명 발탁…여성 임원 2명 배출 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "1e1d44a2b7c0a4b7",
-      "title": "[인사]삼성바이오로직스, 2027년 정기 임원승진",
-      "source": "바이오스펙테이터",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16NnB6MlRmaFVheWhOWFNDeTBmZzhTTWFFRE81TnBocXR3cFZLZ3NWc2pRemowdGRXbkpkWXp6MUxaWTFpWkhiU3RxUUdZb01EUERaRUlBQQ?oc=5",
-      "publishedAt": "2026-11-24T02:59:00.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
-      "stockId": "samsungbio",
-      "stock": "삼성바이오로직스",
-      "ticker": "207940",
-      "relatedStocks": [
-        {
-          "id": "samsungbio",
-          "name": "삼성바이오로직스",
-          "ticker": "207940"
-        }
-      ],
-      "summary": "[인사]삼성바이오로직스, 2027년 정기 임원승진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "f62a14439372e737",
-      "title": "'존림號' 삼성바이오로직스, 글로벌 경쟁력 강화 속도…7명 승진",
-      "source": "한국아이닷컴",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wQ2s1dEUxcEJKSEgzXzZSUFM5NnhNQ1pZcG9Vd3Y2eUxMQ1JwQTJtbHc0THZCVlJUS1FYYXZkUVFwYzFzX1I3UV83X3FTbWdsVDhIMlZrbTZRQnJTeGR5d2kyaW43Z0lWNEZv0gFvQVVfeXFMTnlaZzdjSWVZUkd6aVVvN2k1Rzc1UTFBRTd3ZHU3ZkVqdG5GaFlMQlYxaWk1dEZMYWpkMUxsUnVkMzduMlJrQkVFdzBKdkhpQ2VHMkZPeUhxbDc0X3RvUmhJbWtGdEJHejQ2U0VHQS04?oc=5",
-      "publishedAt": "2026-11-24T02:50:04.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
-      "stockId": "samsungbio",
-      "stock": "삼성바이오로직스",
-      "ticker": "207940",
-      "relatedStocks": [
-        {
-          "id": "samsungbio",
-          "name": "삼성바이오로직스",
-          "ticker": "207940"
-        }
-      ],
-      "summary": "'존림號' 삼성바이오로직스, 글로벌 경쟁력 강화 속도…7명 승진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0629adfaa404963e",
-      "title": "삼성바이오로직스·에피스, 구영한·정병인 부사장 등 임원 승진 인사",
-      "source": "팜이데일리",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jeEFHOW95SmdWejloUkpKQ0FINi1PMUZEY3luck9qVHVUY2dGLWlQYkVta0pIR1RRR1MzdHp2ajNISmx6VnJZQzdFU0xwckV0RTVfek9taFBtOGx3bDVZcXRVcHpqalJ6SEtTbWRR?oc=5",
-      "publishedAt": "2026-11-24T02:32:36.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
-      "stockId": "samsungbio",
-      "stock": "삼성바이오로직스",
-      "ticker": "207940",
-      "relatedStocks": [
-        {
-          "id": "samsungbio",
-          "name": "삼성바이오로직스",
-          "ticker": "207940"
-        }
-      ],
-      "summary": "삼성바이오로직스·에피스, 구영한·정병인 부사장 등 임원 승진 인사 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "08963ac9e673100a",
-      "title": "삼성바이오로직스, 2027년 정기 임원 인사 단행…부사장 2명·상무 5명 승진",
-      "source": "팜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80MUNZeGJOX2txSVdPdUEweFljX3o2amZSLWQtSG1TQzVibmRHSm83ZjJRLVN2NVZqLXY1Q2NnbHdVc0lfRWpXYWZ1ZVFHRHpodUt0WUdEZ2xfQmVlT3Frc0J0OENlalpMeFNGbQ?oc=5",
-      "publishedAt": "2026-11-24T02:17:46.000Z",
-      "collectedAt": "2026-11-30T03:51:53.992Z",
-      "stockId": "samsungbio",
-      "stock": "삼성바이오로직스",
-      "ticker": "207940",
-      "relatedStocks": [
-        {
-          "id": "samsungbio",
-          "name": "삼성바이오로직스",
-          "ticker": "207940"
-        }
-      ],
-      "summary": "삼성바이오로직스, 2027년 정기 임원 인사 단행…부사장 2명·상무 5명 승진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "삼성바이오로직스, 2027년 정기 임원인사 단행…부사장 2명·상무 5명 승진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
