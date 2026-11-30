@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:56:28.331Z",
+  "generatedAt": "2026-11-30T03:51:53.992Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,101 @@
     "name": "현대차",
     "ticker": "005380"
   },
-  "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 자동차 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "장재훈 현대차 부회장 \"중국과 원가 30% 차이… 3년 내 최대한 좁힐 것\"",
-    "'중국'으로 '중국' 잡는다…현대차 배터리부터 AI까지 현지화 총력전 - 머니투데이",
-    "제네시스 박스 버기 콘셉트는 어떻게 탄생했을까? | 영상미디어 | 현대자동차그룹"
+    "사막을 달리며 차량의 한계를 검증하다 | 현대자동차그룹 캘리포니아 주행시험장 | 영상미디어…",
+    "국민성장펀드, 현대차 ‘GPU 확보’에 1.2조…두산·대한항공도 지원",
+    "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의 모빌리티톡]"
   ],
   "articles": [
+    {
+      "id": "e69bbbd341aa17e0",
+      "title": "사막을 달리며 차량의 한계를 검증하다 | 현대자동차그룹 캘리포니아 주행시험장 | 영상미디어 | 현대자동차그룹",
+      "source": "Hyundai Motor Group",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2lCb2lKa0pvVTdVRkNYNFhNaXNPNFBLRlljWUZMczVWaXZicUZ4bWlqNnNRaXptSHpjYldvZ3BNcVVrV3huTGR0QkxCdEtGalVNV2dUZGtSSjhlc0h0MER5djhucTlkRFFjNXdkMW9xZGx1b2g3N2l0VmYzc3hvN3RSV2RRaXFoZmJuMUJKMTJmVFNPNUtvdG5LZVMzWUJldVJCNEJXSHZuSk1xOXNqNTBB?oc=5",
+      "publishedAt": "2026-11-30T02:31:05.000Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        }
+      ],
+      "summary": "사막을 달리며 차량의 한계를 검증하다 | 현대자동차그룹 캘리포니아 주행시험장 | 영상미디어 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "227acf95d9393044",
+      "title": "국민성장펀드, 현대차 ‘GPU 확보’에 1.2조…두산·대한항공도 지원",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQ0xxcUlvOHhqak40VGtDT2RJOVBwa2JTdEx5Qmw4R2V0ZE9SZFAyUEpPWVM2Y29vSUttbjVFWFZXRDBQOVFTY1dBME9HYnoxUzRhTjVzTjE3VTJBUUl5TWF0TmZJaGc?oc=5",
+      "publishedAt": "2026-11-29T03:00:00.000Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        }
+      ],
+      "summary": "국민성장펀드, 현대차 ‘GPU 확보’에 1.2조…두산·대한항공도 지원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "f776e522b98c0fcd",
+      "title": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의 모빌리티톡]",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUi1xWGxJVHlyX2o0alRsUUNaejRMUjZJUDFHdEpEY2hTQm1wUU5DWm1jTzJpMFRHcHNEVVRUM181RVlkTnEtV01Ibl9VbnJya1c4YlhxNU1pdw?oc=5",
+      "publishedAt": "2026-11-29T01:30:01.000Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        }
+      ],
+      "summary": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의 모빌리티톡] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "d3da4d19bd6db22b",
       "title": "장재훈 현대차 부회장 \"중국과 원가 30% 차이… 3년 내 최대한 좁힐 것\"",
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONFhqSFR4eWJTSGhUMWg1SnNEZkVmc3E1QW1OZUJZWnlpRXZhY3M5Vldpc2ZYUXdBSnRSM0FqR3JiT0huSGwtVGp3cElxSzJmeC1INmREM01MNVpKUmZXN0hYdktZR2VUSVFYWExBVHJYXzJ5Qy10NGhNOWVVcWVPNnpnUjJDRUNhSk84MXB1OA?oc=5",
       "publishedAt": "2026-11-27T15:49:35.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -42,12 +123,12 @@
       }
     },
     {
-      "id": "7a5a88f4d2196232",
-      "title": "'중국'으로 '중국' 잡는다…현대차 배터리부터 AI까지 현지화 총력전 - 머니투데이",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FV1lObHVUSXpWcTFTQU4xNEJxalRvdVFsa19HSk5BNmc2OGF1V2pOUWlDbk9NTzZvdkRMUlplODY3aWVncngwaWtmXzIzWG5GQTNnMXdVTWZmZmdyMUlrbTEtaUhxRGVBUWs4c9IBckFVX3lxTE9nUXZ3T0JUY1E5M1I3N1ZiMk5hbWVFSXFZVG8tOFlRb0E1SWUwdzRzOUlKV0RnWFFJRG9meXk1ZlkwdTVGTDItcUY4RHhOZ3djV2xtajNXN1J2T3lCNGZ1a0VDakpoUG5keWNfR2xVSDlKdw?oc=5",
-      "publishedAt": "2026-11-27T06:40:00.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "id": "e150ad4fad9ce952",
+      "title": "현대차 새만금 투자 지원 조례…“지원부터 성과 관리까지”",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FR2hWdjBlci10dklDRzNGX0NTSXRhd3NOTFBXUnRLbTlkeWVZYkp5Rkl0ODEtZERCcFd3TXA1cTMxcFZaTXMxS3BQcTR0dnhETGdRcGN5dko0d1FvSXlvNm5ELTJ3QQ?oc=5",
+      "publishedAt": "2026-11-27T10:32:00.000Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -58,35 +139,8 @@
           "ticker": "005380"
         }
       ],
-      "summary": "'중국'으로 '중국' 잡는다…현대차 배터리부터 AI까지 현지화 총력전 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "62ad93cb0094c9f9",
-      "title": "제네시스 박스 버기 콘셉트는 어떻게 탄생했을까? | 영상미디어 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XS0VEbnUySjNOX0RHZWFMVEhFTDI2aWxhQXJ4enFSR1ppYVVFMlU5eW45dUE1MlFsRnoyR3hUcUxqcWR6czdEdWM3b0Y3R1lrbXpldk5LVnFvSkFOVWxNbU9aZ1dJWXNtVlRDZWlIRzV5NkpPbXFWNzVyRms?oc=5",
-      "publishedAt": "2026-11-27T06:28:31.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        }
-      ],
-      "summary": "제네시스 박스 버기 콘셉트는 어떻게 탄생했을까? | 영상미디어 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
+      "summary": "현대차 새만금 투자 지원 조례…“지원부터 성과 관리까지” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -101,7 +155,7 @@
       "source": "한겨레",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBad0wwdnQyM2tNNDVQUE5CblQtTVo1OXNJRmd1ams1UmRmUEV3OUR4SV9DZElnb2Q2YnQ5a19xd1Q3QnJwVE5zbWg4VF9qNFY2ZU9ZRlZkaDU2WmpvbW5kZlZB?oc=5",
       "publishedAt": "2026-11-27T05:02:00.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -128,7 +182,7 @@
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy1HODlyeFExNVhuYkdlV1YtTklrWFdPZVdFdXd3emh2UWYyMzUtM3RSWmJpb19FcGZWRGpvYjVpUTl2TU9rNGFPaXpaRmpvbkpyLUtaTmRxLUdaeHNXcjlHbFUwNXhtUXpQZVlRQnFtb0JXOFRuUG1qWXQtT3Z5cWNsNXRkREFrSnJjbThxVVZnYzdnUkVj?oc=5",
       "publishedAt": "2026-11-27T04:15:19.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -160,7 +214,7 @@
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcGpFV0g0Wi1RbGM0TFJsLXJjVnE0eDNuODczbHBIM0QtZXBTeW1KZHQxY0s1dS1scWY2R2l3WVgzUXF3OUR4OFRfZXJiSDVYX3NNRm9ZdTdKVno1V3Y4WkJnVWlfSkRnSnptS3VxZmZ1TWdMZkl5ekZPRm9QdEpzNFdIdTNEOGdPNDZseGxrcHlrd1ZCX1ppdkdB?oc=5",
       "publishedAt": "2026-11-27T02:52:00.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -187,7 +241,7 @@
       "source": "MBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sNXFnYVNQbk9zalZuYkRVMjJJbVdnNkhsNFNobGQ0dmN6Y1FBOHRyYmFUQWZzeExEU2tOMUpHTkVmaDFUNndOOTlzQ1kwS0VSR2YxLTZLTzZxMUFJUDBYYkI2MmFSSTgwdzFGQkZmakhqN0lEWDBBbUxB0gF6QVVfeXFMT01laEVOeHBRSHlaZmpZQkc4b19sV3pzYmx5Z25JMHJpNE05RVd4VlE2VHI5elVHNGN0T2NNaDI0ZUZpTXJhRHNITHdDNUZseTR0Y2ptcXpodnNYeTQtVG95MFhUNW9KZU9HS050UW5IUWpJRjlqQ1I5eVE?oc=5",
       "publishedAt": "2026-11-26T22:18:54.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -209,12 +263,12 @@
       }
     },
     {
-      "id": "191a2ad813b4adc9",
-      "title": "현대자동차그룹 수소 전략의 첫 단추, 현대자동차 수전해스택개발 직무 | TEAM HMG | 영상미디어 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNnhfbVBwdUtLZGJfWEc1cXNUTmlBNDBHUEE4RlNnd0dKUjZST2pkc1FFcHJBY0c3Ykd6X1pfdHdzZVlwODhsM21BU0pIbFBMT0I4X2RtdnVkdU8tNmdkLVdDNFFnNC1BYU90UEZYLXgtX1RXNWRVNklkRzJ3bVhXUGxzSVU0ck1hMU1JNDJfSExIdTNiaUZsX1hFbzg1QzNzV3RabXpZeGFHZzRsNmRtaFhBdmhmSmRIMFhRUjF1WHJtOVRFaWc?oc=5",
-      "publishedAt": "2026-11-26T06:04:55.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "id": "bfa272fbc71b5a84",
+      "title": "[단독] 현대차 '성추행' 신고하자‥\"발설 금지\" 각서 내밀더니",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zN0hsSnBJNVh4eFkwUkRQek01QjRDY1RIRkdZdzBCbXFLR25JaHRpdnpNUlg5ejMtNlNDVzNxM2ZqQU9kWEt2dk8wVl8zM1ZVdUNEQTBkcm0wREROdmNOSlNKZWtSNy1DclFDamdYdFFQRWlwSW9aNdIBeEFVX3lxTFBnbWZrUHBUQnhGOVVPODE2UWFPWF9sTzV3U1ZUOXY1RWtoNDkxNS1uNWY1MjctSlVYOVFScVR3MkhYUFV2cnNqUTgtMmNqOFJEb1pPRUFUMHkwTnkxSHRXUmtERTM0ZFFUSjNxTmY2a2FJM2EyeVBlMQ?oc=5",
+      "publishedAt": "2026-11-26T11:20:37.000Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -225,8 +279,8 @@
           "ticker": "005380"
         }
       ],
-      "summary": "현대자동차그룹 수소 전략의 첫 단추, 현대자동차 수전해스택개발 직무 | TEAM HMG | 영상미디어 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
+      "summary": "[단독] 현대차 '성추행' 신고하자‥\"발설 금지\" 각서 내밀더니 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -241,7 +295,7 @@
       "source": "브릿지경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBad21lN2l4MnRBbElUZWJHNVlwTnQ5ZnhrbDQta1dueFRHT0l2VjM0M2tuSEpCQ2VyN0dEX3I0VEg4S1llV20wRDdhYWJVZEhfUlRyUDFaSWl0UQ?oc=5",
       "publishedAt": "2026-11-26T02:40:00.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -268,7 +322,7 @@
       "source": "오토뷰",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tWTVNbk0tazA2d1REdGdzd2pxQklGaW5pbGpVREt1eWpNTHNvQzFmbDhqQ2VIV0JYcVFaa0JZSF9YNEpMVFk5aTdXS3d1RndVSTBQMEh3X2JFMklq?oc=5",
       "publishedAt": "2026-11-26T02:25:00.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -290,12 +344,39 @@
       }
     },
     {
+      "id": "035df750768eb921",
+      "title": "[프로필] 오준동 현대자동차 국내생산담당 겸 CSO 부사장",
+      "source": "아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mXy1lSjYxZ2c2NFFIclB1dnliVndDVk5RbDVmYlJCQmhVZjNJMGdLc3FLVWY3dVdwczB2bjU3czcyRGRXak1DVXVVMA?oc=5",
+      "publishedAt": "2026-11-26T02:18:28.000Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        }
+      ],
+      "summary": "[프로필] 오준동 현대자동차 국내생산담당 겸 CSO 부사장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "ec667b7c7bb43c76",
       "title": "현대차그룹, 위기 속 안정 선택...계열사 4곳 수장 교체",
       "source": "지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JRHNVZjFKbEhPdTIzeVppeGZXTDFKU3dNUlhOeUVtNHAxQWpxSGRyRjBldjVjc3JmSTQ3R1VENnBFeWs4T1pjN2w4c2NKamY2RGhsSDNn?oc=5",
       "publishedAt": "2026-11-26T02:05:01.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -324,7 +405,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZy1wVzdteVRyTWhxZXV2d05UTmVjdmR5ZnRjTjAzRXg0VEg2TzE5bkxhbWxyTXFUdkZSTE5STmcwekRRbFl1Z042WTRiWmpjajR1cE9LMWJHTE5sRk4yMGhveXh6dmJPQWM1am9PT0RwN2NtMGx5VUJYaFgybDDSAZMBQVVfeXFMTWtEOWxyYXJZcC1zaFRtdy1ITXlscnVYZ2M0NlJGcThuSzkyNVFnX051VEQ5RWNmalh6NWRnNU50TmlVM2p1dGJPSzM2V0QzZ3JmNmhya3BHZ1dhV2NTd3BMZHBHbk1fY0VfbEtpYmhHMFpBelBsbGZ4THMwTTFYRjhnNjhlMVBXRUJMZ3FTSDdWaHpV?oc=5",
       "publishedAt": "2026-11-26T01:34:00.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -351,7 +432,7 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aMGtJTmY2VDZsUTN0TXJNRElmWTBmUnVfTzZWV2JJUldUTGEtNjF2ZmZpWkgtZnpxb3B1YkFZd01JeUM2dWE2bHEydldBczNSZHRLY2V5emdCWEhQUnhObE0xOUdWMVpoeWtTMGZ6NGhnYjBJZlRFcWhEYUUzdW8?oc=5",
       "publishedAt": "2026-11-26T01:21:23.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -373,12 +454,39 @@
       }
     },
     {
+      "id": "5ab62f3a640be13e",
+      "title": "[인사]현대자동차그룹 - 머니투데이",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04TmRLRVp4YzQ0TzU3amZzdENCLXlTQl9CRzJreDQ0QXBURmZycVMteGM1QV8tbnMtbnBYS2NENUlySGRTeXoxejNRaXhMV1JrRmhpcTVHb2F1WEJkV0VoZktQSUh1QXpsdldV0gFwQVVfeXFMUEJSMTBON3pNdDNvNzJ3OWw0bHhRSTVyNGFmc2ZYalVUU1p1cW9PNlFDVTg1OTcwUkk2WkFXQjZPSG5pazI4SkJsTk11R25YZ2lZTWpsNElEVmR0bThqeVZwRkZLZDJzamtwZkVCVE1RaA?oc=5",
+      "publishedAt": "2026-11-26T01:12:38.000Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        }
+      ],
+      "summary": "[인사]현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "58ef71b664475d5d",
       "title": "현대차그룹, 사장단 인사…현대모비스 대표이사에 백철승 사장",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0aERJX0ZsdkJEcWh0MGxWRTlvWk5PWDcwcE9idndieFYycnh0V0R5YWRXZl9YNlNCUEhpSTllN21wZjY0Nl9NMV9NN09NUkRScG51UkhTblRyVlXSAWBBVV95cUxOWjdaRUdWeFA0aXZhQUNITGxBMlc4UzlwNDB0emszOF9pbWZvZGU2V19TUDZkbmhwTnR0N0JDc3UwRUg2VDdmYVhzV09oVVVCVlJyN1Y4STBmY2wzSnhqcjU?oc=5",
       "publishedAt": "2026-11-26T01:10:35.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -405,12 +513,12 @@
       }
     },
     {
-      "id": "570bef94fb3e40a6",
-      "title": "[프로필] 오준동 현대자동차 국내생산담당 겸 CSO 부사장",
+      "id": "15b49a68cd0d8a2d",
+      "title": "[프로필] 유지한 현대케피코 대표이사 부사장",
       "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3VGVaU2RyVFA1bGY0QzRYS3NyZEFvR3lueHF1V28xSXZIb2RUc0JDSFIyZmtEaXJvTHJKNXhiWXN6WnhUaElmUmlGTWpVTzNZdFJyay13?oc=5",
-      "publishedAt": "2026-11-26T01:07:41.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95NkpvYzcwVjJnRUxqcm1Oc3VxTEhzX3pUX1RicXl2b0NkQWljR3J2STVuVElDT2d1Z1VlcGRBdFhISmxwN2xhZlJ3X3FEVjFXR1Y4bnNB?oc=5",
+      "publishedAt": "2026-11-26T01:09:53.000Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -421,62 +529,8 @@
           "ticker": "005380"
         }
       ],
-      "summary": "[프로필] 오준동 현대자동차 국내생산담당 겸 CSO 부사장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "426c50610f2e80be",
-      "title": "현대차, ‘2026 그랜드마스터 인증 평가’ 실시 | 뉴스 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUIxV0hveU01SVowNDhXOXJ0cXlkYWtKc0pmckVtT3FnS25FMmZ4ZGd4N2ZRdXBaVXpiVkQ5OWtUWXpfd2paOE5xOElxY1huZFYyZ0ZrQmRCcHJOUy13dmpabV81V1djenIzWjU3NjRHV0JoRmxpbDVJV0xqWXhxZktYUEJNMjVjeENCUUJyb212OE1PM3JLQUNQSmV4OFg4Q0N2czNIZGk?oc=5",
-      "publishedAt": "2026-11-25T23:30:00.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        }
-      ],
-      "summary": "현대차, ‘2026 그랜드마스터 인증 평가’ 실시 | 뉴스 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "de53b0c4d9a6726e",
-      "title": "현대차그룹, 英 ‘탑기어 어워즈’ 6년 연속 수상 | 뉴스 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZENhY1RZYWUtaGE4bmVrd0FkOTZyemVqbm96WXFlSDBaS0t4LTRGdjU3ZWxtYlRIam84UUdsTTRNVHRaR21wdmo1ZzdLcmd0dDNvN19NS2RVYldJR09vLU5TODRJaXJPbjRJWnVoNDJmS1lfc3c5SlZPOWdhaHVkTmZHeEdXMS1NRG1iM3JJaXVCZ3dCRkJyQ182ZmRiZkpjcW5LeA?oc=5",
-      "publishedAt": "2026-11-25T23:30:00.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        }
-      ],
-      "summary": "현대차그룹, 英 ‘탑기어 어워즈’ 6년 연속 수상 | 뉴스 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
+      "summary": "[프로필] 유지한 현대케피코 대표이사 부사장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -491,7 +545,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VZkVETnpCWDZGWHVwV2xpTGlETEtDUmdNM0EyQ3YxWGN0UTNKRTBiTzdYMEdVaW9MYVpLUHVTUlNpOWQ1eWQzaG5tNnp2YklFbHZ2RDBiN0ZiMVHSAWBBVV95cUxNNW05d0dVM2xYWk90ajRSVWxEeEZFZUt5N0JlOE1aZ2J0Z1FxdjI2MHl3VXVmOEpPVk9wX0QxOUJWQ1UwX1pYSmdoVXR6Y2NKdDRlekRXZUwzRGlXUXlSUmQ?oc=5",
       "publishedAt": "2026-11-25T21:01:00.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
+      "collectedAt": "2026-11-30T03:51:53.992Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -512,60 +566,6 @@
         "negativeTerms": [
           "우려"
         ]
-      }
-    },
-    {
-      "id": "451400980fbe8425",
-      "title": "[단독] \"中 전기차보다 싸네\"…아이오닉5, 이제 반값에 산다",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxTmhwbGg5Qms3dXJpeGtDLUZNREhZRUJDbjM0SlE2Nm5KdXo4cVQzUHRFVmdRSXJBYzRSRklvdjUzLTAyRnduVnpITGY2WHF1S0dscXYyUllTQQ?oc=5",
-      "publishedAt": "2026-11-25T08:52:35.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        }
-      ],
-      "summary": "[단독] \"中 전기차보다 싸네\"…아이오닉5, 이제 반값에 산다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "fff8e0832f0f511e",
-      "title": "\"진짜 큰일 난 느낌이 확\" 테슬라 'V15' 본 현대차 익명게시판에는‥",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HZzRDUGlHVmw2c3Q1SFVFel9uSHhVRkhwbjBNYVI4cTFoS3FlMDc1VW0xSHEyVzBwa242ajdLS2J5b2FMQUZ2NlFKU2F4R1RGMmZSbnhsZ1JJbFVId3NPeGtBU2lncVJFRnVsZGxfTm5oTVVH0gF0QVVfeXFMT0NSRVREMkZla05UZS04UDFNZlNVdEdCd0JDeWhnNlVMZXFTTXlVQmstelBXMkRIUGFzbHd0SmdGbFBhQmVkYXBBbHZ6cEc3enhqUEFZWU9fUTFaY1kyX3VtSWt1RUNQdnZwQ1lDNlNLSTdMLXg?oc=5",
-      "publishedAt": "2026-11-25T05:18:06.000Z",
-      "collectedAt": "2026-11-29T15:56:28.331Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        }
-      ],
-      "summary": "\"진짜 큰일 난 느낌이 확\" 테슬라 'V15' 본 현대차 익명게시판에는‥ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
       }
     }
   ]
