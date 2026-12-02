@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:23:16.080Z",
+  "generatedAt": "2026-12-02T17:56:39.509Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,155 @@
     "name": "기아",
     "ticker": "000270"
   },
-  "dailyBrief": "오늘은 자동차 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 자동차 및 산업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "현대차·기아, 11월 61만대 판매…기아 9개월 연속 성장",
-    "11월도 엇갈린 희비…현대차 판매량 6%↓, 기아는 6%↑",
-    "또 엇갈린 11월 車판매…현대차 5.9% 줄고 기아 6% 늘고"
+    "기아자동차의 2026년 12월 소매 가격표 및 프로모션: 카니발과 쏘렌토, 차량 등록비…",
+    "현대차·기아, 누적 판매 약 660만대…신차·전동화로 내년 시장 대응",
+    "미국서도 ‘기아 쏠림’…현대차 11월 판매 11.8% 줄 때 기아는 ‘11월 최다’"
   ],
   "articles": [
+    {
+      "id": "122f073922bf0d1f",
+      "title": "기아자동차의 2026년 12월 소매 가격표 및 프로모션: 카니발과 쏘렌토, 차량 등록비 100% 지원.",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ2NxM3N0NzJ3Wm05Rk9zdW1PcVI1NXRfd3JhdXFHX24wOFhJLW5QcjQtWlZ2bGlKdllGRDF2cTB4ejhyTHIzc3N3dUstSjFLcUlmNUltbU5qOWo4bGdaUDhkdlJiTFEwdFhuMWlIRTF0MVY4N0w5MlBTNmtCeDE2ZE12aExJcGRMVkVjYTlRY0FZaVBvTkRpZjJQSjIwTHU5TWdXUDZmbjlHbUxhT0JBVVhwTlFMazhV?oc=5",
+      "publishedAt": "2026-12-02T09:26:18.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "기아자동차의 2026년 12월 소매 가격표 및 프로모션: 카니발과 쏘렌토, 차량 등록비 100% 지원. 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "c018831806327169",
+      "title": "현대차·기아, 누적 판매 약 660만대…신차·전동화로 내년 시장 대응",
+      "source": "위키리크스한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40ZFhIMFVjTWdoNmVYc0drMTBWbHNsc05FTzNfdG9yQ0NXMUtUSFI3T3lNUDNHTVBRX3RfZjdxM3NNVVh0OERQTmtoUGRTclhTSWt5UjBNQU9qTEhwcThpc1VQVGZQMWFHZHVYRHJCclM?oc=5",
+      "publishedAt": "2026-12-02T02:04:20.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "현대차·기아, 누적 판매 약 660만대…신차·전동화로 내년 시장 대응 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "50aac5fc5c106e52",
+      "title": "미국서도 ‘기아 쏠림’…현대차 11월 판매 11.8% 줄 때 기아는 ‘11월 최다’",
+      "source": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YT2hZenQ4NTN5SGVITGV5NGd0ZFVRanVJVVhMWVpOTVdzR1FUUEJjM29yRGxOeHFyNEhydHlmQl95VVgyQW9TUTYzckFXWFZUNUpwN3lQSjRFZ9IBX0FVX3lxTFBFaFZheU1LYzFHQm5YY25PWGpleGFmZEZCbjlTVmkzUXk3N3gzYzZUZVJ3SnNjVmNOdDNBWUdWV09KSlREZ3pjX2UwQzJ3Vy1mbkozcU5jV0xNWDFJSXlj?oc=5",
+      "publishedAt": "2026-12-02T01:14:00.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "미국서도 ‘기아 쏠림’…현대차 11월 판매 11.8% 줄 때 기아는 ‘11월 최다’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "f93053d8617a326d",
+      "title": "기아 오토랜드 슬로바키아 생산 20주년 행사 外",
+      "source": "톱데일리",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ra0dMak0yWF9yWGhnUW5WX1lLOWlrMnFRbFpSRWlQclhZTTJVak9Ea281ZTdaU1k3eTBJZmVMNnFrYXYtVDltZDBKOV81NHBR?oc=5",
+      "publishedAt": "2026-12-02T01:06:00.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "기아 오토랜드 슬로바키아 생산 20주년 행사 外 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "a717af0f3a56dfe5",
+      "title": "[2026 자동차결산①] 시장을 지배하는 현대차·기아, 내부 경쟁은 치열",
+      "source": "프라임경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EMGRXN0NwMEdocGczZVRJVnU5YVFvcl9VRmVWeE9fWnVneFhZTV9sek5uYU9NTU9RenhTaUxLUE1ERi0tMld5N2pCU3Rhb2RocGhBLUljZXkzaHRRRmdDcWxBeEFFbHc0ZmRxUA?oc=5",
+      "publishedAt": "2026-12-02T00:46:24.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "[2026 자동차결산①] 시장을 지배하는 현대차·기아, 내부 경쟁은 치열 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "eb59facc43117904",
       "title": "현대차·기아, 11월 61만대 판매…기아 9개월 연속 성장",
       "source": "파이낸셜뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjLUk0aFhwemVQVEk1Y0p5amp3ZlhzUUVuLWNGTzVzMWhCSElQcFdpeUZhaDJMOEpBYzkwY0pJYkJYQXpIN0RQcFE2NHE4OEQ3RWRiajJZSDk4UQ?oc=5",
       "publishedAt": "2026-12-01T09:54:57.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -42,44 +177,12 @@
       }
     },
     {
-      "id": "6643421fa1037b9f",
-      "title": "11월도 엇갈린 희비…현대차 판매량 6%↓, 기아는 6%↑",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YWlhjMTJZRFU3WGVOckwwNFFHYkVXVm1VajlKVVd2Qm45WFhVcENPSnNHeXRqSldFOGE2NGNUYjJXWGdOdUlsRVU0YW5obllFakpGYVhYWmlHTkZvQ1ZseEdQVDVncTc3VWN3eXVwSmM?oc=5",
-      "publishedAt": "2026-12-01T08:32:14.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        },
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "11월도 엇갈린 희비…현대차 판매량 6%↓, 기아는 6%↑ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "1bba3931618728d1",
-      "title": "또 엇갈린 11월 車판매…현대차 5.9% 줄고 기아 6% 늘고",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLaS1IQkxVSmNNZW9IMWY5S0VDTUMyd1N6ajdneklleHVfSFJQbFhNSk1XZlQtUUJBajI4TTBma2diTWZIX3VYeU50YVE5bU1FSDRBMlJsOGNNZ3hIQWVEWWZRUm80T2pYaEp1SmNjNURnUdIBckFVX3lxTFBLaS1IQkxVSmNNZW9IMWY5S0VDTUMyd1N6ajdneklleHVfSFJQbFhNSk1XZlQtUUJBajI4TTBma2diTWZIX3VYeU50YVE5bU1FSDRBMlJsOGNNZ3hIQWVEWWZRUm80T2pYaEp1SmNjNURnUQ?oc=5",
-      "publishedAt": "2026-12-01T08:10:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "id": "205f25e01c523ce9",
+      "title": "11월 현대·기아 점유율 95.7%…중견 3사 ‘한숨’",
+      "source": "시사오늘",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ERkVIZUVUNEhUMnFBbi1SWVBZWVpoVWVXQlBsSGZiYUJ6WTUzNFZjMnVlZGN2MGxLT1dPaDhBczFfQzR4akd3ZzZUaV9VUkxwTExmOTlnUHZiTDNER0h2bFdyWklsYmprZ2Y0?oc=5",
+      "publishedAt": "2026-12-01T09:00:00.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -90,88 +193,7 @@
           "ticker": "000270"
         }
       ],
-      "summary": "또 엇갈린 11월 車판매…현대차 5.9% 줄고 기아 6% 늘고 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5c2d006faf9009b7",
-      "title": "기아, 멕시코 현지 누적 판매 100만대 달성 外",
-      "source": "톱데일리",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3Y3VTR1haLWxiZXIxTFg5SGMxMDhQTWp6WFI0cUMzT2lwaDJranJOeXFsX2hFRVNpRjdPVTFCZGZXV0xBeVlRWU5pQWd2Z3h5?oc=5",
-      "publishedAt": "2026-12-01T00:55:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "기아, 멕시코 현지 누적 판매 100만대 달성 外 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "7cfbb63a8199b408",
-      "title": "다올증권 \"현대차·기아, 전기차 세액공제로 가치 재평가 기대\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMU0x5N20xdGVNQnNuZ3JOQ05uSHU4LUdjZ0RldWlFNldwMUlhcHNBaVp2aFBrYzIxU1h6YTRBQWp6bVZncUdXNUkyX2wxUnpiQnhldXByTU83YXg5REctVNIBYEFVX3lxTFBMU0x5N20xdGVNQnNuZ3JOQ05uSHU4LUdjZ0RldWlFNldwMUlhcHNBaVp2aFBrYzIxU1h6YTRBQWp6bVZncUdXNUkyX2wxUnpiQnhldXByTU83YXg5REctVA?oc=5",
-      "publishedAt": "2026-11-30T23:33:39.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "다올증권 \"현대차·기아, 전기차 세액공제로 가치 재평가 기대\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "073552763438829d",
-      "title": "“좀비 사이로 가는 기아 EV…중국차에 없는 역사와 풀라인업이 최대 강점”",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WHNkQjdCcUp5V2NGTUFfSWRfV1RaMlREVXJ4THJRMUNBZWJSX2c0UmdZVDE5bjZ2Mk5DbXRPalJyWDVvRDZuaEw2ZmxKNDhXNDExZ0ViTUJoaEhyYW1IU0J3?oc=5",
-      "publishedAt": "2026-11-30T09:54:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "“좀비 사이로 가는 기아 EV…중국차에 없는 역사와 풀라인업이 최대 강점” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "11월 현대·기아 점유율 95.7%…중견 3사 ‘한숨’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -182,12 +204,95 @@
       }
     },
     {
+      "id": "e3b3a4f467c1aaaa",
+      "title": "중국차 올해 세계 수출 900만대 넘었다…현대차·기아, 브라질·유럽 판매는 얼마나 흔들렸나",
+      "source": "녹색경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MVW16eHlkZWs4Qkp3R2ZJS0RtTnh6QmlKNE8zWFIyQW5NU3Q4TktkbklIaWtFQzUybmNIZk84eXg1Tlp0Z3Y1aXJWYktfOERicnd4QlFfeEZ2c2hTbTZoWGsxM21xbUJl?oc=5",
+      "publishedAt": "2026-12-01T08:54:19.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "중국차 올해 세계 수출 900만대 넘었다…현대차·기아, 브라질·유럽 판매는 얼마나 흔들렸나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "959131566068e0ff",
+      "title": "글로벌 판매 기록부터 신차·서비스 혁신까지… 완성차 업계, 연말 4색 경영 승부수",
+      "source": "팝콘뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNkNQYTdoX0pPMjNzOE9felFWYkJMUExnamRwWksyYVlkVlF6aDd2UWZmb1NEV3pFWVlyM3VHcWNMekJ1ajlQVzJHRklrYWxfM1pZTk51WU9hNTFVbndQakhLZDl4VkRPeUpLTDV30gFyQVVfeXFMT1NXVlpEWlJlRWxzT3JWUTVxODZIVGdTQk1lTTRMRFVOOUdTdlMwWGFiQ1pvRGJWbThBVDBrZEhSZU5JMWFlLTFfRGV5QXlJdGRxa0R2azlRcUxsZE5hWE9zbHVQa1A1SHIzbHNhaTdjMFN3?oc=5",
+      "publishedAt": "2026-12-01T05:31:28.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "글로벌 판매 기록부터 신차·서비스 혁신까지… 완성차 업계, 연말 4색 경영 승부수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "985d768fe92e6ce0",
+      "title": "급발진 사고 '피해자 입증책임 완화' 입법 진전, 현대차·기아 등 자동차업계 소송 부담 커지나",
+      "source": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2SXIyTDN3alAwdmxKbWdSYVpIaHBncGVyZ2l4OUZSUlc3X3NCQWFZSFBzNzc4eVF3VHFHOEhjMnFsYmVzRVV5V2RLRDhITWlvQldQV0VWdDYzeE16R3lkUDItMjRTa1NuVDJnUkRBcWZHak0?oc=5",
+      "publishedAt": "2026-12-01T05:25:55.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "급발진 사고 '피해자 입증책임 완화' 입법 진전, 현대차·기아 등 자동차업계 소송 부담 커지나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.47,
+        "confidence": 0.72,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "수사·소송"
+        ]
+      }
+    },
+    {
       "id": "cc197f106f4b07a9",
       "title": "유럽·중국서 판매 회복 나선 현대차, 소형 전기차 '승부수'",
       "source": "지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmYTMxSGpNQUpFRkd3emx0WG9FRGdBTmdmYkZBRVZoN3JBZHJxd1ZXTExuNE00SFhTcUE4NnFqLTBCcXZoSDVDckZBVGdLLVJ1RlhpSTdB?oc=5",
       "publishedAt": "2026-11-30T04:40:31.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -209,12 +314,12 @@
       }
     },
     {
-      "id": "eb6238ae7c93d97b",
+      "id": "ca17bd44d6d06a4f",
       "title": "전국금속노동조합 기아자동차지부, 오산시각장애인연합회에 2천만 원 상당 점자인쇄기 기탁",
       "source": "인천일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBna2QyalVpTU9zZXRuT0Z4WVNuLWpHTEhMSWlZeGFVVC0yaXZ5UHlDRjdrRXpqeWszUElsSXhBZlE5c1p4MVhhX1JhNTBlWHJkU2NjZGQzVXpQUnlMbHFaNVF2LWxSSFI2WFhVMDM0aHk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JU19jRHE4N0pNaVQyRWdhd2Q4d2U3M3MyN2hBSC04anVmUmJjTlFkTXdObmF2eWstRzVSbnpHQU5pN1FnNGFSR3JMUXRESjByR1poMVBkZ2Yyc1p1ejZTWmpXdm41czdPZHc?oc=5",
       "publishedAt": "2026-11-30T03:52:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -236,12 +341,39 @@
       }
     },
     {
+      "id": "d76bfa6106accb88",
+      "title": "현대차·기아, 모바일 로봇 플랫폼 '모베드' 첫 인도",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZ0dfS1FidVJRc2JiNEJHS0EzSEYxWWJXSkp2bERLSDM0Z0RBeUhTSEFhczNUM0NueGFnaURVSmtXa1ZYdVNXaGxkZEhiXzk5Y0ZaNjBXUy02c19xNmg4bGhxYmlIeXNxOXpxY09qQ2Q?oc=5",
+      "publishedAt": "2026-11-30T01:27:57.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "현대차·기아, 모바일 로봇 플랫폼 '모베드' 첫 인도 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "e6fbd16f301635d5",
       "title": "신차 4만 8천km 주행… 현대차그룹 모하비 사막서 내구성 검증",
       "source": "오토뷰",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YanZOWTRnX0R5cmdiUGpmOEZpcWNVM290MWY0ZndsSFQyTGN1eU8tWThnUTY0WjROaGFjZXNNa1JFVUNmWXdmZGNETmtOUmx4V2tEZE9fTnNhQnB1?oc=5",
       "publishedAt": "2026-11-30T00:53:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -263,28 +395,23 @@
       }
     },
     {
-      "id": "995e0f506884bc6c",
-      "title": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도 | 뉴스 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjdWWHNoa20yQ3BkOU9oMTFuUXhPcHlDZFRyd296ckxYemdkdkxEem5iTlhCeEp4aGxDaDd1c2Y2ck8wNFFUbzNyNC05OGpaWTB1UEdEcW5FZ29UWUFiQjdSU2tRWFc0MDhpbjV0dzhPOFR5V3d1Q1doTnhBTzB4NmlPOTlzVXJLVGNzWkFDdTNiZTIwUVZtQ3M3cGE1bzBzR2I2VEo2WEdwem9zTWZN?oc=5",
-      "publishedAt": "2026-11-30T00:30:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
+      "id": "dc6a8231846743b8",
+      "title": "금호타이어, 아우디 신형 A6 올로드에 신차용 타이어 공급",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vYWtOOTIwYmNrS18talR6TUJpWGpzb1ZqUS0ycnRlc0l4WFZrZTlGckthUXlxSUJsWERZeGZMVUgxSGJBYzlMNEpDaERrQ3F1NGpUaU9SQWh5enlHaHB6eF9rVXExejNBMm9VWUJjMkFndVpvQjdiMk5OMVJNaVXSAZMBQVVfeXFMTzd5QVprdFYtcWdFbEdYYzl3Skx4QVA1YWkzUUNCTnFHQ2xMQ3dTaExpYUI1LXNnZ1R5OTlmVFVIQi1MU3hXbV9oRWNRNmhaN0UycVowRURpMDZmLWpib0x2OTB3TW9UUmJtemJ2SzdqOFRGVzhRcU5WbE9QbXRzUzY0NEJWY19iWlN6eGxBbUxRb3NN?oc=5",
+      "publishedAt": "2026-11-30T00:20:00.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
       "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        },
         {
           "id": "kia",
           "name": "기아",
           "ticker": "000270"
         }
       ],
-      "summary": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도 | 뉴스 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "금호타이어, 아우디 신형 A6 올로드에 신차용 타이어 공급 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "자동차",
       "sentiment": {
         "label": "neutral",
@@ -300,7 +427,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3YxeWp0YWJaemhmMzR4Skw3ZlNwZnhSOGpmTzNlR0dfUG84ZUtYeXVuRmFyemV4RjRnbU5VY2hOekdRZlZDNWZhZXNLdXRZVm9sWmlKNVo1WkQ4QjlpZkRFb2JfY1VMUUc1V3pQWWUxeVBUa2g4TXhGU0cxZnpHOHNRbE1CR0U1?oc=5",
       "publishedAt": "2026-11-29T20:53:28.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -322,66 +449,12 @@
       }
     },
     {
-      "id": "7392eba1381a7735",
-      "title": "전기차 75% 급성장에도…현대차·기아 안방 점유율 '뚝'",
-      "source": "파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vRUVac2U1Z1gtdWprTjY0SVo4aTI0NG5Qc1RYS2xzcEVmSWF3cUFxYjRmalItZFpUUTVVUDVWYlBYZk4zdXRlSFVJdy1SQXVpUmRybVB0QWcxZw?oc=5",
-      "publishedAt": "2026-11-29T01:22:07.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "전기차 75% 급성장에도…현대차·기아 안방 점유율 '뚝' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "c12d5801f96f13ec",
-      "title": "자동차주 다시 움직이나…현대모비스·현대위아에 쏠리는 눈길",
-      "source": "핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94Q0phS2ZDbV9oZ1hraUVNUS03QmVhbkhhU01ybUhjVmdQRUlDbUF2alBRUE9meG91Y0c2MnYwRDVKVkNpTDNodVlhckwzNHRJQUhmMEFxangtcTJTSWdabmg4TGVDNXJVLXBjeDZnWEpzLVhLdzln0gF3QVVfeXFMT3hDSmFLZkNtX2hnWGtpRU1RLTdCZWFuSGFTTXJtSGNWZ1BFSUNtQXZqUFFQT2Z4b3VjRzYydjBENUpWQ2lMM2h1WWFyTDM0dElBSGYwQXFqeC1xMlNJZ1puaDhMZUM1clUtcGN4NmdYSnMtWEt3OWc?oc=5",
-      "publishedAt": "2026-11-28T23:49:33.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "자동차주 다시 움직이나…현대모비스·현대위아에 쏠리는 눈길 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "d2670283e3f41aab",
       "title": "[오늘의 부고 : 11월 27일] 김익환(전 기아자동차 부회장)씨 모친상 外",
       "source": "뉴스투데이",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BQm9SQ1Ntd0c5bW1HUVh2MVFEd2dSRURxNE9zS0czMmVjZ1hDbnA1aEV4MElnREZSV1lRTldwOThvS1pjMUtfaDhYanJFWnAwQVg2aGR1bmdGeThPUWc?oc=5",
       "publishedAt": "2026-11-27T08:50:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -403,39 +476,12 @@
       }
     },
     {
-      "id": "136b4e1c04d3529d",
-      "title": "기아, 印 중고차 플랫폼 스피니와 맞손…인증 생태계 강화",
-      "source": "한국신용신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PY0tvd004R3VJbkNpUGduZmZiS0l2WGtYRzk2OTJxejNGcEJSZ3l3YVVnMnpYX2hLSnp2NW8zVldDdkVrb3JvWmNUUEEwd2huSG9TSHBTbGRScS1MUVk1WjN1TGw1cXh0ZVVV?oc=5",
-      "publishedAt": "2026-11-27T06:33:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "기아, 印 중고차 플랫폼 스피니와 맞손…인증 생태계 강화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "e6f9c4d1c0697b86",
       "title": "현대차·기아, 관세 인하 효과 소멸...'판매량·현지생산' 수익성 좌우",
       "source": "블로터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHWEg4NzFPTmRMSDc4OFcyRGRaSXQyNFRqbkV5Z21QRUpHQ1lTbTl4aUNRenloWnByYWc1dVBvdnNxUlRKMGtZNlVYdW1QdUFva1B0aDhNc3Z2OW9JdW1mSzVEWDdZemJJ0gFsQVVfeXFMTklBRngtSjllaEpyRzNmM3lTTTJ3dHFiVjFWLVRIZGFVZUwwaE5UbzdoWmxtSnlMZ3V3RGVlbGJSRXktRTF5Q21weDg4RklacGFPeDBrTW9TWF9XdUlqRHJ5U1N3YnNLaEZxSXlL?oc=5",
       "publishedAt": "2026-11-27T04:18:41.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -457,12 +503,39 @@
       }
     },
     {
+      "id": "905336bde593f259",
+      "title": "[와이드인터뷰] 기아자동차 목포지점 나혹진 선임 부장, “차를 팔기보다 마음을 얻다. 36년 한결같은 사람의 길”",
+      "source": "호남타임즈",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxOG13bnc2V1ZkMHdSZU9xWkVXUHh0b1VxU3lSMzliVVpBSTBucW9SOHg2b195dXZtZ0FCbzdmZlVBN3FqT3lFY1NJNUhBVzFKbXlXRHN1blVnMjFhSjdfNG5URzhBSHFxRGJJUjVn?oc=5",
+      "publishedAt": "2026-11-27T02:44:40.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "[와이드인터뷰] 기아자동차 목포지점 나혹진 선임 부장, “차를 팔기보다 마음을 얻다. 36년 한결같은 사람의 길” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "e5d8c97f7166ca34",
       "title": "유럽 신차 3대 중 1대 전기차⋯10월 점유율 31%, 현대차·기아도 평균 웃돌아",
       "source": "엠투데이",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KSmpoa2hmNzF4bWNQVW9jM29MY3JIVlQzN2lKTXdYRlZId0lXYnRVTUVPM1RmaVo2TkFEMUQ5Qkp2eXZ1UUNyYkdxc2xYTE1IVXBrR25rZnF5NUtTS1FGRC1IcjZFTlY0QWZPMmZROA?oc=5",
       "publishedAt": "2026-11-26T23:10:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -480,89 +553,6 @@
         "score": 0,
         "confidence": 0.35,
         "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "59d747bcfa88c860",
-      "title": "[단독]기아, '인도판 헤이딜러' 스피니와 인증중고차사업 맞손",
-      "source": "더트래커",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HT29tQVdVZEJtSVZ2YUxLbVlIWTRXblJmRXNqOFpQOXFyMko3c2xQUFhwcXdjVE9yc09RYXB5eGsxemx4WnlvWGVFMkNPMnhfLVltQzh1T08?oc=5",
-      "publishedAt": "2026-11-26T22:18:22.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "[단독]기아, '인도판 헤이딜러' 스피니와 인증중고차사업 맞손 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "bb2b7b235a70160b",
-      "title": "정의선 왜 현대차·기아 수장은 두고 '생산·부품' 책임자 바꿨나",
-      "source": "아이뉴스24",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ENW04aHBuVjVQdk9WNXdBUV9wRUhxMnpTTUxTZXF5ZjNzd0VqWkNBQi1uS3lYWXJUMjNBdW1QczRtYjRGNmNGbXhqcw?oc=5",
-      "publishedAt": "2026-11-26T22:00:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "정의선 왜 현대차·기아 수장은 두고 '생산·부품' 책임자 바꿨나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "eedcb019fae4b930",
-      "title": "[오늘Who] 현대차 대표 호세 무뇨스 '정의선 믿음'에 다시 기회 얻어, 내년 신차 부재한데 판매 반등할지 주목",
-      "source": "비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41UVBKaUthbDhNYzJjTHJOOXhFa000dTB2NGltdTBNSU8zWXdDaTlkck1RdG1uRmk4QnlNcW1OUjl4U0hkWDlTY1p5dzRXSUpQYy05YmRrWGxJNlpJWVMyeXFpeDU0a1hKSkVHWGpFS3FJUjA?oc=5",
-      "publishedAt": "2026-11-26T06:01:27.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "[오늘Who] 현대차 대표 호세 무뇨스 '정의선 믿음'에 다시 기회 얻어, 내년 신차 부재한데 판매 반등할지 주목 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "반등"
-        ],
         "negativeTerms": []
       }
     }

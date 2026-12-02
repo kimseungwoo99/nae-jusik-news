@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:23:16.080Z",
+  "generatedAt": "2026-12-02T17:56:39.509Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,20 @@
     "name": "신한금융",
     "ticker": "055550"
   },
-  "dailyBrief": "오늘은 실적 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기업 및 실적 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "JP모건(JPM), 비용 증가에도 견조한 실적…성장 중심 자본배분 주목-신한",
-    "[진단_캐피탈업계 ⑩신한캐피탈] 부실자산 정리로 순이익 확대... 기초 수익성과 위험관리…",
-    "신한금융, 내년 최초 '6조 클럽' 관측…롯데손보 인수 효과 '낙관'"
+    "[오늘의 금융지주] 신한금융·BNK금융·농협경제지주·하나금융·새마을금고중앙회",
+    "외인 지분율 78% 돌파 KB금융, 과징금에도 신한 제치고 ROE 1위",
+    "금융사고 '족쇄' 풀린 금융지주…6조 자본 여력 확대"
   ],
   "articles": [
     {
-      "id": "9d6ef1e6e5b42446",
-      "title": "JP모건(JPM), 비용 증가에도 견조한 실적…성장 중심 자본배분 주목-신한",
-      "source": "인포스탁데일리",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zVnR1TWxoWDcyWHVZOUJPancxU3pGQ0hzU1JTOTNTR1BvRGUyNU5QQ3N0TlRVbGZfV3ZHM1hqWExRUTNWVHQwOVQxVl9CVU54VWRFYjUwVm05MkowNlFGRFJqOFNiMDFpUUdONHFNYVY5ZzhFenc?oc=5",
-      "publishedAt": "2026-12-01T07:08:49.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "id": "11ff75fa21e79ab7",
+      "title": "[오늘의 금융지주] 신한금융·BNK금융·농협경제지주·하나금융·새마을금고중앙회",
+      "source": "파이낸셜리뷰",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4V1hSUjREWk5OYTkzTFFKRUlRR0FrUHo1ZTF4VjFTX0U3UU5TMlY4MFVCY2oxODJNaURMcndMNzF3ZkFwSnBtZ0hhRkYwRzNWS0d6M00yeGRhWEs4SHk5ZlVhYjAwZmU4TXBhVlRlNThyNDNBWVE?oc=5",
+      "publishedAt": "2026-12-02T07:49:42.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -31,7 +31,95 @@
           "ticker": "055550"
         }
       ],
-      "summary": "JP모건(JPM), 비용 증가에도 견조한 실적…성장 중심 자본배분 주목-신한 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "[오늘의 금융지주] 신한금융·BNK금융·농협경제지주·하나금융·새마을금고중앙회 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "77f2bd928128df57",
+      "title": "외인 지분율 78% 돌파 KB금융, 과징금에도 신한 제치고 ROE 1위",
+      "source": "뉴스톱",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DYmVhekNfMkxjX1lBZkR1dTVDR0xfcGdmdE5iOHU5VWdWSjJGdnFfZ3FfaHMzaDRuNXZTTFZESnloZ0ZGa2NvWlJHYzJYN1NJUXU4QVNnR25Pd2dUaEE?oc=5",
+      "publishedAt": "2026-12-02T06:29:25.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        },
+        {
+          "id": "shinhan",
+          "name": "신한금융",
+          "ticker": "055550"
+        }
+      ],
+      "summary": "외인 지분율 78% 돌파 KB금융, 과징금에도 신한 제치고 ROE 1위 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.35,
+        "confidence": 0.66,
+        "positiveTerms": [
+          "성과"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "ddb6e707fd7a6db4",
+      "title": "금융사고 '족쇄' 풀린 금융지주…6조 자본 여력 확대",
+      "source": "www.ebn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ua29fanpQRDJabzNGVl9ia3hBOC1na1ZfbHpnOHBJdmpEblI4dEN4LUhhRHBNRmtmcHJNdHFZYldGUEtKVXFkSVBqWFZxZFlER3c2WVk4dE1zaUpNTDRZNXB4ZzBEbWdl?oc=5",
+      "publishedAt": "2026-12-02T06:14:11.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
+      "relatedStocks": [
+        {
+          "id": "shinhan",
+          "name": "신한금융",
+          "ticker": "055550"
+        }
+      ],
+      "summary": "금융사고 '족쇄' 풀린 금융지주…6조 자본 여력 확대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "0aee5b1dfb8e9fd0",
+      "title": "최대 실적 vs 세대교체···신한의 선택은?",
+      "source": "이뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lTkpCODhISFBCTDc5SnoxNDFMbk9CSEhQa3B4UlBkb1pia3NvYWVmOUY4N1ZRdFVNeWlHMTVTbjdDX1VBeC1YMUxRdzRuSHdfaW5rLW5kRy1UX2hrYjlWNjBGOFRZT25CMzRtNVJacHrSAXRBVV95cUxNanRzdHctX0ZfbzZtNmxIUWNjU3RCd2tObTBfVVVoM1FWNzhvT2pyVHNlNTNvV1FXU0xWUE5MeUg4YThxQjNfQ2xXaWZRWHNtbE9RZmtBZGVlWmk0dDZqbVBQTWFZSWJ2cjY1MzJ3UFdVTkFiNQ?oc=5",
+      "publishedAt": "2026-12-02T05:38:05.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
+      "relatedStocks": [
+        {
+          "id": "shinhan",
+          "name": "신한금융",
+          "ticker": "055550"
+        }
+      ],
+      "summary": "최대 실적 vs 세대교체···신한의 선택은? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "실적",
       "sentiment": {
         "label": "neutral",
@@ -42,12 +130,12 @@
       }
     },
     {
-      "id": "4a4d4f456dd13516",
-      "title": "[진단_캐피탈업계 ⑩신한캐피탈] 부실자산 정리로 순이익 확대... 기초 수익성과 위험관리 역량 주목",
-      "source": "뉴스워커",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Dbk1MVURVTnh1TGRaTmQySy1oTFJtVk05aVhiNDdoQmN2SFNUSGJIQzVlRWZ4YmFrZ0Z4SnpVdEwwSFdoVHlOWDdrZ0VwZjJHOHNLYmdCMHREczBIdnN3SGxXWVpQT1Q2RHRIYktKQVhZS3JO0gF0QVVfeXFMTUNuTUxVRFVOeHVMZFpOZDJLLWhMUm1WTTlpWGI0N2hCY3ZIU1RIYkhDNWVFZnhiYWtnRnhKelV0TDBIV2hUeU5YN2tnRXBmMkc4c0tiZ0IwdERzMEh2c3dIbFdZWlBPVDZEdEhiS0pBWFlLck4?oc=5",
-      "publishedAt": "2026-12-01T05:00:07.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "id": "b12d9b6948bf5653",
+      "title": "신한은행장 후보군에 '진옥동 일본 키즈' 득실…여전한 이너서클",
+      "source": "뉴스토마토",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CUTFuR3ZZcFhDVTBZTDRDN1pwMWE1b0NPcFN6SkIzc29uMGlHMUpQZDJSZkl4UVlsMTk3WHpFUzY4VGg1V3VPRXdIRVY4MVRfSGZHU0tGRE5xRFlMNEZDdw?oc=5",
+      "publishedAt": "2026-12-02T02:28:41.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -58,8 +146,89 @@
           "ticker": "055550"
         }
       ],
-      "summary": "[진단_캐피탈업계 ⑩신한캐피탈] 부실자산 정리로 순이익 확대... 기초 수익성과 위험관리 역량 주목 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "신한은행장 후보군에 '진옥동 일본 키즈' 득실…여전한 이너서클 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "39a7033941afa79a",
+      "title": "[단독] 실적 경쟁 없앤 신한은행 고객 특화점포…수익평가 부활",
+      "source": "아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14Wm4xZWUtQmlTUm5lNmY1c1ExckpUbHRNcEh5eW5PUEZ3eklXSFYzM0pkWEJseGtjTm5FaE9YZmtSSmE0M1k0eTRlZw?oc=5",
+      "publishedAt": "2026-12-02T02:11:40.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
+      "relatedStocks": [
+        {
+          "id": "shinhan",
+          "name": "신한금융",
+          "ticker": "055550"
+        }
+      ],
+      "summary": "[단독] 실적 경쟁 없앤 신한은행 고객 특화점포…수익평가 부활 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "b90ff1036d4633da",
+      "title": "20조원 넘보는 4대 금융지주…막판 변수는 과징금",
+      "source": "파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tendtRkdOMXB1Z1Y1VVJrTVFXTWI0b19JdHUyT0JQNWRWdEU1YmJzUE55NmNQaDN2WmtwQ2FtSkFpUHZZX3VpbTdncGtkZXE1VnpTNHgySXdDSXBNXzV2VThaLU9YVXlMTWlob2ZTYzd6QUEx?oc=5",
+      "publishedAt": "2026-12-02T00:06:18.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
+      "relatedStocks": [
+        {
+          "id": "shinhan",
+          "name": "신한금융",
+          "ticker": "055550"
+        }
+      ],
+      "summary": "20조원 넘보는 4대 금융지주…막판 변수는 과징금 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "b6ebd1cdf664c0af",
+      "title": "[포토] 인사말 하는 ​​​​​​​진옥동 신한금융지주 회장",
+      "source": "아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ySjNreFctT0RzVmV6U0Rwb1hValA1U0QxRFk4RVpEYWRBMjl6WEZCRXdBc0NEbnAyUGZKZEhKUGp5LVBJVlZJV0xtYnhIaEJ5ZFdCV1VFZUdMd9IBWEFVX3lxTE9sQUVWLVppQUFIR21mQS1WWEFfZ2Vkbk83Tm9fUkJkWGxFRjA1TjV1SE9wTUhhd3ZDR1FoSVpBbWpNSnUwNHJUQUtkNEZRb29TTG8yOGxPa3o?oc=5",
+      "publishedAt": "2026-12-01T13:49:04.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
+      "relatedStocks": [
+        {
+          "id": "shinhan",
+          "name": "신한금융",
+          "ticker": "055550"
+        }
+      ],
+      "summary": "[포토] 인사말 하는 ​​​​​​​진옥동 신한금융지주 회장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -74,7 +243,7 @@
       "source": "블로터",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mWHd3bGd0aWM5bFJBcjdPT2VNczhYLTQxdDBhS1V1bkE1X2lVVUVpbDFNM1JiRkJyYVJLY2RZYll6MlJwcXIzbzdzeVh1TE1WS2gzYmV6c3lVTUVlQnhuYjI2NWswRkFvaEtac9IBbEFVX3lxTE9mWHd3bGd0aWM5bFJBcjdPT2VNczhYLTQxdDBhS1V1bkE1X2lVVUVpbDFNM1JiRkJyYVJLY2RZYll6MlJwcXIzbzdzeVh1TE1WS2gzYmV6c3lVTUVlQnhuYjI2NWswRkFvaEtacw?oc=5",
       "publishedAt": "2026-12-01T02:28:36.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -101,7 +270,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSnkxSE9UZ0FfMFplMndaODV1Zk9ZUjFTY1hDeEZmOERsU1dBWGtEcHVPM0N5ZThxQ1VjMmx3NU11cHI0SWx4LXVpUXhMYWNOWnhxZHJTTmRBcnBGWXNhbzJ4eHN0NlN6dlBSekQ0bHdtcjh5Zkl3aDJDTkpDaWo1X0djdw?oc=5",
       "publishedAt": "2026-12-01T02:25:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -123,12 +292,39 @@
       }
     },
     {
+      "id": "e2e2f199a7389e2e",
+      "title": "신한지주의 부동산 사업 재편 본궤도… 신탁·리츠 합병 승인",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWJsYWkzbXkzbmhmazhPcVg4OWVCLWVwMXVyN0xUaWROa0EwZGN6OUE2NmZNaW0ySEl6T3NUU2FPbTRwVzdwY3J4Z1VBNFRuOGNxaUxkMndRdHpYSWNJSFhzMWVMUHhOcWtaYWxhbGxPQVJnaU5qeUZwelQ2bF83Q9IBlAFBVV95cUxQbVlLbXhXcjFVSURSRGxvRWJzbUZGb0EzX21icUpjMTZ3UTkzQm9sTHVJUnp5N29BeEtGRHk3TW1xRHA0ZmNiR0pVS0k2UDVnNDE2MWRMeUFKMU5yNlhQUE9WWFR6YlVjMzdraHFMdXhyTmZld3RUZ2FOMDhlRmh4dHM2T3U0M19nSEpKYWYzSkZObHQy?oc=5",
+      "publishedAt": "2026-12-01T01:35:07.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
+      "relatedStocks": [
+        {
+          "id": "shinhan",
+          "name": "신한금융",
+          "ticker": "055550"
+        }
+      ],
+      "summary": "신한지주의 부동산 사업 재편 본궤도… 신탁·리츠 합병 승인 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "8a6b9e0884173867",
       "title": "신한금융지주 11월 한국인 관심도 9.2%↑…진옥동 회장 상생활동 조명도",
       "source": "빅데이터뉴스",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zY2J4dE1jamctZ01sQlFyenlMU2VUeFB1cEdtMGFRNXMxM0JpelRlelJmVm5iWW9ONkctaXNoeEhYYWExM0wxQ0UzWndPbHVYNGtXUVJrSVN4RFRLQlByTHM1TGZJNUpTRUFOek96NGFPbUJYNjdkNXpkVHY?oc=5",
       "publishedAt": "2026-12-01T00:39:42.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -155,7 +351,7 @@
       "source": "인베스트조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWGl5U3ltTC1kcC1tSXFEaXI0amROZWxmUjhjWExyWUVoRklfZlFGcWpHLW5UQ3hjNk9NbFBVRFVSc3poQldFUkw0SjQxWUZiczhIWFUxN2tSaU5WTHdlRGxEeHVzcTFfU3NKUW82N2RlazdROW5lOGdCRm9qS2haVzN4aw?oc=5",
       "publishedAt": "2026-11-30T22:05:05.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -182,7 +378,7 @@
       "source": "DFT 대한금융신문",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84TThjWExKYTZuMDc3RHR1Nko0MXZpdTR3ZHNYUDNndjk1Sk1Lb0tLRnJEUHRuQ2RscnVKV2hZc3c1UURtTEJmVlNmcUhhMTJaY2s1d2NNU0t6d3lkdzdjZjdTcG1hTWxDSXdfLdIBcEFVX3lxTFBVYXlkcVpMT3hlSnFKaTA1eXIxR1Y1ZTVaNGQyVWFtajVfaEdndklTMVl2WFN6TmZFS0xTdTdWbTN3VDVaSkR2LV81N0JNX1N6QjRWM3Q1U1pYVWVqUmstT2xLUE1EOVlwa2hXM3JiWjA?oc=5",
       "publishedAt": "2026-11-30T21:10:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -209,7 +405,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONnRHMGc3ZGxMalB6ZWM5SHVDbEljSTA2Nzk2RmRmZXZrR0Qtc3BveTNFcWFwSklFamRYb1RJVTF0SVRVWkRMdkoyUmRBSVczUEJzeWlUdUFiNFhwc1RsOEh5M2JiX25xaEV5cHk2RWY3Q0w1dVV5RnVaLWVXRWhlOG03TzQ?oc=5",
       "publishedAt": "2026-11-30T08:35:36.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -236,48 +432,16 @@
       }
     },
     {
-      "id": "67c96fd527fcfd5a",
-      "title": "신한금융 '해킹악재'..신한은행·베트남법인 이어 제주은행까지",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iOVdyZXItTldmcmxFNGI5MXdSTkRxUTZQRXZpV3BDWFpxS3VGR2VvU1dkUUppcmVhNXFWRTF0eVhnYnNFbno3OVVDQVlIb1FfaFdqMFRuVGpXY2IzeUhzclNqbkg5QjJUUTVVZm9fWknSAXBBVV95cUxNYjlXcmVyLU5XZnJsRTRiOTF3Uk5EcVE2UEV2aVdwQ1hacUt1Rkdlb1NXZFFKaXJlYTVxVkUxdHlYZ2JzRW56NzlVQ0FZSG9RX2hXajBUblRqV2NiM3lIc3JTam5IOUIyVFE1VWZvX1pJ?oc=5",
-      "publishedAt": "2026-11-30T08:24:11.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "shinhan",
-      "stock": "신한금융",
-      "ticker": "055550",
-      "relatedStocks": [
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "신한금융 '해킹악재'..신한은행·베트남법인 이어 제주은행까지 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "226879b62fa870d5",
       "title": "역대급 실적 거둔 증권가…CEO 인사, 호실적·세대교체 기로",
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oWjNkZ2p0ZnB6SzQwLVplcEtfUTJ1Q185aWlCeE1WeXBVU3JISlB5ME5oZExGdmQza2YzV1RybUNWWlcxS3g0dzFJdlctQQ?oc=5",
       "publishedAt": "2026-11-30T06:00:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
       "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        },
         {
           "id": "shinhan",
           "name": "신한금융",
@@ -295,12 +459,39 @@
       }
     },
     {
+      "id": "282b5cc242f277a5",
+      "title": "KB금융 신한금융 우리금융 하나금융 농협금융 5대 지주 자본비율 13% 다 넘었다 : 주주환원 여력 커졌지만 주원인은 '이익' 아닌 '환율'",
+      "source": "허프포스트코리아",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GMWV5em8xMFpwZkxmVk5uNk5xaTQtTko4c2RiMEt2NjVwUDdyOGNNN2psM0JVanFnWkNrYmh0Q3FvMDdRRzhMeXBvRXdzRGttaXJjcFFidw?oc=5",
+      "publishedAt": "2026-11-30T05:05:46.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
+      "relatedStocks": [
+        {
+          "id": "shinhan",
+          "name": "신한금융",
+          "ticker": "055550"
+        }
+      ],
+      "summary": "KB금융 신한금융 우리금융 하나금융 농협금융 5대 지주 자본비율 13% 다 넘었다 : 주주환원 여력 커졌지만 주원인은 '이익' 아닌 '환율' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "e4e213f6a770e9af",
       "title": "시장안정 긴급점검회의 참석하는 진옥동 신한금융지주 회장",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90SzV1OW50MFRHVDZDNUo0M2J6a3JNY2N3Q25BTlBwUmZsdjJKMTdud19QcTVNNlR0OUk4VU92QTBuLWRvVXRJTzdqVUZyNzlmRzZSS0N1UXhqUzB5?oc=5",
       "publishedAt": "2026-11-30T02:03:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -327,7 +518,7 @@
       "source": "인베스트조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazd4M0Y2dXZrUTR3RWNoYl9tQVBCZlMyN3I0VUpkdVNXMjhaMFNXa2RZaTJPX1A4R29UZXlMUFVrbEVIYjR6UWhfSmNqQ3ZEajRuOVgwQzZOWldyRzRzMDhITWI3cWxvRWY3ek5XOGh4ZE1qNmF2QWkzM2sxaXhpYTdZQQ?oc=5",
       "publishedAt": "2026-11-30T00:17:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -349,39 +540,12 @@
       }
     },
     {
-      "id": "b48e46b0ff9c6dab",
-      "title": "진옥동 신한금융 회장, 사회연대경제 발전 공로 대통령 표창",
-      "source": "인더스트리뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45d3EwdHF2LWJkbmdOM0wtZ29SUkJWTUxZb05QSEdVa29CYm5yQjZma0xnMklsWUk1ZzlVQUJVZnJ3SXZSMDhiem1PNlZPUm5VU1R1WTQtcW1ySW1vUnk3UTNuMlhsRVJGMTdGOXVrMzNldw?oc=5",
-      "publishedAt": "2026-11-29T23:34:01.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "shinhan",
-      "stock": "신한금융",
-      "ticker": "055550",
-      "relatedStocks": [
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "진옥동 신한금융 회장, 사회연대경제 발전 공로 대통령 표창 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "f1dbe713ded8bf30",
       "title": "진옥동號 신한금융, 고대·이대·연대와 ‘창업 동맹ʼ한 까닭 [금융지주 사내벤처 생존기]",
       "source": "한국금융신문",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95cTJQZ2cyVENrMkE3ZjZxS21uTm5oU0lmcmJqeFdZQjJqa2ZkUFRzTjZSTUhhUHBZcmJXOUk2WnV2YWtjT1d1OXgwaFZ5bUU1ZU1UM2wza2oyYk1wYnhBdGdzZ1R2TUxySDhWRl96V3FFTV9zazJHSEJXSko?oc=5",
       "publishedAt": "2026-11-29T15:00:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -393,168 +557,6 @@
         }
       ],
       "summary": "진옥동號 신한금융, 고대·이대·연대와 ‘창업 동맹ʼ한 까닭 [금융지주 사내벤처 생존기] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "9a33a7b143f9ccbf",
-      "title": "진옥동 (현직) 대표이사 회장",
-      "source": "스카이데일리",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11QTBObGNuUHN4SXViOFJsWXByOUJ5TFl4T0JZUEJQU1Q2ZVVXaFAyUGdjNlNzVTVSeEFweUZmbWZkbnZGLW9NUG1JNzJHNktzVlpkcmQ5T3dSV3JrMUNtTjFDUGlWYmtL?oc=5",
-      "publishedAt": "2026-11-29T13:29:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "shinhan",
-      "stock": "신한금융",
-      "ticker": "055550",
-      "relatedStocks": [
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "진옥동 (현직) 대표이사 회장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "d18ff9be7d3d4eb4",
-      "title": "5대 금융지주 은행장 인선 이번주 분수령…후보 추천 잇따라",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ldnVqRE91ZHBZQ0JGUUw4S0h3R2pWZmYtV1c3NXdyNHZSYk9sSXU4N21DR1lwbHJHbWg2aHVVZFd4ampTNHBSYzJweUJDTWVBcUlHcDFzUTBteENvMXJ6etIBeEFVX3lxTFBHU1E4VWxOWVFjLW1YUmgzbkZOVFpjVDdNVllSbElEQVFONjNKQTBqOTQtbVktY3ROS0xidzg2bF9tS2hEcU9Qb25qay0zTTluSWc1MkMwOE8zV0pGUmhZZFE2MnE0dnVGcUNqaXpKZ2JnMXhna0NMUA?oc=5",
-      "publishedAt": "2026-11-29T05:26:54.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "shinhan",
-      "stock": "신한금융",
-      "ticker": "055550",
-      "relatedStocks": [
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "5대 금융지주 은행장 인선 이번주 분수령…후보 추천 잇따라 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "80156bcb1912219c",
-      "title": "5대 은행장 인선 본격화… KB국민 30일·신한 12월 3일쯤 최종 후보 발표",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmZZdFEwNGozbVE5SU9pcm8wMHZSTEt5Y2YtQnJQcUE4SGtXWUg0dnNUNnZOUTFVUnF6VkJ0LXJKQ2NCLUcyazIzeVhvbUE5RzRzSFNTbUR0c2Q2RGtMS1dMSEV4TmNhamJrVXd5WTlaTTE1M2Q4djFjVTcxenNxb3ZRemRUTXM3S1Rn?oc=5",
-      "publishedAt": "2026-11-29T01:15:59.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "shinhan",
-      "stock": "신한금융",
-      "ticker": "055550",
-      "relatedStocks": [
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "5대 은행장 인선 본격화… KB국민 30일·신한 12월 3일쯤 최종 후보 발표 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5de77b96914d58bf",
-      "title": "이번 주 은행장 인선 ‘슈퍼위크’… KB·신한·하나 잇따라 후보 발표",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU1ZqUEVwWFFjeE8tc0ZQaktEamluWkREalZtM3ViTnlyMFZaM1pjZlZ4UlBIVHpBcHo3QUhTU09EWmlwZkg5OGtUSGlFckQxS3BaRVRrcTFpRWczOEVGRTBpam1KWmdzdnBReEVBWUVjQUlRQkl2bW1JZTBmM0VHa9IBlAFBVV95cUxQUW5JaEhXVWxxU0RONkVGVkRFM1ZkVEp1ZWFRWDFZem9RcXRXbFBPLWpVc0dGM0dYdGh2MUdxekZnWDZpeVRMNjdZQkRvNnl2dGg2dnh6SExJUzU3ampjcXpCTHpsbDlzZzBQQndabEN5WGY5dWgtb3NNai14amQ3Q0k5OTctWG9hUmFkNmROb2dIZzNZ?oc=5",
-      "publishedAt": "2026-11-29T01:01:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "shinhan",
-      "stock": "신한금융",
-      "ticker": "055550",
-      "relatedStocks": [
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "이번 주 은행장 인선 ‘슈퍼위크’… KB·신한·하나 잇따라 후보 발표 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "f7d9c619ed0961a9",
-      "title": "“젊은 피? 안정적 리더십?”…5대 금융지주 은행장 인선 윤곽",
-      "source": "www.dt.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kd1d0SWJJUURZMVN2QnMyR0lZYjlUOUp2TEJhbWwwNzVzNjNBRmV0TDZIaVdfSXotTnpqV0ZwVXQ2YlBMRno2Qy02MVhrZw?oc=5",
-      "publishedAt": "2026-11-28T22:38:26.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "shinhan",
-      "stock": "신한금융",
-      "ticker": "055550",
-      "relatedStocks": [
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "“젊은 피? 안정적 리더십?”…5대 금융지주 은행장 인선 윤곽 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "2e0f72df8cc15915",
-      "title": "은행장 인선 '슈퍼위크'…이번 주 4대 은행장 윤곽",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2NW5wRFZXNWpObDhaVDBoT3phTWdjU1VybHFhN0lFaU9JaHFIbUFQX1JmdWZ5b01jM1JWQXJwNjlSRGFTT0tDRDU1S2V0cng2QnBaM1NKaXM1SE9QZU9IZ9IBYEFVX3lxTFB2NW5wRFZXNWpObDhaVDBoT3phTWdjU1VybHFhN0lFaU9JaHFIbUFQX1JmdWZ5b01jM1JWQXJwNjlSRGFTT0tDRDU1S2V0cng2QnBaM1NKaXM1SE9QZU9IZw?oc=5",
-      "publishedAt": "2026-11-28T21:33:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "shinhan",
-      "stock": "신한금융",
-      "ticker": "055550",
-      "relatedStocks": [
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "은행장 인선 '슈퍼위크'…이번 주 4대 은행장 윤곽 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",

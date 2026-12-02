@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:23:16.080Z",
+  "generatedAt": "2026-12-02T17:56:39.509Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,105 @@
     "name": "삼성SDI",
     "ticker": "006400"
   },
-  "dailyBrief": "오늘은 기술 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 투자 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "삼성SDI, 소듐 배터리 수명 연장 기술 개발",
-    "삼성SDI, 무음극 소듐 배터리 수명 18배 향상… 초박막 코팅 기술 개발",
-    "삼성SDI, 차세대 '소금 배터리' 상용화 성큼"
+    "[THE COMPASS] 삼성SDI, 배터리 특허의 역주행…증설 신중, 기술 선점",
+    "[단독] 삼성SDI, 배터리 셀 내부 소화약제 특허 출원",
+    "2조원대 ESS 수주전…삼성SDI 과반 확보"
   ],
   "articles": [
+    {
+      "id": "26e68af4431c8d6b",
+      "title": "[THE COMPASS] 삼성SDI, 배터리 특허의 역주행…증설 신중, 기술 선점",
+      "source": "한국금융신문",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqZTRuMUpIa2F5OUZBSHBERVZOV1BpTVBLdS04N21DUUREVlVlVk9ka2E4bEwtVjVGc2M2NmhOYVNZcFozODFIcFRqM1k3SFkwYWhEeDhYR0E3SmxsQ1BaUXZ1RnItZ1poSk5FUmE4SFFWNUkzTWZBUk9Nbw?oc=5",
+      "publishedAt": "2026-12-02T04:07:31.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "[THE COMPASS] 삼성SDI, 배터리 특허의 역주행…증설 신중, 기술 선점 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.3,
+        "confidence": 0.63,
+        "positiveTerms": [
+          "투자 확대"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "9101969148458559",
+      "title": "[단독] 삼성SDI, 배터리 셀 내부 소화약제 특허 출원",
+      "source": "뉴스저널리즘",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxWGpidzExU0hWWnM5T1FMektMd01oeWpXaFRtY1JDWFk1VS1jMTVaTE9DTklxQlZYX05nSG9BazcxWE53QlZGcDA1ZFJ1dktlX2QyUU9SYnBGMFZNTnRuTzRabEoxdzE5UHgw?oc=5",
+      "publishedAt": "2026-12-02T01:40:09.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "[단독] 삼성SDI, 배터리 셀 내부 소화약제 특허 출원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "4a3f20fb1cbfaf11",
+      "title": "2조원대 ESS 수주전…삼성SDI 과반 확보",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PeWJkQnF4ZkRYM1UzM0FRTWszb0ZXTFVGYmJxR0ZCMEdqMTBIb3FKU3h0ZUFfU0kyTVQtRFE5NDdsbVExTk50cXpSWWF3aHZhQlRVNWpBcTlnV1pHcjZROW05Y3o4UQ?oc=5",
+      "publishedAt": "2026-12-01T10:15:07.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "2조원대 ESS 수주전…삼성SDI 과반 확보 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "수주"
+        ],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "2cf602be0d1f0585",
       "title": "삼성SDI, 소듐 배터리 수명 연장 기술 개발",
       "source": "전기신문",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tS0EwMko5dmNqT2lYUk5ZT3RXRG5RNGU3UV9EMEN0Z0RLWnFCNVhQcWFqd2dKWjdlSndISkVMamZkYjRja0hUdnZQQnA3YkNRNEdidC1HLW1pVWZTS3ZVaTJXN1l4YXQ3U0VITHVqOGHSAXBBVV95cUxNLUtBMDJKOXZjak9pWFJOWU90V0RuUTRlN1FfRDBDdGdES1pxQjVYUHFhandnSlo3ZUp3SEpFTGpmZGI0Y2tIVHZ2UEJwN2JDUTRHYnQtRy1taVVmU0t2VWkyVzdZeGF0N1NFSEx1ajhh?oc=5",
       "publishedAt": "2026-12-01T08:56:49.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -42,39 +127,12 @@
       }
     },
     {
-      "id": "ee99bde210e2f6b9",
-      "title": "삼성SDI, 무음극 소듐 배터리 수명 18배 향상… 초박막 코팅 기술 개발",
-      "source": "기계신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ia2U5Q3dZeURVRXZ2N3Vkck1SdVNwYTZDaHNiR2JwRndqVmtVcUhWS2NVSmpRd0ZjNzFEcl9aMVVzMWhrLWZaanN5cGpLamdwNW1vM0xjdjR0cWxMQzhCNkdOT1pkVEE?oc=5",
-      "publishedAt": "2026-12-01T05:30:18.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "삼성SDI, 무음극 소듐 배터리 수명 18배 향상… 초박막 코팅 기술 개발 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "ddb0e4388a872243",
       "title": "삼성SDI, 차세대 '소금 배터리' 상용화 성큼",
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSZHpYRWJ0eU9FWFh5ejRScTE5VUJYa0NCMHhhVmdOYWI3SVZyNTBfUE1BSnJIWGNOdjRtbDNDUlUtbG1OSFU2ZFZyaExBSG01TXd0bzRSZG13MTdwNFJWZGt0bjMyQQ?oc=5",
       "publishedAt": "2026-12-01T04:39:19.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -101,7 +159,7 @@
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44WkJVMXdDLVlmc1VXY3BOQ3ZXcXdnZ1dGRmRZOEhJMnFBSEhDZGdCa0RCcjBheUlrY3VxMVo3aW5mYzM1ZFlEaVVaWWx2MTAyV21obnlfMVdoQlBnUUR0U1diaGF3SjlQZTg0eUlUdWJNRi0t?oc=5",
       "publishedAt": "2026-12-01T01:48:19.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -123,12 +181,41 @@
       }
     },
     {
+      "id": "cd1e57494f88811c",
+      "title": "삼성SDI, 차세대 `소금 배터리` 수명 18배 늘렸다… 무음극 난제 돌파",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5meFhyejRjang5U3pIald5ckt0RjFrMHkwTWswUGdxN0haVFVkTkhWVWptanMwYVVmQkJZdUllOGpGRGtlY1ZyRVE4ZllXOUF6RHVDOXItZm5PUVF0LWFGZldTLWo?oc=5",
+      "publishedAt": "2026-12-01T01:08:21.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "삼성SDI, 차세대 `소금 배터리` 수명 18배 늘렸다… 무음극 난제 돌파 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.35,
+        "confidence": 0.66,
+        "positiveTerms": [
+          "성과"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "f49e60cf8a6f3109",
       "title": "삼성SDI, 배터리 수명 18배 늘렸다…차세대 소듐 배터리 난제 풀어",
       "source": "진일보 | 전남일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXNXQ2VFBSQlFUNTNRY2daV0lKcGs5eDdRUWV0X3FXRWJudGszMWtsaXlBV083TllBUlNKSnZtVUZ0Y0pQdGlPTGczOWVDMFVwTVFfWnVFUUxfRDFpTnpVWGFPcTNwTkU1S3VJYUZNTQ?oc=5",
       "publishedAt": "2026-12-01T01:08:19.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -150,12 +237,39 @@
       }
     },
     {
+      "id": "b8f30ad35adb6fcf",
+      "title": "삼성SDI가 해냈다…배터리 수명 18배 늘린 신기술",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NczNCSklpU2M2M2NvZXJDd0hIRGpZcXk0TnB2NzBTRkdiMDRWenVrZ1dWbmk2TFM1clI1enNSbmxMVnZNT3NlSGtGdVhqYVlhN3lRZjBNWGpEdw?oc=5",
+      "publishedAt": "2026-12-01T00:38:18.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "삼성SDI가 해냈다…배터리 수명 18배 늘린 신기술 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "9838edb44ada3a73",
       "title": "삼성SDI, ‘소금 배터리’ 수명 18배 늘린 기술 개발…장 초반 3% 강세",
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR3VZb0R0SW5WUThzczBsZGJSR2R2M3l1ZTdpRXU3NDVLM1NOLWNBWktjVk1QWTVKZ0NPdmYyRlQtOXYzT2pIbldNaFNrcUVIV0EzUFp1YzkxRFJwV1A3NGt0MkNfQW5QMU05amI3NnVOdDc0YktPSjk1ZXdRUEFMTUUwUTBGUkwy0gGcAUFVX3lxTFBvX3E1TkdfMkh4cjkzWUpMNUd5WUpUN1NJbXI3cVFqLVVTNW9ycXRvUjRRdjlmUF82X3I0WGZWVG9KYlZmZFpqbVJieTVFZng2am4wS2VMc3MwQ0xzQ3pzN01KSEpLeUMwRVc0TDN2dzE4MzJsNXJtam1jYkEzX09FMjhMeEFYcmN4NXdLQlpEaVBsRlNHUXk0Nl9TZA?oc=5",
       "publishedAt": "2026-12-01T00:32:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -179,41 +293,12 @@
       }
     },
     {
-      "id": "32cf767bcbe1d808",
-      "title": "'드디어 날아가나요'…80만원 간다더니 분위기 심상치 않다",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vZWhxenZKc0M2S1kzVDNyazVLd1JoN3RDbU1oNVZlNHJJNnVTNExCYWZNc055UW5VbXBsMTlnU05rblVHOXhSbFdhclBMQXlJUTZhUkZWT1lYQQ?oc=5",
-      "publishedAt": "2026-12-01T00:28:59.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "'드디어 날아가나요'…80만원 간다더니 분위기 심상치 않다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.3,
-        "confidence": 0.63,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "우려"
-        ]
-      }
-    },
-    {
-      "id": "113f11379430be36",
+      "id": "7ae7667db98ddf34",
       "title": "삼성SDI, ‘소금 배터리’ 수명 난제 풀었다…18배 개선",
       "source": "뉴스토마토",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84MkhZUmkweWxBRlZ6VnoyYllyREVVT1d4bnh5SnhSaWUzWUkyd25xRGwwZlRIdF9JVEs3VzNqZnhKRXFjM0Z5aHV1Y3V5cUs0dnc1bDZZXzFyMEJMT3VUdQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xbGkwWDZpYmUtbmgwclBwWFg1THpJR09namM0UlVBTkl2Zm10Wk1iTzMyYzExYVNSMVRuZDQyNkJmdXdHalJTQzdGSmdMVloxUHhyRUxDRERvTFFKTTdkNA?oc=5",
       "publishedAt": "2026-11-30T23:52:27.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -240,7 +325,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPekZkS2hjTDVVMkRHQl9XSUhTa0xpb25jNUd3NmVzeXBMTDgxODl6eDd4MHltYlpTdi01RERkeU1RS2dqRlpfNFBESk15RGVRMFFBTzV1N0dXa0F6?oc=5",
       "publishedAt": "2026-11-30T23:15:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -267,7 +352,7 @@
       "source": "딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CTjV4Njk1UE83cU8tOWJxZmNhbHFXcG1ZaW9BRktZZUNlSjhQbDJQR0wyNmdIT24ySk5Ka3ZuR1VadHN5VzJ0RVlmMDZTbm8?oc=5",
       "publishedAt": "2026-11-29T23:19:44.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -296,7 +381,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmd3RkRsblRpeDA1a2UyV1dGdW5LWkR4WEJIRUxRX2RpRldxTzByV2xULV90b29JSnlueTZVVmREc1d4UkMtV0dodWgtRWxZWVY5TVZWQWRjbXYyWThkU25Sa2xEVUhyQ3VHaUZ4WWpSYkItbGxYX3ZSVXY3UzJ1bzBoaXXSAZgBQVVfeXFMTWl3djRxUld0MmYzWUxwTUNwZ0I4T1JxYnp2YlVrdENvMTlTWXRfV2dYdTFBcEVFaUh0OXNOTDZIX05JLUpIRGlEMlBBYzMyYUx1akdncFF5SVNBYmhPU3BMRVRYaWdOUFJWWXBkcTNHT2RtSFdtREhoYnVsVEk5cURDSnQxYzlfbWVhaWFLNFhHX0NGUTFOWHo?oc=5",
       "publishedAt": "2026-11-27T10:20:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -323,7 +408,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95cVY4eXFBX25VTXE2X05SY1VSM1l5NmxBZGNQdDV5NG4zYTNaa241STg5SUIyQVJhbU1Xai1Qd1pPYXAydC1iNnhYZkhkTEhXWkZYSnV3cUliZw?oc=5",
       "publishedAt": "2026-11-27T08:28:11.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -348,12 +433,12 @@
       }
     },
     {
-      "id": "ec7119a0dfc9f95a",
-      "title": "삼성SDI, 정부 3차 ESS 물량 63% 확보…SK온 37%",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtcDZrWmEwUXh5eGxtUVMzbUlxbkhseUw2VThTZkFwS1pxVkFOQ0RHMFdkMk9mNVR1VGZhQ1RkNnp5UEZuSTJ6VTJwei10dw?oc=5",
-      "publishedAt": "2026-11-27T03:53:42.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "id": "c3512e884f00395e",
+      "title": "삼성SDI·SK온, 3차 ESS 물량 각각 63%·37% 확보",
+      "source": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11RDhuQkxDZDVrcVh6RkF6aWhVZERkRXNpdzNDMUMtNUFNalB4VDFlOUVSeTRkSUQ0Uk1YLW1aUE9FMkxaY0tLNFp6QVp3N0dMS0F5azRQQ2NEVkJpQnZyRlVBX3U?oc=5",
+      "publishedAt": "2026-11-27T01:54:50.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -364,7 +449,7 @@
           "ticker": "006400"
         }
       ],
-      "summary": "삼성SDI, 정부 3차 ESS 물량 63% 확보…SK온 37% 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "삼성SDI·SK온, 3차 ESS 물량 각각 63%·37% 확보 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -375,71 +460,12 @@
       }
     },
     {
-      "id": "4a3f20fb1cbfaf11",
-      "title": "2조원대 ESS 수주전…삼성SDI 과반 확보",
-      "source": "디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PeWJkQnF4ZkRYM1UzM0FRTWszb0ZXTFVGYmJxR0ZCMEdqMTBIb3FKU3h0ZUFfU0kyTVQtRFE5NDdsbVExTk50cXpSWWF3aHZhQlRVNWpBcTlnV1pHcjZROW05Y3o4UQ?oc=5",
-      "publishedAt": "2026-11-27T02:02:44.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "2조원대 ESS 수주전…삼성SDI 과반 확보 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "수주"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "2218bbbee77cc5ca",
-      "title": "역대 최대 3차 ESS 정부 입찰서 삼성SDI 63%·SK온 37% 수주",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QZmpGUlhqTmltbE1rLXZnNDVvNGVuakFtcER3OWpiUEtzVmhBVWNqUGtGblFHdVF4NFFTTTNPbGIyZ1hTRnEtbXlacDFFZkxkck1uRXV2ZkxQbVHSAWBBVV95cUxQMlA5LXR6THZ0WHJjS0VLczE3Q0l2TU1PbTdETi1SemstRVA1NzRUWlk2c1QxWmpVblMxemNxdUhZZmxYRDhETko5UEhZVEI3cno1TWJxX0RFSFhaS0UtQkI?oc=5",
-      "publishedAt": "2026-11-27T00:54:51.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "역대 최대 3차 ESS 정부 입찰서 삼성SDI 63%·SK온 37% 수주 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.73,
-        "confidence": 0.84,
-        "positiveTerms": [
-          "수주",
-          "성과"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "386d77ca52a6e4ef",
       "title": "[단독] 3차 ESS 중앙계약시장, 삼성SDI가 웃었다",
       "source": "전기신문",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjdmVrTWN2NnYtWkM2YW0xQ0g5QzZNMUFxSjNzWnp1dlhDcXRudm5aZm5aSENwWm5VclJYa2N2SjlDekg1V1B6bHl5T240d0Z1aklNZXZzc0NJTFQzekw4NjdacURlalFqZmY3ZNIBcEFVX3lxTE9NRFZyNFZ0RkxDVmpvX2lSQ000UW1PakxtN3RHSy1fUHRrbTJxMVhaWG5QT2xzd3lrMXVUdmQ5VWlnRVFGX1BHbkJndTZpc2dLVk5xMGxlVTJ1eWpvZ3E4M2FhazRNZnQ4V0ZyNVdPU2g?oc=5",
       "publishedAt": "2026-11-26T23:11:01.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -461,12 +487,12 @@
       }
     },
     {
-      "id": "3fa5b8c4ce6f9619",
-      "title": "삼성SDI, 1조4천억원 규모 자사주 전량 소각 결정",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94VDhHZWM0YXF2ckp6ZWk0MXlXSUJtbUVFel9OOXh2b3ZPQnZBUTFaSkFVQVpmcFZWZmx1bjQtTkhzM0FxWUMxN1RyWEZXUUxVc2Q4QXRINUcxeDRIZFdWTVdPZlNXS0JIUDNJdFNsX2Q?oc=5",
-      "publishedAt": "2026-11-26T02:10:56.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "id": "fb85e6264e5694ed",
+      "title": "\"적자 축소·수익성 회복 신호\" 삼성SDI, Q1 실적…“ESS·원통형 배터리 호조로 턴어라운드 기반 마련”",
+      "source": "이코노미톡뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YNW5ma2lINksteVNBXzZONjdsNzRHSU5aU1dldkx3VFQzUE1hcEt2Rk5mRlp0MlItRlpfT0wzNFBZNDZDajQzT0NuLWphYVZieVNhZDJVVDAyVXNoNmNULWkyWC1IUHUwM0tzdjBB?oc=5",
+      "publishedAt": "2026-11-26T22:11:09.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -477,8 +503,8 @@
           "ticker": "006400"
         }
       ],
-      "summary": "삼성SDI, 1조4천억원 규모 자사주 전량 소각 결정 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "\"적자 축소·수익성 회복 신호\" 삼성SDI, Q1 실적…“ESS·원통형 배터리 호조로 턴어라운드 기반 마련” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -488,12 +514,12 @@
       }
     },
     {
-      "id": "23def59b9b58d2b4",
-      "title": "\"ESS·로봇·UAM 시대를 이끌 차세대 배터리 혁신, 미래 성장 동력 선점\"… 삼성SDI, 인터배터리 2026에서 기술 로드맵 공개",
-      "source": "이코노미톡뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zRy12aVQ3NGhfNlRaalQtVllNNXdmU0pxV2ZONFZ3Rkk2U2dreXRVd3BnekVWcW1VMkViMjZiOG5ZVXlHa1c0NWhZRFhkY1JqTE45bVV5aDNMTk0zTWFIV1BwTmVKd2FEaF82cG5B?oc=5",
-      "publishedAt": "2026-11-25T23:28:08.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "id": "99afcaf7f21f8ce6",
+      "title": "삼성SDI, 1조4000억원 규모 자사주 전량 소각…주주가치 제고",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mbk5SY1JIRWFQLVptYUdLX2txMFhCbGZfQ2EzTkZDU3ZXdDNaVEVFd2tVLUV4UWdrU201c2pxRDJ5X3ZfSGIwV2p0NDFzQQ?oc=5",
+      "publishedAt": "2026-11-26T07:04:08.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -504,35 +530,8 @@
           "ticker": "006400"
         }
       ],
-      "summary": "\"ESS·로봇·UAM 시대를 이끌 차세대 배터리 혁신, 미래 성장 동력 선점\"… 삼성SDI, 인터배터리 2026에서 기술 로드맵 공개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "387c3d56e9f6e2cd",
-      "title": "삼성SDI, 배터리 슈퍼사이클 이끌 ‘현장형 리더’ 전면에",
-      "source": "이코노미톡뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FcDgyNVVpYjRwbTdWR0QzYjlfLWVRMjFkcExhSkkzMGNnSHBuUEJfU3c5bmMtNmVlaDlDcDBmSGxVb003aG5DeWRhbEk2MW02eWJnaWNFVDBickY1b282dVlCS1A3Sm9tb0lvZ0JR?oc=5",
-      "publishedAt": "2026-11-24T20:40:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "삼성SDI, 배터리 슈퍼사이클 이끌 ‘현장형 리더’ 전면에 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "삼성SDI, 1조4000억원 규모 자사주 전량 소각…주주가치 제고 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
       "sentiment": {
         "label": "neutral",
         "score": 0,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:23:16.080Z",
+  "generatedAt": "2026-12-02T17:56:39.509Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -9,18 +9,77 @@
   },
   "dailyBrief": "오늘은 기업 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "[단독] 양기욱 전 산업부 실장, 한전 사장 사실상 내정…임명 임박",
-    "한국전력, '2026 굿 인플루언서 어워즈' 공공기관 부문 수상",
-    "동신대-한전 그룹사, 배전계통 혁신정책 논의"
+    "[인사] 한국전력거래소",
+    "[리포트 브리핑]한국전력, '중동전쟁 중엔 관망 불가피하나, 중장기 가치상승 방향성 유효'…",
+    "[단독] 양기욱 전 산업부 실장, 한전 사장 사실상 내정…임명 임박"
   ],
   "articles": [
     {
-      "id": "9e51ed7f5d67e7b1",
+      "id": "c09276b499153d3f",
+      "title": "[인사] 한국전력거래소",
+      "source": "퍼블릭타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12MVJJajJQQnhSTDVlcW9lX0RtYWNhNkhuV2RnRWJFMk9vTTdUVkRtQnRNZk9ZRDh6QU9reUNKZXhKLXBOZFdidWJZQ3F6VWJfci1BYWU3NjBBb05oOV9ja2dBT0hia3MwUGfSAW5BVV95cUxPYlVIQUozX1p5clRpRkNpcjBkb2dxcVNPQ1lWNzhCeEtJU094ODNLREVtZW1wOEk2V1VGQ1hUZjBmU1pqeFo1eDhPbXkzWkZkNTBKNEVua0h1OHhoYzVtaDZhbHNhWjctMGJYR1dLQQ?oc=5",
+      "publishedAt": "2026-12-02T02:26:24.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "[인사] 한국전력거래소 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "b34b7c7ad0f2885f",
+      "title": "[리포트 브리핑]한국전력, '중동전쟁 중엔 관망 불가피하나, 중장기 가치상승 방향성 유효' 목표가 36,000원 - LS증권",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EWF9naHVJdUNHc3cwbzhseXpzSW9NOGt2X1dSeDkyNXh6TjZTQi1iZzVvR084UU9ELW5jajBjTFNtRm1jM3hJZW9qZ180ejNvaTVLU09oMEc0eHBC?oc=5",
+      "publishedAt": "2026-12-01T10:43:00.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        },
+        {
+          "id": "ls",
+          "name": "LS",
+          "ticker": "006260"
+        }
+      ],
+      "summary": "[리포트 브리핑]한국전력, '중동전쟁 중엔 관망 불가피하나, 중장기 가치상승 방향성 유효' 목표가 36,000원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "c82119919d679d8e",
       "title": "[단독] 양기욱 전 산업부 실장, 한전 사장 사실상 내정…임명 임박",
-      "source": "기후에너지데이터뱅크",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoN1NVRE5YbWRIdF9OZlJKRDZfNHN2MmFtdDFmUEJsV3BvZ0ZKX0ExRE5NdWt3UXhpMkZjU1ZmS3J2bkpyOFktWFpTQ0hFcFZUdk5DWTRRcFN6WUZwZFE?oc=5",
-      "publishedAt": "2026-12-01T05:10:03.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "source": "에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZSlpPVWdPQzB3QWh1d0FmM0xvZzhBenhwSzF1U2JqdkNhSVFOYXpBMFI3UHhKQXY3ZmUtam9QdnM4dWlVQmpzOGFQN2EwQ2RSTjNPdkdseUlNZk0?oc=5",
+      "publishedAt": "2026-12-01T04:59:03.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -42,12 +101,66 @@
       }
     },
     {
+      "id": "3b956ce7530babcd",
+      "title": "한전산업, 독립유공자 후손 주거환경 개선 앞장",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SN2MzVFJSWVZEZnFqUkRwY0pJMmlidTF6T3VQRGJEMzFPMjZIc0luYUt2bU1fMVk4aGJTMFBSemVVa1JjazdPdnlqVm5kQi1RX1NvMXhZeG5LRnp3V3ZfbDR1SWZjOW5JMzQyMNIBcEFVX3lxTE92YWpnNWxWOWtPUlFHRTZGeWdrZDFRT19ydGdINHhzb0s5MVNZZnY4ZnEyVEtoSjIwWS1Ta3BxR0UyVXo4S2taWHRCUGZIeTlUcUhOMkQyellBZ1d1T3hlRWlsbmladjlqTFRHaElsSnk?oc=5",
+      "publishedAt": "2026-11-30T23:36:31.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "한전산업, 독립유공자 후손 주거환경 개선 앞장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "cfc974f98f8bf828",
+      "title": "[어워드 Pick] 한전KPS·한국전력, 품질경영 혁신과 대국민 소통 콘텐츠로 수상",
+      "source": "라이센스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0Z05mUnIwRFFxTE9ZNDl5ZG5TYUpSU0t3TEgzZVJtNW5Hd1hUS2I1dFVhY29KRU5FS0VCN1oyLXpwdlQ2WTR2QkxpVkdrampYQ0tKYlZ1SlJ6Y3ZKZmZpN0lfZmtnWDJzMUZV?oc=5",
+      "publishedAt": "2026-11-30T11:03:04.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "[어워드 Pick] 한전KPS·한국전력, 품질경영 혁신과 대국민 소통 콘텐츠로 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "e7a50dc8d80502bb",
       "title": "한국전력, '2026 굿 인플루언서 어워즈' 공공기관 부문 수상",
       "source": "파이낸셜신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HZFdWUUtIOXNBcjZYQmMybkVuNmEzYUpfS1M1d3NQVkJxUURKY2RyU0x3bjEzdlB0dThBN3BsQktMQU1iai11djlhRDdod1hpTVg5RGdvU2NqMmgtS3JlZHJnaGNHZi1teWtJ?oc=5",
       "publishedAt": "2026-11-30T08:00:15.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -74,7 +187,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YcUNjalk1dlZUZW1tazUtWm5fb044bUtTWHptNmRsT192dlFUanQzQlMyWFFWSnJ2MUpLVlIxQ0dJQW1ROGtRanhzTGNZWTdHZXNETkgyVmVMcjNJb2hlRdIBYEFVX3lxTE5YcUNjalk1dlZUZW1tazUtWm5fb044bUtTWHptNmRsT192dlFUanQzQlMyWFFWSnJ2MUpLVlIxQ0dJQW1ROGtRanhzTGNZWTdHZXNETkgyVmVMcjNJb2hlRQ?oc=5",
       "publishedAt": "2026-11-30T07:54:18.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -96,95 +209,12 @@
       }
     },
     {
-      "id": "4cdd7ebcc10e8551",
-      "title": "한전·국립생태원, 안정적 전력공급과 멸종위기종 보호에 힘 모은다",
-      "source": "일렉트릭파워",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYazNzVFJBS0EyNTRYN1N3N3ROdlh4UFJ6RUtuQk9IRURpcjNQUHI5WEhpTG9IOGNXQmVsYVozWV9GY2hZbmZSVXpXTXIzMTVUMlhjOWJxakRuSUJUM29RMUJSeDk0UQ?oc=5",
-      "publishedAt": "2026-11-30T03:05:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "한전·국립생태원, 안정적 전력공급과 멸종위기종 보호에 힘 모은다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.3,
-        "confidence": 0.63,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "우려"
-        ]
-      }
-    },
-    {
-      "id": "820d3ccdf9897f27",
-      "title": "공정 중단 없이 전력부하 조절...한국전력정보, 전동설비 DR 자동화 실증 착수",
-      "source": "전기신문",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84MTFwTkFQenFuYUVCMWlJZGNqN013S0Q3SUc3TDVRNU1FNDBUU0RfR2stVDdYN3FFSjVwVF9XNTI3bnI1bHJMV0Ytc05fc2dCVVU2X2VQSDNQYzZISUgxWkhNdXU5SnZRLVRmU08zWVTSAXBBVV95cUxPODExcE5BUHpxbmFFQjFpSWRjajdNd0tEN0lHN0w1UTVNRTQwVFNEX0drLVQ3WDdxRUo1cFRfVzUyN25yNWxyTFdGLXNOX3NnQlVVNl9lUEgzUGM2SElIMVpITXV1OUp2US1UZlNPM1lU?oc=5",
-      "publishedAt": "2026-11-30T02:24:22.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "공정 중단 없이 전력부하 조절...한국전력정보, 전동설비 DR 자동화 실증 착수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "744b3a02f409fcc0",
-      "title": "(설명) 정부와 한전은 메가프로젝트 적기 전력공급 및 전력망 인프라 신속구축을 위한 다양한 대책을 추진 중",
-      "source": "대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjJHQ1JGZVdpZ0RzQUpUN0Z5OVFsdHFhWklFM0pDbDNOOFIzQ3FMLWkyY29Ib2dGR3pSTmRTLWFERzhESWZkcFdoOVhMMWZpREVTY2NmMkFhVWtCblBLS244VUN6TkpEUWkyU01OUlo2ekFIVzZ0ZFZUOF9UMWdFRlNUSHpmaTZrNkJJ?oc=5",
-      "publishedAt": "2026-11-29T18:21:58.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "(설명) 정부와 한전은 메가프로젝트 적기 전력공급 및 전력망 인프라 신속구축을 위한 다양한 대책을 추진 중 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "ff2d98bb38afa69f",
       "title": "역대 최대 실적 썼지만…복잡한 이해관계에 고민 쌓이는 한전 [공기업은 지금]",
       "source": "쿠키뉴스",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94bFpNWDJwTlNVOUQ1UG5OSm51YllrN2hiMC1tUXpUOHRmYk9aVkUzVDN5UTM1R0l2NFBPWkVIZUs4cElEUmZZLXppdndyVDZHQWo4cW0tMnN2eDY4TVozS0FCbw?oc=5",
-      "publishedAt": "2026-11-29T06:58:26.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "publishedAt": "2026-11-30T03:00:11.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -208,12 +238,122 @@
       }
     },
     {
+      "id": "820d3ccdf9897f27",
+      "title": "공정 중단 없이 전력부하 조절...한국전력정보, 전동설비 DR 자동화 실증 착수",
+      "source": "전기신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84MTFwTkFQenFuYUVCMWlJZGNqN013S0Q3SUc3TDVRNU1FNDBUU0RfR2stVDdYN3FFSjVwVF9XNTI3bnI1bHJMV0Ytc05fc2dCVVU2X2VQSDNQYzZISUgxWkhNdXU5SnZRLVRmU08zWVTSAXBBVV95cUxPODExcE5BUHpxbmFFQjFpSWRjajdNd0tEN0lHN0w1UTVNRTQwVFNEX0drLVQ3WDdxRUo1cFRfVzUyN25yNWxyTFdGLXNOX3NnQlVVNl9lUEgzUGM2SElIMVpITXV1OUp2US1UZlNPM1lU?oc=5",
+      "publishedAt": "2026-11-30T02:24:22.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "공정 중단 없이 전력부하 조절...한국전력정보, 전동설비 DR 자동화 실증 착수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "603e9a8f62fca881",
+      "title": "[기획] 한전, 수소부터 초전도까지···에너지 대전환 길 연다",
+      "source": "투데이에너지",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XTnpsbDE4ZXdsNUFEXy16ZGNmOC0xMHM3Mkx1enNsQzNTZFIxcDllZU9qczg1RDlGSUtjVHphb0pTUHYwMjkyVnNLUmdLX0trejA0WWhZVkM1cUZ4U3Exa3Y4aWZ5aU4xblNhdjNB?oc=5",
+      "publishedAt": "2026-11-30T02:11:33.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "[기획] 한전, 수소부터 초전도까지···에너지 대전환 길 연다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "4d17d4d222ba300f",
+      "title": "한국전력 KEPCO 채널, 구독자 13만명 돌파...에너지 공기업 중 최다",
+      "source": "에너지코리아뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LNDVPR2FrZUVMSC15dFk3d0kwbzJhTnJ4bWNOT3VhSUNjY1FvYm5OVWc1WFdlV1JYTVk2RHZqcG9hU0IzLU41d0ZZQnpXNlZ2bHFmcXN0VjVnLTAyMFRjZk1UUFNYOEd0Yk95OFM4VUM?oc=5",
+      "publishedAt": "2026-11-29T23:45:20.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "한국전력 KEPCO 채널, 구독자 13만명 돌파...에너지 공기업 중 최다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.35,
+        "confidence": 0.66,
+        "positiveTerms": [
+          "성과"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "744b3a02f409fcc0",
+      "title": "(설명) 정부와 한전은 메가프로젝트 적기 전력공급 및 전력망 인프라 신속구축을 위한 다양한 대책을 추진 중",
+      "source": "대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjJHQ1JGZVdpZ0RzQUpUN0Z5OVFsdHFhWklFM0pDbDNOOFIzQ3FMLWkyY29Ib2dGR3pSTmRTLWFERzhESWZkcFdoOVhMMWZpREVTY2NmMkFhVWtCblBLS244VUN6TkpEUWkyU01OUlo2ekFIVzZ0ZFZUOF9UMWdFRlNUSHpmaTZrNkJJ?oc=5",
+      "publishedAt": "2026-11-29T18:21:58.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "(설명) 정부와 한전은 메가프로젝트 적기 전력공급 및 전력망 인프라 신속구축을 위한 다양한 대책을 추진 중 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "b0a36497ce522814",
       "title": "한전, 에너지 공기업 최초 ‘굿 인플루언서 어워즈’ 수상",
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2hWdHBtWUdwZ25Zamx5RzJ5NVJTOWg4N2hSMHBrT2FZMzlUQXZmbFhid3pSeFF0UG1yMVRmbHg0WG53SmZmUDNmMS1RdVp6a0FlV0pGXzFfeEZ5VFpWWWxtOUNqQUJfX3RzR3EzUFBSTGtDaFYxQ2FFRTJqRGxnM2ZjTVbSAZgBQVVfeXFMTXYtOTVlamJ3SnhWR1MyNUZDcFRhY1pNOGtTSXNCZjJLMHFERXQxVHRHWXhray1lSjhhTTNzWVFFQm5GUEtfV1Nnd1lzV194VE1ab3M0cjdvVmpPNVlmeVBqUzE0RGMyZzRiREZCUWxCS0JFR2YtRWgtNlIwT2MxZG1ROE54cGdURVNla0N0b2FwUmRkNnRfRkc?oc=5",
       "publishedAt": "2026-11-29T06:03:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -235,12 +375,39 @@
       }
     },
     {
+      "id": "de779b526e08472b",
+      "title": "청송군, 한전 사장에 '영양변전소 조속 신설' 건의…전력계통 포화 해소 총력",
+      "source": "청송군민신문",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DSXp4NHJKMFdzZ0hvc3RUUU1DQUc1TTRISFU4UDJSS24xRTZSaENNaUNlZzlCVnkxQ1BoVlJBWllhSDliTHNOd0kydWF1LTRDd3BLM2I5RkEybTVzQ2pxSlQzLUthcVM0ZVpvaWFzUjR5Rms?oc=5",
+      "publishedAt": "2026-11-29T02:03:17.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "청송군, 한전 사장에 '영양변전소 조속 신설' 건의…전력계통 포화 해소 총력 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "1c3ff9b2a96acbf0",
       "title": "러셀 36점 원맨쇼…OK저축은행, 한국전력 꺾고 5연패 탈출(종합)",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fTWV5ZjBDT2Fzc29HeTlHemZkTGppcng4b1ZFYlZZR0lrNjJtYnF4cjVNZUtYVWgtMFVoQXppYTFnWG1Fb3cyeE5HM2dwQXRKNTZNSndZY1VzQ1nSAWBBVV95cUxNVHFFTnJFaUJRVEdpdExOcDJ5N3dEcGgxT3JZYm1rV09iWGFxaFhrNHhGX1AyeTRNbjdvUnh5NGMyS0RHdEtwRUc1NERjVXNJY0M1NjBOaXpJMU9Ec2RISjQ?oc=5",
       "publishedAt": "2026-11-28T08:53:50.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -267,7 +434,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUSDVwRm9xaFJNZ3ZqMVBBMzFQaldmUUp6MG5objlhRU5EeS1qNXBub2IwLWZ4WUMzaGJlSy1jdDc4S1Vyd1VEazNMMkhxV3RoX2hjbVl5OGEweWsz?oc=5",
       "publishedAt": "2026-11-28T08:30:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -289,44 +456,12 @@
       }
     },
     {
-      "id": "97740ea858bf9efe",
-      "title": "KB금융, '2026 올해의 상생기업대상' 대통령표창 수상",
-      "source": "오피니언뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0VU5VS0tfWGl4bG1ncTZMWEtKQ2k3UEZrZlNicVV0Ql9hS1VZdUJZM3ItOFVNQ1pLTkhLUDZJMTN0blE1aUxXaF9sT0s5d0hYZHluVDR4dXIwRlEzZVN4Zzg3TXd4MVZDb0FfcnRqQTFJQQ?oc=5",
-      "publishedAt": "2026-11-27T05:49:04.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        },
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "KB금융, '2026 올해의 상생기업대상' 대통령표창 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "995e7c3d4380a8a3",
       "title": "한전·국립생태원, 안정적 전력공급·멸종위기종 보호 ‘일석이조’ 노린다",
       "source": "에너지플랫폼뉴스",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhdllScVdIbkFJVy1MUl9rM3d2VzhKRlFGRFpEdHJIZTFwTkpyS09LVE5mcHRqeDgzZzdHSmFORHJ4SnZHcUI4VXNPWkJ6eVlsSy1nUnF4M3Q1Qll0djd1eFpBaGJQU3VSLUpjR9IBcEFVX3lxTE5ZV0NUaWFDMGY4QWJib3JvWlNzU2kxVDdmUG9VT1hCTGRLV3poS1YtRWFwQ3BjZmhMRjBJYzdPWEVhNTd4Z0kxOXU4MTBPbFl1UnpMQXpqczlpOXgzX3N2Uk1oYmJIRGJVbksyZ1VFc1o?oc=5",
       "publishedAt": "2026-11-27T04:21:36.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -350,12 +485,39 @@
       }
     },
     {
+      "id": "4d31d2080d722e4b",
+      "title": "한국전력, '2026년 올해의 상생기업대상' 대통령표창 수상",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVUE5WTMxMndpRTl2RXFnOHNpdHdFREFWRDZ3QmR5WXVZZU56bkhOZVhPejBsdUhnd0lYbjg3U09uTEVJdFJWQWJvcmZIWEJQUWhCS3BKc25zQjVVd1dhWDNLcFYyc3VOVWfSAW9BVV95cUxQbDVaUDN0MGFyX3R4amRWcXAyclJQQUNTSmNMY3M0Z0swVGpPTmx5YzBITHlrVG9ubFUzOXhiREZMcy1HMUxKdnlQRl9OWmNRSWk1LVVGOWtyb3EydWJfSGJIYmxtSUcyZXlEdkJzYjA?oc=5",
+      "publishedAt": "2026-11-27T04:09:43.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "한국전력, '2026년 올해의 상생기업대상' 대통령표창 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "2e5755ea131f5f57",
       "title": "한전, 재생에너지 연계 전력수요 관리 확대",
       "source": "국토일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBORHJram9FMGhiS0NwZDJIWlZKR0tmaVFid001dXRHSEhSTUZNX3NJeHNUaXBIQ1FQa1R6eTFZVnE2Vkl4SUpyREN5VEdWVjJ1S3F6Rms2bEtsOEVGaTdjaU5JZHk?oc=5",
       "publishedAt": "2026-11-27T02:21:14.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -382,7 +544,7 @@
       "source": "비즈니스포스트",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sTGZvN2cweElxWHBXaEJ3YTU4V015cFZDOVo2QWJnTDY2dUxPTTFwdTBNcnptTjR1R1RJYkYzdGJUN1NSREdPQkc3UldNZXNqazhHOUduekRUTnBlRlJXSlE1c1ZHR1AzZnQ0RDB1YzNIZzg?oc=5",
       "publishedAt": "2026-11-27T01:25:12.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -399,168 +561,6 @@
         }
       ],
       "summary": "한수원 체코 찾아 원전 완수 의지, 두산에너빌리티 한국전력기술 경영진 동행 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5855951c7f44cb47",
-      "title": "한전, 상생기업대상 대통령표창…K-전력기기 경쟁력 입증",
-      "source": "에너지안전신문",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpRWtxU2czUV8zaWhpTEhvTmRNWHVNUllRUk9IV3dEYnMtRmJ1OXIwR0ktVUt5ZnN4UjFFQ2pzbVBzXzQ0TkM2OTZ2TTlmeENkT0dSWFdWcEViQ2d3Qy0wX19sS2I?oc=5",
-      "publishedAt": "2026-11-26T23:53:59.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "한전, 상생기업대상 대통령표창…K-전력기기 경쟁력 입증 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "8ddc34f04badcb9b",
-      "title": "한국전력, 제주에서 '탐라는 전기예보' 본격 시행",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QVXN6LXdtdm9Jc29lMnpkTkZEcnBLU2pJNUVSbjF3dHFLXzByY3Z3S25SMUY5UDZkcjJjSXUyeHoxell2OTVEZl9TX1NBTWFzUXRONFB5cTd3dVRrbWdwVmVOSzljWG1lckHSAW9BVV95cUxNZkJSdElvX0ppYVdiNXNlWmJoXzNrckx5SUQ1Q05lb2R4aWxsV0t0dzNiV003YW9YS1ZkbjZEX1ljZG96dWR3QlozOFF0WEpuNzNaOTZCY2c2X2ZzTWluZnBkVWtlcEFseU53cFBIOUk?oc=5",
-      "publishedAt": "2026-11-26T08:17:37.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "한국전력, 제주에서 '탐라는 전기예보' 본격 시행 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "50340cd293724367",
-      "title": "한전, 제주에서 ‘탐라는 전기예보’ 시행…전력량 요금 50% 할인",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5naUVKOGRaZF91MjByYlZvSEZid0pEa0l3NjJRNlFTMlQ5UV9JbzRycWlvTHV4U2tqU2FjV19IQVBpb2dON09PVXM2VjB6dW5QZ1l3VEhR?oc=5",
-      "publishedAt": "2026-11-26T06:13:38.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "한전, 제주에서 ‘탐라는 전기예보’ 시행…전력량 요금 50% 할인 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "7a969816f371c64f",
-      "title": "AI 시대 새 병목은 ‘전력’…한전·한전기술지주, ‘에너지 풀스택’으로 기후테크 키운다",
-      "source": "전기신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0ckhfdG04N096el90ZFl5eUl2c0JlUWRLMDhCdUd1end1WF9aSGU1dXJUSGIxS2M1cldLVnBoWGplWWpneWdEajd0UHpKRHFWekM5NGE5RUp2cGN4WVlwM1ZrLWJCbHlBd1dmM9IBcEFVX3lxTFBMcTQ4QWRCeWtvMVF1dVJGb0JVZ3kzcGpuTVRTNFZ4NF9MVF9SaXo1QzlNdkVOZGxqXzZwdDdvS3llVWhpWHlTVWRtc1NLZXVMblF5RjRLZ0FSbFA3b2VCSFNrOXdXWk1GcldodW0xRzQ?oc=5",
-      "publishedAt": "2026-11-26T05:56:22.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "AI 시대 새 병목은 ‘전력’…한전·한전기술지주, ‘에너지 풀스택’으로 기후테크 키운다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "659dd06a0ca4ad9f",
-      "title": "국조실, 한국전력 개인정보 유출 관련 \"공직복무 점검 검토\"",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1McHFzM2hFMnNqaEtBby1PbmpOVGcxNGxaTW1EQ2VpbXZSTlkxbTNuVngySF94NmVScVdmM2s4WE02ckp0dmo1V1pUUHBxNjNTa1lJNU5zckpORjlKR2FMNU5rY3FjMHhKdTEzcmtYREFkckcydmNnatIBeEFVX3lxTE1mVkRQREZ6NVV2eWdiU0RqX3dLWi1KRVptQTZuckRMbEI0eHFYdDhHQjFDcGFHQ1hQX2hLb0c3bkhnR3BiU1pEU2tmVFUwZWdfT29vdGlFMTNBZndyTFJaX2dOOC1WX1QtTDNWd1pwXzdPTVVLaU1FLQ?oc=5",
-      "publishedAt": "2026-11-26T05:07:26.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "국조실, 한국전력 개인정보 유출 관련 \"공직복무 점검 검토\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "ae205e9a62c4dd74",
-      "title": "한국전력기술, 직원 참여형 안전동행단 ‘안전캐치크루’ 출범",
-      "source": "일렉트릭파워",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VUzRwVHNWZmkxSGUwZGJQSjlOcV9ZZVAxcjhNYXh6cDVFdHgzNDd3ak1UNkp5WWFYYkJsb1FNRFdLb1g4cm0yQ2hPaUhIRzhmS3BVMkI1RWZyXzVSRWhaMTFGVy1jZw?oc=5",
-      "publishedAt": "2026-11-26T02:51:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "한국전력기술, 직원 참여형 안전동행단 ‘안전캐치크루’ 출범 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
       "sentiment": {
         "label": "neutral",

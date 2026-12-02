@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:23:16.080Z",
+  "generatedAt": "2026-12-02T17:56:39.509Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,20 @@
     "name": "NAVER",
     "ticker": "035420"
   },
-  "dailyBrief": "오늘은 기술 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기술 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "\"뉴스도 저작물\" vs \"시사보도 불과\"…지상파 3사-네이버 AI 소송 2월 선고",
-    "지상파 3사-네이버 AI 무단 학습 소송 최후 변론…내년 2월 선고",
-    "네이버 뉴스 제휴 문턱 낮춘다…내년 언론사 최소 2곳 선정"
+    "네이버클라우드 \"내년 7월 700B급 보안특화 AI 모델 출시\"",
+    "NAVER 주가 상승 중",
+    "코너스톤 투자자 제도, 기업공개 시장 살릴까요?"
   ],
   "articles": [
     {
-      "id": "675e7db0a656b2d2",
-      "title": "\"뉴스도 저작물\" vs \"시사보도 불과\"…지상파 3사-네이버 AI 소송 2월 선고",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RQnJvYUJxVXloSEtYRFV1SjVneWFNNnFSX0dHLTRTVDlkaUlzRXFGeERjZU5LeWdzVzdUbE10bW5zNjFVZDl0OGJYQ1Z0TGZtMFlZZjVrV3lYQUVBbFhLaTVnUVc?oc=5",
-      "publishedAt": "2026-12-01T09:47:41.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "id": "312e98b420d1d433",
+      "title": "네이버클라우드 \"내년 7월 700B급 보안특화 AI 모델 출시\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvYUhZUnhfdVFsOUkyejQ5ODEwNkN4SlRpeDZSMmdMb0lZclNJbFVYZUFDUXRyQTVTQUMyN0kyQjNPTk1RbTRxek05TGc1ekxSb2JxMWdsLWJUaGNQZzV6d9IBYEFVX3lxTFBvYUhZUnhfdVFsOUkyejQ5ODEwNkN4SlRpeDZSMmdMb0lZclNJbFVYZUFDUXRyQTVTQUMyN0kyQjNPTk1RbTRxek05TGc1ekxSb2JxMWdsLWJUaGNQZzV6dw?oc=5",
+      "publishedAt": "2026-12-02T07:13:40.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -31,16 +31,176 @@
           "ticker": "035420"
         }
       ],
-      "summary": "\"뉴스도 저작물\" vs \"시사보도 불과\"…지상파 3사-네이버 AI 소송 2월 선고 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "네이버클라우드 \"내년 7월 700B급 보안특화 AI 모델 출시\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
       "sentiment": {
-        "label": "negative",
-        "score": -0.47,
-        "confidence": 0.72,
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
         "positiveTerms": [],
-        "negativeTerms": [
-          "수사·소송"
-        ]
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "b23a126553d9187b",
+      "title": "NAVER 주가 상승 중",
+      "source": "아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RVHl4YzByb2xIbkhKaUhybl8xOW5NUDlxLV81LWxJcGpzYUVQM29JNVJTVG9hb1VLVEg4NGV0dVhDRzVlS1l0b0Z5dEJ6OGZtTi1ucjRRYUZBdzlF?oc=5",
+      "publishedAt": "2026-12-02T00:10:48.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "NAVER 주가 상승 중 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "10cba13755b78e03",
+      "title": "코너스톤 투자자 제도, 기업공개 시장 살릴까요?",
+      "source": "네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LWW9va0JXWXY2UmhIekJRdU45U1RGZzBfcHcySTlIMVZwNnc0TTFiUDlkZFZHRlBpNUdUbFJDVkpkaTUxU2lMM0FTeVVNVVJVUHc?oc=5",
+      "publishedAt": "2026-12-01T23:45:45.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "코너스톤 투자자 제도, 기업공개 시장 살릴까요? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "8c649edc1a9f2272",
+      "title": "[코스피 현미경 분석] NAVER, 내년 상반기 AIDC 첫 매출로 주가 탄력 받을까",
+      "source": "데일리인베스트",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1md2J1R0ZpeDRZQk9qOHgtckFEUzQyVm1wUDdpQ3Q0OXk4cGI5NlgxWXdIRk9Oa1htbEVFSXpKUS10eWhuV0J4WHotdlZZV0JZNkk4cGtaMmZFSGlON0w3QW5IQVB4WVRTZnh6SNIBb0FVX3lxTE5PcnoyZ2VDUW1ZejV0bXZrWEhLQ3Jwd214QTBSNUlBRDZDYWFGWXpOMXVUdXRNSG5LckF0N0U1MmtkbWNvQVpFNTlMMUl3UktMS3RaMHRkSEZ4TEF6UXJzVmZnQURIaHo2MWVXbUM0cw?oc=5",
+      "publishedAt": "2026-12-01T23:45:00.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "[코스피 현미경 분석] NAVER, 내년 상반기 AIDC 첫 매출로 주가 탄력 받을까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "4e27bd92123fb3cc",
+      "title": "쿠팡·네이버, AI 대리 쇼핑에 빗장 건다",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTkI0MjAwMzl2V1FiVmtjVE5LYTREaFBlUkY3OUxUVS1XZnNJdVNhX2RIeDFITkJ6ZGFTMGtlVWZNQXR2QkRRNWs1M3RTcDJ2WnFhX3BYdU1ZSHk3SThGUmtxMDJmNktUSDlLMjRubDFDemNXZjJVVHNOLUFpdDlQUQ?oc=5",
+      "publishedAt": "2026-12-01T21:00:00.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "쿠팡·네이버, AI 대리 쇼핑에 빗장 건다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "91d4fbfe3745e33b",
+      "title": "스트래티지 1,195개 더 샀다, 평균 59,842달러… 비트코인 6만 아래에서 회사가 계속 사는 법과 지금 주가가 말하는 것",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcE1YRVk0X0YyOFZYSTRrVC1zZFMzaUJyaGxnbFc4dFRkLXd3cU8tWDMydFk4WEVHY0xUZzZiWERfbHI4aUFrMWdQTDJ6S1U1cDlEMFdUVUdZdTd3R2FwN1ZMSWZCMlYyRHFhSVA0Y0xnRHp2b2dmTm1PdkhFMHdkWF9uSU5KNTNha1lhMVlJVmNhRlk1?oc=5",
+      "publishedAt": "2026-12-01T13:15:00.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "스트래티지 1,195개 더 샀다, 평균 59,842달러… 비트코인 6만 아래에서 회사가 계속 사는 법과 지금 주가가 말하는 것 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "98d03720b7999308",
+      "title": "지상파 3사-네이버 ‘AI 뉴스 학습’ 공방…내년 2월 4일 선고",
+      "source": "뉴스임팩트",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qVXlHRGlyLVkzdnFfUGpsY1VCYTZsTWpfNTZWSmlRTmVHd0VQTDNBS2JPbHhFUFdvUVBUUTd5NTI5RUV6X3pVZVJ6Uk1kcWNndmhBQnNvUWlHS0hZTXE3aVdVS1R3ZjNPbWhUOHo5NmFqZw?oc=5",
+      "publishedAt": "2026-12-01T07:54:53.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "지상파 3사-네이버 ‘AI 뉴스 학습’ 공방…내년 2월 4일 선고 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
       }
     },
     {
@@ -49,7 +209,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GNWMyLVd1cEFhRmRyZ1N4eHl6NndBZEdHVlRDRnlvb1htdTNRdHNZVkJoLVdaSzVFc3RQbkpZc2VndkNqb3Z2TnRxOTRHQQ?oc=5",
       "publishedAt": "2026-12-01T07:39:41.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -78,7 +238,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sWmJfcFREWFF0OExDQXJWckNXYXJRaHQxcnRDSjFhRkpvdktoeFNZSC1MQXc0OWt2NVRWSUlPeU5yaXgxWXJnbXl6VHRqcFVhVi00SzVaek93M1ZT?oc=5",
       "publishedAt": "2026-12-01T07:17:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -100,39 +260,12 @@
       }
     },
     {
-      "id": "3c29ad6b25efe906",
-      "title": "삼성증권 | 3분기 이익 방어에도 거래대금 감소, 2027년 배당 확대가 관건",
-      "source": "네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNEk3djJXd3BkVWxvTFZnZnFZNERFTDVSc0JDR19mRE84aUtNTUJLbGluSmY4Mzg2X3d6TnpwMnBqcW96N1c3cmd2QWwwQkxyb3ZyQlhuU1IxNnhSd2dEcFE1Mzh1SlBRRjlKQTNpWDNCRXdNQmdKRXNkVm5MVDRhUzZPeF9WUUdU?oc=5",
-      "publishedAt": "2026-12-01T07:14:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "삼성증권 | 3분기 이익 방어에도 거래대금 감소, 2027년 배당 확대가 관건 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "f04ebc0cb93ba155",
       "title": "역대급 롤러코스터 시장, 12월에는 나아질까요?",
       "source": "네이버페이 머니스토리",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BanYwNlVCbVdjWHd5a0FJMkh3SUpSeFhXQU56ek9JMzdDZU9WUjB0REpxakk2S3dyMFYwUDZlY1JQal85M0poZ1pRZE1lTVdYUXpKZnNGUVA?oc=5",
       "publishedAt": "2026-12-01T04:06:06.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -154,39 +287,12 @@
       }
     },
     {
-      "id": "8dad62de0da563ad",
-      "title": "미국 주식 수익 250만 원 넘었다면? 연말 전 세금 아끼는 법",
-      "source": "네이버페이 머니스토리",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94ai1uOEtnejZRMlY2RzVwSm9iZU5Rbm03dk51UXZJZ1kxbW1SN25XdERQMDJlVTNXazRYSXlCSEEwakp1dURpNi1uSHRoOERpbmJQYTh1TTk?oc=5",
-      "publishedAt": "2026-12-01T01:37:46.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "미국 주식 수익 250만 원 넘었다면? 연말 전 세금 아끼는 법 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "621c89c6acd822dd",
       "title": "네이버 밴드 해외 MAU 1050만 명…미국에서만 75%",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1akV5dWQtN09NQlhJSDNKc2hLYnQ4RzJJYWRhYWpob3BIVHBxb0JubzBnTFlhTDgtN1ViaTA2eU1RbHRlbzYyd1cxU3RzbTY4ZHQtQjBObGdBS1dh?oc=5",
       "publishedAt": "2026-12-01T00:15:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -208,12 +314,66 @@
       }
     },
     {
+      "id": "f5e38a415cd5793a",
+      "title": "미국 주식 수익 250만 원 넘었다면? 연말 전 세금 아끼는 법",
+      "source": "네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ea2hya2s5QTZrSnBRdnNXR05jVFVTRVRtR0FieGxMc1BnaG5NbTcteEw0b2Z1R2o1QnBXUEJEVy1XOFZZLWd4UktCdXA1ZEdEblE?oc=5",
+      "publishedAt": "2026-11-30T23:34:34.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "미국 주식 수익 250만 원 넘었다면? 연말 전 세금 아끼는 법 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "0c75d9ad8a65ede2",
+      "title": "네이버 멤버십 리브랜딩, 오프라인 결제 혜택 확대",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91ejdWY3lQQ3FET2NweXJMaEw3WWltbjVLMEJ4eERVc1dCMndlU3BYclZpU0h5aXgySWY5LU9wbTlXQzRQNnE4X0F6YW11UUhtRThXdlE1TERyRzdX?oc=5",
+      "publishedAt": "2026-11-30T23:25:00.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버 멤버십 리브랜딩, 오프라인 결제 혜택 확대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "e7fd7cabaa30982a",
       "title": "경제계 \"디지털자산 육성한다면서 기업 손발 묶나\"",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tampIX09URFpTSFRkTFJlSlctc3pYNnR2alhsT3R0OWNqMDIwZmVhUnR0Rmo4S3pLc2cxQnJmVkhlRWhHakRpY1Vnd0ZOMmxqaHhxZjRQYmZjdHBL?oc=5",
       "publishedAt": "2026-11-30T08:37:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -235,12 +395,12 @@
       }
     },
     {
-      "id": "c1351c6b317134be",
-      "title": "네이버 해피빈, 기업별 맞춤형 임직원 기부 프로그램 소개",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56ZkExUzVfcWtMX1RndUhlTTBORHRib1hiQlpqZmU0RUo0V2ZEZlFyN0t0MjIxbWlUQ3RpVVZlLV9fN0JlMlVVZlFYQnNyeC1PR1p0a0NqNG1HZ1FF?oc=5",
-      "publishedAt": "2026-11-30T08:36:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "id": "e1d64e725460462d",
+      "title": "네이버클라우드, 해군 해양정보에 AI 접목…작전 지원에서 수색구조까지 AX 추진 l NAVER Corp.",
+      "source": "NAVERCorp.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFYTBHc3NNNnJmbUpCaGFnVjdQTEl3Y3IzUG15OFRnMWZoTnIwazBrZl9rNVJWVEpSTnUtTUdMZFNvWEZwbUVmRUxFb3FKRXE4Ym9fd1ZqRDk5Nm5JeDdMbnhEai1ZQkNPMk9nWGtGaDFLZw?oc=5",
+      "publishedAt": "2026-11-30T02:17:37.000Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -251,35 +411,8 @@
           "ticker": "035420"
         }
       ],
-      "summary": "네이버 해피빈, 기업별 맞춤형 임직원 기부 프로그램 소개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0f24aa845f69471a",
-      "title": "네이버 주가 전망: 주요 지지선 위에서 가격을 유지하며 횡보 예상",
-      "source": "Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ1FPMlZ2NmU1d0gzRm0tT1N6NlZ0SUZ5QjRzanVSbmQ5OGJXR3U3NHUxUHgwd3RiUHo5dXdPbVdtXzhjMEp1Mm1QNE1MUy1QQ0ZCdlU5YnBrbUFDT0lUS1Z3VDhPTzVXOHhUalc1NzdSeVpTekxYNEVOMHBZMjVwMnNBNlUxd2RmSU1OMlNqb3NETnVV?oc=5",
-      "publishedAt": "2026-11-30T03:27:31.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버 주가 전망: 주요 지지선 위에서 가격을 유지하며 횡보 예상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
+      "summary": "네이버클라우드, 해군 해양정보에 AI 접목…작전 지원에서 수색구조까지 AX 추진 l NAVER Corp. 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -294,7 +427,7 @@
       "source": "인공지능신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oMjRlZGVEVnFBNmRrVVI0UG1CWUtZdE03TnNFREFUb3RMUGZKZWUzNUZSN1VzNWlOYUtfelZnLUN4Z3ZLZlc4X08yaGlUWkN1SUdsaHpyaVdsTnZ3UWk4NzRuelkxd2s?oc=5",
       "publishedAt": "2026-11-30T00:45:38.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -316,39 +449,12 @@
       }
     },
     {
-      "id": "a3a4f009bed31dc6",
-      "title": "\"젠슨 황 美 의회 출석, AI 투자 향방 가를 핵심 변수\"",
-      "source": "KB Think",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWNUxha0ZGNTQwcDZFeVdkZEhDOEJDTkdPR2daQTJKY2IwM3pLSG40N2RLYnlQRmlnU3Y0U2RuU3h3WEkwRDBVX1l4WVNXR0xEQldnRFBwYXFRQ0pteFpCM2lOVzlSVi1iSmI0MWtKSVQwUQ?oc=5",
-      "publishedAt": "2026-11-29T23:09:48.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "\"젠슨 황 美 의회 출석, AI 투자 향방 가를 핵심 변수\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "0edab8795ffe5990",
       "title": "GPU는 촘촘하게, 운영은 똑똑하게…네이버클라우드 AI 팩토리 청사진",
       "source": "지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53NmdFeG1XaTlZMlRPdVU4MGNPTUZwOVR0RUdOTjJvMTJCUmMweEVQRGp4bXZ6S3hvZzBGUEN1dlVPY2hnTTVsbzNlOW5IaVJkZnd0Z0Fn?oc=5",
       "publishedAt": "2026-11-29T23:01:02.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -370,39 +476,12 @@
       }
     },
     {
-      "id": "9b95e948c09ef64d",
-      "title": "네이버 AI팩토리, ‘베라 루빈’ 맞이 준비 한창…냉각·전원 다 바꾼다",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hN1MxYm1vY1hHeEl0MlhUWDQ5bGk3Y1U5VzhzcGFRLUU2REhySjlaNi1BcU5JOHM2b0dEdGV0cTI1MldEQkZ1SWZGekhYWnEyYi10LXVqOGFTejZSUExDRXpUbmc?oc=5",
-      "publishedAt": "2026-11-29T23:00:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버 AI팩토리, ‘베라 루빈’ 맞이 준비 한창…냉각·전원 다 바꾼다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "9b6b067b1e7fa1d0",
       "title": "“40만원 간다” vs ”시간 필요”…NAVER AI팩토리 두고 엇갈린 시선",
       "source": "쿠키뉴스",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wazBwVU9Pd2c1b1dXOXhwR2VBbkk3OXhzdmh6MzN0MmFDQkpfWHJ6bFptZFNyS0diOFY3dWZBMi0xNXMyTEw0RHktTFRWZ2xyVkRHYVFSVkNlMEkyTVdZUHN1SQ?oc=5",
       "publishedAt": "2026-11-29T16:23:21.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -429,7 +508,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxWWtrZnA5ZjU3UjcyOHBYOFYyVnN5LVBiUG5uTUNUTEQzQlZEcHpkWklRNkV0WDRoUzdCM0lpd3Z1LTR4OHI3d3oxbklkQ0phdnFpeEV0M2h4QQ?oc=5",
       "publishedAt": "2026-11-29T08:34:12.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -451,39 +530,12 @@
       }
     },
     {
-      "id": "63f8b9e9fab25db5",
-      "title": "내 계좌엔 얼마 들어올까? 역대급 배당금 쏘는 삼성전자",
-      "source": "네이버페이 머니스토리",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wakFxQUdDbVJmVld5azhkTkUzZ2l6UUg4X24tOVpKS0tCdlRPbEpKcHEtRGl0RnJmYzB5RldWN05pWDMwc1FBQ2VrTVdQbG0zS2dWUFJBWkc?oc=5",
-      "publishedAt": "2026-11-27T08:41:57.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "내 계좌엔 얼마 들어올까? 역대급 배당금 쏘는 삼성전자 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "50ec0ead88236558",
       "title": "[리포트 브리핑]NAVER, 'AI DC 매출이 머지 않았다' 목표가 340,000원 - 다올투자증권",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NellxaHBEQ0V5dmRLRkVZR0k1RExSdmVqOGJTN2R0akxRNjFyVWttY05FYXBoRWVqcTVrM01wNThsNkxwVHR5MmhnU3NsZ0R4bHltbGozb3Q3dE5E?oc=5",
       "publishedAt": "2026-11-27T04:40:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
+      "collectedAt": "2026-12-02T17:56:39.509Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -496,65 +548,6 @@
       ],
       "summary": "[리포트 브리핑]NAVER, 'AI DC 매출이 머지 않았다' 목표가 340,000원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "dc34e2dd165d08a4",
-      "title": "네이버·카카오, '실행형' AI 에이전트 내달 출시…피클 돌풍 잠재울까",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13Mk1INkNYcWlRSzdmYlc0alQtbjdVeTdRbnRqMVc3TzBVMUpTMFNzR2FjTURidzUySkhxaHM0TDNhTEk1UUk5OXRXTWFmQ1BZU0ZudmNUZzZTcXJiTFNrLVllT1hmWGlmZV9pRk93S2Y?oc=5",
-      "publishedAt": "2026-11-27T01:17:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        },
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "네이버·카카오, '실행형' AI 에이전트 내달 출시…피클 돌풍 잠재울까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "78d223fee8607cf9",
-      "title": "네이버, 골프장 실시간 예약 서비스 시작",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yYlJBbFJNZEg1NGNkbVY5bHhyMFk0dThvSXhGQ3pXa2Q3SVVfbjQxM29aYXVka2dHQWVJOXZLRlE4UFozbWJGSkF5U0dYODlpUEhBOHZpUmRCSnln?oc=5",
-      "publishedAt": "2026-11-27T00:37:00.000Z",
-      "collectedAt": "2026-12-01T11:23:16.080Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버, 골프장 실시간 예약 서비스 시작 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
