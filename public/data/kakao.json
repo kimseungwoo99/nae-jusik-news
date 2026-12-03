@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:56:39.509Z",
+  "generatedAt": "2026-12-03T21:55:18.735Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,20 @@
     "name": "카카오",
     "ticker": "035720"
   },
-  "dailyBrief": "오늘은 기술 및 투자 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "‘모두의 AI’ 15일 막 오른다…카카오·KT·SKT가 제시한 서비스 청사진은",
-    "모빌리티 기술까지 전장으로…카카오도 눈독 들인 '38조 시장' [정지은의 테크킥]",
-    "'모두의 AI' 15일 출격…SKT 전화·KT TV·카카오 카톡으로 공략"
+    "카카오모빌리티 상장 갈등에 TPG 1.5조 중재 청구…적정성 논란",
+    "LG유플러스, ‘모두의 AI’서 카카오와 협력한 배경은… “플랫폼 시너지”",
+    "“싫다” “평화적으로” 카카오 김범수 무죄 가른 두 마디… SM 사태 18일의 기록"
   ],
   "articles": [
     {
-      "id": "92890f8703e3cdcf",
-      "title": "‘모두의 AI’ 15일 막 오른다…카카오·KT·SKT가 제시한 서비스 청사진은",
-      "source": "산업일보",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9oaWN5d2hDbkwwNmNTdi1CcjcydHh1ZG1rS2FsUGV0M0NUQVlMLWdHUTNRNldDNW5MbkU4WTllNlRvcVBM?oc=5",
-      "publishedAt": "2026-12-02T08:32:10.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "id": "28679f9e2603c87d",
+      "title": "카카오모빌리티 상장 갈등에 TPG 1.5조 중재 청구…적정성 논란",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqajNzaU1QTlBQV0hZVlFDaV9yYTFTY0pDY25oWGJaSGp6V1gwY20zNlJCQjdick5kMU15em9IampQMEtRc20xa1JTMk1XZFZEZUNuN3pR?oc=5",
+      "publishedAt": "2026-12-03T09:45:03.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -29,11 +29,197 @@
           "id": "kakao",
           "name": "카카오",
           "ticker": "035720"
-        },
+        }
+      ],
+      "summary": "카카오모빌리티 상장 갈등에 TPG 1.5조 중재 청구…적정성 논란 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.32,
+        "confidence": 0.64,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "논란"
+        ]
+      }
+    },
+    {
+      "id": "41e1d8e5de9bd5d0",
+      "title": "LG유플러스, ‘모두의 AI’서 카카오와 협력한 배경은… “플랫폼 시너지”",
+      "source": "이코노미톡뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13V3F0Z0hEb3U5TmRlMDBpaXE0bmFnQVNLdG5qY1JhdHUzclN4NnY5ellfN1pYV3B1NGN2OHQ2N0VBV2cxRVFOcklKcmNnaHBwUW1XZ0E1elNwY0pZY1Q0UHRlZFpoazd2RWtrVnFR?oc=5",
+      "publishedAt": "2026-12-03T07:52:03.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
         {
-          "id": "sktelecom",
-          "name": "SK텔레콤",
-          "ticker": "017670"
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "LG유플러스, ‘모두의 AI’서 카카오와 협력한 배경은… “플랫폼 시너지” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "bead4b94d0521c49",
+      "title": "“싫다” “평화적으로” 카카오 김범수 무죄 가른 두 마디… SM 사태 18일의 기록",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNU15a3dnYzdHSUVUYmxiM253bXJrVWF3SmlvRGphYXdrRnU5c2JDdkhEUjh2Y2poVktUeUdLUG91cTZSZDA2N3Z2SVhNU1FfRTRpaDZHNzBJal9PWG9Cc21rcnBFNHRJQXhCb2xlYmt6bVFmMUd4a1FDX0k4Wjg3ajJCWdIBlwFBVV95cUxPWVdKc2NESmROeHlDWDRGRldDeHRUZzZKdFotVndCXzlvY19ENU9oYlBqSVhBOFFXaWVRcXNIRm1LbElqUDZVeng0VmZEdGlqQ2ZCT1g0SmhQeTBNTW9TRlNvWEx5aU81RkF3MWwzRVJ3MDlhRjJJUUFTWkIzWVpMaWpmd1VaSl96LUV0RkFMaGRKN1daZVNr?oc=5",
+      "publishedAt": "2026-12-03T05:15:00.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "“싫다” “평화적으로” 카카오 김범수 무죄 가른 두 마디… SM 사태 18일의 기록 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "cd9bc5dc3c4a8bba",
+      "title": "[기자수첩] 메신저 주도권 못 지키면 'AI카카오'는 없다···5000만 카톡의 딜레마",
+      "source": "시사저널e",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83bXJta19rc2k4VmJwV0dSczlfbUlNRDh4bklQOTFNZDlMWUNjQ200OUdjVW5tbXVpM1RqWG9oUlJOVC1LOFB3Z3VpZld6bzBCUXdfY183N1RFcVluYjJMZE1xVUFRaHV2VEdnN2FrVGFfd9IBdkFVX3lxTFBzWFBIMzFVNEhmc21IbVdpSzVFZV9CRDc5cDk4WlBkTW1hUzJ3VjVZT3JmekVtWnREdFo2QkRxNjBsOFJyMHZSYVV1N0JlNVV5LUUzUWxuZkpwU0RPQlY4bDBzUE1MTk9jTDZWNjVPTnk5V0U3Wnc?oc=5",
+      "publishedAt": "2026-12-03T05:11:40.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "[기자수첩] 메신저 주도권 못 지키면 'AI카카오'는 없다···5000만 카톡의 딜레마 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "f6aaf1842bcb389e",
+      "title": "카카오, ‘2026 카카오 클래스’ 우수 사업자 시상식 개최…소상공인·스타트업 AI 활용 성과 공유",
+      "source": "카카오",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WVldOdGdJY0FHZ2pWcXFpcjF5U24wLTl3M0xQVW8tbEFqSjkzT2tIcmMwbnByb240cG5MS3dIT1c5OXR2LUlNUGw5T0s4U0cyWjVSX1Rn?oc=5",
+      "publishedAt": "2026-12-03T01:14:05.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "카카오, ‘2026 카카오 클래스’ 우수 사업자 시상식 개최…소상공인·스타트업 AI 활용 성과 공유 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "25b9ae2fa25994a9",
+      "title": "고려아연 분쟁에 다시 소환된 카카오…과거 투자 짊어진 카카오X는 달라질까",
+      "source": "인베스트조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3RkbHl1YlBUWFBWbUkzcEQzakJ0dGpwM0xCRnRaTlhKcW5DZDlIOEdOSFpVcWtsOTIwT1hMSzQ1RWVNb0xVMThNaUVCelRndUFqUWF5NERsanF3SVRRQ3JmYzhhTjIzNG9fcXlUTzBJLXVDdUZHbnVkZXl1R1BkYzlGdw?oc=5",
+      "publishedAt": "2026-12-02T22:00:20.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "고려아연 분쟁에 다시 소환된 카카오…과거 투자 짊어진 카카오X는 달라질까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "db20bf5be86cb881",
+      "title": "카카오 김범수의 시세조종 행위 입증 못 하고 '리니언시'에만 기댄 검찰",
+      "source": "한국일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UdDRmdUJXU2JCc3Fvbno3bWlsNnhpYlkzQ3BnNXBPR243cXZaamptVUpoM2hXN1NOUHNOYXkydXNZZVVaZjN5M3UwUE5MTk1IeXVITk1ISVN1TXFJeUlreW5oekN5SV9iY0pDaVMxai15WFXSAXNBVV95cUxPVHQ0ZnVCV1NiQnNxb256N21pbDZ4aWJZM0NwZzVwT0duN3F2WmpqbVVKaDNoVzdTTlBzTmF5MnVzWWVVWmYzeTN1MFBOTE5NSHl1SE5NSElTdU1xSXlJa3luaHpDeUlfYmNKQ2lTMWoteVhV?oc=5",
+      "publishedAt": "2026-12-02T19:30:00.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "카카오 김범수의 시세조종 행위 입증 못 하고 '리니언시'에만 기댄 검찰 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "92890f8703e3cdcf",
+      "title": "‘모두의 AI’ 15일 막 오른다…카카오·KT·SKT가 제시한 서비스 청사진은",
+      "source": "산업일보",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9oaWN5d2hDbkwwNmNTdi1CcjcydHh1ZG1rS2FsUGV0M0NUQVlMLWdHUTNRNldDNW5MbkU4WTllNlRvcVBM?oc=5",
+      "publishedAt": "2026-12-02T08:32:10.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
         }
       ],
       "summary": "‘모두의 AI’ 15일 막 오른다…카카오·KT·SKT가 제시한 서비스 청사진은 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
@@ -52,7 +238,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uMF9tYlVSR3VlMDE1ZDZSTHY1amI3QjY2MWlSeUQ4cHVtSWNkSW8wbEtSbFZQdWpqVTVQZEtzOUFrc243VER2YWhQcDZ5V3pJRFp3cXI5TjBaUQ?oc=5",
       "publishedAt": "2026-12-02T05:00:08.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -74,12 +260,12 @@
       }
     },
     {
-      "id": "da265f4d9ecfeebf",
+      "id": "dcfd7b18fef8e8d7",
       "title": "'모두의 AI' 15일 출격…SKT 전화·KT TV·카카오 카톡으로 공략",
       "source": "뉴스토마토",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02SW5hN0pqZ1dIa1BISUJybHhDcWcwT211M0U5aFYyVHB4V0RGeTZnZS1nYy0xWEdNZ084NWhSdFRkTkZOWjh1RmhHOHpyWHlJSUQ3QVlhS1dZRWRFRUlDNA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIV1N2X19URmtRNzB0YXpxOFdtRlYyeGpNRGJJWmVxblYzOWJFSlkzall6RU5XbmVQUUhLWEI2NDBrQ25hVmJCNzUxc2RIeXByVjVaVERVUV9tU3FhVzJDMw?oc=5",
       "publishedAt": "2026-12-02T04:50:22.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -106,7 +292,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04TWpJQUVPQWFjVzIwRTNhNkxabnNSazJiU0xlUy1uS1lhZUtObWZ4cmJSZXduaFZ3cktwN1BCVkh1a0FEcF9mM2UtSjUzdw?oc=5",
       "publishedAt": "2026-12-02T03:04:23.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -133,7 +319,7 @@
       "source": "PRESS9",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1scHNWOW1UeUhVZHhNWlJqYVZENlhBd214c1Bqa09VQVpUaWdRR01VcENVd09RaTU1Tk51TW00R3ZURFVGNllhTkttcWJrcDRPZUJsU2ZXUnhvbERGYmRONS1VYlJpQQ?oc=5",
       "publishedAt": "2026-12-02T03:00:00.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -160,7 +346,7 @@
       "source": "Traders Union",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbTdoMHEyVHVPU0pkTWxkclhVX3dJZjRyNDE4YXRCYTNwcDVpN2JkdWlacnJXVW9PNmdFUWMwalZ5eGU5N29XWGszck5LaFhzdEc0UzRkTkdYTUR1ZUlTRWtRd1FQVUdFb0xfYm9oMVktT1pwVk9KT3BpdVlkUFRMUnpFYjVGZHFpYlBV?oc=5",
       "publishedAt": "2026-12-02T02:31:29.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -182,95 +368,12 @@
       }
     },
     {
-      "id": "292f133b1d7226a9",
-      "title": "SKT는 전화, 카카오는 카톡, KT는 TV…'모두의 AI' 15일 출시",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mU2xjWEtLN0wxVVh5LTF5dy14S0h2Y2d2WmpOUmpZbkFwMkxKSjdIS1N5OHlzVXNDWGpGM21KR1V2UnhCUzlpT290WGl3ZjhvUkxmUU9n?oc=5",
-      "publishedAt": "2026-12-02T02:00:13.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "SKT는 전화, 카카오는 카톡, KT는 TV…'모두의 AI' 15일 출시 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "9ff23329b509e780",
-      "title": "대국민 AI서비스, '모두의 AI'로 통일…전화·카톡·TV로도 이용",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fanA5MEdQTk53LTUwd2tIdWF1ck9UaDdSaWI2OFppVGk5YUxTUVFZSzZQVVJDY1BHWVJITFd4Z19GdkxRWHJSZVB6a1FYbi1VSFVtdTJ1V3lORFlaWHp1TdIBYEFVX3lxTE5fanA5MEdQTk53LTUwd2tIdWF1ck9UaDdSaWI2OFppVGk5YUxTUVFZSzZQVVJDY1BHWVJITFd4Z19GdkxRWHJSZVB6a1FYbi1VSFVtdTJ1V3lORFlaWHp1TQ?oc=5",
-      "publishedAt": "2026-12-02T01:03:08.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "대국민 AI서비스, '모두의 AI'로 통일…전화·카톡·TV로도 이용 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "2c87c80fe059dd23",
-      "title": "5000억 투자했는데 1.5조 청구…TPG 중재 금액 적정성 논란",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55TzFwY2hsTVFpc2pVWkcwRWthbWVqM092TlFPVXpHMFhhQndZNG1DUTQ5cWlfblZoc0c4MlNoUGF1RXJjdGhJSWxUdTBTUQ?oc=5",
-      "publishedAt": "2026-12-02T00:37:24.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "5000억 투자했는데 1.5조 청구…TPG 중재 금액 적정성 논란 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.32,
-        "confidence": 0.64,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "논란"
-        ]
-      }
-    },
-    {
       "id": "e3fc19aaba94d228",
       "title": "[단독] '3.6만명 주식방' 운영 前 미래에셋 직원, 불법 선행매매 '덜미' … \"저게 밥줄이다\"",
       "source": "뉴데일리",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNWEw1ZGdodHdpamZWUWtDcHFRU0YwRDIwN0xCcXBMWC1sZGlnZ05SU3RFSUE5OHlyWkRkMUtMOEFRNEduMlNxN1YtSXhWWXVKRlM0R0JzWkRLUTZIQVloWEVnR1hzbXNhRTg3Smx0R3J5R2oxRUlwWVpNZ9IBgAFBVV95cUxPQm5TS0V1YWpqS29taGp6YUVfQVo5QURjbGNucEsyMVBxajYyX2Z2YVpfVmFBa2VYWktweHNXZ3lESnpTUlN6OVA0X2M3MjZZT0pZb3BHWkVzakh1R3NUVTBhNWtpMzZReXhia0RCQ2hQTFBVTHY1SmtaZ21HTmJJOQ?oc=5",
       "publishedAt": "2026-12-02T00:16:00.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -297,7 +400,7 @@
       "source": "한양경제",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zLVRMaWtDTVluYzdJRENWLWV4OEYxX3JyYXZ5MFRrazVaQ0ExT0hXTkFOa1N3QWdPUjh1cmg5ZmZkVG5JX0dYWU5YT2tZSGpUOHpSZ0JEOWlIUGdRWUhlVmxsdTgtR0FTcHlsYzhXSkxqZw?oc=5",
       "publishedAt": "2026-12-01T22:53:16.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -319,12 +422,39 @@
       }
     },
     {
-      "id": "45ac50acff1120d5",
+      "id": "ed4bdd3b52df85b8",
+      "title": "카카오·고려아연 투자한 타이드스퀘어, 日 어드벤처 품으로",
+      "source": "리드경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KVE1ycVdSQV9oSlJhalpldVVmN2h3a1pIMXg4eVpRNTE5VG84RUpUeHV5cm94NHFTVUt5azFjd1FYQmVpUXJPWG1iYWRuS0UtX0NBT1JHU0p2TzRMOTgyTWV1emNsamxkeUNMcmFqTXQ?oc=5",
+      "publishedAt": "2026-12-01T09:27:00.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "카카오·고려아연 투자한 타이드스퀘어, 日 어드벤처 품으로 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "4cb6354f40871563",
       "title": "＂예약부터 결제까지＂…네이버·카카오 AI 비서, 어디까지 대신하나",
       "source": "KPI뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xN2dlMGQ5aGIzQTliblc0UXhWMVNrRTg1REZkUlBCX2Z1VEhPVHAxV1A2eUoybHFzTG5jWldXVW12Y1oyeWxuY2Jab3cxNy1zdFE1M3YxMNIBU0FVX3lxTE4zQ0taQ1YxTC1RV1UzeWlDTjlIc21MdUF1NWJKUDU0bUlNS3hiQnAwazdyYldQVTlpTUJJOTBONDByQUk4X0Z6ckVydENIbjhNd21z?oc=5",
-      "publishedAt": "2026-12-01T08:20:36.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zQ0taQ1YxTC1RV1UzeWlDTjlIc21MdUF1NWJKUDU0bUlNS3hiQnAwazdyYldQVTlpTUJJOTBONDByQUk4X0Z6ckVydENIbjhNd21z0gFTQVVfeXFMTjNDS1pDVjFMLVFXVTN5aUNOOUhzbUx1QXU1YkpQNTRtSU1LeGJCcDBrN3JiV1BVOWlNQkk5ME40MHJBSThfRnpyRXJ0Q0huOE13bXM?oc=5",
+      "publishedAt": "2026-12-01T08:20:12.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -346,39 +476,12 @@
       }
     },
     {
-      "id": "6a06d195d595d186",
-      "title": "[전자·IT 레이더] 카카오·한컴, 고객·주주 혜택 확대…선물 캠페인·자사주 소각",
-      "source": "더밸류뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DSzdZZnFNSFFuSzlhemFJajlxUWxnclVGWnA2cWRfYzI4UjBjd0EzbTEzcGFqWnd2RkdMc2FxdmtfMldnTlhXQXAwNTRkRTdCUXVwTQ?oc=5",
-      "publishedAt": "2026-12-01T07:09:46.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "[전자·IT 레이더] 카카오·한컴, 고객·주주 혜택 확대…선물 캠페인·자사주 소각 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "4a8d6d9fc502fc7d",
       "title": "'무죄확정' 김범수 경영 복귀 전망…카카오 주가 반등할까",
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3ZkhaTXhDdWdGUG5QNlRLNl84aDhEMjhuQVBiMDZvem9IUEhJTVcwMmh1SWFmbXJYeHJEcXFuVlk1eFFjMFpjdG0yMDNYdVFKWDR4Zi1uQ3BQMmF2bXBJQmZGX1Qyay1DUEFQWEdqZ0s?oc=5",
       "publishedAt": "2026-12-01T05:29:38.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -407,7 +510,7 @@
       "source": "디지털데일리",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YUGVEb1d3d2JNNV9mMV9DSnlmVjFxV3RSamVqNlF1bmxzQ0NnWEIzR3k0bTBNVmlwZklJZ01iR05wR2NJeU9rTC00ZW1zOFFNbmw0NERhbDRLRjFSZ0d0WVZIVnI?oc=5",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -429,12 +532,12 @@
       }
     },
     {
-      "id": "406862e187ae1530",
-      "title": "미투온 10%이상주주 카카오게임즈, 소유 주식 수량 1682만8508주 보고…소유 지분율 39.56%",
+      "id": "413e9585cb1f3bfc",
+      "title": "미투온, 최대주주 카카오게임즈 측 주식등 보유 비율 18.13%p 증가…경영권 양수 영향",
       "source": "디지털투데이",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pTlJMalpHWWpHM3BSNVBFMUVPTmt6MHhMNmZydGE1QkFVNi1MaWJiQ3IzRnNOcDdHNHNiUmRIR2NTeVNLTzBKN19wWWlzYTFQOXlkNUdaTVdjS2d1amZIVFdQUkVPQjY1bWIxTGZkLVBPMWtlUjlMaUx3UQ?oc=5",
-      "publishedAt": "2026-11-30T12:41:02.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WVXlUM25wRlRDTl9MM2tYaTNON0Z0QmY0MTlnMGJvcG1FUEhrS2UzUFg5MURrQnlRX3ZkSHNibWxfTDItZUpOU2c0ZEpWRVZmTF91bDZsaGJ1ZEVaaXRzbEJSVzF5MWI1aU1GcmUyanlIWWRuV2lJY3lxcw?oc=5",
+      "publishedAt": "2026-11-30T12:38:09.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -445,116 +548,8 @@
           "ticker": "035720"
         }
       ],
-      "summary": "미투온 10%이상주주 카카오게임즈, 소유 주식 수량 1682만8508주 보고…소유 지분율 39.56% 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "미투온, 최대주주 카카오게임즈 측 주식등 보유 비율 18.13%p 증가…경영권 양수 영향 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a6effeda8cd3aec0",
-      "title": "카카오, 자사주 490만여주 소각… 나머지 36만여주는 직원 보상",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zSkZ1UEJTSTV1V2g0aFgwNkFKem9oMlhvYi1OOEJ5cWJfYV9VbTkzRE5kVTFOZXlKTjZjMEFBYUpGaGlWMklGbExBOTFNU3o0Y3N5UnFaa3pMZmQwOVZ1VjVORzllX1dEZXk3cWthelVJT0Zm0gF0QVVfeXFMTzNKRnVQQlNJNXVXaDRoWDA2QUp6b2gyWG9iLU44QnlxYl9hX1VtOTNETmRVMU5leUpONmMwQUFhSkZoaVYySUZsTEE5MU1TejRjc3lScVprekxmZDA5VnVWNU5HOWVfV0RleTdxa2F6VUlPRmY?oc=5",
-      "publishedAt": "2026-11-30T08:28:45.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "카카오, 자사주 490만여주 소각… 나머지 36만여주는 직원 보상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "128ef23f5907fbcc",
-      "title": "[김범수 사법리스크 ③] '무죄 확정' 김범수···카카오 AI·신사업 성장성 입증 시험대",
-      "source": "서울파이낸스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uQjAxeUxzQWNDZVpKRG1MWWhfVDNJTDFfSEIwSWtubGZweHd4MGNJU2FidmNwM0hqeDIxR1NGUWUwRWhLcGNxV1hFSkNPaXJzd1Z2VHpvd2NTUnVpU2E5UDU2NkZIVTExQXc?oc=5",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "[김범수 사법리스크 ③] '무죄 확정' 김범수···카카오 AI·신사업 성장성 입증 시험대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5d6a301786917607",
-      "title": "'사법 리스크' 털어낸 카카오…AI 중심 사업 재편 속도",
-      "source": "프라임경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHcUhIa25iVG40LXIzSEhoZnBoV3JlN1ZQT29QZHhUWUdhclBtREZGOC1hbHNZY1NfbHp2VlZUVnFzOWEwa0Q4R2JfUUk2d242MDdtc0hrZ2ZPVU1fZmZsQ2d4T3M3Ti1CYnNuNA?oc=5",
-      "publishedAt": "2026-11-30T07:13:38.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "'사법 리스크' 털어낸 카카오…AI 중심 사업 재편 속도 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "690f0829dfd00c96",
-      "title": "3년 만에 사법 리스크 벗은 김범수…카카오 AI 사업 속도 낼까",
-      "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZcURYNmNxNkpqZjdhaEV6UGNZcDlpM09ydEZaQ2RieXlNUHpiNVJwUTJGcDlydEtuOWNNVkVQUFVER1lzcjZtZmItMW52bVRpTVdVZkFnd3Rjd9IBX0FVX3lxTE1fT3VLQnY5VjBPSzNpQ1VVby1RN3hiMmtoM1FadlQ3UGxsVW1scnN4MnlxcmdqM09LMjUzRkZSdkdNTmZvLVY0aFpfcG93WFV2OFFjVi1sS25HTjlXQXVj?oc=5",
-      "publishedAt": "2026-11-29T11:24:00.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "3년 만에 사법 리스크 벗은 김범수…카카오 AI 사업 속도 낼까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,

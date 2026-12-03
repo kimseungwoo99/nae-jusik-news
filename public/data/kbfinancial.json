@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:56:39.509Z",
+  "generatedAt": "2026-12-03T21:55:18.735Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -9,18 +9,18 @@
   },
   "dailyBrief": "오늘은 기업 및 실적 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "외인 지분율 78% 돌파 KB금융, 과징금에도 신한 제치고 ROE 1위",
-    "[서기원 임팩트①] KB금융 이사회, 실적 보다 '소통 리더' 택한 배경은?",
-    "KB금융 인사 키워드 '세대교체'…72년생 행장발 후폭풍 주목"
+    "KB금융 회장 이어 국민·하나은행장까지...서강대 출신 '약진'",
+    "'국민은행장 출신' 이재근 첫 KB금융 계열사 대표 인사, 비은행 내부출신 중용 기조 이어갈까",
+    "[서기원 임팩트①] KB금융 이사회, 실적 보다 '소통 리더' 택한 배경은?"
   ],
   "articles": [
     {
-      "id": "77f2bd928128df57",
-      "title": "외인 지분율 78% 돌파 KB금융, 과징금에도 신한 제치고 ROE 1위",
-      "source": "뉴스톱",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DYmVhekNfMkxjX1lBZkR1dTVDR0xfcGdmdE5iOHU5VWdWSjJGdnFfZ3FfaHMzaDRuNXZTTFZESnloZ0ZGa2NvWlJHYzJYN1NJUXU4QVNnR25Pd2dUaEE?oc=5",
-      "publishedAt": "2026-12-02T06:29:25.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "id": "1d1a60554a1aac8a",
+      "title": "KB금융 회장 이어 국민·하나은행장까지...서강대 출신 '약진'",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BS3F0Njh6dFR4VndJNng2VHE0ZG1VUnBEQkRNeENNVTlEcTF0OVBmY0NNbVJKMlpwd2pBZ3B6MlF4SldIb2F3UngtX3BmQVYwOWE5SE1xZng4QQ?oc=5",
+      "publishedAt": "2026-12-03T07:33:52.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -29,22 +29,42 @@
           "id": "kbfinancial",
           "name": "KB금융",
           "ticker": "105560"
-        },
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
         }
       ],
-      "summary": "외인 지분율 78% 돌파 KB금융, 과징금에도 신한 제치고 ROE 1위 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "KB금융 회장 이어 국민·하나은행장까지...서강대 출신 '약진' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
-        "label": "positive",
-        "score": 0.35,
-        "confidence": 0.66,
-        "positiveTerms": [
-          "성과"
-        ],
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "20f6c3efd0fb26c8",
+      "title": "'국민은행장 출신' 이재근 첫 KB금융 계열사 대표 인사, 비은행 내부출신 중용 기조 이어갈까",
+      "source": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LZjFSNzN3dndHclBSejNZN2lUamF0NWRRcVdNbXF3MTByQ0ZORm05b3MxcHUtVXN3WGxzX0c2dm5jLXRZcEhSV3dZQko4Q0J6SXlBSDc2TEZSczZQOFpBbF9hSklFWDhnVzA0TmRMN1V2dWM?oc=5",
+      "publishedAt": "2026-12-02T06:53:26.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        }
+      ],
+      "summary": "'국민은행장 출신' 이재근 첫 KB금융 계열사 대표 인사, 비은행 내부출신 중용 기조 이어갈까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
         "negativeTerms": []
       }
     },
@@ -54,7 +74,7 @@
       "source": "데일리브리프",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtakZzSy1jaHF0LU1sNUVnWUliUDc3R0x4OXBOQlpMSDNhRWg5aUpZLVlITzVxc0xneTZTYl92N21CRk5jM0NjSGhwb1VRWGJfTUxtS3ljNWdGTWlkZ25Jd09pZVp0RVIteGtLN1p3?oc=5",
       "publishedAt": "2026-12-01T23:09:44.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -76,12 +96,66 @@
       }
     },
     {
+      "id": "47098557f30781ad",
+      "title": "세대교체 깃발 올린 KB금융지주...은행장 이어 주요 계열사 CEO 교체폭 '이목집중'",
+      "source": "청년일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vWVdJQnRMay1CVEpadWREXzdHOEt4VXE0eDlMYWZGdmxJVTdXOUc5SmxkYlB5Tm96Ynpka2dDWVpqTVZWSnkxSWdnVkdQS0JlZUJnUmc1REVIS0JOMjc1SGlTNkQ0MkE?oc=5",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        }
+      ],
+      "summary": "세대교체 깃발 올린 KB금융지주...은행장 이어 주요 계열사 CEO 교체폭 '이목집중' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "5d00300688b16b30",
+      "title": "KB금융, 지역사회공헌 ‘최고 등급’…손보는 8년 연속 인정기업",
+      "source": "스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UWjdiWl9TTFZ3U21zRmRYbi1EXzRPVEtPT2JwQlRFOWtRZm02VlVDMlVQNlppbXZTTVVPRzRHMGFCdDhjWEp5T0czaVRaUF9iRTVLUzZmcGN6RjgwRmNuRVMzcTc3YXhRV2NuUl9jY2RORHBPRk9n0gF3QVVfeXFMTlRaN2JaX1NMVndTbXNGZFhuLURfNE9US09PYnBCVEU5a1FmbTZWVUMyVVA2WmltdlNNVU9HNEcwYUJ0OGNYSnlPRzNpVFpQX2JFNUtTNmZwY3pGODBGY25FUzNxNzdheFFXY25SX2NjZE5EcE9GT2c?oc=5",
+      "publishedAt": "2026-12-01T11:16:34.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        }
+      ],
+      "summary": "KB금융, 지역사회공헌 ‘최고 등급’…손보는 8년 연속 인정기업 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "2b83be0f129acc3b",
       "title": "KB금융 인사 키워드 '세대교체'…72년생 행장발 후폭풍 주목",
       "source": "톱데일리",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBONG1saUN6d1o3ZHJTQ29yWjhGZHE0UUdhd1g1NWtKcnRjb3BRbkEyN3dCdVZRSXlFR2dYOGNTSS1UeUpYTDVHTGl1SmlnYlMw?oc=5",
       "publishedAt": "2026-12-01T08:11:00.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -103,12 +177,12 @@
       }
     },
     {
-      "id": "d63fea0c3b9a4982",
-      "title": "KB금융 | CET1 비율 13.8%, 2027년 4조원 주주환원 전망의 기반",
-      "source": "네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTnU0bXIwVmFEZ3FvYU1PQ0dxaFpvYUl6VjY1ZzdNTkkzZVA2NjJsbnVKNnJSNHA1V1FxaGEzdV8teS1TbTB2ZWlPcWZZbFQwRmd6Zk9vd0FoVGJrRkhIRlE3VllnOVdua3JIcTBlMEV4SWkzczNKLVB2amltZzZDM2IzUXVlb0Zv?oc=5",
-      "publishedAt": "2026-12-01T07:12:00.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "id": "42c30d783ef89da2",
+      "title": "KB금융, 지주·손보·자산운용 3개사 '지역사회공헌' 최고 등급",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OWU5JNDFUcGdOV2Q5UTlDejdBR01jY2NFTl9VUUZEcGpwVk1vWVZzeWR2OFlNUEZ0UWdlSFRoVndYTzhsamlRaW9wRFRRdXg0a0UwcmI1X0NaVFNjVjdYVXdqTXhRbm9XUXRqdmoyelhPalI1Y3ZJM9IBeEFVX3lxTE1OWU5JNDFUcGdOV2Q5UTlDejdBR01jY2NFTl9VUUZEcGpwVk1vWVZzeWR2OFlNUEZ0UWdlSFRoVndYTzhsamlRaW9wRFRRdXg0a0UwcmI1X0NaVFNjVjdYVXdqTXhRbm9XUXRqdmoyelhPalI1Y3ZJMw?oc=5",
+      "publishedAt": "2026-12-01T07:37:25.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -119,34 +193,7 @@
           "ticker": "105560"
         }
       ],
-      "summary": "KB금융 | CET1 비율 13.8%, 2027년 4조원 주주환원 전망의 기반 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "24780735029fa8e5",
-      "title": "'젊어진 KB금융'⋯계열사 CEO 세대교체 판 깔렸다",
-      "source": "아이뉴스24",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBseHJZTE83ZE10Y2NyUU81eVlvd2VIcEFsT08zcFVMTUw0aTh2eDIyRzJoZ1JKQ2VSNkVuajRqaXRaaXJKV1VoV09GZw?oc=5",
-      "publishedAt": "2026-12-01T06:45:20.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        }
-      ],
-      "summary": "'젊어진 KB금융'⋯계열사 CEO 세대교체 판 깔렸다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "KB금융, 지주·손보·자산운용 3개사 '지역사회공헌' 최고 등급 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -157,12 +204,12 @@
       }
     },
     {
-      "id": "15b0a9e5e9e81b2d",
-      "title": "“회장·의장·CFO 이어 행장까지”…이재근 체제 KB금융, ‘서강대 라인’ 전성시대",
-      "source": "뉴스퀘스트",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10aEJ6MWhfLUNEd3Jka2V4bC05LWE2ZUR4WnViRl8xX2lqZlJPNmYwVElDelVZeGNUalJYZFlSNjRHRjVzZHRWZlJsSm1zN3NkX0VKSkFDLThucUpzTnkwVVc3QXA2ZXp5ZjdtWnVuRQ?oc=5",
-      "publishedAt": "2026-12-01T06:07:42.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "id": "9443925620648b34",
+      "title": "‘리딩뱅크’ KB는 세대교체, 우리는 연임…금융권 인사 온도차",
+      "source": "오피니언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jbEZaMGFqYlZGMi12ZVQtSExkZFVCOThIWFNmR0xFdzlBWlNNcEd2QnQySkxyZWFxUDFXWl9ZRVU3bnkzX2o4eHJiaXNBU3B4azYzTDl6T1pqNy0xVld0cERRLWtQMWQzOWo3UDBNWk1GQQ?oc=5",
+      "publishedAt": "2026-12-01T06:48:57.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -173,7 +220,34 @@
           "ticker": "105560"
         }
       ],
-      "summary": "“회장·의장·CFO 이어 행장까지”…이재근 체제 KB금융, ‘서강대 라인’ 전성시대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "‘리딩뱅크’ KB는 세대교체, 우리는 연임…금융권 인사 온도차 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "c826b7aeb1ac19b8",
+      "title": "KB금융그룹 3개사, '2026 지역사회공헌 인정기업' 선정",
+      "source": "한국NGO신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zd2J3bDg1UVIzTmJwazJJYlhnX0IwMWRJNlVqbkFweDktdkg0Q2hkeVRtRE9rbFFKZEtUZ0NjUzEyV2ZvV0VNMTZDVV8yZkFZdXBoYlBqM0ZMNVZ6NW14bFJFZmhnME40?oc=5",
+      "publishedAt": "2026-12-01T04:55:05.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        }
+      ],
+      "summary": "KB금융그룹 3개사, '2026 지역사회공헌 인정기업' 선정 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -189,7 +263,7 @@
       "source": "비즈워치",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRWEg5cWp0MWZIR0tWaDZtblNCemo3RFRfQkVoZGo3U2lJRTREREhFTVM0R0F3RDBNbzRQekJVRzBKbkdodmk2czdLNUhyTWJ2VlNkZ0RBMFdlNjZsV1JEa2ZuUzZoVnNpdVBV?oc=5",
       "publishedAt": "2026-12-01T04:41:03.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -216,7 +290,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iMmJIWmNXYkVEdWd2WnY2TEt2bGtqdFRDeGJpeEdWb01UVXlTMXYtMUdrcmYzRkg1T0g0YWo5S1p4a2Z0cUJ2YzlnOE5VT0NvdEtxN01ESHBHeXhQ?oc=5",
       "publishedAt": "2026-12-01T04:39:00.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -238,12 +312,12 @@
       }
     },
     {
-      "id": "8baa13a09929daec",
-      "title": "[이현정의 어프로치] KB 이사회는 강하다",
-      "source": "KB Think",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMRTFDdWJJYVJidkpoN2pZNmY3Yjl2SUxqanNTQXpudFRpekVNbkdTVHlka0hLendTTG8zbXA5SGVOLUFWUFlFUmt1RXpOOFd3blZQWGJoZUVQenlTSFRaRFdlSENORC1IWURUeFpsdS1BZw?oc=5",
-      "publishedAt": "2026-12-01T03:50:01.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "id": "7dcb5074f45c19db",
+      "title": "KB금융, 지역사회공헌 인정제 3개 계열사 모두 최고 등급 S등급 획득",
+      "source": "BBS불교방송",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aRTQ4aTVOSGhYU0Ftb3NlSVBQQnl6MHlRc2J6bEV0THloU3VxeE5idHltdlRpc3RFQ1VmV3laRnp4bWVoRkhJMi0wN1BkNlZfUGVXeVc4RjBFWWo1X2pwa2tlSVFKYjJjc1dR?oc=5",
+      "publishedAt": "2026-12-01T02:41:50.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -254,7 +328,7 @@
           "ticker": "105560"
         }
       ],
-      "summary": "[이현정의 어프로치] KB 이사회는 강하다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "KB금융, 지역사회공헌 인정제 3개 계열사 모두 최고 등급 S등급 획득 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -270,7 +344,7 @@
       "source": "한국정경신문",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FaDExaXJzNmlpNVNBS3pUQkw1NlUycERqVXZlM1FRVE9PRUsyUmxpU0VwQzVUNzNIVmhYUC1aTUk5cDRvUnE5cS1MVmxHVWhNWXc?oc=5",
       "publishedAt": "2026-12-01T01:57:17.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -297,7 +371,7 @@
       "source": "에너지경제신문",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1eXBZbmFhX0E1dm5DNkhrM3hEdDRjQmtCWW9ONXZBUk1NNW9kRjI1UjI5b3FRTHk5RlN2aUdIZFkwbm9wQjlWX1RfbElXTnZGWlZLZnZ5TnE0RXc?oc=5",
       "publishedAt": "2026-12-01T01:29:22.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -319,39 +393,12 @@
       }
     },
     {
-      "id": "9b4843ab0302ff37",
-      "title": "KB금융지주·손보·운용, '지역사회공헌 인정제' 최고 등급",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SSEdSQmc2WWM0V0F2TER5SmdaZEJMb2djckgzWFpDSy1Ld2Q2LVhLZVR4UlZlNmlEWGRHQ1V4SWtYdU0wSG1OUnBrbkdXaE1XMmMtZDBvZmZJTmcwOXJrTNIBYEFVX3lxTE9SSEdSQmc2WWM0V0F2TER5SmdaZEJMb2djckgzWFpDSy1Ld2Q2LVhLZVR4UlZlNmlEWGRHQ1V4SWtYdU0wSG1OUnBrbkdXaE1XMmMtZDBvZmZJTmcwOXJrTA?oc=5",
-      "publishedAt": "2026-12-01T01:05:35.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        }
-      ],
-      "summary": "KB금융지주·손보·운용, '지역사회공헌 인정제' 최고 등급 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "fa726fc77c430df1",
       "title": "KB금융, 실적 개선 이끈 행장도 갈아치웠다…세대교체 승부수 통할까",
       "source": "미래경제",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YSnpBUmo0RGVfSTk2cDRjMks2bXdOWFBVUXFPYkpIR054MUU5dEc2SWU4d2hKWFdTU2M3MU92MWV4WGhZSEtRdDZEaDB0ZjBtWmFOMWFGcEY4WXUyLV9xYU0tN09jSlNRdlUyQw?oc=5",
       "publishedAt": "2026-11-30T23:57:34.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -375,12 +422,12 @@
       }
     },
     {
-      "id": "04124e4ffd101fce",
-      "title": "KB금융, 내주 10일께 계열사 대표 인사…세대교체 속 신구조화 찾는다 |",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6cXJfZmtCTUJaejh5c0ZvUWVURWRXa0RwM2VReUxTWDN0MVBkTTFmZXNleXNhNUpKZk84ZU9VQkZUay1DZlQ4YzBXT0hsZER4R0ljcE81OGVaY3RTX2ZGRXBxdVBRXzJrZkFWZm1GM185elhS?oc=5",
-      "publishedAt": "2026-11-30T23:28:03.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "id": "89de52cbf74c645a",
+      "title": "KB금융, 5대 금융 첫 70년대생 은행장 발탁 배경은",
+      "source": "오피니언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSblk3UmFyRnJWeFVnYlFBV3l6dTBMUTdJQ1BwYWp4ZHNFeHAzMUNGdXRNUXc5QlFsemlBcU11QnhwNlhyRm1hZkJJVXU2Y09GRGo1bWJDclNmeXZ4RE9qU19ldUU0Yks0eEtyUS1Ib19EZw?oc=5",
+      "publishedAt": "2026-11-30T23:48:44.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -391,7 +438,61 @@
           "ticker": "105560"
         }
       ],
-      "summary": "KB금융, 내주 10일께 계열사 대표 인사…세대교체 속 신구조화 찾는다 | 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "KB금융, 5대 금융 첫 70년대생 은행장 발탁 배경은 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "0d1c2180d25857af",
+      "title": "KB금융, 내주 10일께 계열사 대표 인사…세대교체 속 신구조화 찾는다",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1a1I1UWtBVTRqd3o3UzBxMjB0elZ3WGtsd2dRQ3YteGxxQmxxY1U5VkxyLVZERXJBTkRmTjJ5dTR0QXhySEpLRTA5dWNtQy1vVy0xaFB0LVVJOVRqemc0cTU3c1ZNUHpaQ29Wc0E1YlA?oc=5",
+      "publishedAt": "2026-11-30T23:21:00.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        }
+      ],
+      "summary": "KB금융, 내주 10일께 계열사 대표 인사…세대교체 속 신구조화 찾는다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "bd31ec48c79b7d83",
+      "title": "서기원 차기 국민은행장 내정…KB금융 세대교체 본격화",
+      "source": "스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fYzB3TzFuQnJFUTkzLUNDUE81YzM0eDRaZmJkeUNWZGFmZkZwUU1jRWMxSzNxNTI3dTZkMG85cXRnbGlfSlFSTW5uZkRQdFA4WlBPMTlFOE1INWlsNWZqRURVVmx1SkR0dGxTajY2TUFEZHfSAXdBVV95cUxNQ1FTUWFrVmNHWFFPaXpQSlZNZ0VXSzBMd1hrZ0JibWpTTVA0VTJWd1lzNjFicTRZVk5XOVZQVzB3UWdEZjd2R08zOGl5T3g1NnliYUpJUE9PU3RveFBvN2VmV1hsOVowNGNTX2loVlRaSWk4TzZicw?oc=5",
+      "publishedAt": "2026-11-30T22:01:26.000Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        }
+      ],
+      "summary": "서기원 차기 국민은행장 내정…KB금융 세대교체 본격화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -407,7 +508,7 @@
       "source": "딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WdkV4TXFHMklQR0pqUERFRFM2cE1weGhEMWh6aVZiOGFXQWpzV1NVV1ZHQTF5WVAxMWticGNxU2dEeUtvbGpBc3ZwVkd4MWs?oc=5",
       "publishedAt": "2026-11-30T09:51:30.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -434,7 +535,7 @@
       "source": "스마트경제",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fZjFpckp2Z3JxZHQzZDNHRjFFVzNBampuYlJRb3Jpc3B5SmtuZk8tX3g3SlRxSVE0dWlIc1hzd1B2V09lQk9HZmg3bFJOZFlDWlUxMWJ3OVVkNFU0dFBlejROZy1ucXhpYUVrUE41TQ?oc=5",
       "publishedAt": "2026-11-30T09:23:52.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
+      "collectedAt": "2026-12-03T21:55:18.735Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -446,119 +547,6 @@
         }
       ],
       "summary": "“최대 실적에도 짐 싼 현직 은행장”… KB금융지주, 72년생 서기원 내정으로 ‘세대교체 폭풍’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "befee530ac0ab398",
-      "title": "실적 신기록에도 수장 교체…차기 KB국민은행장에 ‘재무통’ 서기원",
-      "source": "조세금융신문",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0WjNZLTFCNnBoajF0TEs4MFVzejExbzdpRFNTb0lneDRTQkxqekxOUk1tTGRIUmZMYnEwUmFCN281VlU5YnVWakQ1RFBNTVhzV2g0YnFGWkJpeU9MTTV2TTdibw?oc=5",
-      "publishedAt": "2026-11-30T08:43:05.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        }
-      ],
-      "summary": "실적 신기록에도 수장 교체…차기 KB국민은행장에 ‘재무통’ 서기원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5bfe58127ae11e42",
-      "title": "[4대 은행장 인선] 역대급 실적에도 유임 못했다…세대교체·3연임·내부통제 변수",
-      "source": "글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONnRHMGc3ZGxMalB6ZWM5SHVDbEljSTA2Nzk2RmRmZXZrR0Qtc3BveTNFcWFwSklFamRYb1RJVTF0SVRVWkRMdkoyUmRBSVczUEJzeWlUdUFiNFhwc1RsOEh5M2JiX25xaEV5cHk2RWY3Q0w1dVV5RnVaLWVXRWhlOG03TzQ?oc=5",
-      "publishedAt": "2026-11-30T08:35:36.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        },
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "[4대 은행장 인선] 역대급 실적에도 유임 못했다…세대교체·3연임·내부통제 변수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0be9d3c2d61310d8",
-      "title": "KB금융, 차기 국민은행장에 72년생 서기원 부행장(종합)",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85UUQzeElKR2VBVkhlaHp2MS1kdDBSMEx2Qk1laWFpcWMxeTdJbHNHNS11OF9kNkdhSEVPMjM5dGFXaU9uM2FpcmJVZEhxbWVQLTBCQWNfa3BaN3l6cFpwMmxOdktVb3Q1YXRSc1lmTHM?oc=5",
-      "publishedAt": "2026-11-30T08:26:00.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        }
-      ],
-      "summary": "KB금융, 차기 국민은행장에 72년생 서기원 부행장(종합) 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "d6f905c1b8536a9f",
-      "title": "보험사 CEO 9명 임기 만료…금융지주 인사·실적 변수에 연임 촉각",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HS0ZjV3JWWmtFVGQ2cEt3bFFxUXpCd21GZU10RE5VbTBibGpzbExFMkJwbzlNWWFhdnVjb1RPekxZN2dlY05tSGFUNUVxTTVMOVBDZlQwWlZfYTZX?oc=5",
-      "publishedAt": "2026-11-27T07:27:00.000Z",
-      "collectedAt": "2026-12-02T17:56:39.509Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        }
-      ],
-      "summary": "보험사 CEO 9명 임기 만료…금융지주 인사·실적 변수에 연임 촉각 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "실적",
       "sentiment": {
         "label": "neutral",
