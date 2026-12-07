@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:02:54.547Z",
+  "generatedAt": "2026-12-07T03:53:56.648Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,186 @@
     "name": "LS",
     "ticker": "006260"
   },
-  "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기업 및 투자 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "LS그룹, 구본규 부회장 승진에 오너 3세 구도 변화…구태회家 다시 주목",
-    "LS용산타워 전경. 〈사진 LS그룹 제공〉",
-    "美 블룸에너지 잡은 LS일렉트릭…현장 직접 챙긴 구자균 리더십"
+    "[1207시황레이더] LS, 美 BAAJA 시행에 따른 전력 인프라 수혜 기대감 등",
+    "[특징주] “BAAJA법 최대 수혜자” 평가에...LS, 3% 강세",
+    "LS증권 \"코스피 5,000선 아래는 매수 기회…전력·원전 주목\" |"
   ],
   "articles": [
+    {
+      "id": "405877f31aace63e",
+      "title": "[1207시황레이더] LS, 美 BAAJA 시행에 따른 전력 인프라 수혜 기대감 등",
+      "source": "인포스탁데일리",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHdk9CbVdSd00xZlVRU1JrX1F2QmRXTkltU2o2R01xX09DN2c5T3pocXl5NkJHc2M2UzJXcmtCRlNONk5vWFhSa2w0VENyN2ZxZkJwZkhwLV9UY09DcjBsS1RnaEVMTlFJU3FUWjF1RUR2OW9FN0E?oc=5",
+      "publishedAt": "2026-12-07T02:28:17.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "ls",
+      "stock": "LS",
+      "ticker": "006260",
+      "relatedStocks": [
+        {
+          "id": "ls",
+          "name": "LS",
+          "ticker": "006260"
+        }
+      ],
+      "summary": "[1207시황레이더] LS, 美 BAAJA 시행에 따른 전력 인프라 수혜 기대감 등 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.28,
+        "confidence": 0.62,
+        "positiveTerms": [
+          "기대감"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "76a3558b638ad497",
+      "title": "[특징주] “BAAJA법 최대 수혜자” 평가에...LS, 3% 강세",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa3VNbmR6YlVHUElCTjhoNlYxVWJuUnMtX1ZtbnA4MGlDSXJydTl4NEEwdzVoSFBLNTVEMG9yTzlkZkczNW9NeUs1LU1oN1NIUG84SFdXWjZIZ1NBblgwMm55aWVvb2ozZnY5SzM5RUJ2ZzNCT0trOE5PeFB3NkJUQVhQZ0lNWnVa0gGcAUFVX3lxTE9sR18zekJ1SHJoZlpJTmdQTUZpeVAweTdQTGJFRjlKS0V5MWRDWkhJZFVDT2dycEdtODJNdkxtT2R2LTZ0R1dXZjdxT0pYTC05TVk2ZDFjTGp2ZUZTTFF1dVg2WV9ITmtGVF90SVpTdmx1V2ZOc002cjR2RW1MRzNmS2N5M2FhZ09mNVk0NEVvaTEtdjJCaDVvaDlLZA?oc=5",
+      "publishedAt": "2026-12-07T00:49:00.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "ls",
+      "stock": "LS",
+      "ticker": "006260",
+      "relatedStocks": [
+        {
+          "id": "ls",
+          "name": "LS",
+          "ticker": "006260"
+        }
+      ],
+      "summary": "[특징주] “BAAJA법 최대 수혜자” 평가에...LS, 3% 강세 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.43,
+        "confidence": 0.69,
+        "positiveTerms": [
+          "강세"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "2e5f20d7a09b87a2",
+      "title": "LS증권 \"코스피 5,000선 아래는 매수 기회…전력·원전 주목\" |",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SRDVXb191dnJrenBxRkQzV255VkxIQjVWQkM0S1I0bHk2WFVnQWNqZUFIN2RoSTZQa0hvUzg5R01NS3pmTndOYW85ZjZBYnBEN19GSjFhT3dGMDRsTmUyWEJCakJMMTdyd1pOVDBqOGtNV3BW?oc=5",
+      "publishedAt": "2026-12-07T00:02:36.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "ls",
+      "stock": "LS",
+      "ticker": "006260",
+      "relatedStocks": [
+        {
+          "id": "ls",
+          "name": "LS",
+          "ticker": "006260"
+        }
+      ],
+      "summary": "LS증권 \"코스피 5,000선 아래는 매수 기회…전력·원전 주목\" | 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "a2fc3e140c8b2e3b",
+      "title": "구자은 LS그룹 회장, 전력 슈퍼사이클 타고 ‘전기화 시대’ 새 지평 열어",
+      "source": "코리아리포트",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1R3VDMWZEN0YwQkRfaGRDSnBXdi1UTVAtaklIeHFTWVA0SjFhcS1hM3ZtSVBkbFdTRHRUZG9ud0xJWkU1SnJzd0R0X0FSTV9uUzZLajFyYm1hX3JoZHZxaFVyUVBURm4ySVlLRE40RTg?oc=5",
+      "publishedAt": "2026-12-06T23:32:23.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "ls",
+      "stock": "LS",
+      "ticker": "006260",
+      "relatedStocks": [
+        {
+          "id": "ls",
+          "name": "LS",
+          "ticker": "006260"
+        }
+      ],
+      "summary": "구자은 LS그룹 회장, 전력 슈퍼사이클 타고 ‘전기화 시대’ 새 지평 열어 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "93caa8955a18fe87",
+      "title": "[모닝 리포트] \"LS, BAAJA 시행 수혜 집합체…전력 인프라 밸류체인 가치 상승\"",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrSHppTDFGOThxZ2lpcjkzQmlPeExULWVnSGQ0YWdzamZ0WEljdlBxdm9SSVA5TWI5QjV0RFBhbTQ1ZkZpWktVTy1UdkR4d0JLQ1NFYk05WkFPVmFa?oc=5",
+      "publishedAt": "2026-12-06T23:32:00.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "ls",
+      "stock": "LS",
+      "ticker": "006260",
+      "relatedStocks": [
+        {
+          "id": "ls",
+          "name": "LS",
+          "ticker": "006260"
+        }
+      ],
+      "summary": "[모닝 리포트] \"LS, BAAJA 시행 수혜 집합체…전력 인프라 밸류체인 가치 상승\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "85e92d1bcd8fb271",
+      "title": "LS일렉트릭 美 데이터센터 전력설비 공급 1892억원으로 증액",
+      "source": "리드경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OT1U3VjQzR0Z6dWJZbHR2NVFfLUtJM2E2V3FqdDBTNWVXQW90U0JvXzRaVXU5RnBkaUFkVVpsSkFtRzhJRVJuQVMzcWtBdjlvT2lNSXczei1fWHdVbG1VVm9kME4zb3hZSGpxd1VjQ2g?oc=5",
+      "publishedAt": "2026-12-06T20:42:00.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "ls",
+      "stock": "LS",
+      "ticker": "006260",
+      "relatedStocks": [
+        {
+          "id": "ls",
+          "name": "LS",
+          "ticker": "006260"
+        }
+      ],
+      "summary": "LS일렉트릭 美 데이터센터 전력설비 공급 1892억원으로 증액 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "f396d41a9479e9e8",
       "title": "LS그룹, 구본규 부회장 승진에 오너 3세 구도 변화…구태회家 다시 주목",
       "source": "뉴스필드",
       "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOYnFqMjM1bjZQY3ZVZk54UEMySnR2WVVVOHNYU0owejBCREVpZEZPSTZjLUplOC1FcGJLYVFvVFNTM2d0YlYwOXBBNUNHaWdpazVIaHpmUkY3VzFENUhyVGM5UlJKNnFxNDc2OUVoNzZFM1FQc3dJY1JwN0hQR3p4cXVZNnh4MVJqZkR4dmFaMDJ1VE9Tcm1QQU5OMnBMaC0yeUt6VndFeWZnTWZSVVk3UFR0dlNOZTVaTGFmRktwbjBaM1VYRUJDTFZZTDZ4VERJb0ZXbmUwSFJyTlNmbWRMcGRxc1FRei02N1J6Y2kyUWVWQWt6Uzc0alZ2OWF2dWdIT3JMdEtqWm9uOXZkeXJyTExpTFRGbDVPblRCUmd5OVJFY2gzZlQ3MXhCQjhNRGlNTjcydnAzV3Y?oc=5",
       "publishedAt": "2026-12-06T04:30:44.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -47,7 +213,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMilgVBVV95cUxOX1BxdVk5b1F6ZDEtdEVpMmpFWEYyYjdJcmh1ZWY1ckVxUFU2WVJGbzBpT3M4TzYwd0R5UFp3WkV5SmtsZWZrUHcxSW53YmhQblVvaGhucmFwdkpyNVlGbUlNUjVkaGN3WFk1VDQ5dEhkVWRKVDZ2cnNsa2w2YWNRdW95TENMay0yeGhnT2FrNUpDUDZ3YXkyWDR6Y2xTTVZwSmI2VnZtZjZfdTNvLTlmUHZtMi1YSjcyQXJuSGxMQjFHRlNWTjdYUXBFTUVxdWZjZ1RhMTA5QXdhMjVqcTZHdGljVmNteGxqc0dMdTcwY1Q2Y29Id2c0eHVsQ1ZQOW1rV2g5VTFqYjZwalVVVEItcGFxQTlyQ1pxRnBVVm1OdS10dW1wZWZJSmxoeG8xb0ZFVmxjdWQzRUhYeVVaSjdPd3VvWjVqQmVzTVVNTG1nem4waEJUd0x1Tk5YLVMtN0RWbGJSeDlPUWYtNE45eFhweTBwZlh3TThKTHpwU2lxZmFCcUcyTVI5Mks1SnllS3ZGQjNKSE16UWRESFBWd2w4RXd1ejN0UlczNGNIeTYtNzFEWFNTRklvb3BkN3FCT19TUkYtNUw1TkRhZXRmWlQ1WTIyNGlza2ZzaTl2bDVUS1V2R1VMYTFkYk1lcE9UeHliU3JPUVNPVXliRGtnMkY5SnVJbWVNZ1hIdXFhQW1fcTRYelk5WnpnRkhWeHBSU09sNmVwTndJZEpfclVGaHhtWnBVUXVfTjktVlc2NU9kdEQ5akpzZ0dEbUNLZjlSejBkS1hWbGhoTGo0Wi1KdUU2cnMwUzJtZGhKWHVwTHo5Uk95dTUyRU11a2kyWEdmVVdIcDUzNjhxRjk2RjVPc1ExSDZiMmlTQQ?oc=5",
       "publishedAt": "2026-12-05T18:25:12.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -74,7 +240,7 @@
       "source": "블로터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51bDVTSXJHRHFBYkszLW1WVF85M1JxRUFFOU9uU2JocUJ3d2hhMEw0bVJWYUthWUVZOVAwd0YwdnN1cnJ4cVhaeFRaLU9kT3UwdGpBdURqXzd1Nm43Qkt0blN4bFFkUmJm0gFsQVVfeXFMUFRJYk1tcm51ZjZpdHZJeGNLdHNFU0pGRm0yejBMa1lRbW9zcVhpQlJmQ3M4WHh1UUhadGM3R2p4LS1sMjdndHFOY0U1U1h5NmlrT012WnRiWGFTaWZRNUZ1clhVeTZmU3hKSlRy?oc=5",
       "publishedAt": "2026-12-04T11:34:53.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -101,7 +267,7 @@
       "source": "테크데일리",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PVVBfdkhwb0VKODNpU25BMmN5bldOS25MZWFMSzg4cFlrenIwSnM0NHI2TkNSWnFWU1d3N050N295UUhMZG9KOFUwV0ZwSVhvbDhpYmZCdDNUU2hvdlJmc1RlRHU2c1FzSDYyS2hR0gFyQVVfeXFMUHB6b0FvVE1GcG1BbnlRVnRCV1VRVjZWU1M5QnlseWlHU3lHUGpHb3A1R1ZTWkhoS2JndmZDSmdTUjdVV0hhaGZVcFc2VFJfaDB0Nnd0VjRxNGhrT040dEV4QlkyZGNsaUxUT2JaaXFBRTZn?oc=5",
       "publishedAt": "2026-12-04T08:35:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -130,7 +296,7 @@
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52dFZHMUxsbDh0bGpSWjY3c09Gd0F1R29EN2hnOTVrSmZWZklDZmJlckN5T0t2WGtteFVZN0xSdnNUQlJya2pfb2V3R3JWcnVVMk9VM0VwUVJVZWxKY3ZpNVhIY0M?oc=5",
       "publishedAt": "2026-12-04T07:15:21.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -157,7 +323,7 @@
       "source": "전기신문",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HeUVCS29nSjIzeUtXVm9iUjVZdzJKOTZLQ2lsRzJGaWh3d3BrUGpIS0JnVFlpNEhzYW1RV0ttXzJzY05UOWNiSDZ2VUNrQXpUWE1JVVpEOXFxMVNiX1RQcHo4b2V3MnQ4dUJzUWl5SnHSAXBBVV95cUxPR3lFQktvZ0oyM3lLV1ZvYlI1WXcySjk2S0NpbEcyRmlod3dwa1BqSEtCZ1RZaTRIc2FtUVdLbV8yc2NOVDljYkg2dlVDa0F6VFhNSVVaRDlxcTFTYl9UUHB6OG9ldzJ0OHVCc1FpeUpx?oc=5",
       "publishedAt": "2026-12-04T06:02:33.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -184,7 +350,7 @@
       "source": "에너지데일리",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuTU5VRUs5VnZJV2llU2RiWFpNdF9WbU5rR2ViNTFKZTUxRFItUVNQcWNrakFwWlhydllKWHBDMjR1dGNtVWJpaVU0SWlMZW9wYnJBcHJJMTdHWFNlaHBBV20tTzNZYktNM2pJWFRrRVJBZw?oc=5",
       "publishedAt": "2026-12-04T04:45:42.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -211,7 +377,7 @@
       "source": "뉴스톱",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JNnFGYndjbWtaX2ZEZ1hyMnJRR20wQlZRb3JXTXVGdXR1VFU3S1JHa1hhcFBSTkd5Mm1QeUxmYUF1N1VteklfMmxpSDlsZnBFV0JVWXdhWklpbWV6Smc?oc=5",
       "publishedAt": "2026-12-04T04:34:04.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -238,7 +404,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUjFkNzl4ZGp0V0xWZkZmS202dUhlckFSQU5mS3prWFJTZ0VqSU0yM09OY3VzMnpxSW85WHNGWGFaRllQRDFtZldHOHpkRVRQckZ3UEpaWHlmczh2bkREbVU3RHlUSms1RWZ2U0hJWVhINVFnaGVORUl2Z0hNcWFXc1lmYnItZw?oc=5",
       "publishedAt": "2026-12-04T04:02:40.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -265,7 +431,7 @@
       "source": "Korea IT Times",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HUzBhdXJseTNVX0psdjhrTGtILUVPdGNETHN4blg2ZHhCZmRqT2NRRDlOYWdLaDY1Ry1LRVdiLWN3aks3VXQ1YzRHY0k4c3Rmd3FIcHdqSXgtNVRYNVlnVzk2NHNVd0VXQWRSTVYzSG0?oc=5",
       "publishedAt": "2026-12-04T02:01:01.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -294,7 +460,7 @@
       "source": "소비자가 만드는 신문",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kUWtyNE8wRTRUQUxMaWJpUVFTVjBBOTBURkN1aENralRHNmdoWFBvS3VLYkZPYXI1VFpBZWNQVUdMM1dQUUwzaE16R1JNSEtRQ1UxcThJQ01HMlE4TC0zUUZIZlJWdUdXN1pPcG1jX0RXNDA?oc=5",
       "publishedAt": "2026-12-03T21:10:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -321,7 +487,7 @@
       "source": "파이낸셜신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MTXNxYm5ROFU2MXhfVmEtaEktT0Rhb25hSTNqVjJCdzd2SzNxUVIwdUltRFhLaFIzOThIejBrZ0t4aVZ3UkVDaDEzZmJJOHVvUGJzMHRfRTVfTDlEUUJyM3BzUFgtQ2NRZWlJ?oc=5",
       "publishedAt": "2026-12-03T08:38:44.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -348,7 +514,7 @@
       "source": "리버티코리아포스트",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00RmF3RS15eXdxUmw4Z0xsZXJyakk2UENrRjhIQlcyOUdNNVZYd2JfVWtjN05GOVZ6d21ydGlNbWRQdW0yQmVIYy1ic0JUNUJFMVI1VlpGbzlYNHZGYk94YU11a9IBZ0FVX3lxTE5mdlh2WDNTMzRrYkEyemRBQ1pqRTR6WW41X2ZXaFdValhFcXRyc1Rwd2Qxa3RaZFhrVW5PRFZxNWdiMndzekttcGdxczMxaTRZR05OUE1wMXQ4cXRjRmxHdUdEM2tDc1k?oc=5",
       "publishedAt": "2026-12-03T06:02:34.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -370,12 +536,12 @@
       }
     },
     {
-      "id": "b30133fdf82dabeb",
-      "title": "구자균 북미 뚝심 통했다…LS일렉트릭, 블룸에너지 수주 5억 달러 돌파",
-      "source": "톱데일리",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wZUhXRDl1ZlRkdWUzUTVIWS1hdVV6TEFNUktBMXhvT3pLY2l2NHQzcDVJd3VSUUgzMTdUazU4cWQtczV4WE9OT3UwMGNyX3Fj?oc=5",
-      "publishedAt": "2026-12-03T05:47:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "id": "8077742f4d26c070",
+      "title": "LS일렉트릭, 블룸에너지서 전력기기 5억달러 수주…북미 데이터센터 공략",
+      "source": "중소기업뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10YXc1LWw4TlVGX1h5Smh4T28xdDFmX2ZCU09MUGNKcVE1UGhZSGNCUHVzQjhla0JNUjFOYUZBcjlqWFpLeFgyYlAtRHN1M2tZTldqdTVkNjFqOThxYUU4T0dMZ3dIZll5ak9HUNIBcEFVX3lxTE8wTl9pTE1PQXIzSzhZQi1RTVZMZkRONVl1MVJxTVJ4S2RkcDFPTXp0ZEUzVFZvdXdCbHREY2N0MFFTSGMxTml0VDFjUmJFV2REdWRROVZBeGI5ZzdybDZrZzdjU2FMWHZMcjhHd0dJOVg?oc=5",
+      "publishedAt": "2026-12-03T05:50:11.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "ls",
       "stock": "LS",
       "ticker": "006260",
@@ -386,180 +552,15 @@
           "ticker": "006260"
         }
       ],
-      "summary": "구자균 북미 뚝심 통했다…LS일렉트릭, 블룸에너지 수주 5억 달러 돌파 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "LS일렉트릭, 블룸에너지서 전력기기 5억달러 수주…북미 데이터센터 공략 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "positive",
-        "score": 0.73,
-        "confidence": 0.84,
+        "score": 0.38,
+        "confidence": 0.67,
         "positiveTerms": [
-          "수주",
-          "성과"
+          "수주"
         ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "7614b2b3799e8035",
-      "title": "\"美 전력기기 수혜 기대\"...LS 주가 '장중 연일 급등'",
-      "source": "초이스경제",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMZzQ5eGJRTElCNExGRnJrdVM4UEotU0JMS2pkanJTWnk5SVFhSml5dGY4NU1DYkZ4QzlUSy1HMVBhbkVoelFaY0FjR2FHQXFuMmVkdDlOYzNpVUxObTY1Y1ZXVDlpSV95Ny1qRWJ5WGs?oc=5",
-      "publishedAt": "2026-12-03T05:28:28.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "ls",
-      "stock": "LS",
-      "ticker": "006260",
-      "relatedStocks": [
-        {
-          "id": "ls",
-          "name": "LS",
-          "ticker": "006260"
-        }
-      ],
-      "summary": "\"美 전력기기 수혜 기대\"...LS 주가 '장중 연일 급등' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.55,
-        "confidence": 0.76,
-        "positiveTerms": [
-          "급등"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "f3609ad8a875cdc5",
-      "title": "LS일렉트릭, AI 전력 인프라 확대 흐름에 주목",
-      "source": "제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51UzA2M1pFRWtTLUs0Y0xIeVpybXNyd0JpS0pCXzJxNmRFaU9SSnh4SlZDellMdVMwZktZR255RlVMYkM4WUtqa2V5TzFwMTAwOEQxcDExOEwzbEE4c0VsRGJaeXh3UQ?oc=5",
-      "publishedAt": "2026-12-03T04:57:16.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "ls",
-      "stock": "LS",
-      "ticker": "006260",
-      "relatedStocks": [
-        {
-          "id": "ls",
-          "name": "LS",
-          "ticker": "006260"
-        }
-      ],
-      "summary": "LS일렉트릭, AI 전력 인프라 확대 흐름에 주목 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "515f113432516d5c",
-      "title": "[2026 경향광고대상]에너지 고속도로가 이은 한반도로 국력 보여줘",
-      "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14eHZnakg2QzdSdVdObmU5bExadldmRTBHdVZ4Q013bmFOOUJkZkZoVzI3enNiSVJhYzFPbFdMdjczaEplZVBQVmpFX0t6eUl5ZEtMRVd5cU8zQdIBX0FVX3lxTE84NVZEczJRWmI5NkRnaWVPdmlqanNDVGlxTFBjdjYyQnFmMnREb3IxeUpSQnVwTHhGRTJ5MnFKdmtfeGlJVHphYmo1akdOZUhrdnUwLWNaeXRPWG9wNDBR?oc=5",
-      "publishedAt": "2026-12-02T11:59:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "ls",
-      "stock": "LS",
-      "ticker": "006260",
-      "relatedStocks": [
-        {
-          "id": "ls",
-          "name": "LS",
-          "ticker": "006260"
-        }
-      ],
-      "summary": "[2026 경향광고대상]에너지 고속도로가 이은 한반도로 국력 보여줘 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a302ff38c51053b1",
-      "title": "LS전선 자회사 가온전선, 구글과 2.5조 전력설비 공급 협의",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTW16UUZyM003N1VyZnNUS2tZQ3pVWjdtVC1QVUtCMXE0LUFfdXd2R3RNVWNSV241NW51RlBPNDRmOEg1bURzbU13amVaanM1VDdGREJlcWdXajQ5bllFVnF2VTBZTkRPeEJhQjlSWW1XNUg4VWdtemJlTzFvZHFBUW9SWQ?oc=5",
-      "publishedAt": "2026-12-02T09:00:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "ls",
-      "stock": "LS",
-      "ticker": "006260",
-      "relatedStocks": [
-        {
-          "id": "ls",
-          "name": "LS",
-          "ticker": "006260"
-        }
-      ],
-      "summary": "LS전선 자회사 가온전선, 구글과 2.5조 전력설비 공급 협의 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a1708135c3ea1769",
-      "title": "LS그룹의 황금알 낳는 새로운 거위 '가온전선'",
-      "source": "CNews",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16S2F0MEN0UXJrNnJ2S3ZLeTNJcnNlTDVBYl9maGtlSHJ3WGYxQlp6TmdCTlRxVUJ3YjN1T1d3S3NzakJFNkxvdVI5V2V2WEZ4d3IzT0JFWEx2Tldva1poZU92Q19icy1SaFZHalcyMGlzaW9IYk9B?oc=5",
-      "publishedAt": "2026-12-02T08:52:35.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "ls",
-      "stock": "LS",
-      "ticker": "006260",
-      "relatedStocks": [
-        {
-          "id": "ls",
-          "name": "LS",
-          "ticker": "006260"
-        }
-      ],
-      "summary": "LS그룹의 황금알 낳는 새로운 거위 '가온전선' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "ca208785fce1f033",
-      "title": "LS | 제련 이익 감소를 넘어서는 전력 인프라 성장, 지주사 가치 반영이 관건",
-      "source": "네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmhhSmpITTM4RGJ2VzRiYV8xQnduWjV1R1c5VWJ5WVVycXkyd0FWeGVqYzduUWE0OU9vWlJqa0x2NEpkcjVYeFBKeXduY2RiaURuaTBYejdSVmNVUXRRaXI3Zk9aeHJuUl9pNXVNR21mSUJ5RHI4YThjdzRxQkxjX3JNQy1KOWRR?oc=5",
-      "publishedAt": "2026-12-02T07:00:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "ls",
-      "stock": "LS",
-      "ticker": "006260",
-      "relatedStocks": [
-        {
-          "id": "ls",
-          "name": "LS",
-          "ticker": "006260"
-        }
-      ],
-      "summary": "LS | 제련 이익 감소를 넘어서는 전력 인프라 성장, 지주사 가치 반영이 관건 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
         "negativeTerms": []
       }
     }

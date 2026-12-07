@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:02:54.547Z",
+  "generatedAt": "2026-12-07T03:53:56.648Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,74 @@
     "name": "효성",
     "ticker": "004800"
   },
-  "dailyBrief": "오늘은 기업 및 산업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 실적 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "[HS효성의 2막④] 독립경영의 청구서…오너 지배력에 가려진 견제 장치",
-    "우리금융, 3500억원 규모 글로벌 사모대출 2호 펀드 조성",
-    "효성그룹, 10억불 수출탑·산업훈장 ‘겹경사’"
+    "[재계 포커스] HS효성첨단소재, 3분기 만에 지난해 연간 영업이익 넘어…현금 창출력도 회복",
+    "[주간 거래소 외국인] 삼성전자·SK하이닉스 집중 매수…효성중공업·HD현대일렉트릭도 담았다",
+    "[HS효성의 2막④] 독립경영의 청구서…오너 지배력에 가려진 견제 장치"
   ],
   "articles": [
+    {
+      "id": "1aa0f6812c970c32",
+      "title": "[재계 포커스] HS효성첨단소재, 3분기 만에 지난해 연간 영업이익 넘어…현금 창출력도 회복",
+      "source": "폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YVnA1Ml9VcE5xdjljdkZ3Z3lmSWRaQXhndGNSMENEVFR3cHZXb2ZiQ0Z2ZVd0NXJCOS1BRWtOYnpRT2M0Tjhxa01naDN0Qk5qTllfOURGMTdEZU94WkpnV2VWTEhOVi1TVVo4V2hn?oc=5",
+      "publishedAt": "2026-12-07T01:11:51.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "hyosung",
+      "stock": "효성",
+      "ticker": "004800",
+      "relatedStocks": [
+        {
+          "id": "hyosung",
+          "name": "효성",
+          "ticker": "004800"
+        }
+      ],
+      "summary": "[재계 포커스] HS효성첨단소재, 3분기 만에 지난해 연간 영업이익 넘어…현금 창출력도 회복 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "b389915467683333",
+      "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 집중 매수…효성중공업·HD현대일렉트릭도 담았다",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VeC1tUG92RF8xOXludVFVVWNuMENZYS1hd0VTeU1BSV80VHRZM2ludmtRZHM3WERFNXE3cU5mQnVaWEgxb0hhUWpPbHFLMEJFYjJ3NERnTm8zZHhISUJkNndveElfRzdmUTRKbTlucWFXTDhQbVJj0gF3QVVfeXFMTlV4LW1Qb3ZEXzE5eW51UVVVY24wQ1lhLWF3RVN5TUFJXzRUdFkzaW52a1FkczdYREU1cTdxTmZCdVpYSDFvSGFRak9scUswQkViMnc0RGdObzNkeEhJQmQ2d294SV9HN2ZRNEptOW5xYVdMOFBtUmM?oc=5",
+      "publishedAt": "2026-12-06T19:17:18.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "hyosung",
+      "stock": "효성",
+      "ticker": "004800",
+      "relatedStocks": [
+        {
+          "id": "hyosung",
+          "name": "효성",
+          "ticker": "004800"
+        }
+      ],
+      "summary": "[주간 거래소 외국인] 삼성전자·SK하이닉스 집중 매수…효성중공업·HD현대일렉트릭도 담았다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "183e09f1900cc44c",
       "title": "[HS효성의 2막④] 독립경영의 청구서…오너 지배력에 가려진 견제 장치",
       "source": "뷰어스",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iV0FqQjBXNm8yczFxaVA0NjdGMkw2YjBXN01LNEktbEdTTlJoYm1WSjlKTVdZd0FqZDMwbWw1NmxHVlR6T0JEMU5FX1hMRjFlRVVSTEtGbWY?oc=5",
       "publishedAt": "2026-12-05T23:00:42.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -42,12 +96,12 @@
       }
     },
     {
-      "id": "3f139042ea9d10db",
-      "title": "우리금융, 3500억원 규모 글로벌 사모대출 2호 펀드 조성",
+      "id": "2d629cd7fd1079cb",
+      "title": "자대위 상장사 위원 3인 모두 코스피…코스닥 살리기는?",
       "source": "서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15amNyaEZSdEtVaHZwaXdZaDdvUjFNdll2VUVYTVNxLXBuSHpxMXdtV0luLWRWelQ4ZVNqTDRfZmQ0T3h0T0lkOXo3TVE2enUwWjBreXE5OS1JMkpDQWE2Y0pkSGF0b0s2aWhv?oc=5",
-      "publishedAt": "2026-12-04T08:26:19.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GQ1dLOHJVb1FmeDE4YWpldWRPYmJoTGNPQmhGTDdwNno1S0RMQ2szQmZNMmt5Zkh5dDBkZ1NWcXpOcEx3ZUlJNElncjVZZ1d5TDFtRjJVVGNUWmF0Z2ROTmc2QmRfd25KZHRj?oc=5",
+      "publishedAt": "2026-12-04T09:37:26.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -58,7 +112,7 @@
           "ticker": "004800"
         }
       ],
-      "summary": "우리금융, 3500억원 규모 글로벌 사모대출 2호 펀드 조성 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "자대위 상장사 위원 3인 모두 코스피…코스닥 살리기는? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -74,7 +128,7 @@
       "source": "공공뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNTU9jZXN6dWY2T3ZXSXoySnNfLTJpZ3h5SXJjRUpsSk54OTlTWE1DaENrREo3c1ZQZThRcjFzU1ZDQ3FxdHJxQVJLYnBFZVFMR096dTNOVkdfWnU3MThfYUIxTGc0RW43ZjUyVFVn0gFuQVVfeXFMUE1NT2Nlc3p1ZjZPdldJejJKc18tMmlneHlJcmNFSmxKTng5OVNYTUNoQ2tESjdzVlBlOFFyMXNTVkNDcXF0cnFBUkticEVlUUxHT3p1M05WR19adTcxOF9hQjFMZzRFbjdmNTJUVWc?oc=5",
       "publishedAt": "2026-12-04T08:03:49.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -96,12 +150,93 @@
       }
     },
     {
+      "id": "fb3436d8d0c04c1b",
+      "title": "그룹 부회장 오르고, 회사 대표 되고…올해 대기업 인사서 힘받은 CFO들",
+      "source": "인베스트조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2ZfamNiVkNKdGxvYW5HUFJfMUFiMThtcjhFZ0paaUMzSzdRZ2JaYnpHUjNOQXVkTlZOZGwzZTV6NjFITTNldUlGRDBKX3QyMXd3Vnd3Y0xza1R5WVZicmlKeHBObVNiZ1VPb29mZ1E4SjNRc0xDeEM3czhwclpIaHYtVQ?oc=5",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "hyosung",
+      "stock": "효성",
+      "ticker": "004800",
+      "relatedStocks": [
+        {
+          "id": "hyosung",
+          "name": "효성",
+          "ticker": "004800"
+        }
+      ],
+      "summary": "그룹 부회장 오르고, 회사 대표 되고…올해 대기업 인사서 힘받은 CFO들 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "58dd83e2eba7ad17",
+      "title": "효성티앤씨 ‘10억불 수출의 탑’… 김정현 전무 석탑산업훈장",
+      "source": "서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Oc2xub3VQQ3lfZVVTX05UdTFaNV9QdS1SM2RwaTVaYTBFbHZVY2RodmRoUHp3S3M2UmFpZ3g0dVc3Wmt5N0hXa0FwWmFZRU1GWDIycVY1amJNSTRramx5YTV3YXlSM3piU044?oc=5",
+      "publishedAt": "2026-12-04T07:49:03.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "hyosung",
+      "stock": "효성",
+      "ticker": "004800",
+      "relatedStocks": [
+        {
+          "id": "hyosung",
+          "name": "효성",
+          "ticker": "004800"
+        }
+      ],
+      "summary": "효성티앤씨 ‘10억불 수출의 탑’… 김정현 전무 석탑산업훈장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "9b25b00d4131bb2c",
+      "title": "효성그룹 ‘10억불 수출의 탑’·‘석탑산업훈장’ 수상...‘리젠 바이오’ 스판덱스로 유럽 섬유시장 공략",
+      "source": "여성소비자신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfZXRUMzZjM2xvNnV6NXJ5N0lVMnJIYmZnMktvaUNsU2tDTTExX1o5SnBKbHhGd2tkVEdGWklaLU14SVFuQkJJMDVKNHdRaGkxMHNSOGVRRXpfRkhCQnVnZ2tuNTJmcmc?oc=5",
+      "publishedAt": "2026-12-04T06:56:33.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "hyosung",
+      "stock": "효성",
+      "ticker": "004800",
+      "relatedStocks": [
+        {
+          "id": "hyosung",
+          "name": "효성",
+          "ticker": "004800"
+        }
+      ],
+      "summary": "효성그룹 ‘10억불 수출의 탑’·‘석탑산업훈장’ 수상...‘리젠 바이오’ 스판덱스로 유럽 섬유시장 공략 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "6769225776e26e02",
       "title": "[효성그룹 인사] ④사장 승진 절반 티앤씨서…스판덱스 본사·중국 양축 격상",
       "source": "FETV",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DdzQzVk1rUnM1ODdXbnlvUnowbEVtS0NtRURZWTZkeWF6R3ZTc0JOQV8tTTM0Ml90YmpCcmhBcWl1UW8wTU5ZQkpPSlMwcHNFRnphRjdtZTFNczZsY05aa0t4WUppa3FY?oc=5",
       "publishedAt": "2026-12-03T22:00:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -128,7 +263,7 @@
       "source": "서울경제TV",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHbHI0M1VHbF9HQklDZ05yU0ZTZjlQZmhNOVVRaDB0Qi14VHBJVF85NTh1Qi1UTjVSd0Y4bmdZMXNnYnl1RmYzRi1ZdkdmYzFWQ2hHUkVLXzJ2RkFKWWsyT2JIeU1jRlFTM193?oc=5",
       "publishedAt": "2026-12-03T02:40:37.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -155,7 +290,7 @@
       "source": "FETV",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNWhMZmFuT0x2ZlY2d2tBWTRnaF91elpjLXRGc2doOFM1Mzl5V0swa2Q5QkQ3ZmpjWlpvbDBOOXBFMXpWX015Vlg5MHZXSXg2TS1ka1JRQlNGNmF4SG1McmQ3ZTQ4QXFs?oc=5",
       "publishedAt": "2026-12-03T01:22:43.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -179,39 +314,12 @@
       }
     },
     {
-      "id": "84c309719d0b8f08",
-      "title": "[인사] NH농협금융지주",
-      "source": "스마트투데이",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wVEIzcnNocnBNTVoyZ2pnbUFYZnBTN0FETkxIVl9TcE5LRWJOZWZhbTk1SWR3d3BfNlNTbWpyVnh2MVcxeVBMYkp4V0p6UjFDWThZemtTTzJvRFdUeW93?oc=5",
-      "publishedAt": "2026-12-03T01:15:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "hyosung",
-      "stock": "효성",
-      "ticker": "004800",
-      "relatedStocks": [
-        {
-          "id": "hyosung",
-          "name": "효성",
-          "ticker": "004800"
-        }
-      ],
-      "summary": "[인사] NH농협금융지주 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "196c068b09d05215",
       "title": "효성·한화 강세…연말 배당 기대에 복합기업주 매수세 확산",
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51bTNvMTZtMHg3Tng2S2xzVG9ybkZWUmZJOUlPM0RKaV9wYlFTUExBZktOOGRqZGk0WHpnbW9NRWExVEZQSDBCVW1MOUpyRms2cXJuTkItcGc3V1VzYkxLYzhDS3JnOWZoOWlQcGM3YVZ6OTA?oc=5",
       "publishedAt": "2026-12-03T00:38:39.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -240,7 +348,7 @@
       "source": "뷰어스",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Tc21RQ0xtR2J3c3AyZ0VhRjcyV0M1MUhEVllhQW1EcVBkdVBCMkRuNlFVR1BsZ1VfMUhoTVgxbmpQYmU5Tm5yWm5TWlRzZkt2TWpZczFrYy0?oc=5",
       "publishedAt": "2026-12-02T22:00:56.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -267,7 +375,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qQS1oQUVfb1FDYWt2TDNRX3dqVXJzOURqS1RoUHVfaVhHWGNjSWlHako1N0U5SU1YNV9tZmh0MWwtY2dzLXhpaFJMYWpRNktmNURJNUNhMTMxNHZOZVlOdWItbkxLMF9JUzhJbFY2NGV2VWPSAXdBVV95cUxOWVV0YWJoellWdlFoblRQQXEwbUVrcFQ4NkdoVXR3NF9rVXROUERUQnV6aHBQVV9fbjd0X1ZZaUlxM1JtbWo2SmVWeGdMSHJFZFpmZVJ3MXdjaU9OQ2VLV3A2Rm03U3VWWFRxYWNnTFFmZVdaOVJYYw?oc=5",
       "publishedAt": "2026-12-02T07:51:43.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -296,7 +404,7 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhV1VBYUJtYWY0YkpFaTJ0U256c2hWMFZJWU9nWEI2WElldTBlUUk5aFo5d2hxVVNEbFpKMU1RV21iX0hmdTRQZVdHakk1SlRwTWRNRkxWSGVrMkt0OTBISDRsSkhLOGZCS3JUcNIBckFVX3lxTE5ZLTB0eElvRTFHN0dxSnN6cUh1cW9UQkp0LWtIZ2Y1aWVWV3JjWFZDS0UxaERieGQxdnVBbEtQWW9OQ2ZNdkEwN1pkMG1USDFweFJVVXZBN09NUHRhX2FleE9HQmJqZ2F0ZFZrWTRtZDRrUQ?oc=5",
       "publishedAt": "2026-12-02T06:27:11.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -323,7 +431,7 @@
       "source": "한국NGO신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wWTNidzlVX2VhdHJheEVZclhIaFRJUVJkY05tZXhoRW4yLVA3ZkxHYWJSc1pRNEpvSVluTENPU0RpWmN6XzMtVXBzYm9XYlVLUFI0dnhIR0xUQ0lrVFBuc2FwQkYyXy1i?oc=5",
       "publishedAt": "2026-12-02T06:26:13.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -345,93 +453,12 @@
       }
     },
     {
-      "id": "ec4483d1e3f8fb2e",
-      "title": "HS효성그룹, 강화나들길서 환경정화 활동…지역사회 상생",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2lwU3lPbWQzak11UDZ1QlVJSVR4MXNoMnh3NmttSkRjZURSMnZJaFp4ZWstdm1wR0hmRFdmZ1o0VUhrVGFza1JKVTFXNnFQWlpOTXp1cGxrZjJzX2xRc2VHSHg?oc=5",
-      "publishedAt": "2026-12-02T06:00:39.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "hyosung",
-      "stock": "효성",
-      "ticker": "004800",
-      "relatedStocks": [
-        {
-          "id": "hyosung",
-          "name": "효성",
-          "ticker": "004800"
-        }
-      ],
-      "summary": "HS효성그룹, 강화나들길서 환경정화 활동…지역사회 상생 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "7f4384e802c47dcd",
-      "title": "포르쉐 벤처스, 1억 5000만 유로 규모 딥테크 펀드 조성 추진",
-      "source": "서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBUHhvc2tmUE9tLUVGc1RjSm1CT2NEVVJ1YzVsLS1ISWhrajFENFEtZkxMajY2blBSQVFYaGZsaFJFdW9icDI2UVdjYjFVV2YwSWpJWm1hM2k3MGxJNHEwNVZ5eGxXVEpKaTZZ?oc=5",
-      "publishedAt": "2026-12-02T00:31:03.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "hyosung",
-      "stock": "효성",
-      "ticker": "004800",
-      "relatedStocks": [
-        {
-          "id": "hyosung",
-          "name": "효성",
-          "ticker": "004800"
-        }
-      ],
-      "summary": "포르쉐 벤처스, 1억 5000만 유로 규모 딥테크 펀드 조성 추진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "df4cac703bec2811",
-      "title": "취약계층 겨울나기 돕는다…대구 남구서 김장김치 212통 나눔",
-      "source": "서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96amw4YWJCbGJpR01qVGs1TDVlYkc2eXZvM1QwTHVMcEtNYWNncEM3dkg4RlY4X3Zvc0h5NmtZM243U293c0kxc3JtTUgwSUVSeWV4VllzUkdYbm5VNURGaWlSNTFUOGoyNnhJ?oc=5",
-      "publishedAt": "2026-12-01T11:50:21.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "hyosung",
-      "stock": "효성",
-      "ticker": "004800",
-      "relatedStocks": [
-        {
-          "id": "hyosung",
-          "name": "효성",
-          "ticker": "004800"
-        }
-      ],
-      "summary": "취약계층 겨울나기 돕는다…대구 남구서 김장김치 212통 나눔 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "245a36d06776f338",
+      "id": "facbe678b5d1107b",
       "title": "창립 60돌 효성 `2027 정기 인사`에 담긴 뜻",
       "source": "주간현대",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE40Z1ZZNFhmZmI1R1RpMlJucUlDaGVoVHRBTGp2NWNtRExrTEhGSXY4aVlMdmZHMkFValFZcFlrUDM5eWJ2cUtIVGpR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBZTl94R0wyN0c3Sk9obnVSZXROTzVhNk15RkNGcmc5VEM5dHNoQUgtcEYwcUYxdERWZFV0TkNfeXdBc0E?oc=5",
       "publishedAt": "2026-12-01T02:41:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -458,7 +485,7 @@
       "source": "그린포스트코리아",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RdTJfSUpSeW9vUUROX0dvVHFFWlViUk5na2NFaTV3MWg0UXc5b0k4cFBrSlFsaU5NS1I2SFIxU2N3WGdQTlB4NWpKMTVmdzJUMnFLM2xmQ0lQZzNSZThpYTh1WkstQjE2WHpjTlAwdDNBclNLZHfSAXpBVV95cUxOdEw0S3l2M3owSVVodlkwbUdhemNEcmYtUW50eHhHb0NfS3YxNTNRMlNRQldNMGZQeURPM3JPLS1ZMVNWSEhNMGV3V3pmN2FGa1QzMmhwS3Z0OWFnR1hwdDRqdmRzN0RQc25SeVJRaG81RkFqbDNaZEI2QQ?oc=5",
       "publishedAt": "2026-12-01T00:18:48.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -485,7 +512,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUQk0wVVNnZmx1clZYV1Bucm5LbVdHUlNpWkMzQVVsYTZkQzBqTnVQNy1zaVA3cTgtdGNObl9QMTlKMXZ4eU5oS0tWc0RYdGFXbFhuQkVjaHUxc0NG?oc=5",
       "publishedAt": "2026-11-30T23:12:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -512,7 +539,7 @@
       "source": "자본시장뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zeGlWZi1SYXpEbV8xYjVMZTJqNnVDakU4NEt2cFRIdXVSY0wzdDJHeDhaTlNOZGRQejA4WnBwUXV6b2tLa05Mb0NKTGdldGdsbVhYcjdrVWF3VURRekE0R3NjTVdSd0k?oc=5",
       "publishedAt": "2026-11-30T20:00:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -525,33 +552,6 @@
       ],
       "summary": "[인사] 효성그룹 임원인사 [명단] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0dd3c447fb3ca126",
-      "title": "효성그룹, 사장 4명 등 총 37명 임원 승진",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRUNtT3JITC1KdHBCcURNUWpEaXpyT0UwSVIyZ0VVb295RjZaRDgzZUlwbGFqVkV0RnM3V2I5bkJGR2phVUVVUmdyYlRLMGlscldfLUNpck0yMjZoQXE5RXZDbFdoLTZObXFVU0Nfa3N2ZGt4eVJMbFFrRXY3WWFLR1NkLTl6TDJuNTdFZWlEOA?oc=5",
-      "publishedAt": "2026-11-30T15:38:15.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "hyosung",
-      "stock": "효성",
-      "ticker": "004800",
-      "relatedStocks": [
-        {
-          "id": "hyosung",
-          "name": "효성",
-          "ticker": "004800"
-        }
-      ],
-      "summary": "효성그룹, 사장 4명 등 총 37명 임원 승진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,

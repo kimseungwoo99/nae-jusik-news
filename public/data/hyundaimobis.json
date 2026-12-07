@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:02:54.547Z",
+  "generatedAt": "2026-12-07T03:53:56.648Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,105 @@
     "name": "현대모비스",
     "ticker": "012330"
   },
-  "dailyBrief": "오늘은 기술 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 자동차 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "현대차ㆍ모비스ㆍ한자연, ‘AI 인재ㆍ해외 숙련공’ 수급에 총력",
-    "[포토] 현대모비스 제리 아바디아노 ′플로터다′",
-    "현대모비스, CES 2027서 로봇 관절 부품과 로봇 손 시제품 공개"
+    "자동차부품주 상승 '부르릉'… 아우토크립트 현대모비스도 뭉칫돈 유입",
+    "케이엔알시스템, 현대모비스 인도법인에 94만달러 규모 시험장비 수주",
+    "케이엔알시스템, 수주 희소식…\"94만달러 공급계약\""
   ],
   "articles": [
+    {
+      "id": "1d51f2c21aa8092e",
+      "title": "자동차부품주 상승 '부르릉'… 아우토크립트 현대모비스도 뭉칫돈 유입",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBndGwxX3VRbklxRUpmc1IyVkxDUlp1VkM1YlBGNzRlejVOR1V2RG1NS2h0d0RjNzM1U1Rqa0h1VWNhMTJXTWs4eE1vNUZ5RGN3cTZPZEZFdk5abW0yZXBHeFA2SnZ0X0VwYUJlX2hQNHNhdXRfZ0NF0gF3QVVfeXFMUGd0bDFfdVFuSXFFSmZzUjJWTENSWnVWQzViUEY3NGV6NU5HVXZEbU1LaHR3RGM3MzVTVGprSHVVY2ExMldNazh4TW81RnlEY3dxNk9kRkV2TlptbTJlcEd4UDZKdnRfRXBhQmVfaFA0c2F1dF9nQ0U?oc=5",
+      "publishedAt": "2026-12-07T01:43:12.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "자동차부품주 상승 '부르릉'… 아우토크립트 현대모비스도 뭉칫돈 유입 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "61a37358d3a37e07",
+      "title": "케이엔알시스템, 현대모비스 인도법인에 94만달러 규모 시험장비 수주",
+      "source": "에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPaTRkUFJHNWY1eEc0Y2lRaHBfODdyclJfOTZEbU41WWVZMGFwTjlzdExCcFBxdTJPZGh2WEZRa2Y5Vl9XSk1qa3doOEgwS0FhWWVaQ0x2eWoxaVBLa2l1LWhldw?oc=5",
+      "publishedAt": "2026-12-07T01:29:53.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "케이엔알시스템, 현대모비스 인도법인에 94만달러 규모 시험장비 수주 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "수주"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "b2f95d23913aaa1e",
+      "title": "케이엔알시스템, 수주 희소식…\"94만달러 공급계약\"",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RV2xEMUJfOTBfMlhIcUo1cnNsazA3Y3pxSl9DemUzSEVLaGthV0ROeTU4U2RYUVRXSk1fY2dWRFBSM1I1YTJqN2s4V2E1OW5OZ0duZ1FiVjZvNzItamVURtIBeEFVX3lxTE4yTHNHNHM0N29ZUTJnYVB1bEs0YWV5eUZhSkoxaVY1MWJJbnZZVDh0bnVGZ1NfY1g3bF9aY0ViQUVDM2hjbmNYMGo4R2Z1MlBBNmt2bnhTQWRkM05LS1p1a2ZuVDg4d005UGNtY01XZjRucFItejh4YQ?oc=5",
+      "publishedAt": "2026-12-07T00:01:22.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "케이엔알시스템, 수주 희소식…\"94만달러 공급계약\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "수주"
+        ],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "ab14971f757e6fd4",
       "title": "현대차ㆍ모비스ㆍ한자연, ‘AI 인재ㆍ해외 숙련공’ 수급에 총력",
       "source": "산업인뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UDBra2pxcGt0RHlVWHh2QXpCSjdvRV9IMW9JQV9aZXZhRFVqZlVmYU5BUnFfNGtfaW04Z1dNRTVKMGo0bkVMTm1MVy1qY0sxYnZfbW9oVF9iUGJjdG8ySXN6cURXVkIxaUhwQjNB?oc=5",
       "publishedAt": "2026-12-06T14:44:14.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -42,12 +127,12 @@
       }
     },
     {
-      "id": "9181706d4a240747",
-      "title": "[포토] 현대모비스 제리 아바디아노 ′플로터다′",
+      "id": "d41ef07fd9519ab8",
+      "title": "[포토] 현대모비스 선수단 ′현대모비스 잘한다′",
       "source": "점프볼",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53R05TVHhZV19LVUV2UjF6dndZYlppZ2ttOGRtOHExNTdEbHE5LXNGNlZ5UTZhNUc0VTFyNnRsV3pGVDdJNWwzM18yYjMzTk4yMGdOd3gzamd5Y0tCMjFtVlVYdEtpN1VScTVFTjNhalo?oc=5",
-      "publishedAt": "2026-12-06T10:30:40.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MLUdUaGl1QWN4RHNkLXdjQlRobW1EMElWN3dZNTRlOG9pV1Z6N09aWi1tb0Jyd0xwUG50dUNqZ2sxZFZtajhzczNka29jUkdQUGsxbzVYcGVFQUM0YmxUcWJrbHFfWVlPZUl2NFBnMlA?oc=5",
+      "publishedAt": "2026-12-06T10:19:08.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -58,7 +143,34 @@
           "ticker": "012330"
         }
       ],
-      "summary": "[포토] 현대모비스 제리 아바디아노 ′플로터다′ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "[포토] 현대모비스 선수단 ′현대모비스 잘한다′ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "75c2c6bac5ff7c88",
+      "title": "[포토] 현대모비스 이우석 ′3점슛 던진다′",
+      "source": "점프볼",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DNlJOYmI4VFR6NzZUdFFoZ1RaNW1fWnd0U0tyRjNNZ3Ryb0JzX0stOGR1ZjFQdUJHaU5PajNYUXJGbzRjcF8tem0xd1VHNDFEc3RQUG9CWm1mSWtrSG5yNFpyWnNtajBMU1dfa3dQUVI?oc=5",
+      "publishedAt": "2026-12-04T12:47:22.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "[포토] 현대모비스 이우석 ′3점슛 던진다′ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -74,7 +186,7 @@
       "source": "AI 매터스",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90N29lSVo5YXlMUUlzT1lxeW1hU2UwQ0VBSk0xOUJQYlRiNWFaNkY4VWtLUlVidGJEVXJZY3M4MzNCc0lNdmRiZ184bGVMaWhZeWVsYw?oc=5",
       "publishedAt": "2026-12-04T09:04:45.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -96,12 +208,12 @@
       }
     },
     {
-      "id": "521feb5bdd36385b",
-      "title": "라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정",
-      "source": "테크월드",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZTFdmbHZHZzJxclZTaU9WaTNWVEh6OVVkbjZMR0hWQ3kxdDNFcVZ0dlVsazNCeC1zMHlVUUVRdGRLTEp5ZDFlUVpDLXJ4dFFIVFF4cUtrU1dTV3l3T0lWZlo3dEZnRHot?oc=5",
-      "publishedAt": "2026-12-04T07:30:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "id": "eeea845616b7800a",
+      "title": "[단독] 현대모비스, 6년 베팅한 英 '엔비직스' 법정관리…'장부가 969억→0원 위기'",
+      "source": "Daum",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LcmtNVXJENkRoM292NHc5RDhjaGxjanhqZGxuNXZjYlpMRGZBWDhJNGxyYzBGZHM5WWliMTdsb1pNTnVjQzVKYm13dm1mWWdCUlhablNCZUNoN05CQ1pxd2VVczVSX2xkOEE?oc=5",
+      "publishedAt": "2026-12-04T07:35:21.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -112,41 +224,16 @@
           "ticker": "012330"
         }
       ],
-      "summary": "라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
+      "summary": "[단독] 현대모비스, 6년 베팅한 英 '엔비직스' 법정관리…'장부가 969억→0원 위기' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
+        "label": "negative",
+        "score": -0.3,
+        "confidence": 0.63,
         "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "94a60f0c9ddc5646",
-      "title": "한자연 “車산업 인력난은 생존 문제”…부품사 외국인력 도입 정착 연구",
-      "source": "대한경제",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83dlM2WENuZ2d5WUZmMk1DQWp6aHFTV0VwSk9SMUtibGRjU0o2TW9Xc29MdmN2dGx6VE10M3UtQlhNdDUwOFlXaElTN1BvaEpoNVdLeUwzV0tZRHliV2RkMXNQRzgyaXUyVlMzRkZkQ2xnQkVS?oc=5",
-      "publishedAt": "2026-12-04T06:24:43.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "한자연 “車산업 인력난은 생존 문제”…부품사 외국인력 도입 정착 연구 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
+        "negativeTerms": [
+          "우려"
+        ]
       }
     },
     {
@@ -155,7 +242,7 @@
       "source": "매일경제",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXSVpDVjBYYWIySGRuODJHWW5mel9rM3hYYUdpdWZEaTRIb0NjMEVTd2JycUNLbG5EVVdiUGtpd09aTWs1OG9wWGRkTkJPblZGLVE3WQ?oc=5",
       "publishedAt": "2026-12-04T04:55:52.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -182,7 +269,7 @@
       "source": "딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mbVIxWUwzQnRBSW0tZkd5a3NMakRuZ0FyQnY0dG0tZjBUeHp1aXI4QVJFMVBPcnlVanl4TXpGdVFoTUlObVNQX0hhNVhhUGs?oc=5",
       "publishedAt": "2026-12-04T02:20:17.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -209,7 +296,7 @@
       "source": "와우테일",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nV0hnUXJRUjZvZ0NNS1FsMVlfQ0o3a0hhR2UxSl9rZ2U0a2tjUkcxSnRQSW9DeWwxOWJQT2JfQ1ZnMElIcXAyazlDTXl2ZWs?oc=5",
       "publishedAt": "2026-12-04T01:22:49.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -236,7 +323,7 @@
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXSUdnTzhGQjJWNXZTTVJ4X2p4RkFrcDlYNHdJOWFuLTgxZFg0ZlVHRjQwV0k5TWtDcmNZU09WUlVaa2VNbHRKVmhWVmRldnlCc2h6N1JDS3pMbm1RQ3NSSFpXNDVLWTdHLTNMOG9ySU4?oc=5",
       "publishedAt": "2026-12-04T01:01:04.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -263,7 +350,7 @@
       "source": "프라임경제",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jMExFZzYwc2hBYTY2TVdjNEtVTWNKN2VyMmc3ZUdpenhKSzZYaUFXXy1GWnNyMm90WU1wM053bmt3eWVVZktVVGhCRmlIUTZBeU9uWmZiWUYzeXRXNjJXTEFxVmlmY01iemtwcw?oc=5",
       "publishedAt": "2026-12-03T23:57:59.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -290,7 +377,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QX1Zkd3ROcHBCYnpOWDFmNkx1VENpbU5BRWczSFc4ZTRtQnV1emtwb3lMOVhOZ04td1I2UkVJcmlQSTBMN0tjQ1drcGdhRzVfU3FKLWk3d1RxTWxK?oc=5",
       "publishedAt": "2026-12-03T23:31:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -312,12 +399,12 @@
       }
     },
     {
-      "id": "3428188be8d308b2",
-      "title": "“현대차그룹 로봇 사업 직접 반영될 종목”…삼성증권, 현대모비스 목표가 50만원 유지",
-      "source": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LTEFRWlFTcXdOZ2dUcmFBdjlTN0NQV1M5X3FyWk81QTNNX1BHMGdPNUJJTll1Yk9IV0tOa1VPRll3SGNac253ZXVXQjB5T2FwLVE?oc=5",
-      "publishedAt": "2026-12-03T22:17:26.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "id": "667e253562cb18f3",
+      "title": "현대모비스, 램프사업 매각 추진…전장·로봇 사업 주목-삼성",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYkF5M1kybE5IRklOWE5LNE90cTNhekJOUjFJV3hlTzdZWTZKUnAwVy1iME5VRi1EYTgzVEJ2WlRRQkk3T3hzb0lvdlRCMjZidU00STRjS1gyTk5hWHgtdkxTNGNUbVJ4QjF3aXZqTTNoR05qdGFSWEZSVmdOb2dtWQ?oc=5",
+      "publishedAt": "2026-12-03T22:43:05.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -328,7 +415,7 @@
           "ticker": "012330"
         }
       ],
-      "summary": "“현대차그룹 로봇 사업 직접 반영될 종목”…삼성증권, 현대모비스 목표가 50만원 유지 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "현대모비스, 램프사업 매각 추진…전장·로봇 사업 주목-삼성 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
       "sentiment": {
         "label": "neutral",
@@ -344,7 +431,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HVkJYQk1raHhUR2hUMzJTczRnWkpaUkhpVW4xR0dzVEZtanc5YlE3UGtsSW1NVmRzTVNxWVNVbWM2ZU45akViZ1llcDUwdw?oc=5",
       "publishedAt": "2026-12-03T11:32:52.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -371,7 +458,7 @@
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MTzN6Y0dVNGVvN2ZWNG44Y2VXYXpWQ3hqbVdlazM2WGFaXzRBQnpYN1pKd0V5N2UzUlV4Ymo1anpBUEJtUG9FN0Z4d1diQUJlbVdOcFZ3dzZkaU1zOEhVWTRxY2hwZw?oc=5",
       "publishedAt": "2026-12-03T06:55:46.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -398,7 +485,7 @@
       "source": "조달경제신문",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uOVNhZDRWNHd1Q0pkcGhNRlZ2dTFPTW1ORjFwVzluTmVVYno2eEsyRktwUjkzcHlXS2dmXzhXOUhjaWtld1U3ZTNRWmhHc05rakZoV3ZWcUp0U2E3a3g1YV9oVENTWjhFb1AwS2pB?oc=5",
       "publishedAt": "2026-12-03T05:07:20.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -425,7 +512,7 @@
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTdXTDdtUF9LRFZQZlZQWlBrdWxIcktPZ2oxekJ5UC1xTkl6MzRjRnZrVWJueVp5UXdBaHV1SmxSM3BoZzVhMHFJdjRWSU9fYW5hTmpKYTlHZjNmQjROR1pkUktLTzNKTDVqSlBfUkp0a3Yta0dYM2lNV3ZYenJuSUNzcVI5NWNpYmpJWVFwU1ZPVWRFQU5McUtHbGs?oc=5",
       "publishedAt": "2026-12-03T04:10:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -452,7 +539,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rd05EQ2doVHpselZObUlXR3Nub184cGN6S1dRUVRob2RSZ0tkbmNENmxIckhnZnczekpYNS1OQmFKdXlfSXRsRE03bWgta2VKWmg3a0FnNEw5UFnSAWBBVV95cUxOMG1pRVNTQzBVX2FjdG5XdkV6T0pZYlgwUWVMWkVqUERrRXNJRVBQRGJoSHB5Y0twdm5fX0xOUXBnU3BpWFlUMTB5bk95RTNXSEE5R0hnWk93WWt4c2lTT0w?oc=5",
       "publishedAt": "2026-12-03T02:00:04.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -465,87 +552,6 @@
       ],
       "summary": "현대모비스, CES서 로봇손 선보인다…로보틱스 사업전략 발표 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "24f8bbca125a6e88",
-      "title": "현대모비스, 모빌리티서 피지컬AI로 확장…CES서 로보틱스 전략 공개",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GT1dTeWxMOWR2V2N5NGFxcTFGUURydEJsdGFJaFNDSjN6VG54YkN4Q3dWTFRvU2x1WlZHWW9CcmZjLTZBUUdJeGk0dlNwaTJkM2NPMlRDWG1ZT3ZSX2NFc3lvVnR4ekhFcEZPZlFnLVJ4RHctWEZhZ3RaTlh1UDjSAZMBQVVfeXFMTS1FeGc4OHgtZ2NnMGt0T1lqTENZNHNQRTM1aHBuY0dsSV9mNU9ZOTEzN0NaWjQtRnJucE9xRE5OZXYwWXoxQS1pTzU0Q2ZqRm9hczlqOEFOWDRJaVZfWkloRW5jc3BwVkRYNUpQWXhHQjV2VWN0RzlhS29Ha1pZRW9rYUNTem1QQ1hXV1M2ODF0T1Q4?oc=5",
-      "publishedAt": "2026-12-03T02:00:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "현대모비스, 모빌리티서 피지컬AI로 확장…CES서 로보틱스 전략 공개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "41545a2678ca25f7",
-      "title": "현대모비스, CES 2027서 로보틱스 부품 공개…사업전략 발표",
-      "source": "교통뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zUHpLUkNMc25ReXBybXc5d0g4bVBWZ0pHQkhFUUFIZW1ZUmllTEQyM0NMd0IwMFg2c0NwY0ZmbTNxN1RIX244VWU3ekc2VEN6WVI4Vk1rU01DYzVIOFhqek1FT0NoZW02UjJ2TA?oc=5",
-      "publishedAt": "2026-12-03T02:00:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "현대모비스, CES 2027서 로보틱스 부품 공개…사업전략 발표 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "55dc937cded5c7dc",
-      "title": "현대모비스, 현대차 울타리 넘어 글로벌 시장 정조준",
-      "source": "PRESS9",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54dUhGOHpzUl9pbWFUMVUxN2JtcVRvelpUUkphQlN2eVdjczZ4UnNyMl9ZSEE1dDNiLXFyUHhBWGRCM1FfeTBqbHBqLXJycVg4X2RUVmZRSFhnOGw4eVgxTDM5cVJZdw?oc=5",
-      "publishedAt": "2026-12-02T21:00:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "현대모비스, 현대차 울타리 넘어 글로벌 시장 정조준 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
       "sentiment": {
         "label": "neutral",
         "score": 0,

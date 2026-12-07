@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:02:54.547Z",
+  "generatedAt": "2026-12-07T03:53:56.648Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,74 @@
     "name": "NAVER",
     "ticker": "035420"
   },
-  "dailyBrief": "오늘은 기술 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기술 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "네이버, 기업용 AI ‘N클루’ 종료…검색·쇼핑 AI 집중",
-    "NAVER 주가 4.36% 하락…최근 상승분 반납, 16만원선 지킬까",
-    "네이버, AI탭에도 광고 넣는다…AI 수익화 박차"
+    "[리포트 브리핑]NAVER, 'AI 팩토리, 공급 경쟁력 확보에서 수익화 단계로' 목표가…",
+    "[주말브리핑] FOMC 회의, CPI 등 연말 장세를 결정지을 핵심이벤트 대기중",
+    "네이버, 기업용 AI ‘N클루’ 종료…검색·쇼핑 AI 집중"
   ],
   "articles": [
+    {
+      "id": "5b5a35a9b3e727bb",
+      "title": "[리포트 브리핑]NAVER, 'AI 팩토리, 공급 경쟁력 확보에서 수익화 단계로' 목표가 230,000원 - 삼성증권",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ib2p1U2VIQVd0ZllZWkdTdVpZSVpsZ2lWcXdpZDdpWWp2RVZGNFZ1WkhFYXI2R3B0RTB2RnZMekRGRFV0cFZGRG5uOFNFWi1DZVVLVUlRUnJaWkRj?oc=5",
+      "publishedAt": "2026-12-06T23:30:00.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "[리포트 브리핑]NAVER, 'AI 팩토리, 공급 경쟁력 확보에서 수익화 단계로' 목표가 230,000원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "44f428b4595a3042",
+      "title": "[주말브리핑] FOMC 회의, CPI 등 연말 장세를 결정지을 핵심이벤트 대기중",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajg5ejRmc2RpZFlCUXBLYjc3cFFXQ0d5ZTNOM3UxeUFSS2tUS2J5ZExmS2N4ckJYanVmWEl3V3ZtM2Nud3pvVWNsLXc1ZnppNzNMYlFMbG94S1ItQXpyeTB5MmRuazNkci0zT3lrcWQtMDMtenJSalVGT1ItQk5VeFBLUksxREN1cnc?oc=5",
+      "publishedAt": "2026-12-06T11:19:00.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "[주말브리핑] FOMC 회의, CPI 등 연말 장세를 결정지을 핵심이벤트 대기중 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "7e05a1fb4b208387",
       "title": "네이버, 기업용 AI ‘N클루’ 종료…검색·쇼핑 AI 집중",
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMDBsOUk5QXZaSkJFMkI4LXhHdm4tRkJQM3YtSHRJdTZNcHpDX1BKNFBUV2ZDa0w4OTdvckFqZmdCUmRseVduTjJWN2xNTklVdUZOZW8xcTlDWXJ1Y1FpNHlTTEdncEdUd0h4dUdaU0E5Q05BOGRDdi1UMFZsNnRxS25R0gGWAUFVX3lxTFBESWFSbVlDZkNPcW0yRk43WFVWRXJFYnFDMG9hNXduX29OQi1NdFRBUExyXzdEcTVtNktBMnBUT0tYUW5ITWoycjRLbHh0ejZJQmJudXF1TE1TODZHS2lFTldVQVVfa0RlbUotQWVZSzFFckU4cFpsUlJfaFBfeGZ4OWVZMjhjZ21leXBYSWZtWjBzZmJzdw?oc=5",
       "publishedAt": "2026-12-06T08:27:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -47,7 +101,7 @@
       "source": "CBC뉴스",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44czNVa0l3WWprRUxjd1FYVG1ycmhzc2ZXeHRjNjFmUG5mZzBwWkpJbVNlM2VCOVBlZHlxNXBDLU5ZLUFSQ0tLb2VaT3NSaDh3bEdXM0daNDhPNFhnbVVyZEZILWZjZXpJ?oc=5",
       "publishedAt": "2026-12-06T07:45:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -74,7 +128,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CNTdMUnlHdGVha0tyNllXNU95Vm4zSTJkV1VwbDFWcnoyZFBNdm4zS2kza0FJaHJMWEptVG8yYlNnSm5Cc1dyZmp2YU5GUQ?oc=5",
       "publishedAt": "2026-12-05T08:09:30.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -101,7 +155,7 @@
       "source": "네이버페이 머니스토리",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QNkJfT1oya0FGcVVmSVZMeDFNYnZHb0FCZG5YS2NIVGFTeEpZdHpsM0lXb0lXU0pHNTJFSk9tTVdoNS1PV2owVDVJakhyUVhsbjBSWFRjYTA?oc=5",
       "publishedAt": "2026-12-05T00:53:30.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -130,7 +184,7 @@
       "source": "이코노미톡뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00NXBYYjhpd3VDaWNjQ2dBZ1RfZzI1YVdubFNTXzZFZ2pzbFJfaXZyZHZOMVp1ZDY4d3VKOXFyaG9Fa1ZXdGxxZEo0dC1ueWZuUHZWQ0ZCaWhkZ0JLQmpOQ1gyMU95TjRKMk0xV0V3?oc=5",
       "publishedAt": "2026-12-04T22:30:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -157,7 +211,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNelZrV3VnOVltZTRxa1JxZ0hmcnFJaTg4M0Nad0l5SFU1T0VFRlVOVWRIa0xLYWtBS2xEYWIxNFFENzY4Qnh1R3BCeDQ0OEZ2OEVzOFBQMTY3TkhCejUwMnRQTDVCZ1BJNGFsY3FTa0phR01ncEd6WGNzajE0MmtqSHdGRmk3bFFpZGVoNloxQjd6V0J6?oc=5",
       "publishedAt": "2026-12-04T10:47:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -179,12 +233,120 @@
       }
     },
     {
+      "id": "0ea88f0f541e02b8",
+      "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+      "source": "AI타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBod1RvamZieTdydnZBbFdiQmYyZDJ3Z2N4YTFaZGt3NHZ5YmEzbGJkbVVBY1pZNVNkUDNPYkhwaG8tUFhZMng5Q0c1LXVxakpaR1hLblBMSHRrV2JPUkJPSG96ZGREU0lpUkE?oc=5",
+      "publishedAt": "2026-12-04T08:25:37.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "3c3fb9b82c88a40e",
+      "title": "네이버 AI 광고 솔루션 ‘애드부스트 쇼핑’ 효과 입증…광고주 부담은 낮추고 광고 전환 매출은 2배 늘렸다",
+      "source": "NAVERCorp.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zVVItaURPdjZOUFUwUWEzQ092SHVvcVdkMVM1MnpMUzNKZl9DWHp2QmN6Q3ROQVg4N2F4OEs1dFduLXdYaHFacF9GMGtGVzVHcS14OEtGT2VnTkJ0MU90aGR5aHoxSmhtMGdjZXlNX1hvQQ?oc=5",
+      "publishedAt": "2026-12-04T02:35:48.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버 AI 광고 솔루션 ‘애드부스트 쇼핑’ 효과 입증…광고주 부담은 낮추고 광고 전환 매출은 2배 늘렸다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "1ae0746eed6d3536",
+      "title": "엔비디아 젠슨 황 상원 청문회 3시간… 주가에 걸린 질문만 채점했습니다",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYzllVnVXdE5CTWdlUzZUVFY2T25wRlZYbTZ4Nlp3YTRsWllXUWctS1JOV210OS1UM0w4MDF1UGI4eTR4SmxCX0g5bzBwd1ZkWll0Z3ZzVHpUbkxvLUtDSHdzOEFtUTJST1ViMXMyV1Q3NUMwVU9hR3lvcnhkNWN6eG9tLUZMbzJzNGZaN0NXdkc5Ykl5?oc=5",
+      "publishedAt": "2026-12-04T02:18:00.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "엔비디아 젠슨 황 상원 청문회 3시간… 주가에 걸린 질문만 채점했습니다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "0afece54d03e66f8",
+      "title": "구글 검색 유입 비중 1년새 최고 쫓기는 네이버, AI검색으로 반격",
+      "source": "헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9famJsam90QlA4bFJYcTZueVliTi1RUzhVZ0FyWjdGV3c5V1lhajhzZTFxaEpXQ01BcFJseFItV2pzYnppWjhKeDFtMGo3VXNMZ3pzanpB?oc=5",
+      "publishedAt": "2026-12-04T02:16:30.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "구글 검색 유입 비중 1년새 최고 쫓기는 네이버, AI검색으로 반격 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "aa7b68e1c3a1470c",
       "title": "\"네이버 AI 쇼핑광고 이용한 판매자, 광고전환 매출 125% 많아\"",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4V3dxeU5McG9la0dHdGpzaHY0S29CdkVrUGpfUFN5REM4SmxLX09sSXRNM0ltMWpHeDJRdDhEZkZ0MjJ0U280VnM1THRjS1ZfaGFFNzhkQnV2dkHSAWBBVV95cUxQTlZJYUZYY3E5aV82eHM1RnNnM0RJTmVsOFNIX2NnZVZ0VDRMTEJ6TEp2d3VMYkJoOVlRSnRZWkJmNHZSN2JPenVPWlhKX04wZlA4VWNjbEkxaFhDYUlVTE0?oc=5",
       "publishedAt": "2026-12-04T02:01:46.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -211,7 +373,7 @@
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNNzh2czhhYjdYNEd6ckJtRS1mbWlseGNvU3R4V1NvdWQ4NTRqSV9wMTMzRHJRMUJmQW9FNHFWTnBNNVNUMU9MWFZ6azdVSm9kLVFRZVJtY01kZ192emRfemQxQkY?oc=5",
       "publishedAt": "2026-12-04T01:38:51.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -233,41 +395,12 @@
       }
     },
     {
-      "id": "7f6972d3dc9b21e8",
-      "title": "네이버, AI 광고 솔루션 ‘애드부스트 쇼핑’ 효과 입증…광고 전환 매출 125% 증가",
-      "source": "인공지능신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1weG1FOUFQN1haSkJveWJwYk1ZampVYzI4TDRncy1PV0p5WGtNVW5fVUNKcFJINVNQbXRWVEtSQlBKWVlJNkNDcktrT3RrSjdJSHl4YlZOMWtEdGRrZ2hwMnJTUXRYcjA?oc=5",
-      "publishedAt": "2026-12-04T01:19:59.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버, AI 광고 솔루션 ‘애드부스트 쇼핑’ 효과 입증…광고 전환 매출 125% 증가 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.4,
-        "confidence": 0.68,
-        "positiveTerms": [
-          "매출 성장"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "97aa01595b2cd260",
       "title": "네이버 AI 쇼핑광고 '애드부스트' 4주 만에 광고 매출 125%↑",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yVWJKQmNNeU91QnNtM0lhUTc1Wld0NXZHM2ZwQ2xWYTFuMHI1TlBEMGx6R2F6c2VLZ1pVSXJyQzRPZVdnTFczRzF5MjVPYk9oSEY4VEFKVXVqUk0z?oc=5",
       "publishedAt": "2026-12-04T00:22:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -294,7 +427,7 @@
       "source": "아시아뉴스통신",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93SFAxRlFnTzVha3pzQXBQTGI1U0xaVVdHQXlvSDRRaFhsU2Q3eG1Sb1VsODR4TzlJVUpiT1RNclJBOGxBWmlGeWpucWJNNFFQVHpBZDBxdkdUbjkyM01JaWxVWmFmb1RfODB1NTNHRkpXb0o5?oc=5",
       "publishedAt": "2026-12-04T00:08:34.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -316,39 +449,12 @@
       }
     },
     {
-      "id": "3c56fdf7c36bd5e4",
-      "title": "한중 FTA 후속협상 타결, 중국에서 K팝 공연도 다시 열릴까요?",
-      "source": "네이버페이 머니스토리",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDeFB4VHFaX2FjaVpLU1Y4Ym5IemhfODlUVU41ZFpDMjVxbTN6SWh6Z0VSajdsQmVZbFBJa2xXT3hiSDFOTUVtZktoOFRQTHFPX2c?oc=5",
-      "publishedAt": "2026-12-04T00:04:15.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "한중 FTA 후속협상 타결, 중국에서 K팝 공연도 다시 열릴까요? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "a926fff610e7ef04",
       "title": "NAVER 주가 8거래일 연속 상승…3일 16만9600원 마감",
       "source": "비건뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91S1MxcDUxS0dmQ2NkOUI3LUVtWnpOWTdvbGxWWU9JaGZuMElfMWJoN25nWWQ1ZndyUnkxeFg3Tk5acXoyd3lfb24yNmllSzhJWUtXZEdZZDVvckdRWXllQ1pYYkI4QQ?oc=5",
       "publishedAt": "2026-12-03T17:32:52.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -375,7 +481,7 @@
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tMV9vQzNDWjhlaHUwVjNnN3dPSWZPT2k5bWJrOURtV21ZWG9CZGZCZ3dneG1zUzdLOVdqSkFHUnBaMW1MZFk0QklWdFNzUzlDWURLQmh1dzdQTFNVOEktOU1NZ0VUREE?oc=5",
       "publishedAt": "2026-12-03T09:04:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -397,12 +503,12 @@
       }
     },
     {
-      "id": "81934f1e31893464",
-      "title": "NAVER 주가, 12월 3일 애프터마켓 169,600원 2.05% 상승",
-      "source": "중앙이코노미뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1SkxLYzlOcW83aFkwU2RkOTJrWFZrQzY5OWs3OHNfdzliSzZ6c2NvMEpMdVdwOFB3ZmNtX0o4X0pKYUh1RTg1NjhlMXIwVHprQU5scS1qOWJ1Q2E3ejE1bmRPSlZSRG9YQ0ZIVHNqWXNBQQ?oc=5",
-      "publishedAt": "2026-12-03T08:38:56.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "id": "503f10201b1e442c",
+      "title": "\"내 수능 점수로 어느 대학 갈까\"…네이버 AI 검색에 물어보니",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YODF3NF8zNVJsVzVIZnZ6eXlCU3pKS1hTbkF1UzJ3cVV4d25WR2w0QlJmZzFCWFA4NzVTX0RwZGVoVF9ncmtWcWhMcGttemhxTkF0SHgycUxfVURBUEtDb9IBeEFVX3lxTE1NMlVHZi1OOG0zV0ZSaE9pNEFPUUE0ZnhHeTVOamZEMzU1Z1otMjFSajd4WmJlWTZmcWtEODM1cmZzdTFGYll4NjJuYk5UQjlZVkdDc2JkTmJoN091WVBDbkFXekJpNjNYVTNtdjJUWU1XbUI4ZExZSw?oc=5",
+      "publishedAt": "2026-12-03T08:17:13.000Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -413,34 +519,7 @@
           "ticker": "035420"
         }
       ],
-      "summary": "NAVER 주가, 12월 3일 애프터마켓 169,600원 2.05% 상승 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "d1d33546c4533f66",
-      "title": "AI비서 '피클'에 속속 제동…네이버, 로그인 연동 제한",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UMlZVaXJ2MWdqRGdLZVk5NlNhNWlKM3BxQ0pYYVlqam5vYXJrNGRSMUJRRnlpalUweHJneXVPZV9XTWlrSXZQQW1FVDAxMUJrcXBOeVY2UWJyREnSAWBBVV95cUxQNTFSUU1YdTJLMVZlSGFSVTMta3A0STZnSFYya2Zqc01iTFpFYkY0bU02dkxTOXRvcHNqVHE3V2hiTzYwR2x5UkU2Z29GOXF6dEduYXdNS0dubzJLblJ5VDk?oc=5",
-      "publishedAt": "2026-12-03T08:28:13.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "AI비서 '피클'에 속속 제동…네이버, 로그인 연동 제한 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "\"내 수능 점수로 어느 대학 갈까\"…네이버 AI 검색에 물어보니 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
       "sentiment": {
         "label": "neutral",
@@ -451,12 +530,12 @@
       }
     },
     {
-      "id": "441d3aa24679f7e9",
+      "id": "1eddd2dedc453307",
       "title": "남들은 날아다니는 데 갈피 못잡는 네이버 AI [네이버 2026 ③]",
       "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RMW1za3JDQURDQ1VnNHJjM2plLTd2YWhJcWhtbXZrekNjX1FKQVpWTjZraXl3S01SXzRXZ1ZSNElETjNUSkNiTl9IVEZVR2o1U191d3I0SWNGbElQRVBPd2pya0s1M0t5RXlXWmRXZUl6R3VY0gF0QVVfeXFMTlExbXNrckNBRENDVWc0cmMzamUtN3ZhaElxaG1tdmt6Q2NfUUpBWlZONmtpeXdLTVJfNFdnVlI0SUROM1RKQ2JOX0hURlVHajVTX3V3cjRJY0ZsSVBFUE93anJrSzUzS3lFeVdaZFdlSXpHdVg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LRWE3Y0JvUUMxMi1HV0p5MW1Wd1RBMUZqblZPcjM3MlhZcjJMSmhYRDMxQ09SbG9SQlBNQ1ZudTN4c19vdXpqUEF1LTVRRHVOR2p6Mm0ybXFpRWVXTk9MdHlxY19VZkZaLW5mZFk3M0_SAXRBVV95cUxOUTFtc2tyQ0FEQ0NVZzRyYzNqZS03dmFoSXFobW12a3pDY19RSkFaVk42a2l5d0tNUl80V2dWUjRJRE4zVEpDYk5fSFRGVUdqNVNfdXdyNEljRmxJUEVQT3dqcmtLNTNLeUV5V1pkV2VJekd1WA?oc=5",
       "publishedAt": "2026-12-03T07:00:10.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
+      "collectedAt": "2026-12-07T03:53:56.648Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -469,87 +548,6 @@
       ],
       "summary": "남들은 날아다니는 데 갈피 못잡는 네이버 AI [네이버 2026 ③] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a589771c09a97cc6",
-      "title": "세일즈포스 실적은 예상 위, 주가는 시간외 −10%… AI가 소프트웨어 일감을 갉아먹나, 서학개미 제 판정",
-      "source": "네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMG9lTkg4US1pcGdfT3VrZTQ4a0VmRjBsdERmTVZBYy1BdUdROERLdlJZQV8tNGFHdUtuQ2xIU2dMR05HTDZaUUVIQmpJOGw1WThoMGdMNm4waEp4YlBqVk05T3hUdmZvMTNmakxMdF9fS1F1UmNsZC1oM0N1bXYwRWdPbmxMNGJYT3lHMWVSUm5wbVFJ?oc=5",
-      "publishedAt": "2026-12-03T05:20:00.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "세일즈포스 실적은 예상 위, 주가는 시간외 −10%… AI가 소프트웨어 일감을 갉아먹나, 서학개미 제 판정 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "b6ecbac02a9db393",
-      "title": "[단독] 네이버, AI 에이전트 '피클' 로그인 서비스 연동 제한",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GLUZTZFA5c3I3aVBEOUFYSkIwTmtzdjJsTUxPVUtKQmN4LThuRTh4bGJmcE11ZjRIRHF1ZjJuLXN0a0E5SmhwUmxXeFFCaGRBdnZMTUw1emZ0Zw?oc=5",
-      "publishedAt": "2026-12-03T02:34:01.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "[단독] 네이버, AI 에이전트 '피클' 로그인 서비스 연동 제한 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "ed0f239bdc83c443",
-      "title": "엔비디아 규제 부담 속 FOMC 경계, 증시 숨 고르기",
-      "source": "네이버페이 머니스토리",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Va1Myd09zTUNLX0o2Wjc3cmo2LVg4aTg0M0hwSHRyNlNvS3lLMlQ1THhqM0o3VHlSUFJ4bUZ1bE1oRHdKVkRMVW5kalpXRHA5bXhubERJQ0FrQQ?oc=5",
-      "publishedAt": "2026-12-03T02:07:04.000Z",
-      "collectedAt": "2026-12-06T16:02:54.547Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "엔비디아 규제 부담 속 FOMC 경계, 증시 숨 고르기 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
       "sentiment": {
         "label": "neutral",
         "score": 0,
