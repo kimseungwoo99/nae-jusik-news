@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:53:56.648Z",
+  "generatedAt": "2026-12-07T20:23:27.605Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -9,18 +9,77 @@
   },
   "dailyBrief": "오늘은 기업 및 산업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "\"물량 확보 위한 선결제\"…삼성SDI, 고객사 선수금 1兆 돌파",
-    "삼성SDI(006400) : 씽크풀",
-    "삼성SDI, 美서 LFP ESS 솔루션 첫 출하···수익성 개선 속도낼까"
+    "'해킹 공포' K-배터리…삼성SDI \"사이버보안 관리체계로 대응 중\" |",
+    "LG엔솔·SK온·삼성SDI 韓 배터리 3사, 글로벌 시장 점유율 10% 넘게 하락",
+    "\"물량 확보 위한 선결제\"…삼성SDI, 고객사 선수금 1兆 돌파"
   ],
   "articles": [
+    {
+      "id": "fac5711991264e80",
+      "title": "'해킹 공포' K-배터리…삼성SDI \"사이버보안 관리체계로 대응 중\" |",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jZEh2NWVURkR5QWZCZ3QwUEhVcGs5R3VxU0xzWS1kOVBtNnl6a2daNVgzNk1waEtMT2xHenEwZjRfYlVQMF96bDJzNXlvemlCWlZDTEJZT2RoT3gxNC1fbk1nbTlnby1tT1RtNkZWT0VuNTFV?oc=5",
+      "publishedAt": "2026-12-07T05:34:21.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "'해킹 공포' K-배터리…삼성SDI \"사이버보안 관리체계로 대응 중\" | 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "dee7c90e24ab0a5e",
+      "title": "LG엔솔·SK온·삼성SDI 韓 배터리 3사, 글로벌 시장 점유율 10% 넘게 하락",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nODZoOVJXUkpWXzNvZmxSbTUwbWJEaVNtOGw2MkNKM0hYai11X1pKSFpCcFJnUFI3TXpTbUlXaXdsT0MtVzcwNFVIalZJdTFXWDJwdndWSjIxeDZsTFE?oc=5",
+      "publishedAt": "2026-12-07T01:35:47.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        },
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "LG엔솔·SK온·삼성SDI 韓 배터리 3사, 글로벌 시장 점유율 10% 넘게 하락 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "2af9d027a8ff8620",
       "title": "\"물량 확보 위한 선결제\"…삼성SDI, 고객사 선수금 1兆 돌파",
       "source": "Daum",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Sa0VhZFF0WGlWdkY0djBORGhpaldIbXU4U3NDbFBDekwyZkdWaFdEYjJzVi1GNWlJSlBIODNzRkVCM2lfV3c?oc=5",
       "publishedAt": "2026-12-06T03:25:22.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -44,12 +103,12 @@
       }
     },
     {
-      "id": "63776a5092af198a",
-      "title": "삼성SDI(006400) : 씽크풀",
-      "source": "ThinkPool",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5udFRtMHJyd09FQ1cwLWdoZ1ZLTTluYTNMUTV1SmtxRzZuLUlPVWtIN3VEbkh5V1IxRTBxbGw4WlFzd1pjVk54N3pzWQ?oc=5",
-      "publishedAt": "2026-12-04T08:00:00.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "id": "765e7d179a038b1b",
+      "title": "삼성SDI, 한·미 ESS 배터리 영토 확장 가속···중장기 성장 기반 강화",
+      "source": "서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qSGxxQWxUcXpGcVpNOEJHYlA4NmtUVDBLWmw5Q2NLRkw4c1JCcHF1blJoWmJPVVJzek1OY015b1BaV25CRFlKVjNtYlNwSmxicW5WRDJvQTZXcUhVM3NCTDFVTXd5Wld2Y1E?oc=5",
+      "publishedAt": "2026-12-04T06:57:34.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -60,7 +119,34 @@
           "ticker": "006400"
         }
       ],
-      "summary": "삼성SDI(006400) : 씽크풀 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "삼성SDI, 한·미 ESS 배터리 영토 확장 가속···중장기 성장 기반 강화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "b377c71f01cbce4a",
+      "title": "삼성SDI, 美서 LFP 배터리 탑재 ESS 첫 출하",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUkc1eVRhUXpoZ190N1RESVdZaGN4WEVrTGg3a1czWFh5M0FjUFhXcVV4M1hUTmw3YWpsVER0Y01zLWtMV2lfaktCU3o0MTBWLXpPeHJOUE12bXlUNzJ4MUpENGJTTlF6RnJ3SmVGWHh3MWNCZWfSAWZBVV95cUxQXzQtVFVjalo5SWxfSE5Wa1dObDJad0N6clNKWVpmeU1tbjNvVU5IZlRTWkQtcXdibEw2YmQ3YThaMGFnNjlMSnNOcGlIQ2U3MVRjQ1cwampYLURTeWpJc09EaWlNaFE?oc=5",
+      "publishedAt": "2026-12-03T15:30:00.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "삼성SDI, 美서 LFP 배터리 탑재 ESS 첫 출하 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -76,7 +162,7 @@
       "source": "시사저널e",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xODdVOE1BR0hlRUtnX3E3SnlJWVRLbDhFeHFEU2lYM2RDUDJ2Vkducm84SEdWOWEta2xOb3NjWU9VdmdiMnhST1dxUVowVExFZGEwWjFmYXI3bVVkUjI2SUt2SXdIOXppNXJ0VmZ3U1NOQdIBdkFVX3lxTE43cVo2RXcyZW5DTFBlSXhxSlg1SkQ3cXlGaGFETHJXcHNtaGJhd1ppNXhJODBZQkhsdkpaZHRoUHliNEJDVXNSX2k2QzJJbUtuSU16NnpEMWZGdEJvbVQ2UGFuWGgyTWdKdFRtWldfbXpMXzBSWVE?oc=5",
       "publishedAt": "2026-12-03T06:52:46.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -103,7 +189,7 @@
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Oc0p3Qmt5RFBXZTM1NFVUdy1EcnItUFNlWlBfNWg4TklWdmlxYWZ0blktaTB3TU9wS2NPbVpzT1AzZ0xveENPbkNWVWExRHh6bmhUblIwTlJ5NVo0U2pvLXRWM28?oc=5",
       "publishedAt": "2026-12-03T05:45:22.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -125,12 +211,39 @@
       }
     },
     {
+      "id": "dda61be4d2d292a3",
+      "title": "삼성SDI, 美서 LFP ESS 솔루션 'SBB 2.0' 첫 출하",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PTTdaUHA5Yk5VcHV6UFpCYkhad1NqaUx1dXBvMDU3OG9ZcGlUSV9CVXc1eG94aUlHRjRiX0paTHdJWklEWVRlS1BuSElxMW1Xdk1oTXJ5MDB1MTJOUzdpdERGRk9idw?oc=5",
+      "publishedAt": "2026-12-03T02:54:35.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "삼성SDI, 美서 LFP ESS 솔루션 'SBB 2.0' 첫 출하 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "2c4d4bf495a5f09b",
       "title": "삼성SDI, 미국서 첫 LFP 적용 ESS 솔루션 ‘SBB 2.0’ 양산 출하… 북미 공략 가속",
       "source": "기계신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tZ21jUF9VUC0zc2VKMTlMQ2pURmViWnNwc0NfOGVfUWlqRlh6MkYyYTJmYU5YRnROMDdPVHFKZ0FBdU9rOGdsQVNFQ3hTbVVqdXZ3bFVVd2IzTDlHSHl5UmVmVkFCSkk?oc=5",
       "publishedAt": "2026-12-03T02:20:17.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -152,12 +265,39 @@
       }
     },
     {
+      "id": "32569e14dfcf9112",
+      "title": "삼성SDI, 미국서 LFP ESS 솔루션 첫 출하…북미 공급 본격화",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdERjcFdBMHp2b0k2VlZZRHM2Mlh0am5OZkFOaWoxMjhuTnVZQzBVMXgzYXN5aTFPRHdHb0g1UGhjSV9Ia29sNlU2Y1F2WndybXBRTHZvZEhvU3J5UVI4Q3BoWElJUGVSblZsRGZ2WFp0S0xHbFJCYWJSS0dTN2JoQzRtZ2rSAZgBQVVfeXFMTUpfdWd3b25EalR4TkYyNDE3cVY0Y2lLVjlYbXhTMUhIZVo4c0hVaHBwMHVOS3MtV3J1eGRUNU4wdHNKRXp0b2hRREhtRkN6R1ZiQUZDWFJYdTZWSGlrWkd6UTlZX3NtNUVnZXR3UEJBano3cjYxS0xkMGYtZEhmWE1MLUhFRVJCX1kyVzMtZDhqTy1XZ2dlNEM?oc=5",
+      "publishedAt": "2026-12-03T01:29:00.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "삼성SDI, 미국서 LFP ESS 솔루션 첫 출하…북미 공급 본격화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "cd316b048df03929",
       "title": "삼성SDI, 미국서 LFP ESS 배터리 첫 출하…현지 생산 체계 확대",
       "source": "스트레이트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XX0lSdG5qVEl1NktmcFB3dWM1S1ZobUdUdjdZb0thZzNOLU9PRGZHYVIwci03THRCYWlmUWlWSVF3M2JtTHdlek9RQ0VhZFlQNjNrd3M4MkdTUHdYYkxBUkthcmY5NE9Ud19DV2UyczNpWVHSAXdBVV95cUxQb3NPNE5uYkFuckpPVE5lbi1JWGNLbV90c3VBY01aQ0NDSk90TU1rMGhYTVA3VnBhRGpORFo2M242YjloV2w5eWpULVpFTEZMMzg3a2ZrQVlPbEU4OGtXMFBnSUxWRTdvMDltVUNINEh6SWZsc2t3SQ?oc=5",
       "publishedAt": "2026-12-03T00:49:31.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -179,12 +319,12 @@
       }
     },
     {
-      "id": "8f655fb64fadbde3",
-      "title": "삼성SDI, 미국서 LFP ESS ‘SBB 2.0’ 첫 출하…북미 공략 속도",
-      "source": "뉴스토마토",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tVTRjYmJ6OW9iZmNCelJwY1BDenBwdi1KZlJ0YVZXbmgtaXFkU2Z6X1VzYlp3VWNwWWJhSUpKcmxqcnRiTmY4NFpFdkNNR2RsSUFxWVc3RGVIT09oS0pjcA?oc=5",
-      "publishedAt": "2026-12-03T00:41:06.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "id": "0aabe25cd54f82bc",
+      "title": "삼성SDI, 美서 LFP ESS 설루션 첫 출하…배터리 공급 체계 강화",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWG0xVjdlTFM4ZFlSc0RBei1Yc2JhSTQtandYVExfMDVVZzNWMGJwVmQ3TnQyNHptQV9zNmxvOUVLSmQwamZJaVp5VDFwT2pzWlNRMmd5Y2dLaF9jTHpuTDFTQ3h3RS1KaEM3YUswSjVMcUJLaHlKNHp4ek9mVTNEWklJUFRaQQ?oc=5",
+      "publishedAt": "2026-12-03T00:05:48.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -195,69 +335,13 @@
           "ticker": "006400"
         }
       ],
-      "summary": "삼성SDI, 미국서 LFP ESS ‘SBB 2.0’ 첫 출하…북미 공략 속도 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "삼성SDI, 美서 LFP ESS 설루션 첫 출하…배터리 공급 체계 강화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
         "confidence": 0.35,
         "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "abce347c919353f4",
-      "title": "삼성SDI, 美서 LFP ESS 'SBB 2.0' 출하",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mNjVnOUlDVDBTdE9JOGllZUdGZjdacUY0XzdPQXhRSjNaUVI4RjBHMnhKR0NlamRwZTN1MFpsR0ZoQVV6RzJmdldMOXRqZw?oc=5",
-      "publishedAt": "2026-12-03T00:25:58.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "삼성SDI, 美서 LFP ESS 'SBB 2.0' 출하 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "26e68af4431c8d6b",
-      "title": "[THE COMPASS] 삼성SDI, 배터리 특허의 역주행…증설 신중, 기술 선점",
-      "source": "한국금융신문",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqZTRuMUpIa2F5OUZBSHBERVZOV1BpTVBLdS04N21DUUREVlVlVk9ka2E4bEwtVjVGc2M2NmhOYVNZcFozODFIcFRqM1k3SFkwYWhEeDhYR0E3SmxsQ1BaUXZ1RnItZ1poSk5FUmE4SFFWNUkzTWZBUk9Nbw?oc=5",
-      "publishedAt": "2026-12-02T04:07:31.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "[THE COMPASS] 삼성SDI, 배터리 특허의 역주행…증설 신중, 기술 선점 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.3,
-        "confidence": 0.63,
-        "positiveTerms": [
-          "투자 확대"
-        ],
         "negativeTerms": []
       }
     },
@@ -267,7 +351,7 @@
       "source": "뉴스저널리즘",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxWGpidzExU0hWWnM5T1FMektMd01oeWpXaFRtY1JDWFk1VS1jMTVaTE9DTklxQlZYX05nSG9BazcxWE53QlZGcDA1ZFJ1dktlX2QyUU9SYnBGMFZNTnRuTzRabEoxdzE5UHgw?oc=5",
       "publishedAt": "2026-12-02T01:40:09.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -289,39 +373,12 @@
       }
     },
     {
-      "id": "9d43242cc1f86551",
-      "title": "삼성SDI, 무음극 소듐 배터리 수명 18배 늘렸다",
-      "source": "천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxc3NjWk9yTzlMZEdhRGhrMDE4Q3RQSWJscHFTZGtpd0cyOGktR3RrY0FhaWRpbVJwWjg1ZkNKRU5GamJVNzVhemM0dTNpbGhyLUM2UGNuSDVWZEcwNllsV1Y0T0MxNmw1M0E?oc=5",
-      "publishedAt": "2026-12-01T07:31:05.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "삼성SDI, 무음극 소듐 배터리 수명 18배 늘렸다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "f5feb07e53099a3d",
       "title": "삼성SDI, '소듐 배터리' 수명 18배 늘리는 기술 개발",
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4eERTdUFMNlpRTUYtY1R3YXZ6eHdEQ0RRWWdBcV8zQUdBaXl6VER4NGRodjVLdV81VUpRX2NOTGR0cVNJWjNfSGx2ZWtVUQ?oc=5",
       "publishedAt": "2026-12-01T05:41:37.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -348,7 +405,7 @@
       "source": "기계신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ia2U5Q3dZeURVRXZ2N3Vkck1SdVNwYTZDaHNiR2JwRndqVmtVcUhWS2NVSmpRd0ZjNzFEcl9aMVVzMWhrLWZaanN5cGpLamdwNW1vM0xjdjR0cWxMQzhCNkdOT1pkVEE?oc=5",
       "publishedAt": "2026-12-01T05:30:18.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -375,7 +432,7 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16al91eE1mRkdfQkZ2N0FRT1Y4S0xtQW5MR2FhaUtfMzlNN3R1dFhLSjVUd09LQ0doRzF3a3B3ZFk0bkFGOThVdmRJLXgxSUpIaVVJd3VRcE9HLUZjemxNd2Z2cHliTUY1S3RKUtIBckFVX3lxTFB0ZWkyd1l0X3lxTFRUdFl1VzJWalZiUUhkUkJRX21kVEJLZmpwelJUQUFwel9UaHk3ZXY1R21lZ0NzblhjbUFIWDMyOGltZkhvYXZTaURyWEVKRUZyNGJJenRpanh0M3locWNJNGhxZEJiQQ?oc=5",
       "publishedAt": "2026-12-01T00:47:51.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -402,7 +459,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NczNCSklpU2M2M2NvZXJDd0hIRGpZcXk0TnB2NzBTRkdiMDRWenVrZ1dWbmk2TFM1clI1enNSbmxMVnZNT3NlSGtGdVhqYVlhN3lRZjBNWGpEdw?oc=5",
       "publishedAt": "2026-12-01T00:38:18.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -424,12 +481,41 @@
       }
     },
     {
+      "id": "32cf767bcbe1d808",
+      "title": "'드디어 날아가나요'…80만원 간다더니 분위기 심상치 않다",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vZWhxenZKc0M2S1kzVDNyazVLd1JoN3RDbU1oNVZlNHJJNnVTNExCYWZNc055UW5VbXBsMTlnU05rblVHOXhSbFdhclBMQXlJUTZhUkZWT1lYQQ?oc=5",
+      "publishedAt": "2026-12-01T00:28:59.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "'드디어 날아가나요'…80만원 간다더니 분위기 심상치 않다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "confidence": 0.63,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "우려"
+        ]
+      }
+    },
+    {
       "id": "f7ee40ea20296e4a",
       "title": "삼성SDI, 차세대 소듐 배터리 수명 향상 기술 개발",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GQUNGcjd6MTB0bmZtS0pXZjRFUXZnRXpnOHlfRUJQNVFPdGl1blJTZV9CbndsTU16UGY5Sm1BRkJ4cHd3eFJQS1IzazVaT1lua2V2MTNzMWNWYmPSAWBBVV95cUxQRElkR3VTSnF4T3lIYjI3TnJqSWltTFBjV1k4cExpNE5JVmtmeGhfc1E2NmdtOHFoSDR5d3ZxbnE1WmZBUGpibHdSZGFpVXg1WUlsZTR2eExFY3V1OWFxdDU?oc=5",
       "publishedAt": "2026-11-30T23:48:34.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -456,7 +542,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPekZkS2hjTDVVMkRHQl9XSUhTa0xpb25jNUd3NmVzeXBMTDgxODl6eDd4MHltYlpTdi01RERkeU1RS2dqRlpfNFBESk15RGVRMFFBTzV1N0dXa0F6?oc=5",
       "publishedAt": "2026-11-30T23:15:00.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -474,62 +560,6 @@
         "score": 0,
         "confidence": 0.35,
         "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "be721789dd2ba509",
-      "title": "삼성SDI, 소듐 메탈 배터리 수명 한계 넘을 해법 찾았다",
-      "source": "삼성SDI",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11V2tmUDIxNnEtR3BLWk9XblFWTWlYTllIdmhFTnl6MXdEbGlwN2Fyekc1Q05VMFlQT0pIdTFyc1o1STA4bjYtQ1VXYTdMS3dteDNJaDk5bHF5Sk5zeUhjS29NREx5QQ?oc=5",
-      "publishedAt": "2026-11-30T23:10:03.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "삼성SDI, 소듐 메탈 배터리 수명 한계 넘을 해법 찾았다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "4a3f20fb1cbfaf11",
-      "title": "2조원대 ESS 수주전…삼성SDI 과반 확보",
-      "source": "디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PeWJkQnF4ZkRYM1UzM0FRTWszb0ZXTFVGYmJxR0ZCMEdqMTBIb3FKU3h0ZUFfU0kyTVQtRFE5NDdsbVExTk50cXpSWWF3aHZhQlRVNWpBcTlnV1pHcjZROW05Y3o4UQ?oc=5",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "2조원대 ESS 수주전…삼성SDI 과반 확보 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "수주"
-        ],
         "negativeTerms": []
       }
     }

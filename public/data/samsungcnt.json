@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:53:56.648Z",
+  "generatedAt": "2026-12-07T20:23:27.605Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,165 @@
     "name": "삼성물산",
     "ticker": "028260"
   },
-  "dailyBrief": "오늘은 실적 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기업 및 실적 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "GS건설, 11년 만에 도시정비 최대 실적 경신",
-    "삼성물산 건설, '미전실 DNA' 전면 배치…관리형 리더십 전환",
-    "10대 건설사 정비사업 수주 50조 돌파…GS건설 10조 가시권"
+    "GS건설, 도시정비 10조 눈앞…빅3 수주액 40조 쌓는다",
+    "재건축·재개발 수주 역대 최대…건설사마다 노린 사업 달랐다",
+    "GS건설, 도시정비 수주 10조원 눈앞…11년 만에 최대 실적"
   ],
   "articles": [
+    {
+      "id": "b9bc516443f6b385",
+      "title": "GS건설, 도시정비 10조 눈앞…빅3 수주액 40조 쌓는다",
+      "source": "투데이신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqV1hodDREMXAtYlRDMWc4Rk5uU3JHcC1KQ3pXZjFoaWF5Vnk4cGJubDB1cm1Ra240RDYzYVBSSG52WHpXRmxpMzZqX05RdmhhLUF0NGxZRmlZejlWcXBTTzNxdVJjbDJQYmtkSFk1RdIBb0FVX3lxTFBqV1hodDREMXAtYlRDMWc4Rk5uU3JHcC1KQ3pXZjFoaWF5Vnk4cGJubDB1cm1Ra240RDYzYVBSSG52WHpXRmxpMzZqX05RdmhhLUF0NGxZRmlZejlWcXBTTzNxdVJjbDJQYmtkSFk1RQ?oc=5",
+      "publishedAt": "2026-12-07T08:12:38.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungcnt",
+      "stock": "삼성물산",
+      "ticker": "028260",
+      "relatedStocks": [
+        {
+          "id": "samsungcnt",
+          "name": "삼성물산",
+          "ticker": "028260"
+        }
+      ],
+      "summary": "GS건설, 도시정비 10조 눈앞…빅3 수주액 40조 쌓는다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "수주"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "f9d9ba664a983ccf",
+      "title": "재건축·재개발 수주 역대 최대…건설사마다 노린 사업 달랐다",
+      "source": "KPI뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FOGo5N3lDQWJlSkdmTndOTjNqRVplZG1Hem1nS1ZWTXU3SmNZclktYVRVUDlfWWFWRk5aTmN0N2Q4YUhjT2lPOGZCZUdLanExb1930gFTQVVfeXFMT0U4ajk3eUNBYmVKR2ZOd05OM2pFWmVkbUd6bWdLVlZNdTdKY1lyWS1hVFVQOV9ZYVZGTlpOY3Q3ZDhhSGNPaU84ZkJlR0tqcTFvX3c?oc=5",
+      "publishedAt": "2026-12-07T08:02:25.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungcnt",
+      "stock": "삼성물산",
+      "ticker": "028260",
+      "relatedStocks": [
+        {
+          "id": "samsungcnt",
+          "name": "삼성물산",
+          "ticker": "028260"
+        }
+      ],
+      "summary": "재건축·재개발 수주 역대 최대…건설사마다 노린 사업 달랐다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.73,
+        "confidence": 0.84,
+        "positiveTerms": [
+          "수주",
+          "성과"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "85dad4dd37e0243e",
+      "title": "GS건설, 도시정비 수주 10조원 눈앞…11년 만에 최대 실적",
+      "source": "아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qVDljNDNCcUhHSTFvd3dMV1JQWUpjYmI3aEZqXzFfZVJQWmRGQTVnMTdPWkZhOUFJdGQzeFlrZk5WUUd5Qll0ZEVqVQ?oc=5",
+      "publishedAt": "2026-12-07T06:18:11.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungcnt",
+      "stock": "삼성물산",
+      "ticker": "028260",
+      "relatedStocks": [
+        {
+          "id": "samsungcnt",
+          "name": "삼성물산",
+          "ticker": "028260"
+        }
+      ],
+      "summary": "GS건설, 도시정비 수주 10조원 눈앞…11년 만에 최대 실적 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "수주"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "f6d5ceeff9c3172f",
+      "title": "최영재 삼성물산 건설부문 '해외수주 반토막' 만회 시동, 호주서 중동 부진 돌파구 찾는다",
+      "source": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WU0Q3TGt6ZUt5bHhXVVg3VTJtWkI1M2Y2SEdodHVpamp3LURCNnotZS1CRE1GbXdQRlZGRC0tWDFCN1hwc3NvNFk3eEsza3Y4WTdPejRtcHc0UC1CTzZLVVluYUFJVk4tRnRPR0tQT0lfcDA?oc=5",
+      "publishedAt": "2026-12-07T04:35:24.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungcnt",
+      "stock": "삼성물산",
+      "ticker": "028260",
+      "relatedStocks": [
+        {
+          "id": "samsungcnt",
+          "name": "삼성물산",
+          "ticker": "028260"
+        }
+      ],
+      "summary": "최영재 삼성물산 건설부문 '해외수주 반토막' 만회 시동, 호주서 중동 부진 돌파구 찾는다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.73,
+        "confidence": 0.84,
+        "positiveTerms": [
+          "수주",
+          "성과"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "ea0ab759abacfb39",
+      "title": "현대14.4조·삼성 12.8조·GS 8.9조…건설 '빅3', 도시정비 36조 휩쓸어",
+      "source": "더구루",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sQ3RKck1RaFdqN1E3OWgxWnRyeDVHa2ZZQkR0OFBvd0YtRThEOVJESTNER2YyOXBQaVUxRWRDSENzcGtwN001QmZDTjNTLUZhRXZIMjdfSlU4cUt5RWpteExXbw?oc=5",
+      "publishedAt": "2026-12-07T04:33:27.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungcnt",
+      "stock": "삼성물산",
+      "ticker": "028260",
+      "relatedStocks": [
+        {
+          "id": "samsungcnt",
+          "name": "삼성물산",
+          "ticker": "028260"
+        }
+      ],
+      "summary": "현대14.4조·삼성 12.8조·GS 8.9조…건설 '빅3', 도시정비 36조 휩쓸어 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "32b645af4ac206d7",
       "title": "GS건설, 11년 만에 도시정비 최대 실적 경신",
       "source": "대한경제",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtT1NnUkNSeElZcTdwMGRqNmlwWWtpN0dPOUxHOVZ1a3ZwNnlXMDQ4Ykk1c0ZMbzh6MHQ1VjVsQnlsWEVMUHYxUmtDTFd3eVVQNjV4ZjRTZHhJN2w1YUJ2SXVZZWt0NTlRcldwWVBwVjVKYzA?oc=5",
       "publishedAt": "2026-12-07T02:08:51.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -47,7 +192,7 @@
       "source": "딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nbTBzUS1sTGtVX1d6YmpQNVlFMEF0anFyN2tucFJuaGFmVWVjZGx3dHUyZUdNSldfakhxRW8wUkJzRUx1dUlYT3h2cTJla00?oc=5",
       "publishedAt": "2026-12-06T22:00:00.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -69,12 +214,12 @@
       }
     },
     {
-      "id": "f3269cc88edb46bf",
-      "title": "10대 건설사 정비사업 수주 50조 돌파…GS건설 10조 가시권",
-      "source": "더구루",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5VE9pWVQxbWhDamV1TmZJZloyRFN4TjJsclFDR2hRaE1sQzNKWkxMSUUtVFVZQURnRHVDRXpwajNnak5CMVg1eDNPVEJXNUUyaEo1SmFobHp6N1BfekMxTWQ2Yw?oc=5",
-      "publishedAt": "2026-12-05T15:00:23.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "id": "25156eac10a0f028",
+      "title": "베트남 LNG 터미널 EPC 입찰에 포스코이앤씨·삼성물산 참여",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQW9kNnlxendscHM4cFVMZENQM1ItN25WcHdjbkl6X3N0dlFZRkdjTHRud2w2OWdrRmtEMEVSbWkzYTVNUzBkOTk3VzdTamlLQjBaZlN3ZkJuUQ?oc=5",
+      "publishedAt": "2026-12-04T11:03:14.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -85,16 +230,13 @@
           "ticker": "028260"
         }
       ],
-      "summary": "10대 건설사 정비사업 수주 50조 돌파…GS건설 10조 가시권 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "베트남 LNG 터미널 EPC 입찰에 포스코이앤씨·삼성물산 참여 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
-        "label": "positive",
-        "score": 0.73,
-        "confidence": 0.84,
-        "positiveTerms": [
-          "수주",
-          "성과"
-        ],
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
         "negativeTerms": []
       }
     },
@@ -104,7 +246,7 @@
       "source": "에이블뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xVFpId2lMMVdnMnhxVnV0OG8wazJ0R0otQks0QmY2TnVBSDBzU0FBSlVNZWo3VzUzemQ0YU13YkcwdkFKYk5nRUxTNFVZU0FsNW53TXotVENnQncxaEhiMVhLZFN0WHRTUWs0RExB0gFyQVVfeXFMTS1fb0hsNXl6ZHRSazNkaXJIdVVaYmpxLTctV1MwUlZBTzVvUnJadVNja2xBU2E1RUkxbDlHODEtQVNUM0pGYUJLSVQ3THJuaGNSenU1ajgtX1Zybi1DanppNVNmdUI0SFlIXzJWWHc0M3VR?oc=5",
       "publishedAt": "2026-12-04T09:10:00.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -131,7 +273,7 @@
       "source": "폴리뉴스 Polinews",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44bHFKWlhKeDFKVW5FX19tVHhfQTVoMnlUUzZuZklwLXNtQ2t5bUZjTTJaSWlSZkhQUHJyYzRzNUxXZjFlakpXTUZkemFmUWloaU5EeEwyQjI2UmlRbUo2MkZLcmdGWUFEOWZid21R?oc=5",
       "publishedAt": "2026-12-04T08:42:42.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -155,12 +297,12 @@
       }
     },
     {
-      "id": "ab1de6aeebe6beed",
-      "title": "삼성물산, 대치 '우쌍쌍' 속도…내년 6조원대 재건축 정조준",
-      "source": "아시아타임즈",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FWTB2MlJ0V3R0TzJ1U1V0enFub1Z0RjExSnRpV2ZrUk5Bd3Jka1hNVDlaYkp3Z2RRcHNEWU1qZ0lxSGxFR09MakhxaGFmd2hOT01DaURMMTROOXN4aHc?oc=5",
-      "publishedAt": "2026-12-04T08:00:00.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "id": "bcb72ace353d47b5",
+      "title": "‘1.7조’ 오금현대 2차 현설도 삼성물산만 참석…수의계약 전환",
+      "source": "MTN 머니투데이방송",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VHhFY3hBcHFNNE9Id2pxN0RvekRQVlR5cVV5QXUyMjdiZDFfY25tT1NTdnh5Tmd3MTNCMVRfdFdNZmVtemdtUkpOQzdSZGdzbGx0T3Y3XzVUSFduWTZz?oc=5",
+      "publishedAt": "2026-12-04T01:00:30.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -171,117 +313,7 @@
           "ticker": "028260"
         }
       ],
-      "summary": "삼성물산, 대치 '우쌍쌍' 속도…내년 6조원대 재건축 정조준 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "17f3a9740d8b7304",
-      "title": "삼성물산 '수트서플라이' 10년 만에 사업 종료…내년 1월 네덜란드 본사 직진출",
-      "source": "메디컬투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xa1lDYTVGNnNoN184WFFsOFBYYTNuNGhic09NblZVNElFbEo0UENUTXNEUEo0RUtDcGFTWWpuT2ZUdUZ5RWpGcGhSWXFWYkFRbDMyQk9oZE1qRHJfZHBXclVPR2RjU1FMUE1heQ?oc=5",
-      "publishedAt": "2026-12-04T07:52:39.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungcnt",
-      "stock": "삼성물산",
-      "ticker": "028260",
-      "relatedStocks": [
-        {
-          "id": "samsungcnt",
-          "name": "삼성물산",
-          "ticker": "028260"
-        }
-      ],
-      "summary": "삼성물산 '수트서플라이' 10년 만에 사업 종료…내년 1월 네덜란드 본사 직진출 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "74ee9e6866f54037",
-      "title": "목동7단지로 돌아온 삼성···현대와 맞대결 성사되나",
-      "source": "시사저널e",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90b3p2MjRoU1ZnMHozVkdJVjJrbTNtVWh1b1lHYXFybm1fU0F2TG5pV0xjSHhzemlCUzNiTDdHOXA3U3loUHhqR094OFdwZmFVRmRUV0ZwRW1EcUtZb1VFRjN6dVZNaVF5TnlyS21RQWFoM2FtSUHSAXZBVV95cUxPdG96djI0aFNWZzB6M1ZHSVYya20zbVVodW9ZR2Fxcm5tX1NBdkxuaVdMY0h4c3ppQlMzYkw3RzlwN1N5aFB4akdPeDhXcGZhVUZkVFdGcEVtRHFLWW9VRUYzenVWTWlReU55ckttUUFhaDNhbUlB?oc=5",
-      "publishedAt": "2026-12-04T07:32:02.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungcnt",
-      "stock": "삼성물산",
-      "ticker": "028260",
-      "relatedStocks": [
-        {
-          "id": "samsungcnt",
-          "name": "삼성물산",
-          "ticker": "028260"
-        }
-      ],
-      "summary": "목동7단지로 돌아온 삼성···현대와 맞대결 성사되나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5c794f9cec334c21",
-      "title": "오금현대 재건축 수의계약行…삼성물산 내년 ‘마수걸이’ 수주 유력",
-      "source": "시사오늘",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yS04zMTMtUmt5M2F5b0JPVFZiNHZiUEF4dTBkX3hKS2ZPSGFRUkl4SW82MGZaa0NBcnVERHlMM2pEdGdWdmdsWkdSWWpUbkRpcTItU0xrUWlaaWZ0SHBpdG9Cd1FmZ0RoeFpZ?oc=5",
-      "publishedAt": "2026-12-04T01:44:48.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungcnt",
-      "stock": "삼성물산",
-      "ticker": "028260",
-      "relatedStocks": [
-        {
-          "id": "samsungcnt",
-          "name": "삼성물산",
-          "ticker": "028260"
-        }
-      ],
-      "summary": "오금현대 재건축 수의계약行…삼성물산 내년 ‘마수걸이’ 수주 유력 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "수주"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "64bbf630f869039e",
-      "title": "송파 오금현대 재건축, ‘1.6조원’ 삼성물산 선정 유력… 2차 입찰도 단독 응찰 유찰",
-      "source": "하우징타임즈",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZTktajJBMktRQ1NoNEI0SUpUOFdOWnhua2ZrUExzdmFIaUZWaWNaZFJhLWtWVHpzYk0yRWF5MnV6d2JpcHI0VElaMUxKd29EWUhweTFnQkluUXNlZGdtRjc2eHdXa3NmN3JndUsydUs?oc=5",
-      "publishedAt": "2026-12-04T01:40:00.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungcnt",
-      "stock": "삼성물산",
-      "ticker": "028260",
-      "relatedStocks": [
-        {
-          "id": "samsungcnt",
-          "name": "삼성물산",
-          "ticker": "028260"
-        }
-      ],
-      "summary": "송파 오금현대 재건축, ‘1.6조원’ 삼성물산 선정 유력… 2차 입찰도 단독 응찰 유찰 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "‘1.7조’ 오금현대 2차 현설도 삼성물산만 참석…수의계약 전환 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -297,7 +329,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mY1VuODBhQ0trazVhdkM0M0x2NzdTUWI2VUNvRnBONjhfcTgxdTUxMXFZMVdXcmpmeTJ2Tlp1VDhDWDE4MjVIbC1LT1I3V0l3T2tzdlRpWnpXTjRo?oc=5",
       "publishedAt": "2026-12-04T00:14:00.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -326,7 +358,7 @@
       "source": "인베스트조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUlpNUh3NmszVE9yQmpSOURyOGs5LUNtQko1VDVPcmJSSWZOaV9OSTRsTHFWalhvV1B1aFN3Q1pac2pCLVVhTS1HeEhSc2RIT2NnVmxNQWlvVEtWRDhoSGU1cWtXcDZVSWQ1dUpGTjVFRkFLYjVwRUE1b3R0QUl2VzFxVQ?oc=5",
       "publishedAt": "2026-12-03T22:01:53.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -348,12 +380,39 @@
       }
     },
     {
+      "id": "688e62778b41bc0b",
+      "title": "[단독] 삼성물산, 수트서플라이 10년 만에 손 뗀다…네덜란드 본사 직진출",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKc3hmME9yVWVqVGFlSm56X09NTGZCR0xiNlgtNTVHZVZqbHZFU19pS0VlajlnWmUyWFlGRU1QRkVMZEpTd0ptelljWXVuMjY4TE9BTzNJNXpNajYwUzFv?oc=5",
+      "publishedAt": "2026-12-03T21:10:00.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "stockId": "samsungcnt",
+      "stock": "삼성물산",
+      "ticker": "028260",
+      "relatedStocks": [
+        {
+          "id": "samsungcnt",
+          "name": "삼성물산",
+          "ticker": "028260"
+        }
+      ],
+      "summary": "[단독] 삼성물산, 수트서플라이 10년 만에 손 뗀다…네덜란드 본사 직진출 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "16def95c42b6fb28",
       "title": "도시정비 수주 연간 70조원 시대…현대건설 업계 1위 수성 유력",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DNkY0NENLNHJiamItU0duWlFJSWc5cHdCbXgyTnJoUmRsTC1QTHpKaHdSOGhmVzRJMlNLbkVodFRhZHJjckRjNWJOemMwU0xnODdMODVVcWJ0NXZL?oc=5",
       "publishedAt": "2026-12-03T21:00:00.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -382,7 +441,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQi03MEpnbVlPeC1NUTJXSGhzc0Q4clU4NU5hVS1QOW4tWi1vcEFPWUlXTFdGSGs5UGp2OHVuVmJmV2kwWk5UX1dQMWhjQ3ZLUHJ5cV9xS2RNZGlrYzFmVVgzMzhTVmsxbjdKNTZ2YWQ4TnFXcXhINE1TVGh0WklDT01KUkhYVmVq?oc=5",
       "publishedAt": "2026-12-03T07:24:00.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -409,7 +468,7 @@
       "source": "https://www.thedailyeconomy.kr/",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JVHplQzlwelowMGpsN1BmOFc5OHNKTlo1czhuQ3dtUWwzZEZfY2VuUW8tYzk1Nl9xaWEwX1RSWXRXS3h0YVctVU81Z255QkdrbTFFUnJkbDdpMU93ZkFaQktiem5sbk40dEV0ZTB0NWg?oc=5",
       "publishedAt": "2026-12-03T05:37:31.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -439,7 +498,7 @@
       "source": "MTN 머니투데이방송",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBibnpXSWV2bnAtYWlSREN4LUd4VW05aUE4NjBBdjl5TENydjBkS2VSaDVzQjlGaXBVcTJfcWl2SzhKNm1sSUxtUTlwakFFeXlsWnZLbTg2QkpyaGp5N0Rn?oc=5",
       "publishedAt": "2026-12-03T05:09:12.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -461,12 +520,12 @@
       }
     },
     {
-      "id": "3f7130f79d33c7f7",
-      "title": "하이테크에 무게 싣는 삼성물산 건설...최영재 발탁 배경은",
-      "source": "뉴스포스트",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvNHVFT3dBOXlhTE5ib2ROTHBsWU5KU2hDbnlxcE5Rc0E5NTBiUmxNTkQxcmdHajFEQ0x3dUw5Q1RGcUJoeHVnVnNkOThVZjNjWjZ3TWlMT1htVXZBMVpZTVNGblZJb2xqaUE?oc=5",
-      "publishedAt": "2026-12-03T05:01:01.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "id": "eba054beebae41f7",
+      "title": "건설업계, 첨단산업시설 ‘프리콘’ 역량 강화…품질ㆍ공기 앞세워 수주 경쟁",
+      "source": "대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QQ2wtSk8yQTdCeUI1elJ2Y3VwMXFqVnNSWmN2ZHhyMHVpNlhTbTVYZklMMmtrejFGMmE2WTFoekIyRGotSHBSWG53Y0lpMG5aQ3lGSnJRdHpoRmQ1Tk96N05WNFJXSUlSdkdRS2R5aUNpZFU?oc=5",
+      "publishedAt": "2026-12-02T21:00:52.000Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -477,13 +536,15 @@
           "ticker": "028260"
         }
       ],
-      "summary": "하이테크에 무게 싣는 삼성물산 건설...최영재 발탁 배경은 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "건설업계, 첨단산업시설 ‘프리콘’ 역량 강화…품질ㆍ공기 앞세워 수주 경쟁 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "수주"
+        ],
         "negativeTerms": []
       }
     },
@@ -493,7 +554,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZV9vbkpiWnAzVzJibmd3YlNtY1hxaS1CRDh0cm9nNEk2N0FKcGNxdDF1Tk1GTDRxNmk5S3ZjTERwWnVxZlV5dmNXODJELWJCVWJKTDdJNnpMSV9vUXA0MDNibUJ1bEFhVWxGczJjYXJpVjE5T3M4bUNfU1YwbGJOdU05c0daTEFT?oc=5",
       "publishedAt": "2026-12-02T10:02:08.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
+      "collectedAt": "2026-12-07T20:23:27.605Z",
       "stockId": "samsungcnt",
       "stock": "삼성물산",
       "ticker": "028260",
@@ -506,60 +567,6 @@
       ],
       "summary": "삼성물산, 베트남 PVCFC와 비료 수출 확대 협약 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "9fc0ce1b428d3080",
-      "title": "삼성물산 건설부문, 반도체 공사 끝나면 빈자리 뭘로 메우나",
-      "source": "SR타임스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KME1lSWVMUHZkak96RVFFY05tTW5zLWxsVTZNbWJIalRTdThSTEdOZ2pJTWRELVFKQkI3ekIyWWk4azBjdG8xVktzaW1jVkd1LXRTRVZjN3dINk9Eell6WG5EUjhVeXPSAWtBVV95cUxQWFdqNVRZVDY1a0l0SUIxYW40N1QzLV9YSVpGN0lHRDZTUWlERXR0NlRGVVl3ODVjWlZTNUhpcUh4VzZhdjB6SHROME1zZXVvbFlfWEFBRnRybnhPNjJZaWpjYlYxWlV0WXBpMA?oc=5",
-      "publishedAt": "2026-12-02T07:59:51.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungcnt",
-      "stock": "삼성물산",
-      "ticker": "028260",
-      "relatedStocks": [
-        {
-          "id": "samsungcnt",
-          "name": "삼성물산",
-          "ticker": "028260"
-        }
-      ],
-      "summary": "삼성물산 건설부문, 반도체 공사 끝나면 빈자리 뭘로 메우나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "278331b9bd948589",
-      "title": "64개 패션ㆍ섬유 상장사 26년 1Q 실적",
-      "source": "어패럴뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vcUJTNmp1MFBFeW9oWjY1aDJSSEJOVkFhb3RfdktXUE1jUTA0WTI0SmlIOWl4Mk04aHNQR29ONUV3ejFQR2tIX1R5WXdUMGh3WXVoUmVOSW5tSl9sbC1WUTY3dk5BQk11X3c?oc=5",
-      "publishedAt": "2026-12-02T05:29:08.000Z",
-      "collectedAt": "2026-12-07T03:53:56.648Z",
-      "stockId": "samsungcnt",
-      "stock": "삼성물산",
-      "ticker": "028260",
-      "relatedStocks": [
-        {
-          "id": "samsungcnt",
-          "name": "삼성물산",
-          "ticker": "028260"
-        }
-      ],
-      "summary": "64개 패션ㆍ섬유 상장사 26년 1Q 실적 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
       "sentiment": {
         "label": "neutral",
         "score": 0,
