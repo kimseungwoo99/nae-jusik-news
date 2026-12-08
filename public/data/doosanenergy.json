@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:58:20.064Z",
+  "generatedAt": "2026-12-08T22:09:25.514Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,130 @@
     "name": "두산에너빌리티",
     "ticker": "034020"
   },
-  "dailyBrief": "오늘은 수급 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기술 및 투자 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "두산에너빌리티 주가 0.1% 상승…애프터마켓서 5만원선 회복",
-    "두산에너빌리티, 보행장애아동에 재활치료비 2000만원",
-    "두산에너빌리티 SMR 생산기지 구축 “정책금융 7000억원 투입”"
+    "AI 데이터센터가 키운 두산퓨얼셀…두산에너빌리티도 원전 수주 기대",
+    "8000억 투자해 SMR 키우는 두산에너빌리티···인력 확보도 속도",
+    "두산에너빌리티 참여 美 SMR, 18개월 만에 '건설 허가' 뚫었다"
   ],
   "articles": [
+    {
+      "id": "4dae16ec32a1fb53",
+      "title": "AI 데이터센터가 키운 두산퓨얼셀…두산에너빌리티도 원전 수주 기대",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qRDRXWTRkd1JiRUtvUTdZOElBX2RjVVB6amRHbGFQMTZSVjRaNFNFd2E5WEJJZVc4cjBCdEYzRnBMQTZodzJXQUtqVEJUZlE2cU5sd3RIc21zaURnOHF1dEJPaUoxNDlmNkhreXdoRWZjWENEcjlj0gF3QVVfeXFMTWpENFdZNGR3UmJFS29RN1k4SUFfZGNVUHpqZEdsYVAxNlJWNFo0U0V3YTlYQkllVzhyMEJ0RjNGcExBNmh3MldBS2pUQlRmUTZxTmx3dEhzbXNpRGc4cXV0Qk9pSjE0OWY2SGt5d2hFZmNYQ0RyOWM?oc=5",
+      "publishedAt": "2026-12-08T10:09:22.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "stockId": "doosanenergy",
+      "stock": "두산에너빌리티",
+      "ticker": "034020",
+      "relatedStocks": [
+        {
+          "id": "doosanenergy",
+          "name": "두산에너빌리티",
+          "ticker": "034020"
+        }
+      ],
+      "summary": "AI 데이터센터가 키운 두산퓨얼셀…두산에너빌리티도 원전 수주 기대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "수주"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "43d9540f69626931",
+      "title": "8000억 투자해 SMR 키우는 두산에너빌리티···인력 확보도 속도",
+      "source": "뉴스웨이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GRUhvZ1p5TG9vNVlvV3d1ZUgxdi1IdWtWaEZROWdpeHg4Ri1YWlA4dXBwUll5SHhDQmJscjBIcGdmMlVnLVhMVXhBcUtnOWJpbHpxdUNWM3paWlF5MjVyZlp3OTR4OU83Y2c?oc=5",
+      "publishedAt": "2026-12-08T08:04:53.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "stockId": "doosanenergy",
+      "stock": "두산에너빌리티",
+      "ticker": "034020",
+      "relatedStocks": [
+        {
+          "id": "doosanenergy",
+          "name": "두산에너빌리티",
+          "ticker": "034020"
+        }
+      ],
+      "summary": "8000억 투자해 SMR 키우는 두산에너빌리티···인력 확보도 속도 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "b0b452150801172b",
+      "title": "두산에너빌리티 참여 美 SMR, 18개월 만에 '건설 허가' 뚫었다",
+      "source": "한국신용신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NLUxyRk1Ub3pmOWNXdUxZWFAzbG5nVzMxaVBQZk05UVlqUkpnZVBhYk02d19SZjR4WC03TngwQUtSRV9yRW5CclZnZUxvOGR4S3pSNVZMT2MwOG5XV1VyZ0Vwc2tKNW8xbk1v?oc=5",
+      "publishedAt": "2026-12-08T06:18:00.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "stockId": "doosanenergy",
+      "stock": "두산에너빌리티",
+      "ticker": "034020",
+      "relatedStocks": [
+        {
+          "id": "doosanenergy",
+          "name": "두산에너빌리티",
+          "ticker": "034020"
+        }
+      ],
+      "summary": "두산에너빌리티 참여 美 SMR, 18개월 만에 '건설 허가' 뚫었다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "13c69f0232ea34ad",
+      "title": "한미 원전 협력 확대 조짐 미국에 총 8기의 대형 원전 단계적 건설…두산에너빌리티·한전기술·우리기술·한전KPS 시선",
+      "source": "CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TcnFwS1ZoYV9saHFJS2lxWnViUlpvSmtVS3RlX3FMMFZqa1Z1VFRnSlFXbU1xWURhNllzd255UjJvczhfVjBlT09rUHItdy00OVJkS0Z5TzVRV1pLZUMzV0hOOA?oc=5",
+      "publishedAt": "2026-12-07T19:38:54.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "stockId": "doosanenergy",
+      "stock": "두산에너빌리티",
+      "ticker": "034020",
+      "relatedStocks": [
+        {
+          "id": "doosanenergy",
+          "name": "두산에너빌리티",
+          "ticker": "034020"
+        }
+      ],
+      "summary": "한미 원전 협력 확대 조짐 미국에 총 8기의 대형 원전 단계적 건설…두산에너빌리티·한전기술·우리기술·한전KPS 시선 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "0b6e52e240fa3606",
       "title": "두산에너빌리티 주가 0.1% 상승…애프터마켓서 5만원선 회복",
       "source": "CBC뉴스",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56Um9qSzNBdjFrZFRldTcxNHJ5WWxhXzZEWERSX3NTVVVPenhYTkVfSHFZd2RwUWhPY01fRy1ra0JLU2JybzFDVHJHRlhqSWpleTYtb3dicmRsS1FFT2N1X1FXWWhGZTN2?oc=5",
       "publishedAt": "2026-12-07T15:01:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -42,39 +152,12 @@
       }
     },
     {
-      "id": "24821e3352be0958",
-      "title": "두산에너빌리티, 보행장애아동에 재활치료비 2000만원",
-      "source": "경남신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HLWR2U3lONi1IdEx4cC1uWWNwcGtBQ0lGX0RWT3dXdkV6OFp0VzcxRlRZWkNpVjBIWkFQWnROR3BzNDhfUWd4UC1peDZGcUFjbHBnU1VBUG52QQ?oc=5",
-      "publishedAt": "2026-12-07T01:07:28.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
-      "stockId": "doosanenergy",
-      "stock": "두산에너빌리티",
-      "ticker": "034020",
-      "relatedStocks": [
-        {
-          "id": "doosanenergy",
-          "name": "두산에너빌리티",
-          "ticker": "034020"
-        }
-      ],
-      "summary": "두산에너빌리티, 보행장애아동에 재활치료비 2000만원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "bf16be0e3e656202",
       "title": "두산에너빌리티 SMR 생산기지 구축 “정책금융 7000억원 투입”",
       "source": "인사이트N파워",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUV2lUU1JUWmN2Q1ZFQ0I5QnJQRGR2OEVCLXEtUWJ3dUN5ODJaM0U4T3dtZVpYX1BvUHpzR2pXYlE5UHZzNkE4NU1FTnI1dWMxMk5vWFN4SEx2RmRZa1JYTWM1cU9idw?oc=5",
       "publishedAt": "2026-12-06T14:38:30.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -96,12 +179,66 @@
       }
     },
     {
+      "id": "ed693abad111e4a7",
+      "title": "“원전 안전은 제작단계부터”…원안위, 주기기 품질관리 점검",
+      "source": "인사이트N파워",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vR3hBb1p6RU9ZVzVkd0tYWWhXN0thSThEN0R6elhfc3VTTkwzSjJGSDNiRTBxYUZJYUNScEFoY1dGaHhBd1RLWC1Mejd1bW8yc1R4LXZGOE05RkZxVWQ4N0JOZW01QQ?oc=5",
+      "publishedAt": "2026-12-06T10:45:56.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "stockId": "doosanenergy",
+      "stock": "두산에너빌리티",
+      "ticker": "034020",
+      "relatedStocks": [
+        {
+          "id": "doosanenergy",
+          "name": "두산에너빌리티",
+          "ticker": "034020"
+        }
+      ],
+      "summary": "“원전 안전은 제작단계부터”…원안위, 주기기 품질관리 점검 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "061e1f1956e712eb",
+      "title": "기관 '삼성전자'·외인 '삼성전자'·개인 '두산에너빌리티' 1위 [주간 코스피 순매수- 2026년 11월30일~12월4일]",
+      "source": "한국금융신문",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xeTA5eDZwdTBsNTlEV2hlbjhSSkRsQUFmelRwT1JKWWV4RTdCZmZuQ0R2NzBUSWtNeHZCMEVZWllQVUlwMDgxbXFPRlROeWdpVk9fdWJHSVFfTXpOeVBPMFpVWkNVZXU2bXgyWTBnaEZNYjV3LVMwb2VHY1Q?oc=5",
+      "publishedAt": "2026-12-06T03:00:00.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "stockId": "doosanenergy",
+      "stock": "두산에너빌리티",
+      "ticker": "034020",
+      "relatedStocks": [
+        {
+          "id": "doosanenergy",
+          "name": "두산에너빌리티",
+          "ticker": "034020"
+        }
+      ],
+      "summary": "기관 '삼성전자'·외인 '삼성전자'·개인 '두산에너빌리티' 1위 [주간 코스피 순매수- 2026년 11월30일~12월4일] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "5f814e93d42f36f4",
       "title": "두산에너빌리티, '원전 부실 용접' 330억대 공제금 청구소송서 또 승소",
       "source": "이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80ZVd0RWdsVWgtbGNBcmpvVzBVRHZFLU8zM0p2aFlDdTNGdnJNWjNXR0NzbEtHTEF3NU9mbEVxTkp6NFpVXzh1dTJzTkxiUVZ6WE5xbA?oc=5",
       "publishedAt": "2026-12-06T01:44:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -125,39 +262,12 @@
       }
     },
     {
-      "id": "57c43471943f4737",
-      "title": "두산에너빌리티 주가 3%대 상승…교보증권, 2027년 원전·가스터빈 이익 성장 전망",
-      "source": "CBC뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9reU42R2NWX1hsdXJBTGMtdVo5dFVvaER3SDlYSy1uX1R5WHp6YVZaOUlhU0haS3BReWtsQ2pJMTNTREVXaXFWSU1zZGwtZkxULUJYSjFycnRVbWx1Yk5CdUVkYw?oc=5",
-      "publishedAt": "2026-12-05T13:57:35.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
-      "stockId": "doosanenergy",
-      "stock": "두산에너빌리티",
-      "ticker": "034020",
-      "relatedStocks": [
-        {
-          "id": "doosanenergy",
-          "name": "두산에너빌리티",
-          "ticker": "034020"
-        }
-      ],
-      "summary": "두산에너빌리티 주가 3%대 상승…교보증권, 2027년 원전·가스터빈 이익 성장 전망 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "3ba920dead52aec5",
       "title": "두산에너빌리티 노조 부분 파업",
       "source": "부산경남대표방송 KNN 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yUWpUWlEwcUlUSXB3X0kyNDBOa29ERGFnZnJpb2hDWEllWjJtMTRlaXB2WXE1ell2MndIR1NzN0hPZU1xSTh2MURJc0JBMUstWi1rLQ?oc=5",
       "publishedAt": "2026-12-04T08:28:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -184,7 +294,7 @@
       "source": "비즈니스포스트",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MdEJCajh3UFlaQ1E3UFZXZ3NWTVRZUVNLZldtYm81ZFFSNXBocUxaT29JS1lJUXhrSUlkc3dtNWNVX05yYkpFQVlRQ2lyOVBsWWdLcXo4Z1lfSWxRZVlqOGdIaGotOEs5d2twZFVVY2t3Yms?oc=5",
       "publishedAt": "2026-12-04T08:08:23.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -213,7 +323,7 @@
       "source": "에너지안전신문",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDMW9iekZZTHZ1X3hxVGllYjVRWGtyVUs2TFlZNnUtdHB5M1F0X2FZODRNTmRwUm02cjY1UGpkZkRXU19ZQW9XVXJ3emhMUE5weU1SaTdDa29nN3F1cmEwTnZGMmM?oc=5",
       "publishedAt": "2026-12-04T08:00:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -235,12 +345,12 @@
       }
     },
     {
-      "id": "851df7c0d1c37d23",
-      "title": "[뉴스락 특별기획] 24조 두코바니 원전 재입찰…'팀코리아' 가능할까",
-      "source": "뉴스락",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qOTQzdWh6a2JMWmpHWTFGZXhiZWRHM21UV3lEVnNZRlk4LUZ2QXlCNkZGY2EtYzBqLXZoc1g5Y3E1U2V0Y0RvR0NlUjJKNWg1RXByUk5sOEtfN1YxVWc2X3pqeGhXNkEtM3kyNw?oc=5",
-      "publishedAt": "2026-12-04T07:09:22.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "id": "f652e30d0b7c95d3",
+      "title": "미국원자력학회 CEO \"한국과 원자력 협력 확대해야, 원전 건설 경험과 제조기반 강력\"",
+      "source": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5laHM1WjNfSUpHSV9TbVlhM0l6SmprNmxKaklFZG9DVkd0RHg2Z3MwRWYxNlRSYzhtREo4eXcxUFF6eFQ0dTFEbTJMcVpkUUdVSTA4a2tjbUdkclA5RnJfM01Ncm1ZU2JFWjlHenNvVkNFdTg?oc=5",
+      "publishedAt": "2026-12-04T02:50:00.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -251,8 +361,8 @@
           "ticker": "034020"
         }
       ],
-      "summary": "[뉴스락 특별기획] 24조 두코바니 원전 재입찰…'팀코리아' 가능할까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "미국원자력학회 CEO \"한국과 원자력 협력 확대해야, 원전 건설 경험과 제조기반 강력\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -267,7 +377,7 @@
       "source": "인더스트리뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VRlJ6WnFBTkhQdWJyb2p5S1U5eUF6dTlWVUp5M1YtOWs0OFd1Y0NYbFNmUWFjLVlrQzBlVVZYVG11X1hlR2I5TlpVX3ZSRDJSZ3VqZTVnbHlxSXNodUkzSFFSWEk2NWZrRDU1QTZMUlBidw?oc=5",
       "publishedAt": "2026-12-04T01:10:04.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -294,7 +404,7 @@
       "source": "워터저널",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DS19TUk9pSWhQV2tKWHBlalh1RUV4NVBtV0FJX2Z6Q3pqMVlPUTJSdmZoOGM1M3RLc19qdloyYUt3Q1ZyLU56ZDNQT3hqWUlTNk1GY0w1MDlEVVlsZ0FLdk1HeHVQNElkb280VzVkdzhOZ9IBdkFVX3lxTFA2YVlVa29ha2VaSHJNQ1lCQWJadG14QkVSRnNER2xOaFlORU81bHhiVC0xb2R5c3FKbEZnNDBWNVFNb1lEN2ZJbXZIQTBxNHJrSTlYcUJVWE9HT3dYNkJwbk54LTgtUURFb19IcmFKVzZ1ak9rUGc?oc=5",
       "publishedAt": "2026-12-03T23:54:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -323,7 +433,7 @@
       "source": "더구루",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03WjhPb21jYWttTThXb0pqOEUxczFpNXAwRXlPbnlUYzhWSWE4dlBjdVF1cWwyeGlPUnE1cjlCbXg5ZFVtUEVGRjRkZFZ6d19ibWQ1Vzh3WVg3UlYybXl1ajFoSQ?oc=5",
       "publishedAt": "2026-12-03T23:15:26.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -352,7 +462,7 @@
       "source": "이코노미톡뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmX01kTjJZVkV1WEVhRnN1RVBOQ0l0TG9kS3F5RklQcUFrcFNnR2taRTBsMXltVjBodk16QTJSM0tFUGYtN2pVRDlOVWpJQ29Gd19uX1R3ZzRfQ1o5VGlPSUd3WnoyZ095RXpzSGtn?oc=5",
       "publishedAt": "2026-12-03T22:37:25.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -379,7 +489,7 @@
       "source": "에너지안전신문",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBaHlSd1EzVU1tYmtVMEYyRHlHOWlKU3VQM2tBMHBtb0hRcEtqdldxaFpXSlJ5UlpBYmgtdTVhU0F3aW8zQUpNcEJmLTBvQUpVSzZ6UFhVVlB3SVpKVVVuUlJwY0U?oc=5",
       "publishedAt": "2026-12-03T21:05:11.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -406,7 +516,7 @@
       "source": "한국신용신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByRnBkRHpiWjFHQ1BvanVUSU5ldzg0ci15SURvR1hBVlpQTnBSbUM2aEp4ejRNV1VfeE9WZHh6a2R4LTluaGJ3MUdqYXh4UTZlblUwZ1Q4TFIzaTJ1NVZzUXBVOFE1RVhlZHlz?oc=5",
       "publishedAt": "2026-12-03T18:13:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -428,12 +538,12 @@
       }
     },
     {
-      "id": "cb0a144d53bb85ab",
+      "id": "ac68d9e51716ab49",
       "title": "원안위원장 \"원전 안전은 제작 단계부터\" 두산에너빌리티㈜ 현장 점검",
-      "source": "와이뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lSDZTMTIzQmtySktNRm00YVFUb2VyX2dLLUlVZ0tSY1k2VDUzaFd2VWFLTlNJcXNKS0VSR3JPcU9ldnE2SWl4dTNqUzFFU3liWjJ4SDlUdDh1dVZ4MHJFUlVfYw?oc=5",
-      "publishedAt": "2026-12-03T10:50:04.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "source": "서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CZkNjMVNOS3k0b0w0bnc1WlZDdkRQQ1FPeWhUSDAyTXVJelZJSVlPLVBpbkN3Z19hOERFOEJvUExEV0xWX1dZUmM2S2xCNGkzUlZyT0F4M2JsWW51eWt0WWN3?oc=5",
+      "publishedAt": "2026-12-03T05:04:11.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "doosanenergy",
       "stock": "두산에너빌리티",
       "ticker": "034020",
@@ -451,116 +561,6 @@
         "score": 0,
         "confidence": 0.35,
         "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "4f55ac611d0b9575",
-      "title": "두산에너빌리티 거래대금 급증…원전 해체 시장 개화 기대 확산",
-      "source": "핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PTmFTVEpJbVVXOGJrM3ZiVzA1MVE0bFJyTlhjWTh1bzBzREYxaXBONUhLb244ZThBdnZsM2xKUkRpVWxTRDNjYmdKaGNNdWp4UmZiNmpEQnNGYWN4eDhBRU9oZ3VGcGVWTjRlLV9nUG9PWlHSAXdBVV95cUxOV0FGTWo4NDN1cFl3ZFZjQlVHc1kyVlRkODRZbzBMbjhfZ1k4eU1HV1AyeDFkbHY0ZXpoUXVkTnIwQ1A3cm92TTBtNWdxYzM3TldxYUs1ZS1QTkVPdVBzdEc5NWg2MXdLMkY1N1lqWUxqMlc0ODVyRQ?oc=5",
-      "publishedAt": "2026-12-03T02:03:13.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
-      "stockId": "doosanenergy",
-      "stock": "두산에너빌리티",
-      "ticker": "034020",
-      "relatedStocks": [
-        {
-          "id": "doosanenergy",
-          "name": "두산에너빌리티",
-          "ticker": "034020"
-        }
-      ],
-      "summary": "두산에너빌리티 거래대금 급증…원전 해체 시장 개화 기대 확산 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5d7d4509e7e371eb",
-      "title": "[장중수급포착] 두산에너빌리티, 외국인/기관 동시 순매수… 주가 +5.75%",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EcDV3UnpCYjZtUzY3SVFhVEg0UjRNSTNIOFA0VHhzS2x5NE1EVmlxWVBpUU44bFBsVmJEamR0OXFRNEtpQmlVMkhUcTVWU3hPRTJleHBRRDVZRkNj?oc=5",
-      "publishedAt": "2026-12-03T01:22:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
-      "stockId": "doosanenergy",
-      "stock": "두산에너빌리티",
-      "ticker": "034020",
-      "relatedStocks": [
-        {
-          "id": "doosanenergy",
-          "name": "두산에너빌리티",
-          "ticker": "034020"
-        }
-      ],
-      "summary": "[장중수급포착] 두산에너빌리티, 외국인/기관 동시 순매수… 주가 +5.75% 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "c48ffbf270ac33ee",
-      "title": "산업차관, 체코 원전사업 점검 “역량있는 새 시공사 선정돼야”",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUck40ZklwTXhaUU9LRVdLVzZoSjdPQmQ1RnRBQjNKWXl0SlZxbzZudXRGUTMxMzZGX05DNEhJeTUzQ0hzaVpaOUU0MDB5MkdNU20tOGcwMzFUcmM?oc=5",
-      "publishedAt": "2026-12-02T02:26:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
-      "stockId": "doosanenergy",
-      "stock": "두산에너빌리티",
-      "ticker": "034020",
-      "relatedStocks": [
-        {
-          "id": "doosanenergy",
-          "name": "두산에너빌리티",
-          "ticker": "034020"
-        }
-      ],
-      "summary": "산업차관, 체코 원전사업 점검 “역량있는 새 시공사 선정돼야” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "c62e2a915bbb6b24",
-      "title": "“가스터빈부터 EPC까지”…두산에너빌리티, 고양창릉복합 5400억원 수주",
-      "source": "인사이트N파워",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sN0RxOXF6VlJxclRVM1ZVQ284SDc2QUc4ZHRiWnNVWTIyaFVnNU1hLUp0WWVZSVBsUEh4ZG85VWpILVJEbWRJZVhvVVJaeV8wa3M2RmN1RTVwN1dTY0RwQ19hYW1sdw?oc=5",
-      "publishedAt": "2026-12-01T23:12:22.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
-      "stockId": "doosanenergy",
-      "stock": "두산에너빌리티",
-      "ticker": "034020",
-      "relatedStocks": [
-        {
-          "id": "doosanenergy",
-          "name": "두산에너빌리티",
-          "ticker": "034020"
-        }
-      ],
-      "summary": "“가스터빈부터 EPC까지”…두산에너빌리티, 고양창릉복합 5400억원 수주 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "수주"
-        ],
         "negativeTerms": []
       }
     }

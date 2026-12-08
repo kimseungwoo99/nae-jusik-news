@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:58:20.064Z",
+  "generatedAt": "2026-12-08T22:09:25.514Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,108 @@
     "name": "LG화학",
     "ticker": "051910"
   },
-  "dailyBrief": "오늘은 자동차 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 산업 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "LG화학, 한국머크 심혈관질환 치료제 '콩코르' 국내 독점판매 계약",
-    "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW]",
-    "구자근 의원, 구미산단 제조업 세대교체 이끈다…국가산단 새로운 50년 준비"
+    "LG화학·LG에너지솔루션 동반 급등…ESS 시장이 바꾸는 배터리 산업",
+    "구미 이차전지 소재공정지원센터 개소…양극재 시험생산부터 셀 검증까지",
+    "LG엔솔-이랜텍, 2조원 규모 中체리차 배터리 팩 첫 공급"
   ],
   "articles": [
+    {
+      "id": "a4e40f2597a18933",
+      "title": "LG화학·LG에너지솔루션 동반 급등…ESS 시장이 바꾸는 배터리 산업",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uQVo0VkJEQXN5eVB4NXZVVkFGcEhwWEdGOU1xQjVqUFR1SUxRYmxBMzFOUV8ya0N4YzVoWGEwSVdIdm5BZEpTdUxaRVNEUTlpMDNHaFpQVnJKR2g0WW40bGlBV2Rab3Y1UkJxMllTMko4RHPSAXdBVV95cUxPMmRmSDdES2VDT0l4TzVzZllKU3ZwdWlJWkdZb1RmV2xsbnVtNVNwZzVZVUtmeUl6SkMydDBHbEJhbTh3YVhLS3pvWjFteHhjNllqb0l3VXFjXzdwajU5R3VzQmRxNk9ueUM2THJSY1plRHk1bHBiZw?oc=5",
+      "publishedAt": "2026-12-08T10:41:08.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "LG화학·LG에너지솔루션 동반 급등…ESS 시장이 바꾸는 배터리 산업 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.55,
+        "confidence": 0.76,
+        "positiveTerms": [
+          "급등"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "9af7b2a7e16c118f",
+      "title": "구미 이차전지 소재공정지원센터 개소…양극재 시험생산부터 셀 검증까지",
+      "source": "대구일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBcVFnaTJTb3ozbjhBamtrSGhtckIxVHZNdEotS0RtMzVjNU1oQ2d0alhyZlZRZlF3X1ZlYktLM1o0QVFuTm5hSV9MOWg4STNWUWtUemxjVHdCNGV2OTdMdUVRQUhldjU5?oc=5",
+      "publishedAt": "2026-12-08T07:49:02.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "구미 이차전지 소재공정지원센터 개소…양극재 시험생산부터 셀 검증까지 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "5e8a4af5234d0d8c",
+      "title": "LG엔솔-이랜텍, 2조원 규모 中체리차 배터리 팩 첫 공급",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hVDBfNHowYkMydFJ1TWt3bGpGSWxHU3RnZzAwMGZLN3FyY0RBTnZzRTdWMU42cUx1eG9SaXRtUEF5NEN1ZEFRblo2Ql9TeExvU3dSVXdYQTJwd0xTYUxYdEQ0ZVRYUQ?oc=5",
+      "publishedAt": "2026-12-08T06:30:12.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        },
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "LG엔솔-이랜텍, 2조원 규모 中체리차 배터리 팩 첫 공급 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "457450b2fb13bac9",
       "title": "LG화학, 한국머크 심혈관질환 치료제 '콩코르' 국내 독점판매 계약",
       "source": "MEDI:GATE NEWS",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNmpkVWlaNnFhTmlwUnRWV3lraTJFaHJuTEFHNkcyWXlNWTI5OUhxSGIxeGExaENNMEVEa25EZWt5eWFXdmlGVVJvS3JIM21GR3IwUFAtVQ?oc=5",
       "publishedAt": "2026-12-08T06:09:32.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -47,7 +135,7 @@
       "source": "파이낸셜뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBINk1Cd1pfM0E5LTVLVWdGNlB4X2Zxam5xdXloaW8zMUFLQjJLLUNFY3ZNLXpzZUdIV2k4OHFFaWU0c2ZkNWRfcVZzSER4ekd0NTItMldMUmlRdw?oc=5",
       "publishedAt": "2026-12-08T06:05:25.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -77,7 +165,7 @@
       "source": "미디어디펜스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XXzV5dnlsVDNTZ2JnSE9SMGI4aTdweENNZV81alNINkN4T0xoZy05ME15WmNXbFZlY0FrVlVHMWdjSUNPUVlzblJINVBSUk1kU0kxTlk3OHZ2YWlpQlB0NW5pVzZwdnlBY0hV?oc=5",
       "publishedAt": "2026-12-08T04:43:40.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -104,7 +192,7 @@
       "source": "바이오타임즈",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vTUVtOFlKdDdyNllnNHhJQVlvT3VvYk9HemEteEVRaVpWdENqWHA4NUVad1FEY1gwYzZ2YmJHNWdXLXFhZ0h3YTdta2p3aG9WREtfWXE5TWZpcDZiQy1HblpiV3QzV2FRR2JpOQ?oc=5",
       "publishedAt": "2026-12-08T02:44:31.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -131,7 +219,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1RuYkNLdk5YUEh3X3hmTFZxZjN4YmU5MllOVmgyQU1VczlFd011WUxlaWF4LUFiTENMRHV6NHRROTRYMHkzTmFFWTdpMDZVaW4wWFgzS3M5dTdibzAxLXJCNVVzUEY0NlA4bTBjNFl5c3BfclFPN251NVZjcmpmNGlnb01ZVjTSAZsBQVVfeXFMT0R5dVk1OHhYNTVqWGZNWWdnaC1KRG93LUJpSi1SSEtFQTZPSnVqOTRMV25GWjVDbWpfdkNyQWlwMk9mNE1maER5Mk5EanhhWjEtaEp1Z0JvSzVrVUN4TDhBcTFfXzFXaEM3aEZIdEFSZkdJbnNyYVFIdWtSZkUxTU9qcVhQYTRqYlhuanc2TW80VkZEeHN6d0ZOWHM?oc=5",
       "publishedAt": "2026-12-08T01:37:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -153,12 +241,12 @@
       }
     },
     {
-      "id": "fb556973098578c5",
-      "title": "LG화학, 한국머크 '콩코르' 품고 심혈관 치료제 경쟁력 강화",
-      "source": "약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54REdvNnpVS1dKaUxWTDdHSnlkY2Z0WG55dmw1bUlRTm1LbG5xQUtLY1haNFhhRnU5dkJ4QVdlSzF6X21jb1ZOTE5IWWh2YVNaeDFxcTF2NnByVVhwamdVVll6bTd1SU9BY18wSQ?oc=5",
-      "publishedAt": "2026-12-08T01:13:28.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "id": "24ef434d9deaec65",
+      "title": "LG화학, 한국머크 '콩코르' 도입…심혈관 치료제 강화",
+      "source": "히트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaUi1LRml2RndiUjlxU3V0NFd4bktUbjlrdWpZNkhQU0duN2tycm5MelVGVTYtSU5FSWRwMjM1SkFrU011VlBfMmVSVmdTR05ZT0FBbmFWSnZEZTJKcEo4c0pDYk5WMWViRmd3?oc=5",
+      "publishedAt": "2026-12-08T00:56:28.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -169,7 +257,7 @@
           "ticker": "051910"
         }
       ],
-      "summary": "LG화학, 한국머크 '콩코르' 품고 심혈관 치료제 경쟁력 강화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "LG화학, 한국머크 '콩코르' 도입…심혈관 치료제 강화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -185,7 +273,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VRUhPQ0hDUFpidl9KZmo1ZDhkTmtzaVdIMzFHbHd2S0drckFVWU13aEE0Sk13WU1LV013WGlvT0NOOEJ5UjdMTkdyNkxrQW9zMHJwM19oaHJtLWpKWFN3SUg0UEJKTWhJNmd0X3Z1WEdjUW12ZG1z0gF3QVVfeXFMTlVFSE9DSENQWmJ2X0pmajVkOGROa3NpV0gzMUdsd3ZLR2tyQVVZTXdoQTRKTXdZTUtXTXdYaW9PQ044QnlSN0xOR3I2TGtBb3MwcnAzX2hocm0takpYU3dJSDRQQkpNaEk2Z3RfdnVYR2NRbXZkbXM?oc=5",
       "publishedAt": "2026-12-08T00:28:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -212,7 +300,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1QzBTajdGUjVhZVQ5T3JzSl9BV3lWbWh5cnc0dEVBTEtZdnE4OFUwbzVPeHRjN3dKdWJMX3J1c0wyak9zbl9TRHRhTlpPbWZ0N0lMdzFlRHd1WUlXX0c3c9IBYEFVX3lxTFB1QzBTajdGUjVhZVQ5T3JzSl9BV3lWbWh5cnc0dEVBTEtZdnE4OFUwbzVPeHRjN3dKdWJMX3J1c0wyak9zbl9TRHRhTlpPbWZ0N0lMdzFlRHd1WUlXX0c3cw?oc=5",
       "publishedAt": "2026-12-08T00:27:35.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -234,46 +322,12 @@
       }
     },
     {
-      "id": "5ace879def00ee59",
-      "title": "LG에너지솔루션, 사이버 공격에 사상 첫 국내외 생산중단",
-      "source": "디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlcVlEQ0dENlBnc0hwWUJYM0VXNGp0NWNHOVh4eFlNY2ZVdWg0clBOUjdiWDY1SVJLX0ViMzRsQlF3ZDc0c1dQdXV1RnhrSDBQT0ZLR1dQanBNb1g1RHBualBxWHA3dw?oc=5",
-      "publishedAt": "2026-12-07T02:02:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
-      "stockId": "lgenergy",
-      "stock": "LG에너지솔루션",
-      "ticker": "373220",
-      "relatedStocks": [
-        {
-          "id": "lgenergy",
-          "name": "LG에너지솔루션",
-          "ticker": "373220"
-        },
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "LG에너지솔루션, 사이버 공격에 사상 첫 국내외 생산중단 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.45,
-        "confidence": 0.71,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "생산 차질"
-        ]
-      }
-    },
-    {
       "id": "cee760ca9756eab6",
       "title": "LG엔솔, 사이버 공격에 글로벌 생산라인 중단…배터리 공급망 비상",
       "source": "산경투데이",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VcDZBSXRKNmVJNWlFcTYyWG45clVGb3gxT0d3NHIyb2NHVGFCdmpjMEtSVzdjTHBqT0ZWQ2ItMkp0RzlFMlpqaFNxeHhfNkR2Ym5BRVk4cUFPOGY2Z0xVTVo4Z1M3bnFRbUJQcFZERDLSAXRBVV95cUxQdWxtZUhxQjBPQnZOb3pNbmg3QnROaU4yYXJVd2VwLUEyYlVrZnZCT1hpS3ViS2YtanpUSExubzY5ZXhzLU43STNjNnV6Uy1qNFd4anNvaUs3RFNMUmQ0enFNcDNud1dnUm1aV2Y4OUFxdXJVcQ?oc=5",
       "publishedAt": "2026-12-07T01:35:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -300,7 +354,7 @@
       "source": "아시아투데이",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FSDI3eHNLY3Z4alZzNi0zQWdXVFNZMU9mZlNnODR2a3lmNUFJZThieFZwYWhYS3pvY05xUVBtb2hTZy1uRnRmUEdrd29NMC03OWkwMlpHWkE1MmpJTXJhVEl6Tm1ZdDB3V2JWRG5R?oc=5",
       "publishedAt": "2026-12-06T08:37:53.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -324,12 +378,39 @@
       }
     },
     {
+      "id": "128e3c4d6f15a080",
+      "title": "구미에 이차전지 소재공정지원센터 개소",
+      "source": "영남경제",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CTFl0OE4xVGRZd1A3d25YMFZ2VExaU3dnRl8tTm9vT1FUTEltanA4RVh4RldYNXFmd045X1hMODNvdWswREd5TzkySjlfVDVTZ1JRMFpvSldja1VFbHhfM1hERHVyMlU?oc=5",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "구미에 이차전지 소재공정지원센터 개소 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "45c878315df7f0bc",
       "title": "LG화학, 대산 2호 재편안 연내 제출 목표…감축 규모가 관건",
       "source": "이코노미톡뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sOFRHNTNDRmY3VWE0UFpjRndvR29aYVVzWnJVcC1ocS0zUGktUDc1MWdScVNUR3k5c29TWVJ5TkV0Um5YYmVybkJVT3NONVFvM3JBVF82VHg1TF9GMnFNNUJyVnhXckxpQ3hDYmNn?oc=5",
       "publishedAt": "2026-12-05T21:00:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -356,7 +437,7 @@
       "source": "매일경제 마켓",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDBmUC1XZ0s5VXM1bnhLUG55WGhXZlhrOUZ2QV9GV21RdFN4alBPc2t5TFdHak5EOVJIUDFpUndwUGwwRjJ2Y1dvVy1zaXBRYVBtby1EZ3d5WDU4cFJtWE1PUmVhTlRTS1lSbzJOWVMwdExNM0JiUEJqWnV3YXlnX1JTaGRWQ2VGX3dBRGw2S3FsMjNKZmhJ?oc=5",
       "publishedAt": "2026-12-04T15:06:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -383,7 +464,7 @@
       "source": "IPDaily",
       "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOREJzM0pfcnZaRUczTFhhbGN5T3FWczVwcndBU0lmOVdnVGxNcVh6eW9uSGU1Z2FOV3VvMVU4M0k4VXRtbnpGaHFidkpMbW55cnJnVExjTkJnalhXVWF2ZnJYWTJ2YUZERWhSWkdaMTUyUlJLN2dSQnJBWEJDSnowRjZUUUdSRFB1MWxDejBmVTI2ZUx1OUNjZXc3OXFkQWg4MnM1ejEwZ0FpMkF2R2JMdm1fUGhwb0tiM1Z4WFg2SUJZczNrcFVremtyQU1hZGJ6bHpCOHJ6SEtjX09qamtwdVZURHBmRnlBN1BtNVh0NmxLeWNPYWE0NHNSdW5HaGpuRkg0V0VaQzA1XzFjYnZqRVdhYkl2dWZjQXJ6VFBya01zY3V5QnVQUWJ1eXRIcnkxb2pTNWVEZDFFOGplX3RJUWUtUXRuVGhoTXBISk1ReV9lTU1uVGxkZnZDVTZPZnpV?oc=5",
       "publishedAt": "2026-12-04T09:29:59.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -410,7 +491,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxamhmWVhEYk5RbzczOGN4WncwRTZoSEpwVWVZNnJvT2FUc2xldU9PQjdWMkpiZjY4dnZCeTZQUUUyZWFheVIyRG1iSVQtOS0xTzE3clA3MTM1M3JJ?oc=5",
       "publishedAt": "2026-12-04T05:34:00.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -432,12 +513,12 @@
       }
     },
     {
-      "id": "bcb62ee123c613c2",
-      "title": "대전에서 가장 큰 대표기업은?",
-      "source": "브런치",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGNGVFc19HRkY4R2kzYVNFeG9uTXJrZEt3OFBYUF92ZDhRUlFZSHNjeDY5NWtBY3MzYXAwMk10R2M0YXNPa0g4SzRxazRyeVo1Vmc?oc=5",
-      "publishedAt": "2026-12-04T05:07:29.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "id": "ed23b2b92ee2e05a",
+      "title": "中 배터리 안방 공략하는 LG엔솔…현지화 전략 통할까",
+      "source": "IT조선",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Jcl9ycHVpNWstNlA2djZDYW5vaUhPM1ptN0pnWHhNdTBFdXpjMlN6cTgwYlpOTEZRQV9seTVSY0JjMTNhTFFGM1lNaEw1aWpmT0l0RjFKOWs0SGNhMnpBaThmV1RkdU85S2ozdU1DQ1nSAXRBVV95cUxOcENBYlRUaFBxaDE2YndjbThiRnR1VDk3Tl9GVjZpd3A2Wk5BWmpQU2ZTUVFXcDREZ3k2cmtpeVBCMWdlSmhWeDZnOEVFTExHekhqNjZIaWt3MFdOUFE4MmlmUzk2TUoyUTZyVmtTVldPSVJITw?oc=5",
+      "publishedAt": "2026-12-03T21:30:00.000Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -448,7 +529,7 @@
           "ticker": "051910"
         }
       ],
-      "summary": "대전에서 가장 큰 대표기업은? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "中 배터리 안방 공략하는 LG엔솔…현지화 전략 통할까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -464,7 +545,7 @@
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MSE9uRGFPVmFiM1Y5RmdMVms0Vkg3U01ENjVtbWVJdThod0hDODJDR3lNMTJnY3U3ZWZwbC01Y1VIcEpJdE9fdTlfWExVQnVjbmxkNEhkMFpJZ3ozYnloaGxlSzQ?oc=5",
       "publishedAt": "2026-12-03T13:42:12.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "collectedAt": "2026-12-08T22:09:25.514Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -483,89 +564,6 @@
         "confidence": 0.35,
         "positiveTerms": [],
         "negativeTerms": []
-      }
-    },
-    {
-      "id": "e289235d773d5f33",
-      "title": "LG화학, 협력사 환경안전 관리 역량 강화 지원",
-      "source": "디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RNVZJMWxuVko4TE83RXR2UFlOeGVnYzR6ZTFMZFBiZDhhTDMwLTFTcDQ5MHZQTHRGWFo5QVkzQnBuT3RlazhhRDAtdW1jZDJsMHAwaWVFenZyOGZxbnRVZVhEYkpndw?oc=5",
-      "publishedAt": "2026-12-03T02:11:30.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "LG화학, 협력사 환경안전 관리 역량 강화 지원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "2ad10bb29710b5ca",
-      "title": "LG화학, ‘환경안전 파트너스 데이’ 첫 개최…안전혁신 사례 공유",
-      "source": "글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWHdxbUxMNWhfV2tOYzRCVXpYVnptRG8xU3lPRjhGTDBZNmQ1TXZ2NkJBbTVCRGEyS2ljeWtyNERLRFowTTExNXZlREdNelFPWnFOTG1JUTNHZGVDT2FtTU5VZlFTX2duNUpWQ21hbFVCWkx5d0lvNzJSY2tibG1iOUZsdVE?oc=5",
-      "publishedAt": "2026-12-02T23:59:36.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "LG화학, ‘환경안전 파트너스 데이’ 첫 개최…안전혁신 사례 공유 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "c0fedf8c111581d6",
-      "title": "LG화학, 30개 협력회사와 환경안전 우수사례 공유",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnUlE4WUR2V2l1X0d3REV4dl9zWms2S0dRb1h2U0Z0UEE3ak5ydWtBSmpsaXJFYlBkNV9iVERZaENkX05sLXFqWG5YWjNsTW4zcUtEWG54RDlSRVnSAWBBVV95cUxNVHhhMFlWdXk3b1IyWjBxblljd0FaeGtNYWNBalk3bC1iWG0xdjd2RG5rV2JZOUR1YXhzSUozbUVUYkQyOEU4VHZ2RmJKdkN6ckpENXBnR19QamZ3TlFGUGE?oc=5",
-      "publishedAt": "2026-12-02T23:50:03.000Z",
-      "collectedAt": "2026-12-08T07:58:20.064Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "LG화학, 30개 협력회사와 환경안전 우수사례 공유 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.47,
-        "confidence": 0.72,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "수사·소송"
-        ]
       }
     }
   ]
