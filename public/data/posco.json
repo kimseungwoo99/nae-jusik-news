@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:23:27.605Z",
+  "generatedAt": "2026-12-08T07:58:20.064Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,301 @@
     "name": "POSCO홀딩스",
     "ticker": "005490"
   },
-  "dailyBrief": "오늘은 기업 및 투자 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기업 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "저가 중국산 철강재 견제 움직임에 매수세 유입…POSCO홀딩스·현대제철 '펄펄 끓네'",
-    "[IB토마토]포스코홀딩스, 지분 팔아 2.5조 확보…연 배당수입 700억 줄 듯",
-    "포스코홀딩스, 2500억원 규모 자사주 매입·소각…주주환원 강화"
+    "[특징주] 철강주 바닥 찍었나…수익성 회복 기대감에 강세(종합)",
+    "트럼프 관세 폭탄에도 美 철강 수입 1위…포스코·현대제철 주가 급등",
+    "미중 자원전쟁 다시 부각… POSCO홀딩스·유니온 등 희귀금속주 강세"
   ],
   "articles": [
+    {
+      "id": "8d891b1428fc47bd",
+      "title": "[특징주] 철강주 바닥 찍었나…수익성 회복 기대감에 강세(종합)",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hQnhzbm5SY1lqdmpfR1dVOV8tR1pfRDdfdFdrYm1pUGVYaTdLUk1NZlZKbjlFNGdQc0dtbDFQZUZIaER6UXJqYXdPdGdHbDZvcURybnV3Zkl5Y2_SAWBBVV95cUxObmdqLUFKcUlGTjhJVTZXckVfOUxDYURmcVNhSlBscmVMMWVtNE5icjlHMnpaRGZMaDVHTXNLNUJxMFBHU0ZSSXZLaUJYcWFKN2lkRlVna0JoaDFBQjl2U0w?oc=5",
+      "publishedAt": "2026-12-08T07:02:44.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "[특징주] 철강주 바닥 찍었나…수익성 회복 기대감에 강세(종합) 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7,
+        "confidence": 0.83,
+        "positiveTerms": [
+          "강세",
+          "기대감"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "b51b47f9224fe6cf",
+      "title": "트럼프 관세 폭탄에도 美 철강 수입 1위…포스코·현대제철 주가 급등",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wMHNDZjBWRzdWLTdPemdKZjROOWljOUNUcVZFUHNxYml6TU93WWNINDRRZzctWk83REYwUTNEQ1l4LXpPYzZodTIwb01jZUVhY3NIai1HQUNhTUE1R0pQeFdGQlhZWkRs0gFuQVVfeXFMTVpLazlsR1FHMjFPRFRtZDAtZVEzNWxBNGYzNmc0MnRuRmg1UnRwa01ydEpNZlN6aV9CRlhJeTRzS3ZTcjNBbDhlTmJqc0FDQmxrdmtBMHhJUjVheGxiOWJLLTlxRnB2aU5mWllqQ0E?oc=5",
+      "publishedAt": "2026-12-08T02:28:41.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "트럼프 관세 폭탄에도 美 철강 수입 1위…포스코·현대제철 주가 급등 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.55,
+        "confidence": 0.76,
+        "positiveTerms": [
+          "급등"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "e6e1e61eae75c661",
+      "title": "미중 자원전쟁 다시 부각… POSCO홀딩스·유니온 등 희귀금속주 강세",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xVUZ6NUdHZUVUVHY2YUVOM204Y2UzSEVvLXF6NnBRdlpqWnVRSi0xX3N4a3JITzdmQmRTRVlJMTZ3VDhIOWhwLWhtbV96MEE5MUdmOTlUcVFNeks0YW5VbnVtQXNPTUMzOC1HSlhYRUc5NGtNWmRR0gF3QVVfeXFMTzFVRno1R0dlRVRUdjZhRU4zbThjZTNIRW8tcXo2cFF2WmpadVFKLTFfc3hrckhPN2ZCZFNFWUkxNndUOEg5aHAtaG1tX3owQTkxR2Y5OVRxUU16SzRhblVudW1Bc09NQzM4LUdKWFhFRzk0a01aZFE?oc=5",
+      "publishedAt": "2026-12-08T01:20:49.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "미중 자원전쟁 다시 부각… POSCO홀딩스·유니온 등 희귀금속주 강세 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.43,
+        "confidence": 0.69,
+        "positiveTerms": [
+          "강세"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "26058d8da279887b",
+      "title": "[장중수급포착] POSCO홀딩스, 외국인/기관 동시 순매수… 주가 +6.18%",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11bVJ0clJ0WkphVVFqb21HQjQtdU1oMi1tRC13amRwMERmNVNpWm5mY2hGbHgyc1hCWEdmVXF4QVlGamtleS1qVUI3bkJNeWsxenhRT3J1RUFXTWht?oc=5",
+      "publishedAt": "2026-12-08T01:17:00.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "[장중수급포착] POSCO홀딩스, 외국인/기관 동시 순매수… 주가 +6.18% 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "4a8b9740c30fc37c",
+      "title": "특징주, POSCO홀딩스-철강_주요종목 테마 상승세에 5.62% ↑",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40YzlyaklwRUhFak1mNVV2SGJLNkhwYjBuRldjUzRRNV95VlhaRDc1TkRHNmR3VXktUjJtaldnS2lBcTh6UG1iMTk3c3hUWlk1UGc?oc=5",
+      "publishedAt": "2026-12-08T00:43:10.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "특징주, POSCO홀딩스-철강_주요종목 테마 상승세에 5.62% ↑ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "0ef00af2a497b86b",
+      "title": "POSCO홀딩스·현대제철 뜨거워지네…철강업종 실적 회복 신호 켜지나",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ncEhiUHdNbmZzRGQ5N1FBSDFzdTA5OTF4QjJZVDJMS1BDTXl0Z1V4Q2M3bkFXMkR5RlZNZlhfTHd4aWVZZXhNcW5iaVJyQ1NyYl9OVTlBNlVPRTBxOHRuQW5CYmRzZy1FRV9ReW5zNlZ5eTNKMlZr0gF3QVVfeXFMTWdwSGJQd01uZnNEZDk3UUFIMXN1MDk5MXhCMllUMkxLUENNeXRnVXhDYzduQVcyRHlGVk1mWF9Md3hpZVlleE1xbmJpUnJDU3JiX05VOUE2VU9FMHE4dG5BbkJiZHNnLUVFX1F5bnM2Vnl5M0oyVms?oc=5",
+      "publishedAt": "2026-12-08T00:19:54.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "POSCO홀딩스·현대제철 뜨거워지네…철강업종 실적 회복 신호 켜지나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.43,
+        "confidence": 0.69,
+        "positiveTerms": [
+          "실적 개선"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "2b29f0f00f2def66",
+      "title": "중국산 제품이 세계 시장 휩쓴다…유니온·포스코홀딩스가 주목받는다",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBibVNhbnBwR29qa24wSmtCUThPSUpJelZ1UnVjeU8yZlBodFk1YmdxNlpMRTNBVDViQUxuMVowVEFwUi1XbDlZOFdDWTFEQ25PUGZkX3gzMjIyV1ZjaFJ5TVU0NENGUm5jbWtxT3psdzJYTWfSAXdBVV95cUxOWk9QRF9FMWtuemRTNXFDRkZVYzdnUi1wOTNjSXRrUUFObV9yQmx4MHJvVlpSeHQ0Yl9hdHRvT3ZrRnY2THc1UXctYzR2OTRKODEtNTZZaFp1d2dCNXZOdXFWOUl6U1JCN0NYdEJVb1Z4WW1fVzhTWQ?oc=5",
+      "publishedAt": "2026-12-07T21:54:15.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "중국산 제품이 세계 시장 휩쓴다…유니온·포스코홀딩스가 주목받는다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "d0d8b5ec36c1a080",
+      "title": "포스코홀딩스, 2500억원 자사주 매입···기존 주주환원 정책 이행",
+      "source": "폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IVEpVTTdFZFpFWkNWaGlocTVvWjV0U0Q5RXNxdlE1UVBhNGtxLWNrbnhSa2FCWnJMNUd2ZE9OUHdfTVRkTnhnX3FqQUhyMjZqVWtRVVFVdldieGlaQXVIRWUxQUlkNTRSSWpMcldn?oc=5",
+      "publishedAt": "2026-12-07T09:36:59.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코홀딩스, 2500억원 자사주 매입···기존 주주환원 정책 이행 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "c3fd9d45a3cdce63",
+      "title": "실적 반등·사업재편 가속… 장인화 포스코 회장 연임 주목",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81M2E1dVliM2Zhb3ZGNjhkQUljamNvR29kSkVHcTVGaUc1cmVFUW5ZUndfU0Z2RkV0eE9NMzhraVNGZzBtQzdnWmxMS1BpQkJDZmFpTGRfdnRzZw?oc=5",
+      "publishedAt": "2026-12-07T09:26:33.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "실적 반등·사업재편 가속… 장인화 포스코 회장 연임 주목 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "반등"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "39bc26f65bc6c311",
+      "title": "중국 희토류 통제 장기화… 고려아연·POSCO홀딩스와 중소형주 온도차",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10LTJLd2xJYlJPc2pmUUdvZ0laUG9lRWs1N0I2RDFLOGUxUmpheEFtcnlkNTBRbjlBWG5qNzgxaDhtM3hzR20yYjktM0FERlVPeExJZVRlaTBKbEJOOV9NT056aWsyQ3AxQW9yLWZJMUx4NHfSAXdBVV95cUxOajJwQ2xCMGtvOEc2aXRxLUpGR2tVTlVJaV9nVktWeVhIN0VzenZoTnI0Uk5FVnVsV2xkX3pTa2ZLcC1tT0xnNEU3NUs3ZVdGYkM2bEhHWk9XZFE0Ny1CMFZab0I5T3lKSmE2cWtHa0w3NEVlaUlZVQ?oc=5",
+      "publishedAt": "2026-12-07T04:05:15.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "중국 희토류 통제 장기화… 고려아연·POSCO홀딩스와 중소형주 온도차 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "81a5dd8105822435",
       "title": "저가 중국산 철강재 견제 움직임에 매수세 유입…POSCO홀딩스·현대제철 '펄펄 끓네'",
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zYWM0UzhrN3Z0SUFkVkhZNnRMWXF1YVh0SFE2c3lwTDdpeU9XVE1pdldPSVk5R2k4QnJzd0dOVmw5akhjMjN4T0YtajE5Yi10RmJ1MkgwbzZXR2VQbURrdHN0LWRTLVlGLVRjeDhGckpqeTDSAXdBVV95cUxPOElQVm1OR0dtLWl2OGtOM0U0ckg2Yk9uMVpvUUVVRzZZOUd6bkQ5c2Fuc0k3cGRfS1ZSS3NsQjhTTDVqbGxUbHJfS1FGR2twVGVocW9rYWJPOUNoWTcwUVlqMTFZZENTQkJ3WlFQQ0txWjV5d20yNA?oc=5",
       "publishedAt": "2026-12-07T00:39:58.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -42,12 +323,39 @@
       }
     },
     {
+      "id": "60cbb67bfb947526",
+      "title": "[특별 인터뷰 | 직접 듣는다] ⑤ 트리플 코어를 잇는 새로운 성장동력, 넥스트코어 신사업",
+      "source": "포스코그룹 뉴스룸",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWFotNFNXQ2Y4Q0k4SlR4Z3BVZnBtZ3lBY0M5VjBjSTcyUGhlWU9mcjdRSTMzalJsMWpETllkQk03bWdNSER0elNJT3oyUHNHUGg3MzdTel9uc2NvcUJKcW5iMGx3N2xnejc5Vm9ROS1mZzVXQzRHVi1hbl9QS3ZYdVZfZHVab2g2anMzUVZvVlVXWmJDUVNxak5EMGZYVEdmREk2M2FPd1dWRUl3cURNRHdfTWpWVkprbEk2UGtTazBYU2hVRlRqRVZMMmYzblhzYVNoaDdlWF9KblNkYW90emNvcnF5YW51aVRCUmd4Z0w5alFSWUoxaFpudmdJYS1uNjB1YUc5emZtRlNDMVZBS2ZwcnpqVFFVWGxFNnRnMV9BUExEVkxKV3dRclc3eGladzdVTVk4ZjRPY0ZlRGZxbg?oc=5",
+      "publishedAt": "2026-12-03T23:00:00.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "[특별 인터뷰 | 직접 듣는다] ⑤ 트리플 코어를 잇는 새로운 성장동력, 넥스트코어 신사업 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "e28321e29ff3099a",
       "title": "[IB토마토]포스코홀딩스, 지분 팔아 2.5조 확보…연 배당수입 700억 줄 듯",
       "source": "뉴스토마토",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03QWtZNmZ2Q0w2Y250eUtrYjRYZTM5QnpNUXBMbEJrLXRsM2tkc2tjSDZreTRCWjFURzF1ZjN6T1luVGstMzhVVWVIWVNZTkxMYjB2aTFOZW9hWlQtSHMzVA?oc=5",
       "publishedAt": "2026-12-03T21:00:00.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -69,12 +377,12 @@
       }
     },
     {
-      "id": "4e88fe60e9ef8a29",
-      "title": "포스코홀딩스, 2500억원 규모 자사주 매입·소각…주주환원 강화",
-      "source": "에너지경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WSnV5d1dVRHFsVHl2ZVJfT2FXbnhjR19LNUZ4SHFEZjZvelpsUmprdTh2VTJxN2FYWnlRNzdTUFJhd1EyT3FCZUtvMjRrRldMTi10b09yZVZFV28?oc=5",
-      "publishedAt": "2026-12-03T02:41:42.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "id": "204fd6bc302333ea",
+      "title": "[종목 브리핑] POSCO홀딩스 2027년 영업익 14% 증가 전망",
+      "source": "비건뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FVFZNUFRCMGJJVC1pcGVPaGlfcmhlY0lsZE13RzBvdGV1Vk9jemxMaWZodVU3bDZvZzBrSVI3MjBGUTYwb1lOLWNib1pRaVU1ZGdBUzJFd3h2RzAxYzlQMmV1SzlRUQ?oc=5",
+      "publishedAt": "2026-12-03T19:57:24.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -85,7 +393,63 @@
           "ticker": "005490"
         }
       ],
-      "summary": "포스코홀딩스, 2500억원 규모 자사주 매입·소각…주주환원 강화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "[종목 브리핑] POSCO홀딩스 2027년 영업익 14% 증가 전망 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.48,
+        "confidence": 0.72,
+        "positiveTerms": [
+          "이익 증가"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "2c0dae3a9108b142",
+      "title": "[포스코외국인-상]“70% → 30%” 돌아오지 않는 外人…포스코홀딩스 신뢰 회복 언제쯤",
+      "source": "빅데이터뉴스",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByWW42OEYtYmNzZ0dRaVFTYXBzMVZTNHVEOWpqV1NZMy12VU5QODdUbzNCdjB3anlNRW1ybVZlMWJFbWMtcVFPeVp1WmxTaXZEek5VeGV6dW5QcFhvS2FKTlN1YVhSNkJabGhBSEhlQXhFbzgyWmJOaG93ZmE?oc=5",
+      "publishedAt": "2026-12-02T09:35:00.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "[포스코외국인-상]“70% → 30%” 돌아오지 않는 外人…포스코홀딩스 신뢰 회복 언제쯤 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "f42d5e19aa3e6d3f",
+      "title": "[THE COMPASS] 포스코홀딩스, 자회사 지분 팔아 '2500억 자사주' 소각한다는데...",
+      "source": "한국금융신문",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QbDVRcGJnQlVobTVtbXFBNFZiWlRmdWMwNU9DMkNhT2NzWTIyOFNYNEpFM0pjTTExWm4xLTlYVVozSjRXbVJtMGdOVkhCLUM0dHJ1QVR5VERKUFRfS3ZDcnBZRVloYkpLZjllejVDVVhuZXJLbXZCYVJRbEw?oc=5",
+      "publishedAt": "2026-12-02T07:25:15.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "[THE COMPASS] 포스코홀딩스, 자회사 지분 팔아 '2500억 자사주' 소각한다는데... 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -96,12 +460,12 @@
       }
     },
     {
-      "id": "35538440dfe581a9",
-      "title": "IDB 총재, 포스코홀딩스 아르헨티나 리튬공장 방문",
-      "source": "더트래커",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NLXlsZFlHLVowYUZLU0piZ1BQNkhzdmVoWUJxYktDYWdXS1hkcHJuQUR2akpuZkZHQnZRalFOaTFIZU9VNUktRFhKY01JTlR4dEl3SnFfYVo?oc=5",
-      "publishedAt": "2026-12-01T23:29:14.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "id": "1d254e77b620fefd",
+      "title": "POSCO홀딩스 26만원…3분기 배당은 주당 2000원",
+      "source": "잡포스트",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yX001SUpHcTRWSnQ4ekNKVEVPQ0pGSlBBRFc3SExnbm1RNXY4TkFPSVY5c0hZMnA2Y0RGXzFEVHJkRVVnZ1JPZ1dDWmZpYUM5ZnAtYnBfRVBaMXlwdzI0bWxwbTBaUGkwVGNCQUxn0gFyQVVfeXFMTWxfMUlSU1pHRlIxUlZnWG85Qm9hVUwwZjhmVGU1VjYzVG44eXJvTXhzdDN6WDM3RV80XzZEY3kwUXdoajlzZVJ1ZWJyblg0VUxaTU1WbWdmbS1ISlQ4QkhSOEx3NlVaVFJBRjJfWTZaVC1n?oc=5",
+      "publishedAt": "2026-12-02T04:49:41.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -112,8 +476,8 @@
           "ticker": "005490"
         }
       ],
-      "summary": "IDB 총재, 포스코홀딩스 아르헨티나 리튬공장 방문 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
+      "summary": "POSCO홀딩스 26만원…3분기 배당은 주당 2000원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -128,7 +492,7 @@
       "source": "비건뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SLVdOZmtsdjJDM1IwZ0tVUjlrVDBuSXRQMW5xaVV4OW5RYnVJeklUSG9jdXZzakYtMVlpdm5XUTM4Sk9wc3MzVXVqRUR2dXFPejdGSFZWejNDMGVhZENJZVh0cUQ4QQ?oc=5",
       "publishedAt": "2026-12-01T15:37:40.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -150,12 +514,39 @@
       }
     },
     {
+      "id": "93550633d74b8200",
+      "title": "포스코홀딩스, 2500억 원 규모 자기주식 취득 결정… 주주환원 약속 이행",
+      "source": "세계일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3UjdkNnM2dG5lX1IyYl9OZ3g5azNyZ3hQb3A1SG9yakJxWFNfZ3VSSlFpakhGQ1h1T1M0Tm80MG9VSE9UZ2FBY21CbkVNUDFMYmNCSUwyMGvSAVRBVV95cUxPZ3E4dkJxRGdLc2g4VFBXeWlSNWR2eU9DUEk2SXdoa2QwYUgwaHBPV0hFMDhXNXhWNVRlTlRITGEzeWR5Yy0wakdVVkNhNVlERnQ3TUI?oc=5",
+      "publishedAt": "2026-12-01T09:58:05.000Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코홀딩스, 2500억 원 규모 자기주식 취득 결정… 주주환원 약속 이행 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "84364d931a3e4dfc",
       "title": "포스코홀딩스, 자회사 지분 매각대금 10% 주주환원",
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GbDE2cGNIWGNGZWdIektFRlljaThxRWcyOHB0VERLbFhaMEtacktFazIyQjViaG1SSUxHNDZnVzlHUHczMlNTc2xua0pJaW1Xdm1Yd2F6dTRJYk42bTBIYmtsVEo?oc=5",
       "publishedAt": "2026-12-01T09:56:27.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
+      "collectedAt": "2026-12-08T07:58:20.064Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -167,276 +558,6 @@
         }
       ],
       "summary": "포스코홀딩스, 자회사 지분 매각대금 10% 주주환원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "8592a4797b8c131d",
-      "title": "포스코홀딩스, 계열사 지분 팔아 주주환원",
-      "source": "블로터",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2cGdNU3d4OHNnRHc2dnRmZVhYdHdjdEdBaWVCQmplUlpoOExVeVFOdEZEXzZfLTZESUZhZllMNFlfMnlaSDFJOUNPeGVmd2xVa1VWZ0dqTngxQ01md2wxVzN2YkJWa1U40gFsQVVfeXFMUGNaX25IVXR2WTZlbDJKNWhnSTJjMTBBQk5NQngtcl9GMmtsbTd6ZTZBOFVvWW8zaEU5UnZaMUFVNDVHYjk0Ym5YcnV0NGlPdHdtMHBjT0V3bWtrNXdhaWhITmVHZzZzT1hEVDRm?oc=5",
-      "publishedAt": "2026-12-01T09:18:51.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 계열사 지분 팔아 주주환원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "d7753caededbe433",
-      "title": "포스코홀딩스, 2천500억원 규모 자사주 소각",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GaS1ycmVJdjlKUjZhd0hwdm5xSll3TkhXdE5wdkR1QlQ4b3NCWi1DZXVkY1p3Szc3ckQwbk5NdXAzV19ZVmNlSnZ1QWkzLU84bXVwbHBnRTVPelNiUkFDS2xwU0l2akRKNjBrNzkteGI?oc=5",
-      "publishedAt": "2026-12-01T08:51:05.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 2천500억원 규모 자사주 소각 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "9a9afca9259c24aa",
-      "title": "[오늘의 주요 공시·1일] 포스코홀딩스, 자사주 매입·소각 결정",
-      "source": "세이프머니",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xM1FhbEhPWktRLVp3bFZRdF9jQWttbVhjQ0p3U0FaZXhSS2lXZ0hsOHNicUNLRXlNdVR6ejM0dlZVSDZlTnJaQjhkUGczR1VuVWc2eHl2cHJpbVV6TVFVWTkzVUU5bjJiOE10ckxn?oc=5",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "[오늘의 주요 공시·1일] 포스코홀딩스, 자사주 매입·소각 결정 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "3c727e138a1b9e5d",
-      "title": "포스코홀딩스, 2500억원 규모 자사주 취득 결정… “주주가치 제고”",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0I4ZXh4Q2VZdUNsY1p3SDQ1N0hwX25SZktqanJEQzJJajFOZmxfYVVtaWUzV3c0MWgtZ19hWGo4NkNwTGZJT0VnV2RrTEI3V1ZhUFZYRU1rQmxua0dSVmVKWTIza3M0M3phV1RGLThxUE5tajlPa055aHZscmtwOURlSzDSAZgBQVVfeXFMTjVxTTg0OU8xdHFlbHRzb1BuSGJTclVZWXVIY2hJRkNta3VISXB5Ylh0MXcySzI0WUl6cHlZMWthU19GN01kQnZCMHZUY2xzRWc3aVhOak9HRlEtMUVVZXozb0JZaGJHNVBaVURORG9wbS1wMlBtMkU5X3FadWE1bHFlZUVGREVxbUI2bXhkTC10eTU0amtNeFQ?oc=5",
-      "publishedAt": "2026-12-01T07:30:00.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 2500억원 규모 자사주 취득 결정… “주주가치 제고” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "d3f60084ac933af1",
-      "title": "POSCO홀딩스(포스코홀딩스), 26만1000원 마감…iM증권 “리튬 자회사 손익 개선 주목”",
-      "source": "CBC뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0eVRsTU9jbzJEb3J0N1ByVEJPMlBqNGNER2wwT0FPMlpaVl9waUppT1R5RXNLNjJVcHpDcEJfWXdmVV9wbWE5WWVJcmhqVjBHbHBPYXBGWVRyMHNrUUtoYWxwZDJVeUZT?oc=5",
-      "publishedAt": "2026-12-01T07:18:20.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "POSCO홀딩스(포스코홀딩스), 26만1000원 마감…iM증권 “리튬 자회사 손익 개선 주목” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "e928cfe48d477275",
-      "title": "포스코홀딩스, 자사주 2500억 매입·소각…3년간 주주환원 4조 外",
-      "source": "톱데일리",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56WjJOVHlXczBNNnRyQWp5b2g5Ui1zVlloODg2dzFoWUxkYXhkVHpxNktaTjg0Y1ZVRGRBMDdRZ0VlQjA5Ny04cnRETklsT2Ft?oc=5",
-      "publishedAt": "2026-12-01T07:11:00.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 자사주 2500억 매입·소각…3년간 주주환원 4조 外 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "f173f674689c1c49",
-      "title": "포스코홀딩스, 2500억 원 규모 자사주 매입 후 전량 소각한다…“주주 가치 지속 제고 계획”",
-      "source": "더나은미래",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnZ2ViR1pBdEJYdG5UdmZDS0tlb0RTZ082bmNmQW9yX3dPc0FrcllZckpQQzhmeXRQa1VhYzJ1ZVQ0V2ZERlBwSUwySmN2M3pCTEE?oc=5",
-      "publishedAt": "2026-12-01T06:28:00.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 2500억 원 규모 자사주 매입 후 전량 소각한다…“주주 가치 지속 제고 계획” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a3b8b1e1244d9ac7",
-      "title": "포스코홀딩스, 2500억원 자사주 취득 결정…3개월 내 매입",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5dGpRRWdveFFFWW1PVWxicDB1Rnl2cjdUTllETzhyZ2RpT2ZvbXpmMFVrWEZkY2R1RnRDR1F6RER0YjdLWjZsc2VaMmRvNDN5aTR3cDdfeFYyeDBZ?oc=5",
-      "publishedAt": "2026-12-01T06:22:00.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 2500억원 자사주 취득 결정…3개월 내 매입 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "29735279aa505e9f",
-      "title": "자회사 지분 매각대금 주주에게…포스코홀딩스, 2,500억 원 자사주 소각 추진",
-      "source": "철강금속신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ONG1MQUpWeWRiZm8wT05CWDNmbFhUdjBoMC1SNThQT3Bjb0NvXzgwS0lxNzFsdnQ0ZkNQc3V4RkdVcldpS0V1MlAwaUxGeHNwTC1fbk8xTmRsa0s4c1ZOU1pBR3o1VmZjU0E?oc=5",
-      "publishedAt": "2026-12-01T06:16:31.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "자회사 지분 매각대금 주주에게…포스코홀딩스, 2,500억 원 자사주 소각 추진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "7158156816c58ce0",
-      "title": "포스코홀딩스, 2500억 규모 자사주 매입·소각…장인화, 약속 지킨다",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oRUh6alN1Z2VzLS02b3luUGpvYTFJS3Z3Mk5jRGwxQ2pCaHpVRl96emxNcExDNGFRTC1ESW4tNXlKZDd3ZG9wdi1iV0xuM0tUV0pPczY1OEhVaU95dUtQeFJEZGo?oc=5",
-      "publishedAt": "2026-12-01T06:07:19.000Z",
-      "collectedAt": "2026-12-07T20:23:27.605Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 2500억 규모 자사주 매입·소각…장인화, 약속 지킨다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
