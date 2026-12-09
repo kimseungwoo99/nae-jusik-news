@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:09:25.514Z",
+  "generatedAt": "2026-12-09T07:22:31.756Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,76 @@
     "name": "카카오",
     "ticker": "035720"
   },
-  "dailyBrief": "오늘은 기술 및 실적 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "피클發 ‘AI비서’ 돌풍, 네이버-카카오도 참전",
-    "카카오, 인적분할 3월로 재연기…카카오모빌리티는 연결 제외 전망",
-    "김도영의 카카오X, 출범 전 모빌리티 '지배력'부터 내려놓는다"
+    "카카오 인적분할 또 밀렸다…재상장 심사 지연에 3월로",
+    "카카오AI 분할 두 차례 연기…김범수 체제 재정비 '속도 조절'",
+    "피클發 ‘AI비서’ 돌풍, 네이버-카카오도 참전"
   ],
   "articles": [
     {
-      "id": "7af0ada67a88d397",
+      "id": "90d8d735f34e1145",
+      "title": "카카오 인적분할 또 밀렸다…재상장 심사 지연에 3월로",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44OEdYY0tYakNkY2pCQ2RzS1BzTXphZ0lzOEl6TlB3T0JZc0s1ckM0OGlfY25ERTVyZVRmZ1I3UFJHd185ZHhUeGo0M2tKYjZXQkxsMGRn?oc=5",
+      "publishedAt": "2026-12-09T05:07:08.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "카카오 인적분할 또 밀렸다…재상장 심사 지연에 3월로 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.35,
+        "confidence": 0.66,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "지연·실패"
+        ]
+      }
+    },
+    {
+      "id": "19a4f81e9430d972",
+      "title": "카카오AI 분할 두 차례 연기…김범수 체제 재정비 '속도 조절'",
+      "source": "스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFTzUya1YtVndOUTZ3dGpUaG91RV9mcTFoNTROR0JxdTI5X3dZM2FWaXBtVGp2UlpEMk42SXNhRnlIMzFqcmpMUmFEYi1wbURYRFpsLXo0RTV2amQwS01FeWNRbVE5YmZ4aFJxbTYwcl9QRU3SAXdBVV95cUxQUS1WX1l3OHFycXJRdi13dmNXclNJOVZDR3BQalUtY3lPSGY3TGsxTU9PaG5oX1h5Wk5kcEQ3YjhQLW9QbFJtcUtGeDRCZHRTTTlRZmloTTJhci1fdFpVNTVWa0ZUVzBJdldCUkVrMVlLWElwc2VaYw?oc=5",
+      "publishedAt": "2026-12-09T02:03:00.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "카카오AI 분할 두 차례 연기…김범수 체제 재정비 '속도 조절' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "53d0037de3f8553b",
       "title": "피클發 ‘AI비서’ 돌풍, 네이버-카카오도 참전",
       "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wcmNQRXcxdVpybUx1clNSRFJpX1AxSHVTT0ZITDBJbWEtLU5HUUJLdDYxLWRxcHdNalU4cjgtNENKVEJ5c2QtMVZRMXVlSVE1RjJtQm0yMGV6TGdEZnMxRDdLblZ6MUlfMGY4MWhqUGt5ZHA0cFk5YnhlU2Jud9IBZkFVX3lxTE1kdWhaa1cwcDlQN3FTbEd6dlRtR2tYb0EwUHFhQ0hpX1FYckxzM1VxQTdsZFlMSm5ObmowbDE3WTNMMUhkcE1CNS1yMnZwdmlHMEttdnBYYnI3YXh4VkgtUmNXYWxPdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JUngyaE9pc0pMMnhNWUFXeTRnbE40aDF1VEI5NUdmS0R2U0tHSWNtUUNlak0ycmw2S2IyQzF2c2JlRFk4Yk9iZmFMZWhwTzhRX0VhdDc0dWkxNVhPbnRGWWN5ZjJXcEo3ZmlzUlNPVVVfc05tbEFXZmNBLVRjUdIBZkFVX3lxTE1kdWhaa1cwcDlQN3FTbEd6dlRtR2tYb0EwUHFhQ0hpX1FYckxzM1VxQTdsZFlMSm5ObmowbDE3WTNMMUhkcE1CNS1yMnZwdmlHMEttdnBYYnI3YXh4VkgtUmNXYWxPdw?oc=5",
       "publishedAt": "2026-12-08T15:30:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -47,7 +103,7 @@
       "source": "블로터",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ra1BCYXRYOFBDMDhvdFdwdl8yTG01WGxJM3dpa3kzaWpDVkdzSk9uVC04MlBLWEQ2ZklkdUoxN3hPeHZpM1lJclR6Vmk4b0x1Ukh0UDZMWV9xRC1Jakpna2RZak9hUUV2cTZRNNIBbEFVX3lxTE9Ra1BCYXRYOFBDMDhvdFdwdl8yTG01WGxJM3dpa3kzaWpDVkdzSk9uVC04MlBLWEQ2ZklkdUoxN3hPeHZpM1lJclR6Vmk4b0x1Ukh0UDZMWV9xRC1Jakpna2RZak9hUUV2cTZRNA?oc=5",
       "publishedAt": "2026-12-08T14:00:52.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -74,7 +130,7 @@
       "source": "더 이코노미",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HZC1CTnA2eDdnQWFHYmRrVWNfWm5QVjV5VWM1UGppV1VCRWVwc3JsX2NTdFphUy0yM29rWURBN0NfU0hHZmJXamNWd3NBN0V2bUFqRUpYSk5ZdS1hSUlNUV9rVy10eWp4eWlkQlYzYw?oc=5",
       "publishedAt": "2026-12-08T12:42:56.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -101,7 +157,7 @@
       "source": "대한경제",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WUDYwVlc2Z3BRS3JjT1JMUzRZdkVOV1ZhdjhGdUVWNnpyeVgwNkxheThOYWk3T192WjdpV0NHRTdJSWZoSkxWaGFLeGx6aEU0aktzNVVHdkl5MkRBVUMzTnRGX3ROTmtSbzdLektCSDgxelU?oc=5",
       "publishedAt": "2026-12-08T09:24:22.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -128,7 +184,7 @@
       "source": "인더스트리뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RYlpxVnBtVEZNU3NjV0Z5Z2ptMVAyLXpKUDFYTENKdklQcEdHUm1KOWw0MTMxZS1hS2ZYOFY0ejAwaF90eXI2aXhGTjdRYnUwakJUcnZacEpLVGxXOEgyWHN1RE13U3U0ZUpONktJZ1pKZw?oc=5",
       "publishedAt": "2026-12-08T08:22:45.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -150,12 +206,12 @@
       }
     },
     {
-      "id": "185c5249bd1a433d",
-      "title": "카카오 인적분할 또 한 달 연기…분할기일 내년 3월 1일로",
-      "source": "아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FWE9QOF9JaFJ5OVo1NjA2UDFzRHE5UkJhU0dtMlYxOE1MMzdNTjZDZFhsMmtrU3Y0Sk54UVg2OWJMTjR1emVtbXdaMWFmQndFY1NyUXRFSkdIQU1YS1VLd1lDY2RndVpqUElfaldn?oc=5",
-      "publishedAt": "2026-12-08T07:53:12.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "id": "241e47c5af8188fc",
+      "title": "카카오X·AI 출범 또 늦춰졌다…\"내년 3월 목표\"",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SR3hKSXM0VERMLXhQcmw2T2hjUk1qdFNuVnVxX2tidUY1Q281OG5WTC1QTm1Da09kMkhzNFJZbGtjWkdSa1h1RHJSQW9FSWx6Qk9uRk5KczdQZnlYMlh3aEwwQlY?oc=5",
+      "publishedAt": "2026-12-08T07:20:08.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -166,8 +222,8 @@
           "ticker": "035720"
         }
       ],
-      "summary": "카카오 인적분할 또 한 달 연기…분할기일 내년 3월 1일로 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "카카오X·AI 출범 또 늦춰졌다…\"내년 3월 목표\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -182,7 +238,7 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdzNURGx6d0x1aEpHOXFjWklTVXEtUDBqYXI1dmwtYXMxZUdkR2xlck9tM3JoUVhRdFI0bkNBTGc0X0ZvczI0VURRbHp3NDhYaHZUQ3FOYkpkT2s0MFk4WGRWbG5kbnUwZDBnblJhRzZJMVFEUDNSQjF0enFhUjU1eW1kTQ?oc=5",
       "publishedAt": "2026-12-08T07:08:44.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -209,7 +265,7 @@
       "source": "매일경제 마켓",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KaFBjbHZaVUozWEVsZEQtdDViTFVoZlBrSjMwYzFyYUdsQnZNNE44VmNxRHplbHVIdGlFQkRldGJqLVFUTGZ4NDNoMHFDTVZ3dFE?oc=5",
       "publishedAt": "2026-12-08T06:45:45.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -231,12 +287,12 @@
       }
     },
     {
-      "id": "e066b8be45cb6899",
-      "title": "카카오 인적분할 또 밀렸다…재상장 심사 지연에 3월로",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lb21DNlAyUXFEZlF0cmZvcFNvMVFscURzd256VkY3Wll3eVV5TEpTcFJDSFZkT0RiNlV1V250ZzgwWXpTZEVlWG4yNFFVUQ?oc=5",
-      "publishedAt": "2026-12-08T05:29:54.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "id": "e6323fdfa7a801ce",
+      "title": "카카오, 인적분할 또 연기…내년 3월1일로",
+      "source": "서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vRjdpOHVObnU5cjllVjExdHJrUUxSU2xiMFVueFRNMTJYd1o3VEphb0hCQl9Hb1dEV3hTd3U1cnJ6UTBqTEFBLXQ0UlE3TjVtRUdVc3ZYZzdPYV9DTjRwalNrTkU?oc=5",
+      "publishedAt": "2026-12-08T06:35:53.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -247,16 +303,41 @@
           "ticker": "035720"
         }
       ],
-      "summary": "카카오 인적분할 또 밀렸다…재상장 심사 지연에 3월로 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "카카오, 인적분할 또 연기…내년 3월1일로 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
-        "label": "negative",
-        "score": -0.35,
-        "confidence": 0.66,
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
         "positiveTerms": [],
-        "negativeTerms": [
-          "지연·실패"
-        ]
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "418d7456bb5183ba",
+      "title": "카카오, 스톡옵션 부여 주식 430,735주로 정정…행사가격 103,723원",
+      "source": "파이낸스투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0ajVpb1dfVUVMOVJNSHpFVkN0bnkwTGFQRTFOQXNQX3NzMXpTZXpTTDVYc0JRQ1hlQnRnRnlkY2lNQWNhM1dtZjY1Z2NHendnRXo0TldwSnVjT19NNzJDQ0FzWmhhU0lMZnRB?oc=5",
+      "publishedAt": "2026-12-08T05:54:51.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "카카오, 스톡옵션 부여 주식 430,735주로 정정…행사가격 103,723원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
       }
     },
     {
@@ -265,7 +346,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VWG5rd3NYYnBtTTlpMV96NV9nTVlpUXFPUEV2V196T1BidlZ6V0tvcnkyUDktTWNDZXZ0WklNM2tJQjZoNURhQTJ5SEp0VlJLRThPbTdMNml1YnfSAWBBVV95cUxOUV9MUW5GWFR5aEUtNm9tbHh5OUM5UHo0VmRRR2F4aklNZ0pfRlV4ZUh3RG8zRjJCX0hydEVhd05lcWotZHI4emZ1WThsNkpJOUNSWXF4b1NLZmx3YThaSEM?oc=5",
       "publishedAt": "2026-12-08T00:59:47.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -287,66 +368,12 @@
       }
     },
     {
-      "id": "d20c0eafd346050f",
-      "title": "카카오뱅크 AI 이모지 퀴즈 정답 (12월 8일)",
-      "source": "위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQamptMzhVaDdoZUdIOFNETHJEUVJYYjR6Q01WcGVTN0xMUnloZ25xRFlkVDFQNDQ2QTRkdVBNZ0pyeEgtWmxkRldiQjRNNXJOVFU3ZlNB?oc=5",
-      "publishedAt": "2026-12-07T23:01:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "카카오뱅크 AI 이모지 퀴즈 정답 (12월 8일) 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "b22d83988782283a",
-      "title": "카카오, `카카오 i` 홈페이지 닫는다…\"AI 전략 재편\"",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wOFlMSEo3V0hXaGhIVnV4WGpsOHVJUWFTamF1dWRUNzZMVVBEdEFDbWg3aEF4M3paRjhCVjRoTHRVUWQxeFl0d2RWbHdKUDRRVkNEaWhfeDEyNjNxUnBpd0kzdjI?oc=5",
-      "publishedAt": "2026-12-07T10:23:05.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "카카오, `카카오 i` 홈페이지 닫는다…\"AI 전략 재편\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "f8a35b24074d0d96",
       "title": "네이버·카카오, AI 교육 접근성 높이고 언어모델 성능 고도화",
       "source": "테크월드",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKSU1UbHhjamx4d2VpMzlNRXFoUjNOMkJjamlQNWUwUXZlMlVveGFwaWdNMllMamg5TGhkQzF4V0hyclQyWGpveDJMSmFJWXYwOVRVTUtSTGJ3bG1jbkdQbEhZcmM3dVFD?oc=5",
       "publishedAt": "2026-12-07T08:20:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -373,7 +400,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pSEIweXREZElLMG9sZkg1RnR5SmY2TWZiVWNncHh0UW4ycVliZk5IUTFLMVEybHpOcXFCSkFWR05lSmhKZXdPa1V3Ym5VRkl5eFNobVRDOGxPZw?oc=5",
       "publishedAt": "2026-12-07T07:05:10.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -400,7 +427,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzbWhrVFVzLUN0ejRieUJjNDNvaGVkNnN0NDlCZFplVlowWXNscjJ3MzRsaXBEejV6WWpZNm1FZXU5VjlkZ2lKWnFXeEhMUVVubFFEM1hwejBFdw?oc=5",
       "publishedAt": "2026-12-07T01:00:05.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -427,7 +454,7 @@
       "source": "인포스탁데일리",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12dnpHeklhTVhYME5DNWNlZmFkWUp1dEJ0eVZoSnRYY0VBaDd1ZzhoZndpOTlheDJsNUZWLUNtQnVXSndtR21ibTlaVm94WlBKWk9nU1BzWXd2Rk9FajNWOVRBQUZhN1ltTWt0ZmNvN2pYQmUzMHc?oc=5",
       "publishedAt": "2026-12-07T00:07:54.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -449,39 +476,12 @@
       }
     },
     {
-      "id": "ff5c43e796d7efd0",
-      "title": "카카오뱅크 AI 이모지·OX 퀴즈, 12월 7일 정답은?",
-      "source": "아주경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLeTZvdU9hV1FMUndGNVJjMkJNaWdCYno1VWZvUEZEMFVXWWVlQjZtVE1xRlhQOUVSVFYtSzkyUzM2RWZRdUFuR21HeWRsQ3JvR1k5S3dWUE95QdIBWEFVX3lxTFBqbUc2MDdyZm8yTTlYamZJenVPQVJjZzlQMlV4TzRlMDNnRVZFdmQ1X3oxeTVHRmNYR0ZBZXJjdjZ4NHJxNnZid1JMSkt5RHZmSjJwZnVPSF8?oc=5",
-      "publishedAt": "2026-12-06T23:01:49.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "카카오뱅크 AI 이모지·OX 퀴즈, 12월 7일 정답은? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "9a2f575b85a5096a",
       "title": "카카오, ‘카나나 스페이스’·‘톡톡박사’ 연내 동시 출격… “AI로 돈 버는 수익화 모델 ‘시험대’”",
       "source": "CEO스코어데일리",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56N2pyR2lNZG5pSVpUeDRkZ2tKY0ZaZlFHcEFNNWVGYkMtS2xHaEVtcFF2a0VBcWM0ZkdRZ3VCNFllSnRMQ3ptM3RaTWFCMGhncWxtZndmMUxCajdIMzRsZG9YSFllWHpS?oc=5",
       "publishedAt": "2026-12-05T22:00:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -503,39 +503,12 @@
       }
     },
     {
-      "id": "42129d0cd49f91f1",
-      "title": "내년 둘로 나뉘는 카카오…AI 수익화·계열사 투자 성과 시험대",
-      "source": "쿠키뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qRXpTNEctU0xyZE1TUTVsd0o2Rm1MRGxmNTB0VTZlMS1xYWxxbUMxQ0tKd3lUSG5KcnJ6QVJ6RmNRSmx2RkFoVm02Z0VIWWh2TjNLSU5OMk9OQjdwNlNPVENHNA?oc=5",
-      "publishedAt": "2026-12-05T21:00:04.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "내년 둘로 나뉘는 카카오…AI 수익화·계열사 투자 성과 시험대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "f63f93587aaac278",
       "title": "카카오, 모빌리티 美상장 막았다가 1.5조 국제중재",
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ta0tjeDNnMzh2enNLcFNHTTd6Y2NJNkkxT2dqQ1hCMGZhN3hHUmVrYW9lM1J5d3NBVnNjRVRGMExTejhVVFFVQnVsTzVNbGlmTzhTeF9XczdJWGJ6eUFHbnd0a1k?oc=5",
       "publishedAt": "2026-12-04T12:12:14.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -548,6 +521,33 @@
       ],
       "summary": "카카오, 모빌리티 美상장 막았다가 1.5조 국제중재 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "49c23b83fea4631f",
+      "title": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰",
+      "source": "인공지능신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DOFJzSENkUHhEQnBpaTN4LVFoOXc0WThKdDMtZDhndnRfZXczN2owNXNDVzhza09PTjVIY3ZxNnQwdDM0aWR5VVl2dXYtZ29zT0VzTHRfTUJ2WU9nNnQ1MnZ0aUlaVEU?oc=5",
+      "publishedAt": "2026-12-04T11:00:17.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,

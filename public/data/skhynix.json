@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:09:25.514Z",
+  "generatedAt": "2026-12-09T07:22:31.756Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -9,18 +9,101 @@
   },
   "dailyBrief": "오늘은 반도체 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "SK하이닉스, ‘자체 연산 HBM’ 설계 검토… 전력효율·발열 문제 잡는다",
-    "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
-    "SK하이닉스, HBM에 연산 기능까지 넣는다…AI 반도체 판도 바뀌나?"
+    "SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인",
+    "SK하이닉스, 아마존 차세대 AI 칩 HBM 공급 협상…엔비디아 넘어 고객사 다변화 시동",
+    "SK하이닉스, 협력사 금융 지원 확대…반도체 공급망 강화"
   ],
   "articles": [
+    {
+      "id": "33d84f54ab01ea43",
+      "title": "SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인",
+      "source": "한국정경신문",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12djhlNHJ1UDlZdnA2dUd6REpYWjBaT2tiQzJXMUF4S1k4LTRiYjh2MDFzN1FnMWozazFlall1WmNVTHZZZEJ6M2pkWHViQndKLWc?oc=5",
+      "publishedAt": "2026-12-08T09:41:57.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.32,
+        "confidence": 0.64,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "논란"
+        ]
+      }
+    },
+    {
+      "id": "44b400296ece7f0e",
+      "title": "SK하이닉스, 아마존 차세대 AI 칩 HBM 공급 협상…엔비디아 넘어 고객사 다변화 시동",
+      "source": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOa25Pb01SZUNrRl9sVUhvWk5pZWVGQ2toZEVva0dqTzliZVNaOHo2M3ZDeUxOWHZfRGpPUFEwS0xobXVXU2NLbndKV3JGbENfeUVNUW5VQlpzZUN0QjNmcWdDNWNqenM?oc=5",
+      "publishedAt": "2026-12-08T05:21:20.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스, 아마존 차세대 AI 칩 HBM 공급 협상…엔비디아 넘어 고객사 다변화 시동 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "535739576ef9e14d",
+      "title": "SK하이닉스, 협력사 금융 지원 확대…반도체 공급망 강화",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ha3VuQXRXWUdrSk9IVXhLRkNwa3FXOXVpcVFURngxVGNxYW5hNTZXcm5wa0UxMnBmYkVGdVVVeHBfT1pQSjNnRWNpNG9STUZwUVJaelJxd0tjVldF?oc=5",
+      "publishedAt": "2026-12-08T00:28:00.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스, 협력사 금융 지원 확대…반도체 공급망 강화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "cce9d5ac5f9350ae",
       "title": "SK하이닉스, ‘자체 연산 HBM’ 설계 검토… 전력효율·발열 문제 잡는다",
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTUJ3WEpsMzBfSUNvQU1XYlpVYzB3QjJIdjBpUzFadjFVaUtrRnNLOUJlaklad1hrWHY4REVSNzZzRnl3dzVzNnpzUXd0Tm02Sll6ajU4RGstU3djdFhKaWV3X3o0MEFkdFJPUFhtQ2VaeS0xd195dzRwdS0ybEVScXJ30gGWAUFVX3lxTE10Y2VEUkVZV2t6SVA2UjJpZ1poZkhyZDJPX1dpT2lGZVhra29zTEd5djVwbUpNb01CZGxJM3dYekhjQ1FFUEplMjNsN1hKN2ZJTnZKeDhfeDFfWk5Pa0lycHI5LXJqXzB2SHJoZEQ3TDVyblV4Tlk3Y3dkSkJrNnVsSU5VX1Y3Y1o2OWJxWjc3dnhyRzMwdw?oc=5",
       "publishedAt": "2026-12-08T00:25:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -47,7 +130,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
       "publishedAt": "2026-12-07T23:27:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -79,7 +162,7 @@
       "source": "코인리더스",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiV0FEbjRndmRHQll4QjlPUkxYVm9LOXpDdGs5blVVSEZMYlpPd1R6WUFucmVJbkdNaWU3dU53d0hTOXplb1FNQkRB?oc=5",
       "publishedAt": "2026-12-07T22:13:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -101,12 +184,39 @@
       }
     },
     {
+      "id": "d9b023ade3be853e",
+      "title": "중국 CXMT HBM3E '수율 40%' 경제성 이미 확보, 삼성전자·SK하이닉스 독과점 수성 쉽지 않다",
+      "source": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wVnM3emJVVzRma3J4cGlvUlFkbTU4d2dVNTdISjV1NjdOcFpxS1JXM2VYQ3VselpJSndob3RpZFVaRUVvLTRTb0VxVXJYUGtoSXVfSFlpZ2RrZ0pwcVdRZWxzdWJzNmszcUNTOFBMU2pFSkU?oc=5",
+      "publishedAt": "2026-12-07T08:09:59.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "중국 CXMT HBM3E '수율 40%' 경제성 이미 확보, 삼성전자·SK하이닉스 독과점 수성 쉽지 않다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "3ca11083ea788a9c",
       "title": "[SK그룹 인사&조직] ②하이닉스 김종환 CTO, 차세대 HBM 패키징 연구 직접 지휘",
       "source": "FETV",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5laEd1NkFDUVJ4a2VHcklGSk9fTXBER1dUNnZMRXY2V2tOYnM5VXRaUkptUjlrUFJ1dml6RDc3T21fNFRiNzBWREIxTzNJNnBKblMxVC0zXzlVVjh4MFBDVnVLUnJkNXNG?oc=5",
       "publishedAt": "2026-12-06T22:00:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -133,7 +243,7 @@
       "source": "자본시장뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RVldfanZjeEZMYnJjN3BjRGNBYlkwZ0hQbjE5OWNnQk5EcDk0X2tTNEdmSFdiaTgwajQwbHVmdFl1bjZxeWZpcDJ3MlBxVU9KN3Zvajg5QUp6S0JacUE0SEpwRDdzTmM?oc=5",
       "publishedAt": "2026-12-06T21:00:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -160,7 +270,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNajBGT1FFVFE0SWRLWXhhMnVzdEoxRlBjMExLbk9IWWVYX1M4MHUwTGRyMWd1ZTdYblJsV2hKX0FRUkRSZTRKcGxlcUY2WlR2TlhidUpqcnpRQjI1bmgzNUNhNk9RdXRSY1Zvb09lcE5pVWN1LXJDYXlVb3d3bGJOTjN3?oc=5",
       "publishedAt": "2026-12-06T16:00:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -187,7 +297,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuV29ReFgxeXNMeXZRMEZERXRGTzVzSENncE1JWktpMWoyUURwbnYwb1JoSkNxZ2hwTWhOYTNad1BtNXYzRHdzVllvRkRUQQ?oc=5",
       "publishedAt": "2026-12-06T09:46:51.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -211,12 +321,39 @@
       }
     },
     {
+      "id": "5c06d0ad96412f00",
+      "title": "[단독] 하이닉스, 고용량 모바일 D램 생산않기로",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lbk1Vd3U4Nkt5N1paTFN4NVJYLVUzamlOMFdvM1AyQzhBSDVORFJRLU5qNEM4a29VUEJPRHRKTTg1RkVRRWVJRlNTT1Zhb1A5dDFFaktB?oc=5",
+      "publishedAt": "2026-12-06T08:08:05.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "[단독] 하이닉스, 고용량 모바일 D램 생산않기로 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "acee29694b9217f5",
       "title": "다시 돌아온 AI 우려…SK하이닉스 주가, 자사주 매입이 떠받칠까",
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JdXdOQm5mSVRwTDR6b3pjZFZiQjVENTl0cXF1bjNBeVBrdXNXcmVzMjVaUFZORU9BQU1Yamh0RW54Mmk4M0NHaHYxRXBleVBPQVpRSW01NXh2WUE5ZXRzMFZGcERyVzRNMlI0a1lVU08?oc=5",
       "publishedAt": "2026-12-05T23:55:23.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -245,7 +382,7 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcG56bnF0cUxIOUM0VEVfUWI3cHNTNnNBTzhpTkhwVkxNNHpCbGgxRWVlMFpndHlIOXQ0cDIzSnJuMzcza0xidmgtSXlZblRISGlXRUlpN091WUVJR3FDWExtRG9PMEJFZDhMaVREbUhZX1NQMmROOWsyak44UG1FNG1tdGYwSThu?oc=5",
       "publishedAt": "2026-12-05T04:58:34.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -267,39 +404,12 @@
       }
     },
     {
-      "id": "04c81a4f7c3214e2",
-      "title": "아마존, 삼성전자·SK하이닉스 HBM 공급 협상설…트레이니엄4 개발에 쏠린 눈",
-      "source": "제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwT0FpdTViYXoyNXIxWW5qcl9PMzBOMkgyWWhPSkhtS0w4eXNGZFRGLVJvN0NyVk52V1hDeEpPWUdhSFl4ekpTVVU5NnRHWUhzdEtYM0U5dEVSZnlKR28wZTlBZDgyRVk?oc=5",
-      "publishedAt": "2026-12-05T03:54:38.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "아마존, 삼성전자·SK하이닉스 HBM 공급 협상설…트레이니엄4 개발에 쏠린 눈 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "845de416af75986c",
       "title": "SK하이닉스, 뉴욕 공장 철회설에 \"확정된 바 없어\"…ADR 5%대 급락",
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5eWlObmNoX0hPUmVGYXpwZnFaaFk1SmZwcjhRUllXaHE4ZVlUNEZFMXZzOHVjU1laUEtrdXNXTmtSU0JPcTk2TUZrcFNMaEVFM3lsaWZNNGhGRU96VWRVVjMxSHFWTGhvWkhzWEdsZ2g?oc=5",
       "publishedAt": "2026-12-04T16:38:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -328,7 +438,7 @@
       "source": "중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTWkyLXZJSVNqdXpabVcwZ3BwVG5vMWhrdC13SkRfRnZzWHFoV0dwWkNaQ3ZhNTUyRnRBYUwxaWZuQWpzdTduVVkzNTE5NUpPUV9iSURn?oc=5",
       "publishedAt": "2026-12-04T16:23:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -355,7 +465,7 @@
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Fa3NETUp4NXlkZW5QU1RyTG16OTJkdUNrYWNNWDd4V0trb0Zicm44V0NZZVQ1ZFU5LXptalhOVWdtS2FuSFc0dndvVzBvWHJqVmIyRQ?oc=5",
       "publishedAt": "2026-12-04T14:22:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -382,7 +492,7 @@
       "source": "경향신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ja0Q3WHFzWlJyMENoQllXOGhBeWg1WjJiOWk2N3BqWk16ZzdYMlp0TWI5T3JVZl84OGlxb1BnWFNPUWxLeFhWb0ZSc1dzOHFHZjVCWmV3amhEQQ?oc=5",
       "publishedAt": "2026-12-04T14:05:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -409,7 +519,7 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04cjU0Nko4YVlqazZFTkxjMHpSbk5fbVBqbnJZbWpwNHhWem9jbzJrYTdqWFdYRmVnNDU5V0tKUThzQjh6a3pZYzJOSFlIZ0ZNb1R1aDRmQnlYS3FJWjFLbVdUSUItYV9t0gFuQVVfeXFMT2tJVnFjMEwzS0xMMVN3dTVPRU1KZWJKQk9qaGo5UDFfQWJ4SXdkZ1psYVM2RTdJdGN5RmZ6Z3o3WjcwT0RkeDYzQ1ItbXJ1c0hqRkZvbS05TDQ1aTRJRkpQUkpEVE52T19MZVNhMkE?oc=5",
       "publishedAt": "2026-12-04T13:52:41.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -431,39 +541,12 @@
       }
     },
     {
-      "id": "7b3017e5811d1360",
-      "title": "[SK하이닉스 굴기] HBM 판 흔든 김종환, 선행기술 '시계 당긴다'",
-      "source": "녹색경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4a3doX25jYTRqTFFtbWdRdnhLMjk0MU5ZZTRpU1o2SmNGZnNXMzdQa2paV1MxTVZUbl96V2RQakkwcHJmcUp0QUJRNloyZkVoeVRtY1Q2WmV0MG5lbi13VVktd1pkbUNF?oc=5",
-      "publishedAt": "2026-12-04T06:18:12.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "[SK하이닉스 굴기] HBM 판 흔든 김종환, 선행기술 '시계 당긴다' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "f9ccd7ef87a15177",
-      "title": "HBM 이어 낸드까지 `장기계약 시대`… SK하이닉스, 2027~2028년 물량 절반 이상 선점",
+      "id": "ded267644f55fdef",
+      "title": "‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재”",
       "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xcHNSemt5VmdmalJHenlLU0dQajNqVmFHZUdaUzdtLXBxUUl5ajc1aGpNTWxNcDBCb1RhNXVEMHFiNzZESmJkdkhMbWdMVk9fRXJ2SmNTS3g5aC1GX0xQRHF3?oc=5",
-      "publishedAt": "2026-12-04T02:54:41.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DeVVjQXFESHRZOXpFZ0ZuNFJrWHV4b1FrLWNWM1pqVGlPakZGclNoWDI1M2ZYQmpoY1VyajI5TndBV25FV0ttdkFTU2lyck5rX29jVW1uS2FFeXlmZ1FNRWtB?oc=5",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "collectedAt": "2026-12-09T07:22:31.756Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -474,88 +557,7 @@
           "ticker": "000660"
         }
       ],
-      "summary": "HBM 이어 낸드까지 `장기계약 시대`… SK하이닉스, 2027~2028년 물량 절반 이상 선점 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "7d03332f4beb05d5",
-      "title": "엔비디아 넘어 빅테크 자체 AI칩 확산…삼성·하이닉스 HBM 전략 바뀐다",
-      "source": "월요신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBY25vX2cyRVRpX3AybWRlRWZCWmc0eF9Kam5Od2gyTTNQMU5tZ203MWRfejVjcHFYQWxNbTc5YXhOVXRoZXVTdV9rT3VadmFJaEdJNWxHdThRTVdFZmVSa3ExZ1VneklYSUE?oc=5",
-      "publishedAt": "2026-12-04T00:28:11.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "엔비디아 넘어 빅테크 자체 AI칩 확산…삼성·하이닉스 HBM 전략 바뀐다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "d6e70971af877410",
-      "title": "SK하이닉스 CTO에 김종환… ‘HBM 신화’ 주역 전면 배치",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05amcza2k3dk8xbUFfaUVhODVKR2F1OGJrakt6VlV6ekFOT1VKNzcwS3lxMGg5VFU1V2lUd2xjc3BmSUlSS1B4V1dBOG44SHppS09HaWV3?oc=5",
-      "publishedAt": "2026-12-03T07:45:00.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "SK하이닉스 CTO에 김종환… ‘HBM 신화’ 주역 전면 배치 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "f932e8c299cbff60",
-      "title": "'HBM 주도권 수성'…SK하이닉스, D램 개발 수장 교체하고 HBF·CPO 전문인력 전진 배치",
-      "source": "이코노미트리뷴",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhYVlpWmdlUVNmdGV0YUlTNjU4bzRXeFhvZTZVUFJWZ21GRzNqeGh2NU5CVlVmejA1QzhsamxQcFJ1X05iajE5YzEtMGdUQVRIWWplb2pHLWVpY2Jibm0tTzlVU1Z6T0d0QjdiTFFOWTgyT2xvUlRF?oc=5",
-      "publishedAt": "2026-12-03T06:46:22.000Z",
-      "collectedAt": "2026-12-08T22:09:25.514Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "'HBM 주도권 수성'…SK하이닉스, D램 개발 수장 교체하고 HBF·CPO 전문인력 전진 배치 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "‘친정’ SK하이닉스 이어 삼성·마이크론까지…이석희 부사장 “HBM 3사 모두 9배 레티클 패키징 탑재” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "반도체",
       "sentiment": {
         "label": "neutral",
