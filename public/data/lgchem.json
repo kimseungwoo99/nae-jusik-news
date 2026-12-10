@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:12:04.837Z",
+  "generatedAt": "2026-12-10T17:30:00.017Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,76 @@
     "name": "LG화학",
     "ticker": "051910"
   },
-  "dailyBrief": "오늘은 기술 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "LG엔솔 해킹사태에 긴장한 K배터리, 패권 경쟁 속 기술 보안 비상",
-    "리튬 가격 회복 기대감에 2차전지주 신바람… LG화학·LG에너지솔루션 부각",
-    "구자근 의원 뚝심이 만든 구미 소재공정지원센터 문열어"
+    "구광모 LG 회장, ㈜LG 지분법이익 반토막…LG화학은 순손실 6000억",
+    "석화 재편 시한 22일 남았는데…LG화학, 여수·대산 연내 합의 가능할까",
+    "LG엔솔 해킹사태에 긴장한 K배터리, 패권 경쟁 속 기술 보안 비상"
   ],
   "articles": [
+    {
+      "id": "cd4b7ac626ce2323",
+      "title": "구광모 LG 회장, ㈜LG 지분법이익 반토막…LG화학은 순손실 6000억",
+      "source": "CEO저널",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CYjlTajBXVGlsTFVyWHhNSW94WjFsUjNjc2RFU3cwQW83N0ZkS04yZnlJdlJfX0hwaDVTajJZeFhjNHR3Z2luaTFjZ191RkdUTlpUS3JIdHZpNjZON0l2WmUzRGtzaUnSAWtBVV95cUxNM2htRzgyUldDOWtYSXJmNFI5Uk9kZkdGb1Z6T0o5QXdXOTFLNWNIY0tOcjBCbjhWZ2huOGhueV9LR2o1ZEt2WEhCTGhXa0Frc1RIYzI4YUtFRktQUVdxYWNDRWs5UWZIVkxnOA?oc=5",
+      "publishedAt": "2026-12-10T06:50:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "구광모 LG 회장, ㈜LG 지분법이익 반토막…LG화학은 순손실 6000억 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.52,
+        "confidence": 0.74,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "적자"
+        ]
+      }
+    },
+    {
+      "id": "bc01a405fdc0a647",
+      "title": "석화 재편 시한 22일 남았는데…LG화학, 여수·대산 연내 합의 가능할까",
+      "source": "녹색경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HS2kwN0dDaGNvVWNCc3JZS0JEa3F1V3FOUGVreUdiUzFOaUJpYTRKRkRGQ19NWWR5VDZ6VFdxcjN4bmh0clBDX2Iyb2RHZkRfMTNKcS13b2wzcXdsRGlZWjhzVXFBbXN0?oc=5",
+      "publishedAt": "2026-12-09T02:15:32.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "석화 재편 시한 22일 남았는데…LG화학, 여수·대산 연내 합의 가능할까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "8758bdbef03d7965",
       "title": "LG엔솔 해킹사태에 긴장한 K배터리, 패권 경쟁 속 기술 보안 비상",
       "source": "뉴데일리 경제",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbm1jNGJNUFpBeklOU0lIeUp2SnZiaHZuWVVfS0pScnQ0T3RxOHd2V3Q1UXNBUXI4VUtNdVI1MXpMX2dTMnJYMExObWRvZktMR2o0NTJZd3lUbFVpcHRXT3VMWkxmY0dKN1ZyTHJWOEZfaVFHRzRfSUxoREJ4Q2p1YtIBgAFBVV95cUxQbm1jNGJNUFpBeklOU0lIeUp2SnZiaHZuWVVfS0pScnQ0T3RxOHd2V3Q1UXNBUXI4VUtNdVI1MXpMX2dTMnJYMExObWRvZktMR2o0NTJZd3lUbFVpcHRXT3VMWkxmY0dKN1ZyTHJWOEZfaVFHRzRfSUxoREJ4Q2p1Yg?oc=5",
       "publishedAt": "2026-12-09T02:03:09.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -52,7 +108,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ET1AxVWhCNktPMFBJNGNrbkVmWkprZ3VnOE5kUHVCbWtoRmFwZGU2MjB5NnYtSTg1SENvem5NYjlvOUdHRk5ld3huWTVlOFZVMWw1VGNHTTgtdjRqVFdXUnBlWDBhLWhvOGRYdHcwRXJTVTYwVjRz0gF3QVVfeXFMTkRPUDFVaEI2S08wUEk0Y2tuRWZaSmtndWc4TmRQdUJta2hGYXBkZTYyMHk2di1JODVIQ296bk1iOW85R0dGTmV3eG5ZNWU4VlUxbDVUY0dNOC12NGpUV1dScGVYMGEtaG84ZFh0dzBFclNVNjBWNHM?oc=5",
       "publishedAt": "2026-12-09T01:44:05.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -76,12 +132,39 @@
       }
     },
     {
+      "id": "1f97ca32292480f5",
+      "title": "LG화학, 머크 심혈관 질환 치료제 '콩코르' 韓 독점 판매",
+      "source": "서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zbkpIbXhVYUZSTngwcmxVeXIyN1hBdXltTjF2a0tITGkyRmJiQjZJM01qYkQ0bUNvSXE2NEFxUU5RUE9VV3o1RzhPUGlWWVhhOXZlWnFuVjdNXzRSWHV1TzE1WHlWcjVTa0E?oc=5",
+      "publishedAt": "2026-12-09T00:44:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "LG화학, 머크 심혈관 질환 치료제 '콩코르' 韓 독점 판매 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "2c2abcb36942d15f",
       "title": "구자근 의원 뚝심이 만든 구미 소재공정지원센터 문열어",
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTbGtpOXRMVTd0d1A1V29xSkQzLUxYTm9sVU1XMHBHRW1LVGV1c2V0RFdKMXdPSm9HVFNfS2hqNzhLS0JRaXZqQ09WZGo1aGFXTkZ6czBHenJySkRobWtyNFJBZkw?oc=5",
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -103,41 +186,12 @@
       }
     },
     {
-      "id": "c371d94dc5162974",
-      "title": "“안전하지 않으면 가동 않는다”… 위기때 빛난 구광모의 경영철학",
-      "source": "아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QZWNET19rQlZqS0FLcDdqb1Q5WmtZcmxtRXczRUZtNEg3STUwcXNOV2hENThiNURHSHVfcEszcVZ0NU5WZEdGS1h6SWRBYXJnWnd1dEhNTURxdlRWMkRiZkdQNkZmYVV2NS1wUg?oc=5",
-      "publishedAt": "2026-12-08T23:32:36.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "“안전하지 않으면 가동 않는다”… 위기때 빛난 구광모의 경영철학 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.3,
-        "confidence": 0.63,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "우려"
-        ]
-      }
-    },
-    {
       "id": "a4e40f2597a18933",
       "title": "LG화학·LG에너지솔루션 동반 급등…ESS 시장이 바꾸는 배터리 산업",
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uQVo0VkJEQXN5eVB4NXZVVkFGcEhwWEdGOU1xQjVqUFR1SUxRYmxBMzFOUV8ya0N4YzVoWGEwSVdIdm5BZEpTdUxaRVNEUTlpMDNHaFpQVnJKR2g0WW40bGlBV2Rab3Y1UkJxMllTMko4RHPSAXdBVV95cUxPMmRmSDdES2VDT0l4TzVzZllKU3ZwdWlJWkdZb1RmV2xsbnVtNVNwZzVZVUtmeUl6SkMydDBHbEJhbTh3YVhLS3pvWjFteHhjNllqb0l3VXFjXzdwajU5R3VzQmRxNk9ueUM2THJSY1plRHk1bHBiZw?oc=5",
       "publishedAt": "2026-12-08T10:41:08.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -166,7 +220,7 @@
       "source": "대구일보",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBcVFnaTJTb3ozbjhBamtrSGhtckIxVHZNdEotS0RtMzVjNU1oQ2d0alhyZlZRZlF3X1ZlYktLM1o0QVFuTm5hSV9MOWg4STNWUWtUemxjVHdCNGV2OTdMdUVRQUhldjU5?oc=5",
       "publishedAt": "2026-12-08T07:49:02.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -188,12 +242,12 @@
       }
     },
     {
-      "id": "cc77b1375a314a78",
-      "title": "LG화학, 한국머크 심혈관질환 치료제 '콩코르' 국내 독점판매 계약",
-      "source": "MEDI:GATE NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aY0NUTXNkdmNDblg1THFOdEdCMllYTk93WWpsRXhJZXcxTXpySFlobGtFQW1FTjVyQWZyZ3FRM3dpTERLZmN4RGJ1MUVEcmpjQ0E?oc=5",
-      "publishedAt": "2026-12-08T06:36:55.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "id": "82c11e0130c051b4",
+      "title": "LG화학-한국머크 헬스케어, 심혈관 질환 치료제 국내 판매 맞손 外",
+      "source": "톱데일리",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BdDVnWWoyZnJERVBWemJPU3ZvQXl2QUtyZVd3VUNxeTN2QXlUV3VuM2t5S3NSMTQxZnRWTmJoNUFRd0I4S3JWaWFMX2dOSXQxbzVLTVpsREt4Z05FU0dYRmhpYw?oc=5",
+      "publishedAt": "2026-12-08T06:41:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -204,7 +258,7 @@
           "ticker": "051910"
         }
       ],
-      "summary": "LG화학, 한국머크 심혈관질환 치료제 '콩코르' 국내 독점판매 계약 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "LG화학-한국머크 헬스케어, 심혈관 질환 치료제 국내 판매 맞손 外 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "자동차",
       "sentiment": {
         "label": "neutral",
@@ -220,7 +274,7 @@
       "source": "파이낸셜뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBINk1Cd1pfM0E5LTVLVWdGNlB4X2Zxam5xdXloaW8zMUFLQjJLLUNFY3ZNLXpzZUdIV2k4OHFFaWU0c2ZkNWRfcVZzSER4ekd0NTItMldMUmlRdw?oc=5",
       "publishedAt": "2026-12-08T06:05:25.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -250,7 +304,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YcTMzenM3MVRjb3B6WXRrNE9sNHJSQVlfVTduTERxWlMzRVktdDVydEt4eWw4VHVzTFIwdUZ2SVBud2FPQ2tNTUFkT1R4dzZqWnNmZnhwT0ZKMmVnZlB6b3FuN0laV3ZXRTdkc3pvVl9EbnBtRXRZ0gF3QVVfeXFMTVhxMzN6czcxVGNvcHpZdGs0T2w0clJBWV9VN25MRHFaUzNFWS10NXJ0S3h5bDhUdXNMUjB1RnZJUG53YU9Da01NQWRPVHh3Nmpac2ZmeHBPRkoyZWdmUHpvcW43SVpXdldFN2Rzem9WX0RucG1FdFk?oc=5",
       "publishedAt": "2026-12-08T05:15:34.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -274,39 +328,12 @@
       }
     },
     {
-      "id": "24f932704eb23932",
-      "title": "LG화학,獨머크 심혈관질환 치료제 '콩코르' 판권 도입",
-      "source": "바이오스펙테이터",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQYzJPd1pqaHZlZjJUY2VBeWJHeGxDS29SWXhPbWczSHJQOV9sVFNCWHVlX3hoNElJYTdwWGRlMDlxd1NkR3lwWnpNcXE0TTJwYU5YY2Q5RQ?oc=5",
-      "publishedAt": "2026-12-08T05:01:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "LG화학,獨머크 심혈관질환 치료제 '콩코르' 판권 도입 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "3523398f2f3e099d",
       "title": "구미 이차전지 소재공정지원센터 개소…구자근, LG화학 투자·센터 국비 확보 뒷받침:시대일보",
       "source": "시대일보",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vRTBNaW9lTkhIR1lKdG5LbGFxRU9BcTlWUWZqM09nUWd4UG8ybU5uZHQwUmhIOGpsSlRucXBQcjJzSGhJTnF0dVI1Z9IBZ0FVX3lxTE5GUDRvMndOT3dhdHIyZ0dZb3R2MVZMVkk4T3NxT1I2ZHNDZU9lV0c1SVIwRVpqYjVXVTdiaFFzQzhCMk9CWVo0QlFNYUgxTlJ0aXRnbkszR2txUldsa2tnZXdWbHN0M2c?oc=5",
       "publishedAt": "2026-12-08T04:52:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -328,12 +355,12 @@
       }
     },
     {
-      "id": "8669e83fc0ba6c29",
-      "title": "LG화학, 머크 베타차단제 '콩코르' 독점판매∙∙∙동일 성분 8곳∙옛 파트너와 경쟁",
-      "source": "바이오타임즈",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vTUVtOFlKdDdyNllnNHhJQVlvT3VvYk9HemEteEVRaVpWdENqWHA4NUVad1FEY1gwYzZ2YmJHNWdXLXFhZ0h3YTdta2p3aG9WREtfWXE5TWZpcDZiQy1HblpiV3QzV2FRR2JpOQ?oc=5",
-      "publishedAt": "2026-12-08T02:44:31.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "id": "792bc7a96522a25f",
+      "title": "구자근 의원, 구미산단 제조업 세대교체 이끈다…국가산단 새로운 50년 준비",
+      "source": "미디어디펜스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XXzV5dnlsVDNTZ2JnSE9SMGI4aTdweENNZV81alNINkN4T0xoZy05ME15WmNXbFZlY0FrVlVHMWdjSUNPUVlzblJINVBSUk1kU0kxTlk3OHZ2YWlpQlB0NW5pVzZwdnlBY0hV?oc=5",
+      "publishedAt": "2026-12-08T04:43:40.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -344,7 +371,61 @@
           "ticker": "051910"
         }
       ],
-      "summary": "LG화학, 머크 베타차단제 '콩코르' 독점판매∙∙∙동일 성분 8곳∙옛 파트너와 경쟁 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "구자근 의원, 구미산단 제조업 세대교체 이끈다…국가산단 새로운 50년 준비 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "03a149c31017d09f",
+      "title": "LG화학, 한국머크 심혈관제 콩코르 국내 판매",
+      "source": "메디칼업저버",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pUk9hejZIZDB4MkpyZHdJYzhYTi1XOU82Z1YtTnIweDZ3VHhqQ2hVT0pRYWR3dXktSjY4M3VlbjF2MGpVc0dJcGdMdWdiLU9VR0Y0UXh0b2R5b1A3OXg2bDNmUElTRUtvYlJV?oc=5",
+      "publishedAt": "2026-12-08T04:31:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "LG화학, 한국머크 심혈관제 콩코르 국내 판매 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "8744b8e5eef723aa",
+      "title": "'콩코르' 판매 7년 만에 대웅서 LG화학으로…대웅 '콩프로'로 맞붙나",
+      "source": "메디팜스투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBya05HTTVvanZHZWlGLWM2emloWEFYT29lUVVqWklXOTZIek5YZnN0bE54RmJHUzNjZTktTHVMQndMRE0wOGZhOXpVSUtCVHRwQUtydzdtdEpwYTFoTTAzaHFpTFRsOVRr?oc=5",
+      "publishedAt": "2026-12-08T02:11:34.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "'콩코르' 판매 7년 만에 대웅서 LG화학으로…대웅 '콩프로'로 맞붙나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "자동차",
       "sentiment": {
         "label": "neutral",
@@ -360,7 +441,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1RuYkNLdk5YUEh3X3hmTFZxZjN4YmU5MllOVmgyQU1VczlFd011WUxlaWF4LUFiTENMRHV6NHRROTRYMHkzTmFFWTdpMDZVaW4wWFgzS3M5dTdibzAxLXJCNVVzUEY0NlA4bTBjNFl5c3BfclFPN251NVZjcmpmNGlnb01ZVjTSAZsBQVVfeXFMT0R5dVk1OHhYNTVqWGZNWWdnaC1KRG93LUJpSi1SSEtFQTZPSnVqOTRMV25GWjVDbWpfdkNyQWlwMk9mNE1maER5Mk5EanhhWjEtaEp1Z0JvSzVrVUN4TDhBcTFfXzFXaEM3aEZIdEFSZkdJbnNyYVFIdWtSZkUxTU9qcVhQYTRqYlhuanc2TW80VkZEeHN6d0ZOWHM?oc=5",
       "publishedAt": "2026-12-08T01:37:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -387,7 +468,7 @@
       "source": "약사공론",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54REdvNnpVS1dKaUxWTDdHSnlkY2Z0WG55dmw1bUlRTm1LbG5xQUtLY1haNFhhRnU5dkJ4QVdlSzF6X21jb1ZOTE5IWWh2YVNaeDFxcTF2NnByVVhwamdVVll6bTd1SU9BY18wSQ?oc=5",
       "publishedAt": "2026-12-08T01:13:28.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -414,7 +495,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VRUhPQ0hDUFpidl9KZmo1ZDhkTmtzaVdIMzFHbHd2S0drckFVWU13aEE0Sk13WU1LV013WGlvT0NOOEJ5UjdMTkdyNkxrQW9zMHJwM19oaHJtLWpKWFN3SUg0UEJKTWhJNmd0X3Z1WEdjUW12ZG1z0gF3QVVfeXFMTlVFSE9DSENQWmJ2X0pmajVkOGROa3NpV0gzMUdsd3ZLR2tyQVVZTXdoQTRKTXdZTUtXTXdYaW9PQ044QnlSN0xOR3I2TGtBb3MwcnAzX2hocm0takpYU3dJSDRQQkpNaEk2Z3RfdnVYR2NRbXZkbXM?oc=5",
       "publishedAt": "2026-12-08T00:28:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -423,6 +504,11 @@
           "id": "lgchem",
           "name": "LG화학",
           "ticker": "051910"
+        },
+        {
+          "id": "ecopro",
+          "name": "에코프로",
+          "ticker": "086520"
         }
       ],
       "summary": "리튬 가격 바닥론에 대형주 매수세… LG화학·에코프로도 '신바람' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
@@ -441,7 +527,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1QzBTajdGUjVhZVQ5T3JzSl9BV3lWbWh5cnc0dEVBTEtZdnE4OFUwbzVPeHRjN3dKdWJMX3J1c0wyak9zbl9TRHRhTlpPbWZ0N0lMdzFlRHd1WUlXX0c3c9IBYEFVX3lxTFB1QzBTajdGUjVhZVQ5T3JzSl9BV3lWbWh5cnc0dEVBTEtZdnE4OFUwbzVPeHRjN3dKdWJMX3J1c0wyak9zbl9TRHRhTlpPbWZ0N0lMdzFlRHd1WUlXX0c3cw?oc=5",
       "publishedAt": "2026-12-08T00:27:35.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -468,7 +554,7 @@
       "source": "산경투데이",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VcDZBSXRKNmVJNWlFcTYyWG45clVGb3gxT0d3NHIyb2NHVGFCdmpjMEtSVzdjTHBqT0ZWQ2ItMkp0RzlFMlpqaFNxeHhfNkR2Ym5BRVk4cUFPOGY2Z0xVTVo4Z1M3bnFRbUJQcFZERDLSAXRBVV95cUxQdWxtZUhxQjBPQnZOb3pNbmg3QnROaU4yYXJVd2VwLUEyYlVrZnZCT1hpS3ViS2YtanpUSExubzY5ZXhzLU43STNjNnV6Uy1qNFd4anNvaUs3RFNMUmQ0enFNcDNud1dnUm1aV2Y4OUFxdXJVcQ?oc=5",
       "publishedAt": "2026-12-07T01:35:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -481,89 +567,6 @@
       ],
       "summary": "LG엔솔, 사이버 공격에 글로벌 생산라인 중단…배터리 공급망 비상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "3ee451ea694a49c0",
-      "title": "LG화학 수익원 ‘생명과학’… 아베오 반등·신약 상업화 시동",
-      "source": "아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FSDI3eHNLY3Z4alZzNi0zQWdXVFNZMU9mZlNnODR2a3lmNUFJZThieFZwYWhYS3pvY05xUVBtb2hTZy1uRnRmUEdrd29NMC03OWkwMlpHWkE1MmpJTXJhVEl6Tm1ZdDB3V2JWRG5R?oc=5",
-      "publishedAt": "2026-12-06T08:37:53.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "LG화학 수익원 ‘생명과학’… 아베오 반등·신약 상업화 시동 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "반등"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "128e3c4d6f15a080",
-      "title": "구미에 이차전지 소재공정지원센터 개소",
-      "source": "영남경제",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CTFl0OE4xVGRZd1A3d25YMFZ2VExaU3dnRl8tTm9vT1FUTEltanA4RVh4RldYNXFmd045X1hMODNvdWswREd5TzkySjlfVDVTZ1JRMFpvSldja1VFbHhfM1hERHVyMlU?oc=5",
-      "publishedAt": "2026-12-06T08:00:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "구미에 이차전지 소재공정지원센터 개소 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "45c878315df7f0bc",
-      "title": "LG화학, 대산 2호 재편안 연내 제출 목표…감축 규모가 관건",
-      "source": "이코노미톡뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sOFRHNTNDRmY3VWE0UFpjRndvR29aYVVzWnJVcC1ocS0zUGktUDc1MWdScVNUR3k5c29TWVJ5TkV0Um5YYmVybkJVT3NONVFvM3JBVF82VHg1TF9GMnFNNUJyVnhXckxpQ3hDYmNn?oc=5",
-      "publishedAt": "2026-12-05T21:00:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "LG화학, 대산 2호 재편안 연내 제출 목표…감축 규모가 관건 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,

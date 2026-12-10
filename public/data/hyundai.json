@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:12:04.837Z",
+  "generatedAt": "2026-12-10T17:30:00.017Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,133 @@
     "name": "현대차",
     "ticker": "005380"
   },
-  "dailyBrief": "오늘은 자동차 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 산업 및 자동차 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "현대캐피탈, 2026년 글로벌 IR 성황리에 개최 | 뉴스 | 현대자동차그룹",
-    "현대자동차·기아, 루크 동커볼케 CCO 디자인 아카이브 전시 연장 | 뉴스 | 현대자동차그룹",
-    "현대차, 대미 로비 체계 개편… 새 법인으로 그룹 활동 일원화"
+    "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로",
+    "2026 환경 CSV 캠페인 ‘Colorful Life’ | Hyundai Continue…",
+    "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발"
   ],
   "articles": [
+    {
+      "id": "ddf78a95e365373f",
+      "title": "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0VlQklpVU0tSGJkMFNLQmlzVVpuWUFCZlVXUWxoQU0wOTFWVExla1BuVUpLTlNDbW9LSEtYa1h3bzUwZFFWb1I1WUwyN1RrWXd1TkxnQ0ZoQQ?oc=5",
+      "publishedAt": "2026-12-10T05:38:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        }
+      ],
+      "summary": "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "0ce185d1b0026693",
+      "title": "2026 환경 CSV 캠페인 ‘Colorful Life’ | Hyundai Continue | 현대자동차 | 영상미디어 | 현대자동차그룹",
+      "source": "Hyundai Motor Group",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3RkZGlMSnBQQ2UyRTU2ajBRRk5mbTRpWG1NSVlXYlhwem1YeGtoRElnOVB6SXhiSnVGZjFKcm1XMFVQY2JqYW1Qd1hDYzFYX1A4b05NVzdQU1RrZ1FlRHpSbkFlRUQtYlRNU2xBN1FMaFB3X0p1Nk82alc0UDdYdGpwZFcxT0V4QkI2dkNVNXlROGNFZENhV2JrRF9hR0c2S0FRWA?oc=5",
+      "publishedAt": "2026-12-10T05:04:25.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        }
+      ],
+      "summary": "2026 환경 CSV 캠페인 ‘Colorful Life’ | Hyundai Continue | 현대자동차 | 영상미디어 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "bf8f40f95d517613",
+      "title": "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFJNd0dPSWZmY19sbHlvMjI2dXZUNGcxOTk2OHN1RVVpdW9zLWZKVlRKZU15VkxlVzA2S19SRlVrWHNRNlh3bF9JM3VfQnlueTdXWUVDT2ZBZw?oc=5",
+      "publishedAt": "2026-12-10T02:36:33.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        },
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "196bba4510ce25b4",
+      "title": "현대차그룹, 인도에 7억 달러 투자… 글로벌 연구개발 거점 구축",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUd00tN3lBX2NqRE8xakVmeXEwaDdhUjlFWGRhOFVvc1FTNThMUzFySDVMZjJaZVJEcE1rZTQ2eDV2TEVaYTZSdVRHYUVvNzc5WWZIOEpsMTQwRkxrZ0V2VmlDRFU5VzNxVWFmc2Juc2dyQmFwS3BUNm1rOTFLTEHSAZMBQVVfeXFMTWJRM003cUpHaW5nYTJTUGttR0IyQ29WNWlxeXhoSERhZUZTc3RDZTJoallfcGdlR3BoRmdFWXY2UG1YdEFRei1VcFVqVklWNjl2NzFqVTQxVHVldVcwajhxMU15ZFdZbTBjY0NtbVVocEZlUWRrTDVkd2F6S2hheFVHVUF3X015aXlrc0NKbnJLMXFj?oc=5",
+      "publishedAt": "2026-12-10T02:02:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        }
+      ],
+      "summary": "현대차그룹, 인도에 7억 달러 투자… 글로벌 연구개발 거점 구축 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "addb768d6576ea7b",
       "title": "현대캐피탈, 2026년 글로벌 IR 성황리에 개최 | 뉴스 | 현대자동차그룹",
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb0syajl6UnR6Nm1kZmdpQmI3RGlPRlZmRk1OVDhyRW9aaVhtU2ZicHlPeVNiOWpFN1dMd3ViWUZ1WVR0LS1XdTdOYVV4RXhEWkZna280MmlVTW5kX3lINmM5elV2STNsTzYzSHhxZUtxRFBzVG1sWmtib0xzY3RuWWJINlY?oc=5",
       "publishedAt": "2026-12-10T00:26:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -42,12 +155,12 @@
       }
     },
     {
-      "id": "2cadf02ec5e62d23",
-      "title": "현대자동차·기아, 루크 동커볼케 CCO 디자인 아카이브 전시 연장 | 뉴스 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVNOeGhiNVZYTlN6NDNuUmNmOS16LTBZZUM0dDdkMDczOUtEOEhwNnYzSjB4WDkzT256S2dDajJDZUVzUk1ULTE2dlJ1VTNwbzZZSGF6TFVYUmY1MDhfcTQ0UFZuSk5VUExISm5adUxBS0tEOURqZUtoNHVIX29OWDRIU05STFVDWV9RNGl6T21DX1ljTU1TYVFqdXpSYVc4YzZzUmdRVnVtZ1p3STk2ODBnZnFoMkFsNFJETw?oc=5",
-      "publishedAt": "2026-12-09T23:30:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "id": "faa78ffdcd57883a",
+      "title": "정의선 ‘상식이 바로 서는 일터’ 약속했지만…현대차 숨진 연구원 메모엔 ‘충성 맹세’",
+      "source": "뉴스필드",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNMWVxNTZyV1VQd0dzQ0NQR3J2TkMyenVFMmE5UDhOTnZMWDBmc1ViMUdOSl9jUjVleWp2Um1lSjFKN213MGtZZG92bXppSWFaOTVSY2tjRHc4Q2hEVm5sV0JwRkhzcDUzTUJtQmtyMHhSR1NablRnanc1eVJXSEdqWUlNSWU2UmFJblFOeFd1b2p0MEM0Y1RvUkNHNE9QNmFmVW5tN3FBX2ppN2IyVFBVdkZ2b1dLZ2RGSUQwWE9PUFJmRW52T3g3UGUyX3FWRGo3dHI4T0xtZVU1SjBIR1NTeFFReEZXSGlkbzlWWUFwdExHVllEQjJldDB1U0w3V1NGOXBRZGJpUS1LcnV5ektSb1NaM2x0RktUT0VkYm9FbF9jejFybmJHWkROVnc3bGM5eWc?oc=5",
+      "publishedAt": "2026-12-10T00:12:49.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -56,6 +169,38 @@
           "id": "hyundai",
           "name": "현대차",
           "ticker": "005380"
+        }
+      ],
+      "summary": "정의선 ‘상식이 바로 서는 일터’ 약속했지만…현대차 숨진 연구원 메모엔 ‘충성 맹세’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "2cadf02ec5e62d23",
+      "title": "현대자동차·기아, 루크 동커볼케 CCO 디자인 아카이브 전시 연장 | 뉴스 | 현대자동차그룹",
+      "source": "Hyundai Motor Group",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVNOeGhiNVZYTlN6NDNuUmNmOS16LTBZZUM0dDdkMDczOUtEOEhwNnYzSjB4WDkzT256S2dDajJDZUVzUk1ULTE2dlJ1VTNwbzZZSGF6TFVYUmY1MDhfcTQ0UFZuSk5VUExISm5adUxBS0tEOURqZUtoNHVIX29OWDRIU05STFVDWV9RNGl6T21DX1ljTU1TYVFqdXpSYVc4YzZzUmdRVnVtZ1p3STk2ODBnZnFoMkFsNFJETw?oc=5",
+      "publishedAt": "2026-12-09T23:30:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        },
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
         }
       ],
       "summary": "현대자동차·기아, 루크 동커볼케 CCO 디자인 아카이브 전시 연장 | 뉴스 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
@@ -69,12 +214,12 @@
       }
     },
     {
-      "id": "1c57e9bd413720f2",
-      "title": "현대차, 대미 로비 체계 개편… 새 법인으로 그룹 활동 일원화",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHBib3NOclAza21NbFk4NFZBMC1JR0R3NXdTUlp4QU5qeURmVVFsOWs4bGpuRFNiYnJtRXdGMXRQQ2RWajBjdG84Y3dQbnBpQVF0aGtMLXUzb1p3MXJRRGhyZHdzaC1nUTQzNWF5bVNhbkNMbzVwYzNaSGhGdG5uT09Zc0k?oc=5",
-      "publishedAt": "2026-12-09T19:34:20.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "id": "f0ec485e26451ac3",
+      "title": "제네시스, ‘더 뉴 G90’ 디자인 공개 | 뉴스 | 현대자동차그룹",
+      "source": "Hyundai Motor Group",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJUVRyb1F6dUtLaTBVaXR1V29Pd05tMkQ5SVlyNEVVbmozd0w2QTJkVUliZ21uVlJvcVBQdmlYMm9pc2Zzb0hiM3MwU0phUGo2Q3ZoT3FCSFZfOEp1NGducUFmNDVzNm5ZM19iOVl4ZnE3bFNXSkhmWGpWaw?oc=5",
+      "publishedAt": "2026-12-09T23:30:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -85,8 +230,8 @@
           "ticker": "005380"
         }
       ],
-      "summary": "현대차, 대미 로비 체계 개편… 새 법인으로 그룹 활동 일원화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "제네시스, ‘더 뉴 G90’ 디자인 공개 | 뉴스 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -101,7 +246,7 @@
       "source": "MBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFRmU1SnFkZlFibUZnQXFmUndkaFNHZTQ5SnhXTzdocm8wekUtWnBuSkt0RjYtMWIyN2x2bE5MaGFpT1JYMnJmdllyaHozTTN1MFlJR1lreW9VSF9zZmo5M1JEQWhLbHVLUUVZOGo3WHo4RGFQWHc0c9IBeEFVX3lxTE10dGE0ZjdGdk1qQTFIazhBdjQteVNFQkotYkdDXzUycVFrZVlkRDR3QzBfSUZOMm0xRDZ0ZVpHRzgzcmZIamlpSG1Hc0pnbXBSdC1DZmxOcF9fMjNic1VoTi00cW5GXzR3Wk9wbTVlZ2NvcXVMU0hCWg?oc=5",
       "publishedAt": "2026-12-09T11:23:51.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -128,7 +273,7 @@
       "source": "Hypebeast.KR",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNklxYklFX2dlN1BaSUZfMXFEaGo5Mlk0cFRCSUdoVEZwa21MRHp2OEM5Z29QNlJxeHJVaHNRWVMzRmdCWXFWeTJmam9EaktXaE4yTkNJb2I4WXM5X1BGSnBDVXNZVGhzaFB1dEdpOUtaWmtnZF9oNVZMMWp1UFBBMERn?oc=5",
       "publishedAt": "2026-12-09T09:57:30.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -155,7 +300,7 @@
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMV9RdEEwbktGQnVfOXAzcVk1cFlyZ1NaMmtDUXpnQUR6VGdvbFR0eUpWSGFYVE1UcXhXVDMyeXo1d2pDM3hVU19fRzhYMUxaWGd3NWtqbGdnWTRfUVVReVR2WnE5QjdEV2haT1NHcTV1R3JLN1JrbHhHQ3oxNUNJWmVqTGQzWk5SR3dkcHFtc1MwYmZlQk55V2pPTXc?oc=5",
       "publishedAt": "2026-12-09T07:05:25.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -182,7 +327,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wTlJyazVyc0M1QVM2cC1oVVVtbEVEUlF3TTZBTVZmM3lNWnpFbTh1azlLN1NPU3BMTkdVLTNjUnJhX1dTdzZiQ21oQmZPajgxS2NHZkRWa0tEdw?oc=5",
       "publishedAt": "2026-12-09T06:54:29.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -209,7 +354,7 @@
       "source": "경향신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZ3h3YnNiV295SU9FOXh0TTVfdndnZlBCbUlzZGtpR1V1cFVWVjBkUjlCcXU4SzYtdUV5Z0FGNEpoWDlZRkozYWxhVzJ6NC1DaUlUNHkxMTJmZw?oc=5",
       "publishedAt": "2026-12-09T02:54:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -231,12 +376,12 @@
       }
     },
     {
-      "id": "abddc030241836b6",
-      "title": "현대차, 해외 생산 확대 속 울산공장 로봇 투자 시험대",
-      "source": "시사저널e",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XcGQydHhuaXQwdGVuU3NPNWlndlpBVkNRV0tLOVVyVDNkM1liQ2djdGhUVWVqLTZpOUNyVGVlck5JMm52SzJxbnVmMEdQTlEtaVMtT3lncXpEV3pQbXdZeTZfOEZoVVlqUF8yMUFLamlxMDRwQ3fSAXZBVV95cUxOV3BkMnR4bml0MHRlblNzTzVpZ3ZaQVZDUVdLSzlVclQzZDNZYkNnY3RoVFVlai02aTlDclRlZXJOSTJudksycW51ZjBHUE5RLWlTLU95Z3F6RFd6UG13WXk2XzhGaFVZalBfMjFBS2ppcTA0cEN3?oc=5",
-      "publishedAt": "2026-12-09T02:37:58.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "id": "24822903ac3c0e64",
+      "title": "“싼타페, 3년 만에 더 강인해져 돌아왔다”…현대차, 더 뉴 싼타페 디자인 공개",
+      "source": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XenpCS1hxQjZ0YktQNDYwU3ZnMk5FVUxHQTZkZnZaYUZkd1JZOTJ4NDRDeGRwbzBtOFZjYk5Da05zYU8yeEJ1NDltT3dZdU1LaEZvdVhMSmQ0Zw?oc=5",
+      "publishedAt": "2026-12-09T02:33:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -247,15 +392,13 @@
           "ticker": "005380"
         }
       ],
-      "summary": "현대차, 해외 생산 확대 속 울산공장 로봇 투자 시험대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
+      "summary": "“싼타페, 3년 만에 더 강인해져 돌아왔다”…현대차, 더 뉴 싼타페 디자인 공개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
-        "label": "positive",
-        "score": 0.3,
-        "confidence": 0.63,
-        "positiveTerms": [
-          "투자 확대"
-        ],
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
         "negativeTerms": []
       }
     },
@@ -265,7 +408,7 @@
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzhoTEYxbDNyWk1mRHNUczZBNlNsQ1ZxbzJncEktMWNRNHFCa0lScktWYXdUWm5yT29HX3VXX0VaRU05V09RWnFUR0lwZ1ozNnVNNFJEUTJrbGpHX0J3ZTBwcGVldkRJNEtWSjV0cEhHRThTbG5GdGljakFlTVRFQUtjel96VE1WRnRSM2hJelQ2a0ZMTklaNA?oc=5",
       "publishedAt": "2026-12-09T01:12:57.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -287,12 +430,12 @@
       }
     },
     {
-      "id": "f3c1ebdb94e3045d",
-      "title": "충전 딱 한 번에 1469㎞ 달렸다…현대차 '세계 신기록'",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tTDNYM2gya05pYk01LXBjRmloczNUd0NkdnZNU055WkZkSHBEWVk2YlNQYzM5S2VVZEZGV0hiaXVHb3pTUzQ1NDA2RmxtckRybDBCMkQ0c2dPQQ?oc=5",
-      "publishedAt": "2026-12-09T00:52:12.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "id": "b5618359cf3ad89a",
+      "title": "3년 만에 확 바뀐 현대차 싼타페… 혹평받던 ‘H자 램프’ 앞뒤 모두 손질",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PdmduVlFzUGtjRkJZTTNBTThIZTJBRlNwcElMNGVHZ004LTVhN1Y0Y2FoR29CcDZLWG5wbHZUUkFORHFfOUN1TnJKcWNJTHl2T1FvUi01elI4Vk5FTThtWkloOW9rYVBDdjNIVm9DajVXR3BYOU5tUTgzOXNNSUU?oc=5",
+      "publishedAt": "2026-12-09T01:02:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -303,7 +446,7 @@
           "ticker": "005380"
         }
       ],
-      "summary": "충전 딱 한 번에 1469㎞ 달렸다…현대차 '세계 신기록' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "3년 만에 확 바뀐 현대차 싼타페… 혹평받던 ‘H자 램프’ 앞뒤 모두 손질 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -319,7 +462,7 @@
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHdkMlo4TkxVNlNfMmZrWHRCNjc1WE45MURZQVRYbnhXdV9BRDJCbzFUZnVCNUdOenhlZi1jSFdLNmxHMUFCM0I0YWhIX0VlWk1abHBJNWNsSXdKbE4xREFCTDNURkNObUllbVoxaXJVVzJmUE5ucjNXX0tXeWl0LTJGZmtzWlNKZEIzVkJEYk10aUg0TTRZbnQwblcweEF4R2hMa1hLLXc?oc=5",
       "publishedAt": "2026-12-09T00:30:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -346,7 +489,7 @@
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFc5TkFZQWNxakwtdENydmcwS3d1YjJKMlFsZUh4bF9MTGVXcExPbGt1T09weG9kams4VkJSWVNzcThSb0lUMFJEak5XSnpLZTRuNS1iM0tDb0tRZnNrbnR1UktCXzB1OUt4SmRaMFU1OGRTVzlVRENKVUNTYnVmQ0VNdTM3U2VINUFwYkhYQ1A2MWp3MXBRNVhn?oc=5",
       "publishedAt": "2026-12-08T23:30:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -373,7 +516,7 @@
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1kxSzdwWTVpRTNsUFl4TmNPRXd3X0JTZ3BRVGVQU2k1czlHT053UmNJejctSGo1ckFyUWkycTBCdWo2T0N6Wi01WmJBeU5PUWFCOXh5S0JzbWgtZHp6QWdZMHZVN2IxQ2pKMzVGUmtqMTVpVTJVOXY0cTdpanh0RnFZTzlUQTlReEp2RW9VQUVvUm44d0FDTkR2aEdVN3VHY2ZsV1QyNmM?oc=5",
       "publishedAt": "2026-12-08T07:23:06.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -400,7 +543,7 @@
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUTBCeENRdE9NYm4tVDlVeklDQXUxcmhUZmQwdWRJdzBZN1p5REdERjlRR3pOekZRRmxydXBCaHFIRm9RNFRXcHNTTWg5b0t2dG02akRkTTg4YmFlSGhTY3VYalYtQXR3eEhwNFUtZ2pnc3h1cTlycjJnb3FOZ3JBT2tZVjdRQy0wR1gwNHRzbWVtdXdQODJ3dVFpZw?oc=5",
       "publishedAt": "2026-12-08T02:32:59.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -412,144 +555,6 @@
         }
       ],
       "summary": "현대자동차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도 | HMG TV | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "86a8af628927dbb8",
-      "title": "현대자동차, 더 뉴 싼타페 티저 이미지 최초 공개 | HMG TV | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWtXMGJadFZRdTgwNjIxdGhudVVEdEpyRkEwNnc5YTlvcVZKQ290YXpGVTNFUkVLdER4S1NtRGMtUlR3VXJGc1ZJMjdVWE15MmNvZWVwMWxTYXVKdGx2cU5la19meGV3cG9jY1dsZ0c4X2NjWHo1dlRkblE3MGt5QW0xRWh5WURBZGlGRnVQa2c4UU5SbWVodDd3?oc=5",
-      "publishedAt": "2026-12-08T02:28:54.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        }
-      ],
-      "summary": "현대자동차, 더 뉴 싼타페 티저 이미지 최초 공개 | HMG TV | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "d521c1f3878b71b3",
-      "title": "현대로템, K-DEX서 그룹 방산 기술 총집결 | 뉴스 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFkzUXoyU2l6U25MMWV3OEJiNEtGNDREOWlOYV95Sk1pYnU0bFdNQjgtODBlc2NHMXNhbTBSRXF4c3hUM0VpcElMQkI4X3EyWm5CMUpDcEdmRzJsWUExY0FBV1hwRXNIOF9LMVZGMXdCTHVHR2hpejlubnpMNC1jU1B3SjRYN0E5cHVUek9sWFZHUUU?oc=5",
-      "publishedAt": "2026-12-08T00:45:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        }
-      ],
-      "summary": "현대로템, K-DEX서 그룹 방산 기술 총집결 | 뉴스 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "3fde36e956747425",
-      "title": "정의선 \"2년 내 자율주행 추격\"…현대차, 모셔널 앞세워 속도전",
-      "source": "지디넷코리아",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ZFVsS1RwaUVsTzQwTHdVaGRTeDZxa2tEaUxTdlVkVG9VWjlwVmlYbGU3MW8yc29mYV9FYVc3T1NWZ3owNjBMbzlaZjJ3b1dld09fTXVB?oc=5",
-      "publishedAt": "2026-12-07T02:20:19.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        }
-      ],
-      "summary": "정의선 \"2년 내 자율주행 추격\"…현대차, 모셔널 앞세워 속도전 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "e8561e14012267c4",
-      "title": "[단독] ‘중국산 부품 무단 납품 의혹’ 현대차 정의선 회장 등 9명 고발",
-      "source": "세계일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkOUhESDVpSnM3dVJaUEtvUWc0OVI3aF9aVnVvTl9SOXFfVm01bDdiaHBreFplYjgtSy0xTUtwc003aXdzVWNkV1JHemRKcDlyZlc5TUVfU1TSAVRBVV95cUxNYV84RUU1VTNreVkxcjl1UHl6Q25uWjlQR1EtaW9sUDRxUmdIUTVlbzdCdEZ2bzZVczlGR2tTM2tITEJVZnZkRGpJeFBOeFBaWlhSOTc?oc=5",
-      "publishedAt": "2026-12-07T00:57:15.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        }
-      ],
-      "summary": "[단독] ‘중국산 부품 무단 납품 의혹’ 현대차 정의선 회장 등 9명 고발 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.8,
-        "confidence": 0.88,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "수사·소송",
-          "논란"
-        ]
-      }
-    },
-    {
-      "id": "de0e880a3c7deb62",
-      "title": "현대차그룹·구몬학습, 대한민국 공공브랜드 대상 수상 | 뉴스 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGpRa0NBYk1tc190eV83bmpXN0QzLTJyRklndDBSOHFTY2NhNkNJcHlYbEh3WGhFVW00OHFlYlFENVVpTXJmcHM4ZkJvVXVSZWdiMTJ6Ukx1eVp6QktqMkxwc0RkdTVqaUgxTkN3Sy1nM2YxeUZNTTVqTUNsUGw1OHpfWmpkREkxcnd0UDFWbw?oc=5",
-      "publishedAt": "2026-12-07T00:30:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        }
-      ],
-      "summary": "현대차그룹·구몬학습, 대한민국 공공브랜드 대상 수상 | 뉴스 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "자동차",
       "sentiment": {
         "label": "neutral",

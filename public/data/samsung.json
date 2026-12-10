@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:12:04.837Z",
+  "generatedAt": "2026-12-10T17:30:00.017Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,49 @@
     "name": "삼성전자",
     "ticker": "005930"
   },
-  "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 반도체 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
+    "'반도체 대박' 삼성전자, 노노 갈등 격화…특별성과급 갈등 소송 가나",
     "삼성전자 19조 빅딜 소식에…3분 만에 상한가 찍은 '이 회사' [종목+]",
-    "삼성전자, 미국 냉각업체 모덱서스 19조원에 인수...AI 데이터센터 승부수",
-    "삼성전자, 美 자회사 19조원대 유상증자…M&A 재원 활용"
+    "하만의 2배…삼성전자 19조 초대형 M&A"
   ],
   "articles": [
+    {
+      "id": "b7449c98c678ba5f",
+      "title": "'반도체 대박' 삼성전자, 노노 갈등 격화…특별성과급 갈등 소송 가나",
+      "source": "인사이트코리아",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wOExreVpHZU14OGdweGZUa1lmdDNidW9MVkF4YWd2QVFZTF9UNkhBQzlZVWgtU0ZzQlZpMlF0MkpEUnZGbVBrQjJvTmhvRU03V1RDZzhxbWdoN3V1MWxheExMTUVLNGQ4WWFHNlZwRlNER03SAXdBVV95cUxQUG15OGRxdWxsdUw3aFZ5aWpiRk1mdjhIR3dDbXJQZ0JBaUs4dDIzV0pqMmNrT3FRZDE0d2xHWHpjSlBTM2RxOHBIQ1E2MWpvaGwtTE5EcTlPWkdWOWpnVFJHQzRxMzFoeDhwWEZ0SFZpNlpoTkpGZw?oc=5",
+      "publishedAt": "2026-12-10T07:40:07.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "'반도체 대박' 삼성전자, 노노 갈등 격화…특별성과급 갈등 소송 가나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.47,
+        "confidence": 0.72,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "수사·소송"
+        ]
+      }
+    },
     {
       "id": "17ed89f0e81a5eb5",
       "title": "삼성전자 19조 빅딜 소식에…3분 만에 상한가 찍은 '이 회사' [종목+]",
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhRS11LXNuZEIxQ1ZPM3Y1S3ZteDFaMl9ZVUJ4TS1VcjJOQk9La0pobEhyNWJ1SjMteU5tWFY2V1VVZkVjMGhlbDZvRnduNC13RjlPY2NtdlZPUQ?oc=5",
       "publishedAt": "2026-12-09T21:30:04.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -42,12 +71,147 @@
       }
     },
     {
+      "id": "0271791d389de74e",
+      "title": "하만의 2배…삼성전자 19조 초대형 M&A",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ILTY2UlduQ3RWSTVRcmxPR1JYM2xKZm9UcV92LWdxNWFkVE9ZVEJEZWNRWVR6dVpnWE9IWkJOQy1NY2xuSDhCZV9rRW5mS1dRM3ZGUFRiQ2JyUQ?oc=5",
+      "publishedAt": "2026-12-09T08:45:43.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "하만의 2배…삼성전자 19조 초대형 M&A 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "2dff2686731e6e01",
+      "title": "삼성전자, 반도체 넘어 AI 인프라 시장서도 '초격차' 노린다",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jUnBDbk9RWXJwVVJJajBhZ18zTndicmhnZGx2YkNiWGZRNk5OZGNpSE9NcTkwNUEyTXk4dnRRbF9OSlM0azN0SDdJbVItTFA3OTMzczlR?oc=5",
+      "publishedAt": "2026-12-09T08:40:20.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "삼성전자, 반도체 넘어 AI 인프라 시장서도 '초격차' 노린다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "af02bde8ecae1553",
+      "title": "[기획]반도체부터 냉각까지…삼성전자, AI 밸류체인 넓힌다",
+      "source": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92ZDZROXBxbDdhaGpVN3h5WkZ3ZjRlXzZxbFM3SjlZUFYyTE50OVlHOHZTUVZqblRxVFdwUF9TS25ZbU5fVzZNYUlqcUUzZF9OVW5aWnhUTmxROVBFTHhtSmU3d04?oc=5",
+      "publishedAt": "2026-12-09T05:26:09.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "[기획]반도체부터 냉각까지…삼성전자, AI 밸류체인 넓힌다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "69ca7ec2a35acb26",
+      "title": "메모리 초호황인데...삼성전자, AI 반도체 '가수요' 가려낸다",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95ZjYwa2tKNFRvdlpWUnVGS2o3Q1BsY0RDLV9kUGNvQlZ4Si03d2dIMm9Za2FaT2luZm4xU3l0ZXhKSzRWaHd2aHhIT3lrbFc5SEItc0ZMUjFkYnNa?oc=5",
+      "publishedAt": "2026-12-09T05:11:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "메모리 초호황인데...삼성전자, AI 반도체 '가수요' 가려낸다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "167222e2d67ba9d9",
+      "title": "'두분기 연속 적자' 삼성전자 DX, 19조 들여 모덱서스 인수한 이유는",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBucHhIZlFNa0VkRmlWX2dDcTM1Y3hQejVQRGFhZjZFblkwNU1qeTdSRm1MQUVZaUdycEhFc2pEQUtjcU1KM3JVSm5LbTNTTkZYcGRlOFc3aXcyMzBRaVBNQ2tkRGNxQWhNbURHRzBRdjI?oc=5",
+      "publishedAt": "2026-12-09T04:52:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "'두분기 연속 적자' 삼성전자 DX, 19조 들여 모덱서스 인수한 이유는 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "4c4d28029a8f2785",
       "title": "삼성전자, 미국 냉각업체 모덱서스 19조원에 인수...AI 데이터센터 승부수",
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQldvUGdkaWtlYmJTbS1FM0VJWldVNVc5dVRSNEtlSmdoU0FXUkNWSmZXZVJSeUotanh3VHJUUHNXUk4xN0dsdWRsalVrQlJTQkNQR2ZoN1V2bkxoazNCXzlhSFpFUXhKVjhEbFRmRWJkRDFyUEhJMF9BU3I3YndOWE1GSQ?oc=5",
       "publishedAt": "2026-12-09T03:17:16.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -69,12 +233,12 @@
       }
     },
     {
-      "id": "0c7020ca0e938070",
-      "title": "삼성전자, 美 자회사 19조원대 유상증자…M&A 재원 활용",
-      "source": "아이뉴스24",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1taFlheVdXSHNBdV9Ma0hJTVRTbl85d2lmNzdkRmpNYlZGblFmdWFFa2pnUU5DSWI4TDBVVzRFMS0zMXh1Nk42Q2FjVQ?oc=5",
-      "publishedAt": "2026-12-09T00:39:26.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "id": "ffb44fb31a36d840",
+      "title": "“반도체 슈퍼사이클 벌써 끝?”…목표가 반토막 속 삼성의 19조 승부수 [이슈+]",
+      "source": "에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzbDJncnhJVGRWcEF0VllmSUNPYW9WRjU1UjJYYnJtdHFWaEhHZkZxRjlyU1Zpd3ZhdFVHMi04VVctMHJCV2FlZWotZlgwdE1NV0RhZUxhU0daV2s?oc=5",
+      "publishedAt": "2026-12-09T02:27:11.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -85,8 +249,8 @@
           "ticker": "005930"
         }
       ],
-      "summary": "삼성전자, 美 자회사 19조원대 유상증자…M&A 재원 활용 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "“반도체 슈퍼사이클 벌써 끝?”…목표가 반토막 속 삼성의 19조 승부수 [이슈+] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -96,12 +260,41 @@
       }
     },
     {
+      "id": "39920617c4e787a1",
+      "title": "정부 부정 기류에… 삼성 평택 반도체 ‘전력난’ 우려",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0NyVHFNaDkyVHRFS2lhN1p0MHQwWFl6XzUybUJpZl9ieTZkaUhpejIwVS0yMzJuVWtCblBJU1dKLUVoZjRDeHBnRXl3aW9HYVBSQXdjRlZGLURVS3JoZDFkN0E2ODJuR3QzQTF6cTV6OVpndEJuQUpXSHRqOWs3aFE0ZkxXdk1tYVl0REE0bw?oc=5",
+      "publishedAt": "2026-12-08T16:03:17.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "정부 부정 기류에… 삼성 평택 반도체 ‘전력난’ 우려 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "confidence": 0.63,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "우려"
+        ]
+      }
+    },
+    {
       "id": "3c27e21437166705",
       "title": "삼성전자, 일상용 안경에 AI 입혔다",
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ibXNwWl92Vm02YklIY2lBVEsyVGZLQU12dGpwbFdEYVU5cDhWWmhYeHJNTVZxZ09qODVuVUJQa2RrV0tockwtMUZYSldHV3VzdWxjSEN4YmNXbkpuQzNvTHVLRDdQUQ?oc=5",
       "publishedAt": "2026-12-08T15:00:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -123,12 +316,39 @@
       }
     },
     {
+      "id": "71effffc7879f509",
+      "title": "[오늘(8일)의 사건·사고] 음성 공사장 화재로 작업자 사망.. 삼성 반도체공장서 6m 추락",
+      "source": "한국재난안전뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1veHQ5cWE0SGRjLUJFNk1PVG5udUpwUl9HcURILWZKU3F1SGNSYmNOZktlV2d1bVBVYTgwWHRIWWt0bUM5eEJUakpFdWZSYXBwQVNtZ1BGazZISWNLQUE?oc=5",
+      "publishedAt": "2026-12-08T13:28:26.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "[오늘(8일)의 사건·사고] 음성 공사장 화재로 작업자 사망.. 삼성 반도체공장서 6m 추락 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "074aebf9fdd1f0db",
       "title": "삼성전자 평택캠퍼스서 청소 작업하던 하청업체 노동자 6m 아래 추락",
       "source": "MBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoOGFUY3A2N2I3MnQ3eEZDNFVlUkQzZU5mRFBRSFowczBpYmx3M2FuZzU2UjJNTVd5SnFaZjZFWm0xTVZFanB2WWhoaldzT29FcDE1QlVVTFFPc0UtcENiNl9fNVNxaHNtTFlIVzBVWmh4QW1HNzgw0gF3QVVfeXFMT3FrRlFsZU1vTE1BQnR3QUlxSUc3UXRXSERpMnZTanFGTC1HbVNqakRtY1NLQm5jYVZrdl9PN1hOdFJNNmsya0FPOUFRR0tMTFhma3NfdEhSa2g3aE13M1ZSVlBlZmUxQXNtbU1RM2k5Wk96R0lxU28?oc=5",
       "publishedAt": "2026-12-08T08:06:43.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -150,12 +370,12 @@
       }
     },
     {
-      "id": "c3ff366b636d7591",
-      "title": "\"삼성전자 목표주가 44만→23만원\"…메모리값 정점 찍었다는 글로벌 IB",
-      "source": "파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbF95LWJoWU1aSi1mTTBOMDZlWjlvMmFGeHpGcFZLSWUyT3FObzlQR0hQb1h2VUIyVUJZMWk4SGNzbG1BUU9PZ0RvWmpEUmJSeVd1VXFLRkFadw?oc=5",
-      "publishedAt": "2026-12-08T05:07:34.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "id": "996aa3ce1362d891",
+      "title": "'연봉 1.1억' 삼성전자 부장, 성과급 얼마? \"14억 vs 8억 고과에 달렸다\"",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XX0M4b1JSMG9tUUZ3VG5UbDdEdGV3dFhrUFBvdlBHUVQ5N1owNzQ3UldPNWtQTF9NV05SRVhocldaWU5xelhNeUR1c1Fsdnp1Sm9pRkdnOVlYbmVWOHJrVmhqVmNPZnA5aG1vNdIBckFVX3lxTE9VMkx2MWxfYWNkYVQ5TzFyREZNQk5LWWktenZfODRHSzdremU4TnB5NnN4WThwb3F4c05YY2Y1ZEhlY2ExXzJoZ1plcU1HRFFGajduZXMwR2QwWHM2eWNWRjhJb01XTG1meUUyUkRDMl9zZw?oc=5",
+      "publishedAt": "2026-12-08T07:50:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -166,8 +386,8 @@
           "ticker": "005930"
         }
       ],
-      "summary": "\"삼성전자 목표주가 44만→23만원\"…메모리값 정점 찍었다는 글로벌 IB 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
+      "summary": "'연봉 1.1억' 삼성전자 부장, 성과급 얼마? \"14억 vs 8억 고과에 달렸다\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -182,7 +402,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
       "publishedAt": "2026-12-07T23:27:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -209,12 +429,39 @@
       }
     },
     {
+      "id": "b913003529a81693",
+      "title": "[심층분석] 반도체 시장서 존재감 더 커지는 삼성전자, 내년 변수는?",
+      "source": "굿모닝경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tWTRwRGRiSTlMaG5kcThadUkyTVdDSTZnSW0tTWxWajIyOUd3UVRjbmtnaXU0NU9nRFdhbE8xNnp4aUYzcTAwMkJpNF90NG1iSkNPRFAwVmhpX1ptenBqVHFEdVdFYWw4TWxEcQ?oc=5",
+      "publishedAt": "2026-12-07T21:30:00.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "[심층분석] 반도체 시장서 존재감 더 커지는 삼성전자, 내년 변수는? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "e0f1fc21211f4308",
       "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
       "source": "매일경제",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55bXRwZVloTnRndWxKWTQ1N0N6M0l6Y2RudjlQd090X2RjZG5KSjBqSV82NHJoZmVJR0JyZDh1WDJOWVZZd2RwTU5RUHZlaUdaWVE?oc=5",
       "publishedAt": "2026-12-07T20:52:04.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -241,7 +488,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wVHdFOWQtdVdJSDMxX3owVW1ITlJHZXo1cFBhQy12aFJwOUh3QkJRcEVxRVZkWGRkaV96amlWSUs0WkNTME81UVBqbmdMZw?oc=5",
       "publishedAt": "2026-12-07T07:31:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -263,12 +510,39 @@
       }
     },
     {
+      "id": "74654471f2e8442b",
+      "title": "삼성전자, SiC·GaN 전력반도체 시장 진출 '전략 수정'",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wV1FVRGhMREVUcmlBdC1mdXo0bU1VbmZobmFxS2p1eVdWNjVuNFBPdXA1clFXR1d3bDJmTEdfTFMxTEhoRlowdUJlZUdBT0VpMXNSa3hn?oc=5",
+      "publishedAt": "2026-12-07T06:07:07.000Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "삼성전자, SiC·GaN 전력반도체 시장 진출 '전략 수정' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "0e00d93c2e9fdc28",
       "title": "삼성전자 전삼노, 반도체 성과급 거부 “법적 대응”…DS 대의원 반발 사퇴, DX 위주로 재편",
       "source": "경향신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UWTlxaGRtNmlsMEFNd2sxbHZuNTZJd0tHM05sSVBLdWdwalJFUWZWVVFrdzYtaU5XX0xUYUt5RkY5aEhiRXo0MU44ZEdSeEpMTllxS3EzVU1Ddw?oc=5",
       "publishedAt": "2026-12-06T05:04:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "collectedAt": "2026-12-10T17:30:00.017Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -281,143 +555,6 @@
       ],
       "summary": "삼성전자 전삼노, 반도체 성과급 거부 “법적 대응”…DS 대의원 반발 사퇴, DX 위주로 재편 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "23c04f6a7a26b3f0",
-      "title": "삼성전자 ’전삼노’, 반도체 성과급 전면 부정…“법적 대응 나설 것“",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wQ3ZpTHF2aUQzeEVNTGVUYXl5ZHYtbk04d0FDOFA5VXhOdEhSY1I4OFB3Zm93OWJoc2I1dzRIS0JzTVd6WW5iVDdDcW1yZHNmbHFBalVsX1IwaC02UUktbHdLaU1RTzQ?oc=5",
-      "publishedAt": "2026-12-06T00:20:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "삼성전자 ’전삼노’, 반도체 성과급 전면 부정…“법적 대응 나설 것“ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "42372f00b1f32e43",
-      "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrM2N6bnFfeEhFZ3FvOW5nLWEwdmE2RmJSeTgwRDBWaEpMaEYxSGd0ZmZyZ2RsVnFiNDFFeHQtU3FnRkl1OWhWUnpHdXpXSjdWNzlYNkpfQjRiWTTSAWBBVV95cUxOUkxHR0FXaXhDWl96bGVTWGNFWERjdjdNcy1MMXdwbHVVbHNLMVJjX21wS2p4OGJKUHhWZEhhaHUzU0MtRzQwc2I5Q2RRZkttNXYyTG8wUzdsRHg1bFJnUEc?oc=5",
-      "publishedAt": "2026-12-05T21:13:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0718a63daba4fca8",
-      "title": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUzg3QlJJVlp5S1ItdHNWNmtSaUFDNDFtalZrMmFaVllJNk1qc1lvelY3OHdiSV90c1VWSGpDcGw2MmhZNjVnNFpDaVhXRmxxenRJOEZSMjBHTVlHRWZzclZONlhaOE9ZNktsbNIBckFVX3lxTE83bEJRR05vazJ4ZGMxX0I0YzY0amNjYnJxdnpuaXh5SUY5WWRzOWxRcGdSSW4xbUFQbE9pMTVaYkxqbWQzWkwtNzFiUkJFVnYySGpOVU1Fck5sMlJrSS1SY3MtYVd4c0ZwaElYZEViTjBVQQ?oc=5",
-      "publishedAt": "2026-12-04T23:13:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.35,
-        "confidence": 0.66,
-        "positiveTerms": [
-          "성과"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "8f97f22c9e4ac471",
-      "title": "\"삼성전자, 美 냉각업체 모덱서스 인수 막바지\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSmNYWGlpMExlOGlHd1R6WWJRRDJSbGo5Y3FRZE5QMWZwYjhxNVBHR3JicFFUVXNOS3c5R1lCdjlBTkR5dW1ZQ3hWRmlxTDBGM3pOMUhzYUE1YmPSAWBBVV95cUxNVk0xMUw0bk1NQXVvVmVhLXNCR2w2WXFueHJaOWttT25RcE9rTTA1MmNnUjNrQnM5TFAtTFJ6eDltNlA5RHdYU2NtSE43a0RsUGVSVWxmSnZFc2g1c2FQSWs?oc=5",
-      "publishedAt": "2026-12-04T22:16:45.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "\"삼성전자, 美 냉각업체 모덱서스 인수 막바지\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "b3b9a56c134daf67",
-      "title": "삼성전자, '구리선 대신 빛으로 연결'…4나노 광엔진 첫 구현",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiYjhDNlduNEQxYVdZdlBUQlJQRlp4cEwwb0VzN1dOOWRDMjR6c0lxV3IyMWRoc3lkT1k1dnF3ME54SllMLXVEZFphRkc5Q18yOUVUUTBzd3FCMWJkNDB4aTBocEs?oc=5",
-      "publishedAt": "2026-12-03T22:00:00.000Z",
-      "collectedAt": "2026-12-10T01:12:04.837Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "삼성전자, '구리선 대신 빛으로 연결'…4나노 광엔진 첫 구현 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
