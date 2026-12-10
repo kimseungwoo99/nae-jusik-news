@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:22:31.756Z",
+  "generatedAt": "2026-12-10T01:12:04.837Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,20 @@
     "name": "삼성SDI",
     "ticker": "006400"
   },
-  "dailyBrief": "오늘은 기술 및 자동차 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 산업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "삼성SDI, 대한민국 기술대상 '대통령상' 수상",
-    "삼성SDI, 고에너지밀도 각형 배터리로 韓 기술대상 대통령상 수상",
-    "삼성SDI ‘전기차 고에너지밀도 배터리’ 대한민국 기술대상 대통령상 수상"
+    "시높시스, 삼성SDI와 배터리 제조 시뮬레이션 협력",
+    "‘대한민국 기술대상’에 삼성SDI·LG디스플레이",
+    "[포토] 삼성SDI의 전기차 배터리 셀"
   ],
   "articles": [
     {
-      "id": "f060494bbf2dfa56",
-      "title": "삼성SDI, 대한민국 기술대상 '대통령상' 수상",
+      "id": "bf7a5f4a23fc0b85",
+      "title": "시높시스, 삼성SDI와 배터리 제조 시뮬레이션 협력",
       "source": "디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GSkdNaG81TlM1OEo0ZVp6eVVQMS1mY19LYzVsNjdNLTJPOEpHQzc1emRzZWg5LTdTakVrTmNKSTZ3Qkh5dE1FbzJQS3RkSDRpQ0VGekliT1lyTkNZQllDUE84M0F3QQ?oc=5",
-      "publishedAt": "2026-12-09T06:04:27.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1N0JMLTVfaUJWa2E2OWpuZG5PMFVqc0QwM0c1TEJDeU9DZmJVVU1PNTZBeHFoVlBkUm1EOUlIX0RBZEM0eG1KWXd0bTh3VHBVZ0NJTDh3ME9ubHRBYWZQaTFWLVAzdw?oc=5",
+      "publishedAt": "2026-12-10T00:43:32.000Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -31,8 +31,62 @@
           "ticker": "006400"
         }
       ],
-      "summary": "삼성SDI, 대한민국 기술대상 '대통령상' 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "시높시스, 삼성SDI와 배터리 제조 시뮬레이션 협력 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "d866adcf58c66d24",
+      "title": "‘대한민국 기술대상’에 삼성SDI·LG디스플레이",
+      "source": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pRkJERU9fUWp1ZHpNc1hTbWNXSWN6N3F4RnlKU0FjcUJBUEVVdnE0NHIwQjUxSXI0Tml2ZWRKbHZrSF9VSlFPYUNsejhpdDNkVjJGTkh1MHlOdw?oc=5",
+      "publishedAt": "2026-12-09T11:15:00.000Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "‘대한민국 기술대상’에 삼성SDI·LG디스플레이 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "3be43aa010752bf4",
+      "title": "[포토] 삼성SDI의 전기차 배터리 셀",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TVFB3emdhSXAySmQ0Y21mdDhSM09NVzZfcXRKZlI1dy1yVG00OFN4S2lCZUJNaG8zVGJXNjBRSXBLQ2QwNWN2UmNZc2ctZw?oc=5",
+      "publishedAt": "2026-12-09T08:12:18.000Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "[포토] 삼성SDI의 전기차 배터리 셀 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -47,7 +101,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMG5jZXh5RzJ3bjZZZ25BaS02VnlCSUFINi0yMUh1VmpST0w2NkZiSXJLZG03TkpTb2dSMzQ1SXdjSF9hSS1UU0RmQUNHZE92WFBXdlIyOTZ4bVV0cThqLVlPbkswdlFHM1NMVXJVU2JJZEVWN2JyWHhVeGMtSzZlSzZ3?oc=5",
       "publishedAt": "2026-12-09T02:36:37.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -69,12 +123,39 @@
       }
     },
     {
+      "id": "e0222826b22dc223",
+      "title": "삼성SDI, 차세대 배터리로 대한민국 기술대상 대통령상…LG디플은 국무총리상",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45Zi1WV3pOUm1sVkh4Z2hZbVJSOFlhSTlObEdWdlNPazVyMkUydDVXQlVfQjB1dGZLWUZQbGdyUFJSUTQyYnVoenZZV014TXIxOEZfbHF3aUMxSVpCV1lsdHY1QWtSd2M?oc=5",
+      "publishedAt": "2026-12-09T02:31:00.000Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "삼성SDI, 차세대 배터리로 대한민국 기술대상 대통령상…LG디플은 국무총리상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "92aa445860b27f73",
       "title": "삼성SDI ‘전기차 고에너지밀도 배터리’ 대한민국 기술대상 대통령상 수상",
       "source": "한겨레",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rU2poSjBSdWNOWmpUVF9aaEZKVFZCX2xSZ1ZJMElabHFacVp5cXRJNmd1S2N6dHNNbVdXMVJEN1FORFJxVEQwMXk2ZmtYMUFFNExqdVkyUDdmQjg5aG13aW1B?oc=5",
       "publishedAt": "2026-12-09T02:30:00.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -96,39 +177,12 @@
       }
     },
     {
-      "id": "7a64a75be80835c3",
-      "title": "삼성SDI, 차세대 각형 배터리 기술로 대통령상 수상",
-      "source": "스트레이트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00SHp0dlhnaUJzRnJoa24tMGdPUjBSOUM1bDV6YWl2UFhTRS1RaTBUWXBKODlfRWstcTdVVk13UUZNNzc1OFFPOVdtSEpMVi1GLW95anFRSXdKR1dZdFJmanUwVXVaRXBnZmdLcVFJcmFyWVXSAXdBVV95cUxPS2dsNDJLSkxTM1dRdzdSclVRT3kwaHF4bEhDSlhDSndsOVhLdHhIYlNLU01fOVFxdTBhTVZQSEpPaFYtNFg2c0RBWVNqa0h2OGtWQ24wU25DMXFhSnFoSEhOQTB3ODNxM1BsQURJTkdGaDJmYU5MOA?oc=5",
-      "publishedAt": "2026-12-09T02:02:14.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "삼성SDI, 차세대 각형 배터리 기술로 대통령상 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "5783b97fe907bb6f",
       "title": "삼성SDI, 전기차용 각형 배터리로 대한민국 기술대상 대통령상",
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ISnlQNHJYcEtDMFZ1TjhaR1pBNjdQdXZyeG1pbUJmTTk0YUhjdlZLT3pjeG96VDF0Um9QcVFtUzM0YkVnSlJxY3RlUGdwdWhpY3hHU2xjeDliTkw2TnIwUDg3YjQ?oc=5",
       "publishedAt": "2026-12-09T01:58:18.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -155,7 +209,7 @@
       "source": "한국금융신문",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aWHVKamJrSGtSS2RBY0V3M3MydVVndThneXY0enBuZU15VmgzNFVySUpxY2JwMHd4ZS1KQXlzVFhJTnBWOEZtVVVmYkk3M212RWlDNnU2RW9Vbm9Ham1JUHY1NDZicHNoNlhjVkxZbzNBMkd2a21QNGY4bV8?oc=5",
       "publishedAt": "2026-12-09T01:09:04.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -182,7 +236,7 @@
       "source": "뉴스토마토",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtZERqdDQ1MkY4RTcteW9tb2RpR21Sbm1obXJOS1Y1UmkyekZZWXg1ZTdXNDVBRHVUTTJ3cWRFQWc1a3hDbjZDRDVOS3I2clVxR1l1dmloc2Z6RDdEcmxzSw?oc=5",
       "publishedAt": "2026-12-09T00:35:11.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -204,12 +258,66 @@
       }
     },
     {
+      "id": "af38a9d15981431e",
+      "title": "삼성SDI, 전기차 배터리로 대통령상…삼성D 이주형 은탑산업훈장",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xMlhWUE5ZSVN2ZDZMWUc2ZDlWZ1NHMmd0ZW5OU1lENlgwOVJMVDVieTB2ZU1uX3FTbWZPMUh4Sm1JX25HSHhFWlJ1NG9qNkp2ZHNOTlFVODlPNGVidXVCLUt0QlBicTJndHNDVnJmSnFxUmM?oc=5",
+      "publishedAt": "2026-12-08T23:52:25.000Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "삼성SDI, 전기차 배터리로 대통령상…삼성D 이주형 은탑산업훈장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "226dfd37455adcfc",
+      "title": "삼성SDI, 차세대 각형 배터리 기술로 대통령상 수상",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpYlZGdEpKN3JuZXVrT3VJZWttVDNBbjk0ZW9KSmhjY1RkWG9LYUloUDVaTHkwZzFvMzQ4aUlTSjRONVRpd1lBdnZuZzhkLXRWdGE0OUp5d1hvaldp?oc=5",
+      "publishedAt": "2026-12-08T23:52:00.000Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "삼성SDI, 차세대 각형 배터리 기술로 대통령상 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "642290dadaec4f19",
       "title": "헝가리 환경장관, 배터리 산단 용수량 비판…삼성SDI 여름 식수 50% 감축 사례",
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZzQxWllkT2doY29aVnN6TlpwRHJDMFRlUlNScmFjUnRfN1FTZmdkTE1ZempNczBjOGdoeXdPVzFfMkxBMHZ0TjUxbFRkaG16X29RWmpVR2dUeVNWWW9BSFR6ckhZOUs4MmV3eHNVM0oxeGdZVHNvcUlHdTN2X2xPTUZ3?oc=5",
       "publishedAt": "2026-12-07T22:40:17.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -236,7 +344,7 @@
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jZEh2NWVURkR5QWZCZ3QwUEhVcGs5R3VxU0xzWS1kOVBtNnl6a2daNVgzNk1waEtMT2xHenEwZjRfYlVQMF96bDJzNXlvemlCWlZDTEJZT2RoT3gxNC1fbk1nbTlnby1tT1RtNkZWT0VuNTFV?oc=5",
       "publishedAt": "2026-12-07T05:34:21.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -263,7 +371,7 @@
       "source": "더구루",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nODZoOVJXUkpWXzNvZmxSbTUwbWJEaVNtOGw2MkNKM0hYai11X1pKSFpCcFJnUFI3TXpTbUlXaXdsT0MtVzcwNFVIalZJdTFXWDJwdndWSjIxeDZsTFE?oc=5",
       "publishedAt": "2026-12-07T01:35:47.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -290,7 +398,7 @@
       "source": "Daum",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Sa0VhZFF0WGlWdkY0djBORGhpaldIbXU4U3NDbFBDekwyZkdWaFdEYjJzVi1GNWlJSlBIODNzRkVCM2lfV3c?oc=5",
       "publishedAt": "2026-12-06T03:25:22.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -314,39 +422,12 @@
       }
     },
     {
-      "id": "c3fcb30cd6ebea13",
-      "title": "삼성SDI 연구원, 백혈병 사망…반올림 \"발암물질 노출\"",
-      "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTWGFaTmphNUVTMG9NVnVBMDRXel9WTUN0Q3JDZ0VXWkE4QVR0d1NnWWlSQ1hjYkVoS3pjYVR1UkxVcV92MzlaMk0tQlFneWFpR2pzVw?oc=5",
-      "publishedAt": "2026-12-05T13:03:50.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "삼성SDI 연구원, 백혈병 사망…반올림 \"발암물질 노출\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "22eef2a23fefb6c5",
       "title": "삼성SDI, 美서 LFP ESS 솔루션 첫 출하···수익성 개선 속도낼까",
       "source": "시사저널e",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xODdVOE1BR0hlRUtnX3E3SnlJWVRLbDhFeHFEU2lYM2RDUDJ2Vkducm84SEdWOWEta2xOb3NjWU9VdmdiMnhST1dxUVowVExFZGEwWjFmYXI3bVVkUjI2SUt2SXdIOXppNXJ0VmZ3U1NOQdIBdkFVX3lxTE43cVo2RXcyZW5DTFBlSXhxSlg1SkQ3cXlGaGFETHJXcHNtaGJhd1ppNXhJODBZQkhsdkpaZHRoUHliNEJDVXNSX2k2QzJJbUtuSU16NnpEMWZGdEJvbVQ2UGFuWGgyTWdKdFRtWldfbXpMXzBSWVE?oc=5",
       "publishedAt": "2026-12-03T06:52:46.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -373,7 +454,7 @@
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Oc0p3Qmt5RFBXZTM1NFVUdy1EcnItUFNlWlBfNWg4TklWdmlxYWZ0blktaTB3TU9wS2NPbVpzT1AzZ0xveENPbkNWVWExRHh6bmhUblIwTlJ5NVo0U2pvLXRWM28?oc=5",
       "publishedAt": "2026-12-03T05:45:22.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -400,7 +481,7 @@
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PTTdaUHA5Yk5VcHV6UFpCYkhad1NqaUx1dXBvMDU3OG9ZcGlUSV9CVXc1eG94aUlHRjRiX0paTHdJWklEWVRlS1BuSElxMW1Xdk1oTXJ5MDB1MTJOUzdpdERGRk9idw?oc=5",
       "publishedAt": "2026-12-03T02:54:35.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -427,7 +508,7 @@
       "source": "기계신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tZ21jUF9VUC0zc2VKMTlMQ2pURmViWnNwc0NfOGVfUWlqRlh6MkYyYTJmYU5YRnROMDdPVHFKZ0FBdU9rOGdsQVNFQ3hTbVVqdXZ3bFVVd2IzTDlHSHl5UmVmVkFCSkk?oc=5",
       "publishedAt": "2026-12-03T02:20:17.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
+      "collectedAt": "2026-12-10T01:12:04.837Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -439,87 +520,6 @@
         }
       ],
       "summary": "삼성SDI, 미국서 첫 LFP 적용 ESS 솔루션 ‘SBB 2.0’ 양산 출하… 북미 공략 가속 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "2b9e6ea8870a8a0b",
-      "title": "삼성SDI, 미국서 LFP 배터리 탑재 'SBB 2.0' 첫 출하",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DWWlmLW1LU1A1cFpsaWVGSTB0ODlmc0pVLS0zS25CNXpkbEtIWmVPQjh1RHJwbXBqSExwUUxrbjV4NEZGUXQ5d3JmN3pId1N2R1JzQTRjZXFYcV9JMGhUcUF2cFg3OExHZTAyatIBckFVX3lxTE45TUpUZXI4ZXNnWThLWW54TkgxcmxJRzM2ZjVTcmJNTmpYN0VkZEV3Y3pLdmgtcnBqV1V4ZUI2QjJkWjNTQnE5OUNlblBlZU1WVTRVNk92YXh2SVNWV19YVVZKbmZEcm9zcDkyTzgxbG5fQQ?oc=5",
-      "publishedAt": "2026-12-02T23:40:18.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "삼성SDI, 미국서 LFP 배터리 탑재 'SBB 2.0' 첫 출하 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "45e8bde449359f3d",
-      "title": "삼성SDI 울산 투자약속 속도 조절하나",
-      "source": "울산일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qeHktNm9fTnh5aV9tSTRnS1NXY2o4aWhYeEJaNFBFSnlXOEh4a0Uwb1NWMHloclBlUjZhVm94NndORmVNN0NZelpIbzdiSFBGdURHMGVMWkRwNXhjZ0R6bTFXUjdBMGNXUjlOcmln?oc=5",
-      "publishedAt": "2026-12-02T15:03:30.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "삼성SDI 울산 투자약속 속도 조절하나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "dbe5242de2cccdf2",
-      "title": "中 꺾는다…삼성SDI, 수명 18배 무음극 나트륨 배터리 독자 개발",
-      "source": "한국신용신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlaVU4NENJU1R1MzJLcFBpdDNPdUpsdmtTYWZ6VUNhbEoyRzV0dmhOOFBHTlFzRzRtUXVsTlIzMkNFRWNBeE9SZlB5dzdxZzVfTnBIQUJnSkVGWGFDNkFScDk2ckJ1dGc2X3ZN?oc=5",
-      "publishedAt": "2026-12-02T12:29:00.000Z",
-      "collectedAt": "2026-12-09T07:22:31.756Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "中 꺾는다…삼성SDI, 수명 18배 무음극 나트륨 배터리 독자 개발 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
