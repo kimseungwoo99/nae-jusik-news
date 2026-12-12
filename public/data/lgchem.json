@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:52:20.358Z",
+  "generatedAt": "2026-12-12T12:02:20.877Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,103 @@
     "name": "LG화학",
     "ticker": "051910"
   },
-  "dailyBrief": "오늘은 반도체 및 투자 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기술 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까",
-    "구미 `이차전지` 소재공정지원센터 개소...구자근, LG화학 투자, 국비확보 뒷받침",
-    "석화 재편 시한 22일 남았는데…LG화학, 여수·대산 연내 합의 가능할까"
+    "희망친구 기아대책·LG화학 '대담해', AI 시대 문해력 격차와 읽기의 의미 조명",
+    "구광모 LG 회장, ㈜LG 지분법이익 반토막…LG화학은 순손실 6000억",
+    "[2027년 업종별 전망] ④ 이차전지, ESS가 전기차 제친다"
   ],
   "articles": [
+    {
+      "id": "64ff88fc6fb4b5ec",
+      "title": "희망친구 기아대책·LG화학 '대담해', AI 시대 문해력 격차와 읽기의 의미 조명",
+      "source": "브랜드브리프",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12ZjJxWS1yREFKYmdDRTB6UUkzaGw1YXdGZEFyZVNSTUYtTVQwWmF0eEQtenoxTGp2ejh5SHhuQkxleUNCTTQ0Qlk0UjRFUXhKUDF4NFJmdk01U0hWQzF1UURGTkl5bFJoZWNTajNLVkhjRDRDd0FhM0JZdjdOQQ?oc=5",
+      "publishedAt": "2026-12-11T04:49:30.000Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "희망친구 기아대책·LG화학 '대담해', AI 시대 문해력 격차와 읽기의 의미 조명 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "cd4b7ac626ce2323",
+      "title": "구광모 LG 회장, ㈜LG 지분법이익 반토막…LG화학은 순손실 6000억",
+      "source": "CEO저널",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CYjlTajBXVGlsTFVyWHhNSW94WjFsUjNjc2RFU3cwQW83N0ZkS04yZnlJdlJfX0hwaDVTajJZeFhjNHR3Z2luaTFjZ191RkdUTlpUS3JIdHZpNjZON0l2WmUzRGtzaUnSAWtBVV95cUxNM2htRzgyUldDOWtYSXJmNFI5Uk9kZkdGb1Z6T0o5QXdXOTFLNWNIY0tOcjBCbjhWZ2huOGhueV9LR2o1ZEt2WEhCTGhXa0Frc1RIYzI4YUtFRktQUVdxYWNDRWs5UWZIVkxnOA?oc=5",
+      "publishedAt": "2026-12-10T06:50:00.000Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "구광모 LG 회장, ㈜LG 지분법이익 반토막…LG화학은 순손실 6000억 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.52,
+        "confidence": 0.74,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "적자"
+        ]
+      }
+    },
+    {
+      "id": "45bb9a4b8d43febb",
+      "title": "[2027년 업종별 전망] ④ 이차전지, ESS가 전기차 제친다",
+      "source": "오피니언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04WFJfSDFJaE1RdkVJeGFjR0JfbkdUWkNYUWVTYUlGZzJSWDhwOWdYMUp1TjM1eUdiLUpxSzhwdVJXVWROOTJvbHRmT2tqaTRpY1djRnF5VklpaUltVEtBVUhfaGhvc3ZBaU4za1JSblZMZw?oc=5",
+      "publishedAt": "2026-12-10T05:54:14.000Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "[2027년 업종별 전망] ④ 이차전지, ESS가 전기차 제친다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "f24624f757150882",
       "title": "반도체 주춤한 사이 기지개 켠 2차전지株…ESS가 구원투수 될까",
       "source": "매일신문",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2WUgzN05BLUt2NFFDRWNXcVMtZVlQWnR5Vi1nekp0WEJhM19zbllXYlNDdWUwV3doeVIzY1VYUFdtT0NwRjUyNkVITWdZY0hEaEl3cHlOTjhrVHFITkkzdkJB?oc=5",
       "publishedAt": "2026-12-10T00:56:10.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -47,7 +130,7 @@
       "source": "경북정치신문",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FZnlVdGNxbW9FZzNjS3VKaEY5SnIza1ByUklZWUlrU2R0QW5iSGl2cVJzOVpqUWVWVUduNXd2RmZfMWlCXzVTVGJTeTg2TE50elJqQ1h2c2NMR05kQWVR?oc=5",
       "publishedAt": "2026-12-09T07:27:00.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -74,7 +157,7 @@
       "source": "녹색경제신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HS2kwN0dDaGNvVWNCc3JZS0JEa3F1V3FOUGVreUdiUzFOaUJpYTRKRkRGQ19NWWR5VDZ6VFdxcjN4bmh0clBDX2Iyb2RHZkRfMTNKcS13b2wzcXdsRGlZWjhzVXFBbXN0?oc=5",
       "publishedAt": "2026-12-09T02:15:32.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -96,39 +179,12 @@
       }
     },
     {
-      "id": "2c6af9f491d1583f",
-      "title": "전기차 수요에 ESS 변수 더했다…LG에너지솔루션·대성하이텍 호재 들여다 보니",
-      "source": "핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnVHRMQklvOU9LYzFKd1FzTmpTZnBpR2Q2S3hYNGZlSkRwWmVPZzV5b2NqV3FJY3ZnYU1oeWlldGlERWpiM0JHR3M1Yjd6cVo4LU5mUnEzd1VNbS0zOWtVaUw3QXptN3ozS2FaaDh1NFNhOTjSAXdBVV95cUxOWm5hZGtiLUV0UnVENC1semFlZEZ3Nm1Cd1NGaWpEQXFQaE9GQkxNLUlyOVg1QWFMUGN6dGQ3b1dQSHhWbE9SZHN0UnlpMkszYmlFTkZadmpGMkNTSUlvTVZmblUzY1E0UVpGdjVxVDU2NmNfbnA4Zw?oc=5",
-      "publishedAt": "2026-12-09T02:10:40.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "전기차 수요에 ESS 변수 더했다…LG에너지솔루션·대성하이텍 호재 들여다 보니 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "8758bdbef03d7965",
       "title": "LG엔솔 해킹사태에 긴장한 K배터리, 패권 경쟁 속 기술 보안 비상",
       "source": "뉴데일리 경제",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbm1jNGJNUFpBeklOU0lIeUp2SnZiaHZuWVVfS0pScnQ0T3RxOHd2V3Q1UXNBUXI4VUtNdVI1MXpMX2dTMnJYMExObWRvZktMR2o0NTJZd3lUbFVpcHRXT3VMWkxmY0dKN1ZyTHJWOEZfaVFHRzRfSUxoREJ4Q2p1YtIBgAFBVV95cUxQbm1jNGJNUFpBeklOU0lIeUp2SnZiaHZuWVVfS0pScnQ0T3RxOHd2V3Q1UXNBUXI4VUtNdVI1MXpMX2dTMnJYMExObWRvZktMR2o0NTJZd3lUbFVpcHRXT3VMWkxmY0dKN1ZyTHJWOEZfaVFHRzRfSUxoREJ4Q2p1Yg?oc=5",
       "publishedAt": "2026-12-09T02:03:09.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -160,7 +216,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ET1AxVWhCNktPMFBJNGNrbkVmWkprZ3VnOE5kUHVCbWtoRmFwZGU2MjB5NnYtSTg1SENvem5NYjlvOUdHRk5ld3huWTVlOFZVMWw1VGNHTTgtdjRqVFdXUnBlWDBhLWhvOGRYdHcwRXJTVTYwVjRz0gF3QVVfeXFMTkRPUDFVaEI2S08wUEk0Y2tuRWZaSmtndWc4TmRQdUJta2hGYXBkZTYyMHk2di1JODVIQ296bk1iOW85R0dGTmV3eG5ZNWU4VlUxbDVUY0dNOC12NGpUV1dScGVYMGEtaG84ZFh0dzBFclNVNjBWNHM?oc=5",
       "publishedAt": "2026-12-09T01:44:05.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -189,7 +245,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCOW1Tc0Q5c1FaeDVCekJYTTlJbEhuTTFiS3RIbk1hYzJDV3QyZWRmLTNTYmlsOE9ZYzFEUktMX1lPdjJRLUhqYnpaX1pFaV80SG9fNjJpbU5ta2RW?oc=5",
       "publishedAt": "2026-12-09T01:17:00.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -216,7 +272,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uQVo0VkJEQXN5eVB4NXZVVkFGcEhwWEdGOU1xQjVqUFR1SUxRYmxBMzFOUV8ya0N4YzVoWGEwSVdIdm5BZEpTdUxaRVNEUTlpMDNHaFpQVnJKR2g0WW40bGlBV2Rab3Y1UkJxMllTMko4RHPSAXdBVV95cUxPMmRmSDdES2VDT0l4TzVzZllKU3ZwdWlJWkdZb1RmV2xsbnVtNVNwZzVZVUtmeUl6SkMydDBHbEJhbTh3YVhLS3pvWjFteHhjNllqb0l3VXFjXzdwajU5R3VzQmRxNk9ueUM2THJSY1plRHk1bHBiZw?oc=5",
       "publishedAt": "2026-12-08T10:41:08.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -245,7 +301,7 @@
       "source": "톱데일리",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SVzJLV19ORkxJdGY4ZU1PY1Z4SDZ5eGY2WTJNZGp1T2ViODhicjFza0R5ZmVZanRySVpWZ3d6ZkN4V0MwQi1Ybm55clNYZ3R4?oc=5",
       "publishedAt": "2026-12-08T06:41:00.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -272,7 +328,7 @@
       "source": "MEDI:GATE NEWS",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aY0NUTXNkdmNDblg1THFOdEdCMllYTk93WWpsRXhJZXcxTXpySFlobGtFQW1FTjVyQWZyZ3FRM3dpTERLZmN4RGJ1MUVEcmpjQ0E?oc=5",
       "publishedAt": "2026-12-08T06:36:55.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -294,12 +350,39 @@
       }
     },
     {
+      "id": "5e8a4af5234d0d8c",
+      "title": "LG엔솔-이랜텍, 2조원 규모 中체리차 배터리 팩 첫 공급",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hVDBfNHowYkMydFJ1TWt3bGpGSWxHU3RnZzAwMGZLN3FyY0RBTnZzRTdWMU42cUx1eG9SaXRtUEF5NEN1ZEFRblo2Ql9TeExvU3dSVXdYQTJwd0xTYUxYdEQ0ZVRYUQ?oc=5",
+      "publishedAt": "2026-12-08T06:30:12.000Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "LG엔솔-이랜텍, 2조원 규모 中체리차 배터리 팩 첫 공급 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "527c0d87100de89b",
       "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감 [종목 NOW]",
       "source": "파이낸셜뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBINk1Cd1pfM0E5LTVLVWdGNlB4X2Zxam5xdXloaW8zMUFLQjJLLUNFY3ZNLXpzZUdIV2k4OHFFaWU0c2ZkNWRfcVZzSER4ekd0NTItMldMUmlRdw?oc=5",
       "publishedAt": "2026-12-08T06:05:25.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -324,68 +407,12 @@
       }
     },
     {
-      "id": "8c79663578bd78f5",
-      "title": "전기차 시장 회복 기대감 커지나…양극재·배터리 장비주 동반 '부르릉'",
-      "source": "핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YcTMzenM3MVRjb3B6WXRrNE9sNHJSQVlfVTduTERxWlMzRVktdDVydEt4eWw4VHVzTFIwdUZ2SVBud2FPQ2tNTUFkT1R4dzZqWnNmZnhwT0ZKMmVnZlB6b3FuN0laV3ZXRTdkc3pvVl9EbnBtRXRZ0gF3QVVfeXFMTVhxMzN6czcxVGNvcHpZdGs0T2w0clJBWV9VN25MRHFaUzNFWS10NXJ0S3h5bDhUdXNMUjB1RnZJUG53YU9Da01NQWRPVHh3Nmpac2ZmeHBPRkoyZWdmUHpvcW43SVpXdldFN2Rzem9WX0RucG1FdFk?oc=5",
-      "publishedAt": "2026-12-08T05:15:34.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "전기차 시장 회복 기대감 커지나…양극재·배터리 장비주 동반 '부르릉' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.28,
-        "confidence": 0.62,
-        "positiveTerms": [
-          "기대감"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "cb33bf9036acc19b",
-      "title": "[BioS]LG화학,獨머크 심혈관질환 치료제 '콩코르' 판권 도입",
-      "source": "이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85S2xpZHhpZ1g0OEtQQTFvQkRTU1NLMmxTdDQwLXBPZkttWk1uX0x4OVplQjRUaUVYbVZvSXFSOUM4Z0xLMXNmcUtudWdpWFBXR3hxcg?oc=5",
-      "publishedAt": "2026-12-08T05:01:00.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "[BioS]LG화학,獨머크 심혈관질환 치료제 '콩코르' 판권 도입 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "b2a494b98e64188a",
       "title": "[리더십] LG화학 김동춘호, 비핵심 털고 ’성장축 대전환…미래소재 정조준 By FinancialPost",
       "source": "Investing.com 한국어",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xeHpZUmktc25EZ1lob0NFMVVfajM2Tm9jempmNG9YLVlsMlZPUk04azZ1TFBvWTM3Vjl5WVQ5b1pjdU9GbDdQVWpLWVdmazVpLWhjRjQtbU1mQmNuZ3B4QXNLV2NtNEJVQUN3TlZ4d0Y?oc=5",
       "publishedAt": "2026-12-08T03:06:00.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -412,7 +439,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1RuYkNLdk5YUEh3X3hmTFZxZjN4YmU5MllOVmgyQU1VczlFd011WUxlaWF4LUFiTENMRHV6NHRROTRYMHkzTmFFWTdpMDZVaW4wWFgzS3M5dTdibzAxLXJCNVVzUEY0NlA4bTBjNFl5c3BfclFPN251NVZjcmpmNGlnb01ZVjTSAZsBQVVfeXFMT0R5dVk1OHhYNTVqWGZNWWdnaC1KRG93LUJpSi1SSEtFQTZPSnVqOTRMV25GWjVDbWpfdkNyQWlwMk9mNE1maER5Mk5EanhhWjEtaEp1Z0JvSzVrVUN4TDhBcTFfXzFXaEM3aEZIdEFSZkdJbnNyYVFIdWtSZkUxTU9qcVhQYTRqYlhuanc2TW80VkZEeHN6d0ZOWHM?oc=5",
       "publishedAt": "2026-12-08T01:37:00.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -434,12 +461,12 @@
       }
     },
     {
-      "id": "fb556973098578c5",
-      "title": "LG화학, 한국머크 '콩코르' 품고 심혈관 치료제 경쟁력 강화",
-      "source": "약사공론",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54REdvNnpVS1dKaUxWTDdHSnlkY2Z0WG55dmw1bUlRTm1LbG5xQUtLY1haNFhhRnU5dkJ4QVdlSzF6X21jb1ZOTE5IWWh2YVNaeDFxcTF2NnByVVhwamdVVll6bTd1SU9BY18wSQ?oc=5",
-      "publishedAt": "2026-12-08T01:13:28.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "id": "0889678ae733555d",
+      "title": "\"콩코르 국내 독점판매\"…LG화학·한국머크 '맞손'",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12WFJCdGlGZy1sclZWSUpkaWFyZnF4N253VWNtMTZFcHBXZUxzZTRKUDRjYlktbU1Ib3p6N1dlc3dmUVVKME1CMGFPQ04yN0xRcER4Wl9ZdDhrZVE3dGN6edIBeEFVX3lxTFBUVkVtblh5RHdKOWhsSUxZVmcxVks2Nks4Q0w2NFBMOUhkaWZTdW13Z0tvNDI5a0s1elF0UFJVcldFYW1lOUxYaWNaRHd5NWstbmVGMVVpYXh2LWdhZ3hwSlZhU2F1dUxsaE1mOXB5TVoxOE1aU0Z1OQ?oc=5",
+      "publishedAt": "2026-12-08T01:10:52.000Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -450,91 +477,8 @@
           "ticker": "051910"
         }
       ],
-      "summary": "LG화학, 한국머크 '콩코르' 품고 심혈관 치료제 경쟁력 강화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "e4cef796654f9a0e",
-      "title": "LG화학, 한국머크 '콩코르' 국내 독점판매",
-      "source": "서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xTUNTVElOWlNUZmxQM3R4d1dFQkszTnVSckMwM0hiLU51ak9YbnJnVGw0V3o2Wk5KT0k3bWFuT3NxcnludnZNbm5FaGtrSlZqY0dWQUxlSU1fQjR2ZndPNGFhZFE?oc=5",
-      "publishedAt": "2026-12-08T00:51:13.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "LG화학, 한국머크 '콩코르' 국내 독점판매 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "\"콩코르 국내 독점판매\"…LG화학·한국머크 '맞손' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "45ad16ce49bc89be",
-      "title": "이수스페셜티케미컬 앞세운 2차전지 반등… 삼성SDI·LG에너지솔루션 매수 몰린다",
-      "source": "핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14aXFaYkJRVEF1cS03UnhWVktEZ1hRLVF0M0RPeWFyZTVqSXhBVnAtSG1Way1zU1l4aG42STFPZjFWM1VVZnd1NzFzVVdqTHdaVkZKelJKU3JfUG1Kdi0xZk80eE9KTUd2enFjMy0yMXNIZnFfYjVn0gF3QVVfeXFMTXhpcVpiQlFUQXVxLTdSeFZWS0RnWFEtUXQzRE95YXJlNWpJeEFWcC1IbVZrLXNTWXhobjZJMU9mMVYzVVVmd3U3MXNVV2pMd1pWRkp6UkpTcl9QbUp2LTFmTzR4T0pNR3Z6cWMzLTIxc0hmcV9iNWc?oc=5",
-      "publishedAt": "2026-12-08T00:46:04.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "이수스페셜티케미컬 앞세운 2차전지 반등… 삼성SDI·LG에너지솔루션 매수 몰린다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "반등"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0618aace77ad5a3e",
-      "title": "리튬 가격 바닥론에 대형주 매수세… LG화학·에코프로도 '신바람'",
-      "source": "핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VRUhPQ0hDUFpidl9KZmo1ZDhkTmtzaVdIMzFHbHd2S0drckFVWU13aEE0Sk13WU1LV013WGlvT0NOOEJ5UjdMTkdyNkxrQW9zMHJwM19oaHJtLWpKWFN3SUg0UEJKTWhJNmd0X3Z1WEdjUW12ZG1z0gF3QVVfeXFMTlVFSE9DSENQWmJ2X0pmajVkOGROa3NpV0gzMUdsd3ZLR2tyQVVZTXdoQTRKTXdZTUtXTXdYaW9PQ044QnlSN0xOR3I2TGtBb3MwcnAzX2hocm0takpYU3dJSDRQQkpNaEk2Z3RfdnVYR2NRbXZkbXM?oc=5",
-      "publishedAt": "2026-12-08T00:28:00.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "리튬 가격 바닥론에 대형주 매수세… LG화학·에코프로도 '신바람' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -549,7 +493,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90U21CU1hPX0dwbXBzdmZqeEhGd3Z1alhiXzRjLTFiMDloVG1pSVhTbkdERnFtR185cVZtdWpqcXUtTVYwVzNZdVYtZWQ3SmNwRUEyOTNXb0dENFXSAWBBVV95cUxQdUMwU2o3RlI1YWVUOU9yc0pfQVd5Vm1oeXJ3NHRFQUxLWXZxODhVMG81T3h0Yzd3SnViTF9ydXNMMmpPc25fU0R0YU5aT21mdDdJTHcxZUR3dVlJV19HN3M?oc=5",
       "publishedAt": "2026-12-08T00:27:35.000Z",
-      "collectedAt": "2026-12-11T11:52:20.358Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -562,6 +506,62 @@
       ],
       "summary": "글로벌 전기차용 배터리 양극재 적재량 24%↑…LFP가 견인 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "5ace879def00ee59",
+      "title": "LG에너지솔루션, 사이버 공격에 사상 첫 국내외 생산중단",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlcVlEQ0dENlBnc0hwWUJYM0VXNGp0NWNHOVh4eFlNY2ZVdWg0clBOUjdiWDY1SVJLX0ViMzRsQlF3ZDc0c1dQdXV1RnhrSDBQT0ZLR1dQanBNb1g1RHBualBxWHA3dw?oc=5",
+      "publishedAt": "2026-12-07T02:02:00.000Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "LG에너지솔루션, 사이버 공격에 사상 첫 국내외 생산중단 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.45,
+        "confidence": 0.71,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "생산 차질"
+        ]
+      }
+    },
+    {
+      "id": "cee760ca9756eab6",
+      "title": "LG엔솔, 사이버 공격에 글로벌 생산라인 중단…배터리 공급망 비상",
+      "source": "산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VcDZBSXRKNmVJNWlFcTYyWG45clVGb3gxT0d3NHIyb2NHVGFCdmpjMEtSVzdjTHBqT0ZWQ2ItMkp0RzlFMlpqaFNxeHhfNkR2Ym5BRVk4cUFPOGY2Z0xVTVo4Z1M3bnFRbUJQcFZERDLSAXRBVV95cUxQdWxtZUhxQjBPQnZOb3pNbmg3QnROaU4yYXJVd2VwLUEyYlVrZnZCT1hpS3ViS2YtanpUSExubzY5ZXhzLU43STNjNnV6Uy1qNFd4anNvaUs3RFNMUmQ0enFNcDNud1dnUm1aV2Y4OUFxdXJVcQ?oc=5",
+      "publishedAt": "2026-12-07T01:35:00.000Z",
+      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "LG엔솔, 사이버 공격에 글로벌 생산라인 중단…배터리 공급망 비상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
