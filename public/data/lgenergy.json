@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:02:20.877Z",
+  "generatedAt": "2026-12-13T09:51:28.753Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,11 +7,11 @@
     "name": "LG에너지솔루션",
     "ticker": "373220"
   },
-  "dailyBrief": "오늘은 투자 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 투자 및 자동차 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
     "LG엔솔, 중국서 배터리 혁신 대회·청년 포럼 개최…현지 R&D 인재 확보 속도",
-    "정부 사용후 배터리 산업화 시동…LG엔솔, 진단·재사용 사업 탄력",
-    "LG엔솔 등 배터리 3사, 美 ESS 시장에 '미래경영' 승부 건다"
+    "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "정부 사용후 배터리 산업화 시동…LG엔솔, 진단·재사용 사업 탄력"
   ],
   "articles": [
     {
@@ -20,7 +20,7 @@
       "source": "더구루",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tS05ydTlzc1g5QnJWakRMWmpmTVhKMVJlWk5QTGVQdW5ETTQwX1dZWWdqdmI2VGd0VHVlS3dlTWJQeTliTUdoMGpyLVlIMVNCUURQcFZTU0RXTHJXdFdJQnJIdw?oc=5",
       "publishedAt": "2026-12-11T22:55:16.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -42,12 +42,39 @@
       }
     },
     {
+      "id": "517e97004e6d9c30",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+      "source": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZzJvQm9JYk84aHJra1ktcUI4dXppQ2huNi1aZXotVXhLVGRwcHR5Y09VWWtfZk5memdzNjlwOU9uUnI2QjM1N1pucTVVZl92VTFBMEYxUXBwdlRuR2lRMHFBclpZUGVJRDNEUVV3Z3d6dTlYUHY3Wkl1emFNQ3FlSU03eTBXUGp6WDFHWHViNnVNVUs3?oc=5",
+      "publishedAt": "2026-12-10T22:53:46.000Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        }
+      ],
+      "summary": "자동차 전문 견적, 가격비교 NO.1 플랫폼 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "2927b43c736efee6",
       "title": "정부 사용후 배터리 산업화 시동…LG엔솔, 진단·재사용 사업 탄력",
       "source": "PRESS9",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FTjNkOXR5YkJtS3pYVl9RaWFVSzR6UXYzTVZOVGtNTlk0dXRTXzhhaEdOZ0ZpMjZpLTNYV054ZERiRmJlYmpnd3pROVpmOXJxYS1ya3J1ejdvWGYwMEwzUmRYbWZlUQ?oc=5",
       "publishedAt": "2026-12-10T21:00:00.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -69,12 +96,12 @@
       }
     },
     {
-      "id": "25b5749409440ce4",
+      "id": "d2d785f4d9897282",
       "title": "LG엔솔 등 배터리 3사, 美 ESS 시장에 '미래경영' 승부 건다",
       "source": "논객닷컴",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4N1lIZVlKaWpid0p2YVBMVXhvY09FWUo3R0hHQ0VFUmNWaXJLaU04cFBucjdUdnIyM1VTSkl3dFBQY0g4cElxM0xOMDRYYWFkYUY4S0UwWFN5WFYzOUcwUm9YbHkzdDhhVEVN0gFrQVVfeXFMUDg3WUhlWUppamJ3SnZhUExVeG9jT0VZSjdHSEdDRUVSY1ZpcktpTThwUG5yN1R2cjIzVVNKSXd0UFBjSDhwSXEzTE4wNFhhYWRhRjhLRTBYU3lYVjM5RzBSb1hseTN0OGFURU0?oc=5",
-      "publishedAt": "2026-12-09T08:21:19.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzRjZ0SzBIMlh6TDdTZExPZ19yazhRUURFQ0dMd2k2UWd2aEV3ZUFYSk9leHZkN0RLdzh3dWJwVUdSUDJhYnpsaENzQ1BsODNmTUM5eHJVYWFqb1k0X28wbWQ2eGNoYzZh0gFrQVVfeXFMUDg3WUhlWUppamJ3SnZhUExVeG9jT0VZSjdHSEdDRUVSY1ZpcktpTThwUG5yN1R2cjIzVVNKSXd0UFBjSDhwSXEzTE4wNFhhYWRhRjhLRTBYU3lYVjM5RzBSb1hseTN0OGFURU0?oc=5",
+      "publishedAt": "2026-12-09T07:39:54.000Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -96,12 +123,39 @@
       }
     },
     {
+      "id": "1a424b8acac9b330",
+      "title": "LG에너지솔루션 협력사도 '해킹 표적' 됐다",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fa1NOOWxzWkt6ckxiaFBwLWFMTVpnSzBhajJsM05ENmI1Q3YxZlhoXzRNYnNBX0RqdFZkUktKZnJYeWdYNmFiZkZtZk9sNGlockhpZ0x0VzVjdVFLOTFGS0JNeldTdw?oc=5",
+      "publishedAt": "2026-12-09T06:17:55.000Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        }
+      ],
+      "summary": "LG에너지솔루션 협력사도 '해킹 표적' 됐다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "ff11166f004a5131",
       "title": "경찰, ‘LG에너지솔루션 사이버 공격’ 정식 수사 전환",
       "source": "KBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zYzNPNGNBLU9WQzBrUnBXeDNhM0wxNklDTER0YmdSQkl1aWVOT1BFX0sxTGRRbzYxVkhJcjBaMy1MQlI2eGhDaTJDU0VNbEVpTW0yNDRxY1ktcFlfY2NTSkZLX1Nodw?oc=5",
       "publishedAt": "2026-12-09T04:59:00.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -130,7 +184,7 @@
       "source": "피치원미디어",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aek1jTDc2MXdrYnVZb2JuMGhDODA4WWFDMXpKX2JvQnk1dktmVUxNMGpIODBzSUFXbkhTakVqdE96eEphV1BJ?oc=5",
       "publishedAt": "2026-12-09T04:06:24.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -157,7 +211,7 @@
       "source": "뉴데일리 경제",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbm1jNGJNUFpBeklOU0lIeUp2SnZiaHZuWVVfS0pScnQ0T3RxOHd2V3Q1UXNBUXI4VUtNdVI1MXpMX2dTMnJYMExObWRvZktMR2o0NTJZd3lUbFVpcHRXT3VMWkxmY0dKN1ZyTHJWOEZfaVFHRzRfSUxoREJ4Q2p1YtIBgAFBVV95cUxQbm1jNGJNUFpBeklOU0lIeUp2SnZiaHZuWVVfS0pScnQ0T3RxOHd2V3Q1UXNBUXI4VUtNdVI1MXpMX2dTMnJYMExObWRvZktMR2o0NTJZd3lUbFVpcHRXT3VMWkxmY0dKN1ZyTHJWOEZfaVFHRzRfSUxoREJ4Q2p1Yg?oc=5",
       "publishedAt": "2026-12-09T02:03:09.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -166,11 +220,6 @@
           "id": "lgenergy",
           "name": "LG에너지솔루션",
           "ticker": "373220"
-        },
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
         }
       ],
       "summary": "LG엔솔 해킹사태에 긴장한 K배터리, 패권 경쟁 속 기술 보안 비상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
@@ -189,7 +238,7 @@
       "source": "보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaY0x2dzlNT0VCZDZMSUZsWTc1LUxSdWJleHAtZmxxcXZZM3J2MjdHM1J4eThSaWJGZFlNSXYwNkxDZWlBVW1oZjVaakRtckI1cVZaMHN5M01GbmtobXRERlh5cGphTEdBZzdj?oc=5",
       "publishedAt": "2026-12-09T01:29:59.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -213,12 +262,39 @@
       }
     },
     {
+      "id": "8c8b95e1c91b2c60",
+      "title": "[배터리 ESS 빌드업] [LG에너지솔루션] CATL 안방서 각형 LFP 승부수…공급망 다변화 '틈새 공략'",
+      "source": "딜사이트",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTbHhGa1diUzVXWWtpcnlXM2ZydWRBdE96YTBoN3lZX1AxcmdOOXd4QjI4MDlaM1B5ZlZxNkh1SmI5VVNIZTVwNHRTN0Z4azg?oc=5",
+      "publishedAt": "2026-12-08T23:08:06.000Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        }
+      ],
+      "summary": "[배터리 ESS 빌드업] [LG에너지솔루션] CATL 안방서 각형 LFP 승부수…공급망 다변화 '틈새 공략' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "7788321fd3d74339",
       "title": "LG엔솔,셧다운 피해 3000억대…배터리 생산차질, 산업계 악영향 우려",
       "source": "뉴스웍스",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84Yk94VWkyZWlSbXJKaHR1aDVNeU1mYk5KVGJneFllYTc1cExQZHBGaUJ2SFhxN0VodjBDZTVfQTdQQ1Bodlo3ajlfVXhNVGhCTlJtZk9oSk5WZXFoNTVwUWx6YmJwN0k5OVk3aU1DVdIBc0FVX3lxTE9sUm1LNHFvUWd6NDVFQVRaaTZDUDNyWnpaY0VIYTExMXFWb2N3a3lJRElMdXFmbTFUdlZkdHFqaENsQXhNdGxPcFJ4U2FwUERIRERkbXlpVDBpUzlTR1JTZG1lTVktTmN1anROaEJGek5hMnc?oc=5",
       "publishedAt": "2026-12-08T02:32:03.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -242,12 +318,12 @@
       }
     },
     {
-      "id": "5386d9478869fa99",
-      "title": "[특징주] LG에너지솔루션, 사이버 공격 피해 복구.. 5%대 '반등'",
-      "source": "글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQmVVMHFXWFFuR04xdnREUzluNGUtcmVxYnFtUGRfWklRLVdtZVIwY0hYVGk3RlVwNmZzaXA2YTM4aURjZ21VaUtMa21LdDhLQ3VjZW41aDlEYjVDM3RpU1ppNDZCZ29tb1Z3SWpUcjluRWlWcUFqSEx1UXhWNDV2R21MTVY?oc=5",
-      "publishedAt": "2026-12-08T00:47:21.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "id": "2bd81a1aa32be769",
+      "title": "LG에너지솔루션, 생산시설 15곳 중 13곳 가동 재개",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fbHJkVHFuV0YzanRYbEltWkZNaUdLNmN5eFljWVhVVGZ4Sy1TaVJzaHo5d1Z5cF9RVXI4ZWdteFZyTm9Dd05FVXFkalR2dTRVMWRMZG9salI0TnRG?oc=5",
+      "publishedAt": "2026-12-07T23:49:00.000Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -258,15 +334,13 @@
           "ticker": "373220"
         }
       ],
-      "summary": "[특징주] LG에너지솔루션, 사이버 공격 피해 복구.. 5%대 '반등' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "LG에너지솔루션, 생산시설 15곳 중 13곳 가동 재개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
       "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "반등"
-        ],
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
         "negativeTerms": []
       }
     },
@@ -276,7 +350,7 @@
       "source": "MBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U2x3TXV3YU5BRXlsZVV4SGpLSHRkS1I1ejdzeWZmR3ZrZlpRSHBXUkQ2S2FHZWhnY0FNMGsxMEJlX0xaRTRZY0xjZklsTC1ESjNpNkNjajc1dVY3dXllemFVOG9qQlhTcE5JWml0T21JUkJ20gF0QVVfeXFMUGJid1Y4OU43dzNsNy05bGgxc3d1c2ZUWXFLWG5KQ3NGZXIyMHNJWHBuZ2k2T1dwVXdBcGFubFVsY1UxTG9GbkdKdFBEQ3RVOFNBSjJRdXlUOUpHeFNTQWhsUGhIaUhSWkZPamZ5bTVHelNmYW4?oc=5",
       "publishedAt": "2026-12-07T23:42:23.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -303,7 +377,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoSHI1eldQWkxzcG9wal9HOEphT0tqM2E4RTczVmljcGZXdHRIY2xIeEJtYkJWRk10VHV0YlFhTnRUQlhOLWFMUGh3SkdFZw?oc=5",
       "publishedAt": "2026-12-07T23:01:31.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -330,7 +404,7 @@
       "source": "https://www.moneystorm.kr/",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05RlIyZ0VjSEU3Y1ViODRtV1VJWXR2VkM5ajA1Z0UyZEhhLU1CZzlYRlVFc3VTU0pSMXFyRFliM2Jfd19lbnNnZ0FxbnEtUkNZNlVuTk03RjlKbldVaDNXV3h1eW1mN3A5NlE?oc=5",
       "publishedAt": "2026-12-07T19:46:12.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -357,7 +431,7 @@
       "source": "한겨레",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNDFPNm0tUXFrWDlnTzNQNzJzZ1VxOVNJYXZoSU5BNWtSTkVvclA2eVhIQ3MwdVJCeERqSHJocHJiSE9wRnlDelZpb2pFcE9fUTlpa1hxSkE4aWN3MjV3cGJXbE01VGNES1E?oc=5",
       "publishedAt": "2026-12-07T16:15:00.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -384,7 +458,7 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEJNMjZUa1JOMFVTODFJbDNtTXlBaHk4NnNjYlExU0xXX19VbnJ5UGRSdDRmYzZDTXZIbDlaRWRTR3lWek5QZnBWVmljM0hSUVlwM3FFRWNlYTJHVEY4UDl0d2ZmYTVPckhhVjBXOUNjQkt3VTljMUN2QThwbW5rbGZWeEl3bUI3Q3RCMkg1QQ?oc=5",
       "publishedAt": "2026-12-07T16:04:25.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -406,12 +480,39 @@
       }
     },
     {
+      "id": "fa600c8c82b486c9",
+      "title": "LG엔솔 사이버공격에…전세계 공장 셧다운",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11dkt5V3dEcmN4U2JRcFVUQ0VqM0tHY2kwcnM5aTloMkN3bVNUWXZQQXV2SldkZGZ1ZE56RWZTM3IyVFFxbEx4ZU02c0hSeHVIdzYyQjFvWlhKTkw3YUNMUjNEZlhKU1U?oc=5",
+      "publishedAt": "2026-12-07T14:10:00.000Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        }
+      ],
+      "summary": "LG엔솔 사이버공격에…전세계 공장 셧다운 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "3ba80aed516bcaae",
       "title": "LG에너지솔루션, 오후 10시 기준 생산공장 15곳 중 10곳 재가동",
       "source": "경향신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10RVg4TC03LXhKNUNlcVBrQ1ZOd2JQdjgxQnlXeWsxNUpXdzN2Z01FVlBnNjFrckNTUkg2VlVUTTdYcnNhMENlNVYwRHdEVnpNbFphdU4xdVdKUQ?oc=5",
       "publishedAt": "2026-12-07T13:44:00.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -433,39 +534,12 @@
       }
     },
     {
-      "id": "1743bf790e84ce31",
-      "title": "LG엔솔 하루 매출 1100억 날아가…계열사, 그룹망 끊고 비상체제",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iRXR3V3JRRFVDaGdDTW5uSWF2S2pjNnhyR0xoOVhqaGlqNWxrMGdESnlDeEJmZ25VUVI1ck8yZGZ0TXF0UmFFRHZhdXhxY2l2Ykh6eDFvTU05dw?oc=5",
-      "publishedAt": "2026-12-07T09:01:03.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
-      "stockId": "lgenergy",
-      "stock": "LG에너지솔루션",
-      "ticker": "373220",
-      "relatedStocks": [
-        {
-          "id": "lgenergy",
-          "name": "LG에너지솔루션",
-          "ticker": "373220"
-        }
-      ],
-      "summary": "LG엔솔 하루 매출 1100억 날아가…계열사, 그룹망 끊고 비상체제 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "1cef554bbedae9e4",
       "title": "사이버 공격에 LG에너지솔루션 글로벌 사업장 '올 셧다운'",
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KYTBzVUxQdzhmWHBjOVQ4bko2bFRTVGt4cG9KYXdIYU9ObjJzX3VrUXkwYTF3OWtkaUtZYWRYSjh5TDZQUTRUQ29XVTV4U0RWSlQ3MUx0TVpSV0RNZTNwdTZkbGYtZV80d2UwTNIBckFVX3lxTE9TZVV6ZC1BaWN0WlgzZ29NWjNGUzkzMFBtNWxxUDdGLVNlaDU3UTV4NWZRaFJPNmFBSjZvdjJCb0d6aURlTFhwVzJvVFN3ZEZNaS03XzlTMHlyTWxCTDBNUzhYSW1pN2pRejRlMjhncUJ3Zw?oc=5",
       "publishedAt": "2026-12-07T07:40:00.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
+      "collectedAt": "2026-12-13T09:51:28.753Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -478,87 +552,6 @@
       ],
       "summary": "사이버 공격에 LG에너지솔루션 글로벌 사업장 '올 셧다운' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "069c10fe0ce5af8e",
-      "title": "배터리 세계 3위 LG엔솔, 초유의 글로벌 셧다운…‘랜섬웨어 추정’ 공격",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pOHExdjRLX292LXpLSHVNYk5rMmhTUDJBMW1GM2NmXzJ4VUd6d0tTY01yNDdzd3kzUE1lYjJVa2RORnhXcjV5bHFIRmt4Nms0bUV2SlRSYUZ5NEdpa2k5b2ZCX2NzU2UtVmc?oc=5",
-      "publishedAt": "2026-12-07T07:31:00.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
-      "stockId": "lgenergy",
-      "stock": "LG에너지솔루션",
-      "ticker": "373220",
-      "relatedStocks": [
-        {
-          "id": "lgenergy",
-          "name": "LG에너지솔루션",
-          "ticker": "373220"
-        }
-      ],
-      "summary": "배터리 세계 3위 LG엔솔, 초유의 글로벌 셧다운…‘랜섬웨어 추정’ 공격 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "bed0053d53d643d3",
-      "title": "LG엔솔, 사이버 공격에 글로벌 공장 올스톱…배터리 생산망 마비",
-      "source": "뉴시안",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iQ0xreTdBdEYxTTZNVDZEczkwTlBrai0tdzd3VllBSm94WXAtOEFSSW1VajJNMzRRcmR1cjhwNlJZUVVBOWR2SF9ndzN4amJIaE1ZWHRrN3VaNldET19Kb0VIWGlHM1c4VzJSRQ?oc=5",
-      "publishedAt": "2026-12-07T05:55:01.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
-      "stockId": "lgenergy",
-      "stock": "LG에너지솔루션",
-      "ticker": "373220",
-      "relatedStocks": [
-        {
-          "id": "lgenergy",
-          "name": "LG에너지솔루션",
-          "ticker": "373220"
-        }
-      ],
-      "summary": "LG엔솔, 사이버 공격에 글로벌 공장 올스톱…배터리 생산망 마비 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "e1580e2b29c3f320",
-      "title": "LG엔솔 전 세계 공장 멈췄다… 연말 납기 지킬까",
-      "source": "뉴스로드",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13T2lGVTVEdlJqemlCOGlXUkpJLUwzZ3cwRDQzZWppWE5FOG5zRUtiaFctSEtucUdRZ0t0dkVkNm5qU1NZS2JPTm1UX19HcDdTdWowRzlzZnFNbDdvVVlkaF9GV1lZV2FTVTE4etIBb0FVX3lxTE5oRVFaYUdWbFdXTGlVeHFmODVQSlV4THhWMjZpQmo0ekxUNm1PT3VIYldlUGc2Qzd6cC1uQVJUbTVXaVlfZS1FMFN4YjV5ajVqM3hTTkRjWDRmaF81bEZvSXhDd2pHZmRPbUUzMFhqZw?oc=5",
-      "publishedAt": "2026-12-07T04:33:03.000Z",
-      "collectedAt": "2026-12-12T12:02:20.877Z",
-      "stockId": "lgenergy",
-      "stock": "LG에너지솔루션",
-      "ticker": "373220",
-      "relatedStocks": [
-        {
-          "id": "lgenergy",
-          "name": "LG에너지솔루션",
-          "ticker": "373220"
-        }
-      ],
-      "summary": "LG엔솔 전 세계 공장 멈췄다… 연말 납기 지킬까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
       "sentiment": {
         "label": "neutral",
         "score": 0,
