@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:51:28.753Z",
+  "generatedAt": "2026-12-14T02:16:36.980Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,20 @@
     "name": "NAVER",
     "ticker": "035420"
   },
-  "dailyBrief": "오늘은 수급 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기술 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "엔비디아, 주가 급락에 신규 직원 '주식 보상' 보전",
-    "쿠팡·네이버 시대의 종말‥AI 에이전트 패권 전쟁 [분석 이 뉴스]",
-    "'주가 누르기 방지법'에 지주사주 급등…저PBR에 볕들까"
+    "팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편…",
+    "팀네이버, 뉴립스 2026에 논문 8편 채택...언어모델·AI 안전성 등 주제",
+    "쿠팡·네이버 시대의 종말‥AI 에이전트 패권 전쟁 [분석 이 뉴스]"
   ],
   "articles": [
     {
-      "id": "de08ec14f7ce1527",
-      "title": "엔비디아, 주가 급락에 신규 직원 '주식 보상' 보전",
-      "source": "MTN 머니투데이방송",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4bkpqT2h0UTNtOXE5OVFWVy1ZMVZkbDM2V29LdlhJc3YwV1ZQa2YxdjRuRGd0NjdVLTBUbkNlZHBwdGx0aW1NN3FjT0Z3MjhkYlhrX2VXWDh2bW1Dc1Yw?oc=5",
-      "publishedAt": "2026-12-13T07:36:45.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "id": "b289650c34247f44",
+      "title": "팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편 채택",
+      "source": "인공지능신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ibGFSVkhIYVNXTTRiU191MXlTNnJDTGVFYXl4akxDYWRNRmxDUkZnTWJwQThTcVJCMzhsbWxEZHVFc3JNaWozeUF6MDF0MTRTaC1HQzhRZW1qNnp1Y01jQ1hlb3pIVGM?oc=5",
+      "publishedAt": "2026-12-14T01:29:05.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -31,16 +31,41 @@
           "ticker": "035420"
         }
       ],
-      "summary": "엔비디아, 주가 급락에 신규 직원 '주식 보상' 보전 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
+      "summary": "팀네이버, AI 추론 효율부터 안전성까지 기술 혁신…세계 최고 AI 학회 뉴립스서 논문 8편 채택 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
       "sentiment": {
-        "label": "negative",
-        "score": -0.55,
-        "confidence": 0.76,
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
         "positiveTerms": [],
-        "negativeTerms": [
-          "급락"
-        ]
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "98cb8696aa7ece12",
+      "title": "팀네이버, 뉴립스 2026에 논문 8편 채택...언어모델·AI 안전성 등 주제",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWa1ZtSklRZG91ZDlCVHo1TjZHOVNKc3EwX3lsdUkzOTFQc050cVZwNkJjU1d3QVUyY21MWWNiZmJSTUw4dWdJdHhTSHZxU042NklfSGFwcHJremRD?oc=5",
+      "publishedAt": "2026-12-14T00:33:00.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "팀네이버, 뉴립스 2026에 논문 8편 채택...언어모델·AI 안전성 등 주제 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
       }
     },
     {
@@ -49,7 +74,7 @@
       "source": "MBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VdTZlMzNFeVNPZ3JVNGRNNE9Jd0xxSldxTFBISkJ2ZHIwbTNGY29QajFhU0pNb0NtUWVUODlYSlcxV2lVVGotTWQ2ZE5JcV9idTdnZzBtMk1xaUpheG1OZThlSUJ1SUtpekZxTGtBSWprLVNLSWfSAXZBVV95cUxQVG9ocWJfcXhCWkNFM1VjSFMwYl9janU0R0x0d1ZWNGcwVVplcWRNRGdSTjl2elNhTnlILWprWjN6b21OTk5PLWRwNGFxY2hXd0tsM05XTFBaaGo2VWFBRlM1VXJoTWp1RVpfMjFvR18ySUhBakZ3?oc=5",
       "publishedAt": "2026-12-13T07:21:47.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -71,12 +96,12 @@
       }
     },
     {
-      "id": "0c920befdb2b7dcf",
-      "title": "'주가 누르기 방지법'에 지주사주 급등…저PBR에 볕들까",
-      "source": "MTN 머니투데이방송",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wSmNnTWtXQWs5SDZBTVFuZFREOENHSjZJemFhS3F6N0xucnpibExhdnR1SmVWMDkxNnQzNkVOS3pqTWtDemV4ajhweW9KejQ5LXFvR3dUdWVDa1hPdXZn?oc=5",
-      "publishedAt": "2026-12-11T21:00:30.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "id": "7947ece9a6410dcd",
+      "title": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단",
+      "source": "네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tM0tzV3pRWTBQN1FWQnVrNlNhajdMdmZLblNxazQzaUdwWTRGWUdyNzhlWVBWZTlucUNwQVctMW5EVkx3T29odUJYQTNiOGkyMjkzY3A3eF8?oc=5",
+      "publishedAt": "2026-12-12T01:37:10.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -87,15 +112,13 @@
           "ticker": "035420"
         }
       ],
-      "summary": "'주가 누르기 방지법'에 지주사주 급등…저PBR에 볕들까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "뉴욕증시 3% 하락, 원인은 엔스케일의 데이터센터 공사 중단 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "수급",
       "sentiment": {
-        "label": "positive",
-        "score": 0.55,
-        "confidence": 0.76,
-        "positiveTerms": [
-          "급등"
-        ],
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
         "negativeTerms": []
       }
     },
@@ -105,7 +128,7 @@
       "source": "www.ebn.co.kr",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjY25PbW02MS1ucEp0b2FIX3BNVUlXaDhSMkFQSy0tWXpjcnotU2laaGUwc3hZZlZBR0UySFotXzFadlZpZ0NmSUdjZHI1N01tS0hNanl3ZVVNaTc1NmpmaFh3d2F4WjU0?oc=5",
       "publishedAt": "2026-12-11T10:53:11.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -127,39 +150,12 @@
       }
     },
     {
-      "id": "d0b7e064ccb4cf68",
-      "title": "네이버, AI 에이전트 ‘버드’ 막바지 사내 테스트",
-      "source": "뉴스토마토",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OVzBYeXBvRS1XcmNCeEFoemdyU1NyZnN1Zkhuck9SYnR1aEVWaFJhMXdxNFd3LWw5RWZITENpQ2tqUzFHcnJDSVA0eHZJaDgtZUdrZm5OMWFUdUlCZzBsOQ?oc=5",
-      "publishedAt": "2026-12-11T09:34:33.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버, AI 에이전트 ‘버드’ 막바지 사내 테스트 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "9468efc41bb293e4",
       "title": "네이버, '피클' 막고 자체 AI 비서 '버드' 띄운다",
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YWFU4anZBeEtTVnQyU0psVTNiRF9jWGlZNlBOdVZ6UjV4R1AtUDFaRUhKRFoyMWE3Y3FiUGp3dUxVN1NRYW5VRmdGd2xOLVFaVlRpUDVIbHRQbmxpdk10amVGeURyQQ?oc=5",
       "publishedAt": "2026-12-11T08:46:23.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -186,7 +182,7 @@
       "source": "이데일리",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYkVCa2xxc0xHeHpucWR1RlhFOWxjNDBqZjJUMjRSRXpjdEJ0eVFvSDh1dFhOYlFUZkh0WTFZeGk0bS1xWDRqRkFlZ29tdmVDUGowVGFjX3IyVEtUT2FVZ2JBUXlEeFRXQzhTbHNnYXdNczR6Qk8xTWVqNVNSOFF3Zw?oc=5",
       "publishedAt": "2026-12-11T08:23:08.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -213,7 +209,7 @@
       "source": "이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tLUl6V1FvVUJjeTkwM2Z1Qk9ra3NLMnViTnVzOW1JOXhqankwSHZKblA5eWJuTTFRbHVvbnVKNEFaal80ZjkyOTMtRVRnSUZCNnltQQ?oc=5",
       "publishedAt": "2026-12-11T07:56:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -240,7 +236,7 @@
       "source": "세계일보",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsZkIyWEF3MnRPNmgzeTdubjctUS1NZjFwQ09aZGJoSTVVTmNQSGNra0NwcVZYZEtxdENsTDVvb1ZtalVKMzBKWTZIU3FoLTFucGtrREQ5bUXSAVRBVV95cUxQeGlHZjdwOXZiRE9Pd0N4QUgzRWREeF9oeUlXY0pHak5zeElWMjhXZVNTZDduWTZiQkk5Qng1R3VkalNvRzU5T2JPSEZsUlpESUtBcTE?oc=5",
       "publishedAt": "2026-12-11T07:53:53.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -267,7 +263,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LdWZObzlfRzEwYzVJRUxIZk1NdEZOTkdiTGhUQW1PLXJCYnpFQkxENTVaWjl5VkdvQllWYUR3a2FNTjVnam5GWDdvUS1CanRxV0ZCQUpudFZHMGvSAWBBVV95cUxPd2VBZnBLQjNfZVRMUG5hSnVFa3pCNzBWVXRocUwzY2g0VFpOcG5uSXZxN01IRFhiX2d0dGhMajVJdlpoSFFneFEwVjk5enNweVNxOURpWFhNelNsQ0RMVXY?oc=5",
       "publishedAt": "2026-12-11T07:32:56.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -294,7 +290,7 @@
       "source": "서울경제",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UUUxHTDI2N1JBQ0xxdDYxRkNFUHdRcVBTYlljVlZ3TlloeG51XzlkWVpVWlRrVGZRd2N2RHV5OURWbkFoRXI1d3ZtcHVEeUhmT2fSAVNBVV95cUxPZ0FCZTdzODVTNG9kRzQ4NS10c09FaFRPeE5FcGszX3dHYVpJZzBvOHNIZFRSYlV3UG8tM01KczRiLWZkel9pOHhQY2J1dkM3U0pDcw?oc=5",
       "publishedAt": "2026-12-11T07:13:07.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -321,7 +317,7 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWExNGxNel83X1ZmUEdOT3ZDOXF1VVVDcXhIbTdnYlEzd3ZrNGQ1WWIyTUxXMjlvbFRESkUtYTRCR1JNVENjMkE0enhuaUtaV2tBUEVZbzZkeXZmQTVJa3VFWGktaXJ2MjNfWE8xQnplRE9EcE9WQkliSW1zSVFuUG9wbw?oc=5",
       "publishedAt": "2026-12-11T06:46:05.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -343,41 +339,12 @@
       }
     },
     {
-      "id": "5b8fe718593e725b",
-      "title": "NAVER(네이버) 주가, 양대지수 하락 속 약세…16만원선 내줘",
-      "source": "CBC뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04dEJUcGlqSnRsY0dyNkJOdGwwZEdDdDZlY0pmU1pMeTdOQ2xOa2kxd0JEU3l3Tm9vZWQyMU5Ub1BIUzBfZ29vUlprdzdVNlhmM2J3Q2QyYm82UFlhbFM2TzlBU2pHWnFy?oc=5",
-      "publishedAt": "2026-12-11T05:33:10.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "NAVER(네이버) 주가, 양대지수 하락 속 약세…16만원선 내줘 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.42,
-        "confidence": 0.69,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "약세"
-        ]
-      }
-    },
-    {
       "id": "b3e3621f592971a9",
       "title": "쿠팡은 9조 물류 투자...네이버 1조로 배송 격차 줄일 수 있나",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aRXZTaExka3ZGdjdBdEprczExOW40blpmSEtGdUNIVGdYM3dGdlVpOXE2M0tvSHRhYjhmNjhSRllRZDRZeUtLWFlsV3Q1Zzc5ZjVXYTdZdXpCV1RG?oc=5",
       "publishedAt": "2026-12-10T22:32:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -399,12 +366,93 @@
       }
     },
     {
+      "id": "17ca56b8e521d1b1",
+      "title": "11월 CPI가 주식 무너뜨린 까닭…'연준 풋' 기대 꺾은 2018년 데자뷔",
+      "source": "KB Think",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CdlF3bU5GcEpFX29iRld0Mm5FMGNzSUZxR19Ba3NJbzdDc0pwNzVWLW9OT3VNejNlb0ZtMXBqQWQ0dGdXOEhFVEpnbzNTaVNWUUtyR3R1UzdFcElVUFJ6RHg2cFZ1SHI3Sk5BOS12SmhuQQ?oc=5",
+      "publishedAt": "2026-12-10T19:15:54.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "11월 CPI가 주식 무너뜨린 까닭…'연준 풋' 기대 꺾은 2018년 데자뷔 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "d9b6bbec5a8d22ca",
+      "title": "주가 차트 앞에서 투자자가 불안해지는 이유",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFVWMEhKMktBbV81dkwzcTNRVUlkTzJhb2tXZE4zQ2FlLTRQUzFuanE1MFdsaVFVbFoxTkZxQ0o1UklRZDJaZTlha09XUThhSm1mak1pdUZEN2VlZmZESGlxWDR0Z3N4RklUcWZkRVVPRTYxdWh5RnBYZW4ycGpEdVVtbHYtLUxTQXcwQVlSVS1GUQ?oc=5",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "주가 차트 앞에서 투자자가 불안해지는 이유 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "28bb659a7edb4b05",
+      "title": "연준 금리 인상 뒤 주가, 첫 인상 석 달은 9번 중 3번만 올랐다… 1983년부터 인상기 9번 백테스트와 지금 위치",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGJGdGFfZVJjNFlGYTlGdzNjZkVyd2FLcDlQTzNYSlgtQ0FHTWs1ZGVORE9JbHhFZlM2dW50dHVwLWo4SElXWlNtZVZ4UUp5Rzk2Ulp4U05lUUZyckdCZnBRYjlpNW03ZTZWazJOQTdXVVh2VUk2TkUyN3F2X1BvZzE2TEtzVEc4OXk2WnJ4ZG5ERkg4?oc=5",
+      "publishedAt": "2026-12-10T11:41:00.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "연준 금리 인상 뒤 주가, 첫 인상 석 달은 9번 중 3번만 올랐다… 1983년부터 인상기 9번 백테스트와 지금 위치 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "0acf8b2016c7f3b7",
       "title": "재고 언제 채울지 AI가 알려준다···네이버 AI에이전트, 물류 판 바꿀까",
       "source": "시사저널e",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50ZjRIdmEwVXJ4LUhlc2FpcWJkX25RSWthTGNhT2NoTHNsSVZ4X0d2enBTeTlCZmtENXAwRjZjM3BoODB2Q0VZbmNkV19YN04yQjE0ZjFBcWNqRl9QTDV6ODFEb0RXZ0lIN0U5eFhFRmdnZ9IBdkFVX3lxTE9lSHVERDFDaE9NZkNRMFRJTVRmMHRRLUxhS0d2YXRyZFFFbWZFZkJnOVp5dVpiTGxaRkdJT3lEaTJGWlJGR19UZG84TWdYSi1JbWhqNnh3NGFwaW4yZUk2d0NPRXFFNFo3Y0pfdVlwV3d2Yzl6eVE?oc=5",
       "publishedAt": "2026-12-10T08:02:56.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -431,7 +479,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdUJycXo0UG5EbjJkSTk0TG9jc1h5a2dwbC1aNWNiOWtBLWpxVnVaZ2UwQ25ESVhLNXg0LVQ5bmYyVG9oVml3NGRwV1Y4Z2xvQlFpejJzNVdNYUlRT2pVVGs3Vl9CSEJmX0Rjemdtd3puVmlPOFFFTWJ5NUhQV0VTeDdOa1cwT0dBUlV1R05Oaw?oc=5",
       "publishedAt": "2026-12-10T06:29:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -460,7 +508,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82T1lqZUJ4dThPZ25ZWDZ5c3F5eUNUVEdJYlN0RHNIbVBZM3BaZ0ZjUEJlRUcyQW5UNjFvQndXM1cyUFdxTEZibS1HaXZhYU45V3ZpOUZWalNYOEZ1?oc=5",
       "publishedAt": "2026-12-10T05:04:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -487,7 +535,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQzJfcGdiWGZveXAxcTk3Vi1LWndqRzR4ZEsxdjlmRHgyYllSLXkzMmhabkZZM2hHYl9DSUZlNC1UUEVXZVRwVGVRX2FNNm81by02alY1WVhGX3o5?oc=5",
       "publishedAt": "2026-12-10T01:15:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -505,62 +553,6 @@
         "score": 0,
         "confidence": 0.35,
         "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "6e7c3309674b0c76",
-      "title": "오라클 주가 고점 대비 −60%, 함정인가 바닥인가… 12월 15일 새벽 실적에서 볼 숫자 3개",
-      "source": "네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQck9ZUExQcVpDbnplM3F2TUNiZnhqQWlTUFJ3Z1doYnQzNjRVLXkxeWpmQktReGtjaW0ycDVPeWJhV3doWHEyMlNybTlnNUd2cm9YSGYwX3lPQnhRUUtsVjBTUnVXRS1BVVZRTGJ2bmJyRWRpcDFRdWFxcWhwS2FXNzBHMzJWTVlPbzliQ2Nxc2lXemx1?oc=5",
-      "publishedAt": "2026-12-10T01:13:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "오라클 주가 고점 대비 −60%, 함정인가 바닥인가… 12월 15일 새벽 실적에서 볼 숫자 3개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "54a9d94ce9c37d00",
-      "title": "어도비 주가 실적 뒤 또 하락, 내년 반복매출 성장 3%… AI가 자기 제품 값을 누르는 구조, 저는 아직 안 담습니다",
-      "source": "네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXhTVklVMWtUdmlNQlB0S2R0THJBZy1ocGIwYktmUEtaajlhTWdPd2pSSUppbS0yLTZheVZBME15d2dKdTJka0dxT0ZwQjJWdzRvNXZTdm1XUWF5YzdBYUJwRy03eFYtV3o5OFVjYjY0SWxXdWhuZGVVblIzZS0yRTFpbVBQSkVQcEk1dDdkMXhhTktr?oc=5",
-      "publishedAt": "2026-12-10T01:09:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "어도비 주가 실적 뒤 또 하락, 내년 반복매출 성장 3%… AI가 자기 제품 값을 누르는 구조, 저는 아직 안 담습니다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.4,
-        "confidence": 0.68,
-        "positiveTerms": [
-          "매출 성장"
-        ],
         "negativeTerms": []
       }
     }

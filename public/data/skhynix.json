@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:51:28.753Z",
+  "generatedAt": "2026-12-14T02:16:36.980Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,74 @@
     "name": "SK하이닉스",
     "ticker": "000660"
   },
-  "dailyBrief": "오늘은 기업 및 반도체 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 반도체 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "[단독] 국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임",
-    "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소 |",
-    "HBM 시장 판도 바뀌나…삼성전자-SK하이닉스 격차 9%p"
+    "HBM 점유율, 하이닉스 56→44%, 삼성 23→35%",
+    "SK하이닉스 HBM 점유율 44%로 하락…삼성 35%로 추격",
+    "[단독] 국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임"
   ],
   "articles": [
+    {
+      "id": "646dea9b024da17e",
+      "title": "HBM 점유율, 하이닉스 56→44%, 삼성 23→35%",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrYXJNbWUwc2tkYXI2ZE53eFZ1STZDNzVtUUNnOVMzeFZoM0dJa08xSEdLLVc1dDBjSWg1ZUQ0OGlHQ0dmT0VPTlJaazZxTlM2enlBNEhlM1V3LWNCWUJVZFA2NnhlTU5zdzV4RjhOYnVDN1k3Y2fSAWZBVV95cUxPVkxZcGdTeEJNOWw5SUFwZDAtUXl2TmwwQXFLZ3NnMTZwWUVJTldnS1FzWmdJM3Z5SHM1N1Y5MExnQ0tJVWhjaG9ZSFdFWTA3VkU2dG0yN0F5MHp0ZC14T0hzZTNibnc?oc=5",
+      "publishedAt": "2026-12-13T15:30:00.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "HBM 점유율, 하이닉스 56→44%, 삼성 23→35% 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "bba4ea02db3a473c",
+      "title": "SK하이닉스 HBM 점유율 44%로 하락…삼성 35%로 추격",
+      "source": "테크수다",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tUXB3SjNOU1Q5dGppUzV5SVJ0WTZoMFY2QUNEaEo5UVdZNVZkV3JIZUZPaTlZQWREWXBwRDRnMm1PVW1HdDJnSHdMaUx0LU43QmljUUNWMUlOdDhMaEptZWNpNjNNNjlfbkZwZXBCdzdCTHlKWEQ0M0lR0gF_QVVfeXFMTzJPRnNZT3ZWU1pEY2g2bnJGaVc0YURpYldiWC1UNWdsMTJ6M1VZVXhvdTN5dnFUS0N6VldhcDNHSW1Sa2d6NWlwMFNCb0FXenBmR2pkc00zRFFoZUVIWFMxd2hNNG96cF9kRi14ckQ4UG1VTTM3MjR2cVVTNGpndw?oc=5",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스 HBM 점유율 44%로 하락…삼성 35%로 추격 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "b95f440d544c5581",
       "title": "[단독] 국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임",
       "source": "중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTjdiYVBBUDZibkppblA4RVR5MEtFczdvb0IweE1CUEh3aDhyaU8yd3o1bEVHallMaTFsblZBVUwtZTIydnl4dlIwc2FvM3dSNFJ1UFNn?oc=5",
       "publishedAt": "2026-12-13T07:01:03.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -42,12 +96,66 @@
       }
     },
     {
+      "id": "d3067b03fc48252c",
+      "title": "삼성전자, SK하이닉스 맹추격…HBM 점유율 격차 9%p",
+      "source": "월요신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GcUNNZ3JMOHBtQnBsdWE2ZTN1WW5DTWhXOTRKVnhsYm9ZUTRjVDNGWmVkUXk5WWZFZ09CZWZ1UUdBVmNUQzFfR211dFJPYlV6YTM2ZHVXdTJ3RHRhWDlMajBEX09aMXFMV1E?oc=5",
+      "publishedAt": "2026-12-13T06:44:59.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "삼성전자, SK하이닉스 맹추격…HBM 점유율 격차 9%p 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "9a106d2872ab22d0",
+      "title": "SK하이닉스, GSA '우수 아태 반도체 기업상' 2년 연속 수상",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5c3pVQ1pSREdhZnJFLWMwRjFUTkNVSy1CTU8wSExadklxeXNvaUZaQzF3VnY5end0OEhHMWFvaWZhNFFFZG1Qek4yc1lPcmMzd0hUYk9yaF9ZSVVz?oc=5",
+      "publishedAt": "2026-12-13T06:23:00.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스, GSA '우수 아태 반도체 기업상' 2년 연속 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "a986c7c160c566be",
       "title": "삼성전자, HBM 점유율 35%로 상승…SK하이닉스와 격차 9%p로 축소 |",
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2MmI4RGZnLUlIakZwaExTNTZwbDFqaUNJRjRVdTdIaXhSR0J5SHlqX0EyTFRKQXJGRFA1TEpfSE52ODhjLWlFZFhYU3lYTmcwUTlSTWJhOHpBM3RDazQzbGhjLWUyWF9mb2pneVJYLXhDTE9K?oc=5",
       "publishedAt": "2026-12-13T06:16:13.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -76,7 +184,7 @@
       "source": "뉴스투데이",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80Y3FNSXNQTWVaY1czNXpNM0xnRUFGVkV4TGt2WlhvREpmZlZYcXZyWEdLZ3FNUUVSeFVydlp3b3VJejNKYzNaWTZTbnF4Z1VqM085ajJvbmJ6Z0dnOUE?oc=5",
       "publishedAt": "2026-12-13T05:17:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -98,12 +206,39 @@
       }
     },
     {
+      "id": "ae61ef29baf81dd8",
+      "title": "삼성전자, HBM 시장 맹추격...SK하이닉스와 격차 33%p서 9%p로",
+      "source": "M이코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YaHdvZDE1RDJpLUM5bWhEdzFJekVKeVZoaEktcmZfSWFhUHkxczQ3cm9PSDhJUTdlNDVsbjIwNTBaXzhwSUI2WEc1cTNrX2pUUlBGUDIwT09Tb1dXZ3VoV01YVWo2S1E?oc=5",
+      "publishedAt": "2026-12-13T05:06:08.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "삼성전자, HBM 시장 맹추격...SK하이닉스와 격차 33%p서 9%p로 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "4f23b0c34417d26f",
       "title": "삼성전자, SK하이닉스 턱밑까지 추격…HBM 점유율 격차 1년 만에 33→9%포인트",
       "source": "중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sSFJRNGYyRHFZOWp4cWJjUXV2WlJsYjZ1OTdsVjJGVnpQNW4yRTRqX1daQ0p0LUlBNWlINWR4VVZpSmJSUjdnbExLUnFaanFmYWJWYUhR?oc=5",
       "publishedAt": "2026-12-13T05:01:47.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -130,7 +265,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jZ2JaTnpYdmpHb2FYMVZSX3kxc1VOODY0SEpLWFJIV2xTdE9XT2htUXFuUmJGSVd1aE9yaThzOUJvZktHbUhXa0RoczJWTkIyTzE3Y0FSNmpSUVnSAWBBVV95cUxQOXQza1FXaXpYb05zV2M1YnIxV3NCUjU3NlBwemxUYU04MzVpaDNBLUNIakpCaFRqSzktOS1jMzA0Q2FhMnlONEVUV3NGbGhhbXJlSkgtdE4zLTYtanJiT3M?oc=5",
       "publishedAt": "2026-12-13T04:08:08.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -157,11 +292,16 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzlWeElRVEk3Y0VQejNJN0xORmtaR1M2cXByaFlaU05ES0NMUXE2LU4wZFNndHE2endiT1kwOW5VVTJ5RHFSdEhWZENPRTFHMlAtVUxpeGdTWk9mWFNfZ25BNkJJLXhMX1ZTYzJxa2pjcW04NXZkM180M1QwUXM5Vzg5UQ?oc=5",
       "publishedAt": "2026-12-13T03:38:09.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
       "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        },
         {
           "id": "skhynix",
           "name": "SK하이닉스",
@@ -184,7 +324,7 @@
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rUlpaXzhTRlMzVFpsOFJGR0k3LWtrR0Fnd3prd0lFemFhVE9xdFNjNlE3TnpLWDFvMVBpM1JVNTY1S1pVdkJhTkhNSzNOdTRVSWQ0bF9tY296cTRxaXhuZUhVTUhaRzA?oc=5",
       "publishedAt": "2026-12-13T02:52:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -206,39 +346,12 @@
       }
     },
     {
-      "id": "c3b9a2b48edab5ef",
-      "title": "SK하이닉스 HBM 점유율 44%…삼성전자 35%로 추격 가속",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhbmhkeWN6WHRJc092dVc4TGdKN1ZuMFpXQlRvbHVyZW14THRZMWZOcEphdHU0RnNRWFBnVWp5SFYxM0txR3otZEVyWG5iWkJtRFZQSFNTd3pUMGU2ZVVycU5ZM1g?oc=5",
-      "publishedAt": "2026-12-13T02:12:13.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "SK하이닉스 HBM 점유율 44%…삼성전자 35%로 추격 가속 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "511c26d7177a4c6a",
       "title": "SK하이닉스, HBM 넘어 AI 메모리로…글로벌 기술 경쟁력 인정",
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0JtaW9obXJ6SnAyMFBQbG9jbkF1YkNXQS15aFdMWnBIS0piTGRkUlIxTE1xc2xjVmd2emkwMGNIZERoQlVxMkNWdmRITDRLdUZ1VjlLWEJYd0FuRmgtRGl2bHdVZEFGZHhCRmtfMExtSDR2dkdkdnhRNGxUYW5zRmF4cnQ?oc=5",
       "publishedAt": "2026-12-13T01:37:03.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -260,12 +373,12 @@
       }
     },
     {
-      "id": "f3872dee8881c799",
-      "title": "SK하이닉스, 美 `GSA 어워즈` 2년 연속 수상… HBM4·분기 매출 100조원 돌파 저력 입증",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SWGdISVhfc09VTkViVW5pandSMzdoQXJKRGZFWmJYOWltWkxIOHNvOTV0N3BfU3RTQjFacU5lWlprUXpkZ0FPdTVvYVJPemVQaFdMRFVTZk9uNXVlWFRkSnYwRlQ?oc=5",
-      "publishedAt": "2026-12-13T00:54:43.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "id": "14040990ddb846e2",
+      "title": "SK하이닉스, GSA 어워즈 아태 부문 2년 연속 수상",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MU200QWZTc2I1cTNtQUY2SUIyWnpja3hUOTlGQVc5YXhyYmZWMHFKdlprTUtWLXB0ZGVWOTNIY0psZXphVUg1Tko4Um1wcjhMTk41aUNqOHBxMFnSAWBBVV95cUxPV3Z4eE5QSGNjaDFySkVGOU4tUzduRERldWJrR2ZvTTZWc3pUS1pKX1RndGpobDRXYlB2elFBUmR0LWRRdlg5UmNwZEkzN2pMV1Y5dGlSaW1nLVZqZ0pmXzk?oc=5",
+      "publishedAt": "2026-12-12T23:59:10.000Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -276,37 +389,8 @@
           "ticker": "000660"
         }
       ],
-      "summary": "SK하이닉스, 美 `GSA 어워즈` 2년 연속 수상… HBM4·분기 매출 100조원 돌파 저력 입증 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.35,
-        "confidence": 0.66,
-        "positiveTerms": [
-          "성과"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "eda120e098758fd8",
-      "title": "SK하이닉스, HBM 넘어 AI 메모리 확장…국제 반도체상 2년 연속 수상",
-      "source": "PRESS9",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BZm96dTdmcE1CSC1nVS1pVEJfcmZYWXJIeEFTSF9TdWJ1UHM0UFh2ZWRwVGpVT3BqZ045bjBvejYxZnR5RnJwbVRNM00wN2tXQTJIN3lnY2tNcFI5YjkxRUxJNGw?oc=5",
-      "publishedAt": "2026-12-13T00:21:35.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "SK하이닉스, HBM 넘어 AI 메모리 확장…국제 반도체상 2년 연속 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
+      "summary": "SK하이닉스, GSA 어워즈 아태 부문 2년 연속 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -321,7 +405,7 @@
       "source": "뉴스투데이",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sdU5KQ3BXQVBwREdsMzBtZmp0Qmx1bHdod202UDRmaGRjMVY3Y1ZOTmFvVUNTTlNyS25MYkVVNC1KNzEzTWNsZmtwOXMwMFM3U0M3UjFxU2sydmlSSkE?oc=5",
       "publishedAt": "2026-12-11T22:06:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -348,16 +432,11 @@
       "source": "아이뉴스24",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Tbm9WVEFOWUdYckFjVUE5TjMzaVl1WGgzaktDRlRmd2VDMUxwdjZvaVhiOEZiWkV5b2w4YVNOTFVVU1JpTTVFcDlKYw?oc=5",
       "publishedAt": "2026-12-11T02:37:06.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
       "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        },
         {
           "id": "skhynix",
           "name": "SK하이닉스",
@@ -380,7 +459,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVYUQ3VnFRUDVDaC1fZW85eDZpM19qMkZFZHBSVW45dGtIXy1yMURUX2s3ZTU1R0FVd3FwSUxtNlotYkJ1Yk5fREZLblpHNVVJSWhQQXFBVDhYUjBM?oc=5",
       "publishedAt": "2026-12-11T01:01:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -402,66 +481,12 @@
       }
     },
     {
-      "id": "d5de685e7c7e6b2c",
-      "title": "HBM 이어 낸드 기술 경쟁…삼성·SK하이닉스, 저전력 메모리 승부수",
-      "source": "KPI뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lZDN0LXN2RlI3UGVRQVlwYUNrVDF4cTdjUEFRZ3RFa1MxLUxXVUlEeFhsX2wydXk1eVVCYW9rZ1lNOXdnTERwM2QxamNaWjF2LXJ4cHFLa9IBU0FVX3lxTE9yVnU3Z0tfWHo2RkthM2NDM0VaYXQyLWVlSFo3dS1UYzlnVmpqRmlRU0s2dExDQ2dPNXVnc2MzcGhPall1MWlNUFp1VFd5WVJRYlpr?oc=5",
-      "publishedAt": "2026-12-10T20:38:09.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "HBM 이어 낸드 기술 경쟁…삼성·SK하이닉스, 저전력 메모리 승부수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "fc052fe4fd9834ec",
-      "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IM2F0Y0NaVFU2bTBOcUs4QXltQWZzY2xaR3ozZDVTS2ZNby1vTGk2NW44dlVvaXpJemJ3VVQ0Zkx2VlY1UnA4aV8yS3g2bnhBaF9EbjQ5cnRQbzDSAWBBVV95cUxPRHlPand2MVRQcm9CeWNUaVhKbEg5cXRaWVFXNnBvaWR4XzlOUnJZbFAtWXNXUXBuc2xBYnl5ajM1Tmt6a2FQNDM5dXgtZU52Q0UtZmVWWldtangxUlZRaW8?oc=5",
-      "publishedAt": "2026-12-10T09:37:11.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "fd96a6cf49cd6081",
       "title": "삼성전자 AI 빅딜…SK하이닉스는 글로벌 CVC로 전략적 투자",
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JZzRPREtrUFNnSWpqY3RVaUdBQXNzcTZhMklfUnZlQkptUVVneUVRMFBjT2F5blZmOENrb01qTzU4NXd1aFRRRUxMRkg5Z2Q3TmRBTnlIRVhia1ZOTkdKRHd5NjlkQ3dWTlp3Y01ycTY?oc=5",
       "publishedAt": "2026-12-10T05:09:55.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -488,7 +513,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KWmF2UXozalJFQ211T0FkanNrMHZ3N0lHbGl6RWJ5TFJoZ0ltbmpOc21IYkpHZWctQzJxMDlCOHU0V0I0a2l6N1pGTjRrZ3NGclZuOXJkanVGSW1x?oc=5",
       "publishedAt": "2026-12-10T01:23:00.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -515,7 +540,7 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSV9LSUh3Uk9sRHo5ZDIzeGZRc1FlLUdtR3RmRzJyRmZXS3d0ZEhOSzdTT2F6dWpvbU55QzlqWlE2TW9lYTRpYU5DVFg0MXhWS1YwNmVBX1VMU1lrVGNOX05FZ3JKX0ZEUGU5ZlJvZk5CU2hYU3hNbVRDRXNGcUo4Sg?oc=5",
       "publishedAt": "2026-12-09T23:39:52.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
+      "collectedAt": "2026-12-14T02:16:36.980Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -536,35 +561,6 @@
         "negativeTerms": [
           "우려"
         ]
-      }
-    },
-    {
-      "id": "04095d14ce3657b1",
-      "title": "강남 르메르디앙 부지 점찍은 SK하이닉스, 이번 달에 매매계약 체결",
-      "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53M2djZGtOQ3VrQS1zVlMwSWN5OV9WaVRDYVRDVk0ycHBuRE5MekpMbUd0TzE1X2ExemRiZmlzMkQyZUw0UkYyMnNmOGVkcFljVW1BeHRWZEpXUTg?oc=5",
-      "publishedAt": "2026-12-09T23:07:49.000Z",
-      "collectedAt": "2026-12-13T09:51:28.753Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "강남 르메르디앙 부지 점찍은 SK하이닉스, 이번 달에 매매계약 체결 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "수주"
-        ],
-        "negativeTerms": []
       }
     }
   ]
