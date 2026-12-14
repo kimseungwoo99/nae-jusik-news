@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:16:36.980Z",
+  "generatedAt": "2026-12-14T18:13:46.179Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -10,8 +10,8 @@
   "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
     "2차전지(나트륨이온) 관련주 일제히 강세…삼성SDI 8%↑ 에코프로비엠 10만원선 눈앞",
-    "[기업소식] 에코프로, 제4회 젊은 과학자상 조창신·고동연 교수 선정",
-    "에코프로, 제4회 '젊은 과학자상' 수상자 선정"
+    "에코프로, 사외이사 비율은 평균 웃돌지만…총수일가 경영 참여는 높은 편",
+    "[기업소식] 에코프로, 제4회 젊은 과학자상 조창신·고동연 교수 선정"
   ],
   "articles": [
     {
@@ -20,7 +20,7 @@
       "source": "CBC뉴스",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kbmp1WHE5Ylk3Y3JOMFJuUWNHUDlIQ0NBUkRxVG1FeEprZnJEMzRDWHlNVGRkdkwtZHU5bC1FUlN4SS1TU3g3b0hjWXNrWFBuMTFBRUtKY3BVaW5hdmVDNDFNZEVlNmsw?oc=5",
       "publishedAt": "2026-12-14T01:23:38.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -44,12 +44,39 @@
       }
     },
     {
+      "id": "52a50685e0108f11",
+      "title": "에코프로, 사외이사 비율은 평균 웃돌지만…총수일가 경영 참여는 높은 편",
+      "source": "영남경제",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSYjhidml3U0lsVk5hUktSWGtERW5EbmZjcnU1d2NJMk0zdm5xbUR2b1NvRnFwV0VCbk53M2ZvWlpDUE05ejNfVVVMa1dvd015UDFTc2hZa09oQ0RDRGluQmpnYTY4S1E?oc=5",
+      "publishedAt": "2026-12-13T23:15:55.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "ecopro",
+      "stock": "에코프로",
+      "ticker": "086520",
+      "relatedStocks": [
+        {
+          "id": "ecopro",
+          "name": "에코프로",
+          "ticker": "086520"
+        }
+      ],
+      "summary": "에코프로, 사외이사 비율은 평균 웃돌지만…총수일가 경영 참여는 높은 편 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "b90bfee4ea7a70e0",
       "title": "[기업소식] 에코프로, 제4회 젊은 과학자상 조창신·고동연 교수 선정",
       "source": "콜뉴스24",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rNEtPci1ORU1HLVozZkVKVTBEZ2cyNGpQcDRiaVVTbXI4bEpsTkgyTFRlamlSX0t3ODZuOU5sam95UjQtaFlQdmlKQXpkb0tSdG1kelNrVWpZWEVjWjh5TEgwd2RDU2dwTW5ZRA?oc=5",
       "publishedAt": "2026-12-12T12:40:23.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -76,7 +103,7 @@
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBSGhkS0NWcEsxMWlHSGIwcmRYOXZNZjNQbkozWmo5TTVFc0tqWHhUNkVLcXBWajFmR3hJR3phSjdjWnBuX250UDgtNnF4THBzdDNvVjNaeU5oX2FQVVpFekZRcGRsQQ?oc=5",
       "publishedAt": "2026-12-11T12:29:24.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -103,7 +130,7 @@
       "source": "뉴데일리 대구경북",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEQnNYcVZqLUlGYk9mRTNkSmFnUVdwblhWeFVyV2M5YUNZaE9lZV9kbENCdHNUZjNLcGItTlI2TWQ5YVF2NUNNMGk1NDY3dzd4aFdYVXNVMTM0OVNCWTJsNHlxbE5ZYWpXbkpieFMzVEFqNVFWQk5BcUFEcWwxTEnSAX9BVV95cUxQREJzWHFWai1JRmJPZkUzZEphZ1FXcG5YVnhVcldjOWFDWWhPZWVfZGxDQnRzVGYzS3BiLU5SNk1kOWFRdjVDTTBpNTQ2N3c3eGhXWFVzVTEzNDlTQlkybDR5cWxOWWFqV25KYnhTM1RBajVRVkJOQXFBRHFsMUxJ?oc=5",
       "publishedAt": "2026-12-11T08:12:07.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -130,7 +157,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NMlIzbmZCUXVMZUhuRjN0ajNTc0Vjc3BxNURmM1R3ZGVnQjJqYXF0OFgxZnJOak1KQ1NDbk8xc0VqWlNSMjRHdnFGdUE4ai1jQzc1Slg0dmh2dw?oc=5",
       "publishedAt": "2026-12-11T06:56:21.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -157,7 +184,7 @@
       "source": "전기신문",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BRG1FNXd3Y2QyN3M2ZG95T1Z4YkFOUVJvTktlZ3BOLVBKbWhTMnFjMXZkUUZSTTRqZUdMaEdoWnQ0aXJGaHIwX1RnUWd0TjlXQlhIeHRqVG8yOXB0TlhwWWlYQVZIal9ZR1FTNNIBcEFVX3lxTE5mSDdZNUZyUUxzem81NDVPR0g2cTlhYmFvMGhSTnF0eG8tcVB3ZHdnUlhlTE4xbnV3WTJCTG9kZmNsZDFLM1JnMHVHTm0zcklrLVdZUDExNy1tZExJb1dzSXh5Z1pTOTdwRnBTMXBUNXg?oc=5",
       "publishedAt": "2026-12-11T05:09:06.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -179,12 +206,12 @@
       }
     },
     {
-      "id": "8d7bf228d39826da",
-      "title": "에코프로, 제4회 젊은 과학자상 시상식 개최",
-      "source": "시사캐스트",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kTFYzWEs0eGowSERrVjI5X2xFc1Yzd2pKZko1Yy1CNWZ0RGgxbjJ6aHV0YmVnUnV0MEVaQnhfV2p2cVpSOVppZm92b0RHVGthY0o2M2hzZXFIWHozNU91ZF9WYlRyWDFI?oc=5",
-      "publishedAt": "2026-12-11T04:31:23.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "id": "4a4275cf7a6e9748",
+      "title": "에코프로, 제4회 젊은 과학자상 시상…에너지·환경 분야 교수 2명 수상",
+      "source": "팍스경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWcUlWLWMxQ3RMZG9CVXlHT3lKUUZpSlJsX05mRndjcXNrdExVcnB4Sm1Xc0Q2dmxEdFlvS05kQzA4M09XZHFQZFhjOTZGczJsS3hfcmQzbDlwZHh5VHdjdU84NVZjYkk?oc=5",
+      "publishedAt": "2026-12-11T04:42:43.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -195,7 +222,7 @@
           "ticker": "086520"
         }
       ],
-      "summary": "에코프로, 제4회 젊은 과학자상 시상식 개최 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "에코프로, 제4회 젊은 과학자상 시상…에너지·환경 분야 교수 2명 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -206,12 +233,41 @@
       }
     },
     {
+      "id": "67ff62d0b13a0e55",
+      "title": "에코프로·에코프로비엠 동반 상승…에코프로 그룹주 일제히 강세",
+      "source": "CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6WlhzQ042WHNkV3AySDZvdkVQNzN3VHpUZ1ZCT1hmUTg4ZlI4MzBJTjZPS1VOTURpZmRtcXk2eUZnMjNZSkVpY2hRWWpoUk52UGFZMndxZC01NHhmb1V1VUQwRQ?oc=5",
+      "publishedAt": "2026-12-11T01:30:40.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "ecopro",
+      "stock": "에코프로",
+      "ticker": "086520",
+      "relatedStocks": [
+        {
+          "id": "ecopro",
+          "name": "에코프로",
+          "ticker": "086520"
+        }
+      ],
+      "summary": "에코프로·에코프로비엠 동반 상승…에코프로 그룹주 일제히 강세 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.43,
+        "confidence": 0.69,
+        "positiveTerms": [
+          "강세"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "4db98816b12fb0c5",
       "title": "에코프로, '젊은 과학자상'에 조창신·고동연 교수…상금 2000만원씩",
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94STZTS0FFRTQ4SE5DVTctYml3NENwTUJZUDlTWEM2VERwZGdEOVhJNnpQc1JDN2NoRkNFNExMUzBIUGRwNkhUY25TRnBEcnNlcFd5MFpaY2hmeFRPYXpSRjhEWEVWcW40TE5qa9IBckFVX3lxTE0xWjA0NWtaZ3ljZFo4QUVWQkNMbHM5bDczLXdZZ3ZCMk8yb3E2MTItazRvOC0yOEZfY2lSZXBteGNsbDd4bzNvS0xxTEdVRjFGRjdNY2lpVGRRNVZORFBTcEFiYWtZcFY0YVJtOUFqdm90dw?oc=5",
       "publishedAt": "2026-12-11T00:54:54.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -238,7 +294,7 @@
       "source": "헤럴드경제",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nZXl0b1ptNURKVkV3X215eVhMZDU3cWxENWpNVGZMVU9FdUFtTGMxbjlsRFgyRlZhQWdBOUhlUWs1TzdQcHNCdnZmNEhhSl9uVnNjanF3?oc=5",
       "publishedAt": "2026-12-11T00:41:25.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -265,7 +321,7 @@
       "source": "이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWWTM2QURtNWdfX3hLUkZCUTRLZHJqSlpfMFM5S1lycjhlN1FmMWx1dVVfbnlxd1h0TXpTMUp3U00teWZvVXB0WUlBVUt2eDM1TjB2ZQ?oc=5",
       "publishedAt": "2026-12-11T00:37:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -294,7 +350,7 @@
       "source": "지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByUlBhZWNlMl9sSWlvNnhGdldUcnpMZzFMaTBlTmE2TU1ZTXhNNTZJX3ZUUlVWbHZYR1NnM3RWbER0Q2I4YVlmT3Fwb0dTcWUwWHVhRGdn?oc=5",
       "publishedAt": "2026-12-11T00:35:29.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -321,7 +377,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDBKNEEwX1FtZWhqcDNUQjJUWlZuZjVhVXEwTGdSY05ZeVRrREE4WGd4N3BkWjNhR3N3WXNNeGdMMXlkMXZ5b1B2RDhtemh1Qkl4SnBlZXF6ekZORGNsTnozeHFHNTBwWWktMGhpaDFCLUtKeGNuMlNfczNGLVhwa1ZR?oc=5",
       "publishedAt": "2026-12-09T09:42:07.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -348,7 +404,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QVFJYcUtFQ01LVkZGZjd2MklhYVZSRXJtcVZmcEh4LXNFNU1FWVc5Ml8wZjBuNW85ZXY2aGhZLWRZeU1abGxjTFpHQzEzbFhyWHJVWnZva3l3QkpLc3VUZ1ctT3BhYVNJVlkwR01kUDJaWm_SAXdBVV95cUxNaXdaOUc0SkNnVE10MUpRUHlBSTRUN2JUZnlBYTQ1R0lGUjgtM0ZsMW8tYlozdC1wQ0J0NVdKSWtpTzFyblQ4OGdBUHRtdXNSMUlHbnFka0k3ZVl5bFZXZlNFYWZSOERhVkxKck80ajJCVVpyRGJUVQ?oc=5",
       "publishedAt": "2026-12-08T06:55:52.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -375,7 +431,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUVNQkItVzBBWWNzbUtmczA1WlVDSUJ6aVhqNGg4N3BnS3M1MDVYYzczMFI0Yk1FeGE3d2ROTnh6TjdmMUhRWWFMZlBWSVhuSy1LZjhfNUJCREhtamJQUUxYNmZHOE9fUF9kTkVHOTZiVERwbzkyb3VJcXg0S0NLWVp1Z1c?oc=5",
       "publishedAt": "2026-12-08T05:00:19.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -404,7 +460,7 @@
       "source": "매일경제 마켓",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOd25vWnIzb1VISHFEWXBfeDVzN3JKbzFSSW4xUHNab0ZXbzJkTExLQTIxSWxadVlfZU01NXFsR0hwblZQX1ZLSlhSVTlKMTV2VHc?oc=5",
       "publishedAt": "2026-12-08T02:53:04.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",

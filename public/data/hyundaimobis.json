@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:16:36.980Z",
+  "generatedAt": "2026-12-14T18:13:46.179Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,20 @@
     "name": "현대모비스",
     "ticker": "012330"
   },
-  "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기술 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "국내 최초 운전석 비운 ‘로보택시’ 상암서 달린다…라이드플럭스-현대차·기아 ‘맞손’",
-    "[M&A 캘린더] [12월 14~18일] 현대모비스, 14일 램프사업 분할 매수청구권 마감",
-    "라이드플럭스, 운전석 비운 자율주행택시 운행 시작"
+    "‘운전석 비운’ 자율택시 상암 달린다지만…판 키울 열쇠는 E2E 기술",
+    "[기획]K-자율주행 상용화 성큼…도심 실증에 양산차 개발 박차",
+    "라이드플럭스, 서울 상암서 운전석 빈 자율주행택시 운행"
   ],
   "articles": [
     {
-      "id": "cdbbd17f3ae02091",
-      "title": "국내 최초 운전석 비운 ‘로보택시’ 상암서 달린다…라이드플럭스-현대차·기아 ‘맞손’",
-      "source": "테크월드",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TQXlzZzFlcTJ3NGNMbGJXZG9Ha0hwRnQ5NmcwQlZvSlZVQS1qVFBuTktWMXJEYVBzbEQ2ZEVVeHl5cGNRNTFoMnhlcWN5c3VxakktM1RJVFFHZV9RQjhoRTBXdmdCRzFX?oc=5",
-      "publishedAt": "2026-12-14T01:00:56.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "id": "65e8ad8149feb6c5",
+      "title": "‘운전석 비운’ 자율택시 상암 달린다지만…판 키울 열쇠는 E2E 기술",
+      "source": "서울경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96MVZweUc0VFpfU016QXZsSnh5dmdxcmxjUEJ1ZGxCc19ONHJWelhSQ2llRGFjSjRGR1BtOTh3MzdzTTlFYmFYWEk5b2ZOSnNoUXfSAVNBVV95cUxOaXhJWGxmWk1EdnFRR3BSMngzUzFOY3FGbmFzOWlrX0JSZGtYY3VqemllVDZfaVcyamZPb05BdnB4M2h3TXF5ZGk4ZXJuUDhJMjhiaw?oc=5",
+      "publishedAt": "2026-12-14T09:37:03.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -31,8 +31,62 @@
           "ticker": "012330"
         }
       ],
-      "summary": "국내 최초 운전석 비운 ‘로보택시’ 상암서 달린다…라이드플럭스-현대차·기아 ‘맞손’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "‘운전석 비운’ 자율택시 상암 달린다지만…판 키울 열쇠는 E2E 기술 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "a7ba08a18c37a6c1",
+      "title": "[기획]K-자율주행 상용화 성큼…도심 실증에 양산차 개발 박차",
+      "source": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YcTk2X24wRXROUVJHUG5sOGJyMkJieHpkVHBJVG1XMUFyMzc4WTVJZHBmTmx0eDlTTXljdV9QNVVpUnRLSGRnSVVBblZxcUxoR2xrNjZGYUgtalNHSDVqVlptTTk?oc=5",
+      "publishedAt": "2026-12-14T05:12:48.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "[기획]K-자율주행 상용화 성큼…도심 실증에 양산차 개발 박차 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "e4d93560415e7150",
+      "title": "라이드플럭스, 서울 상암서 운전석 빈 자율주행택시 운행",
+      "source": "디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0Rk9LNm1mdHhBQkllZGY0anZRR01qcnJLSHN6RC0wdHFnRkt5Z05ZdjZVaVFiRFNVd1AyVzNkZlhfNVI2VU1NcVpjWVVFTzUtSHk3S2w0ZFdPVkJPOVBPLUZUUXNzaUVqMDNNQ0M0ZGZBSVk?oc=5",
+      "publishedAt": "2026-12-14T02:17:15.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "라이드플럭스, 서울 상암서 운전석 빈 자율주행택시 운행 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -47,7 +101,7 @@
       "source": "딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yY25xOWtMeC1tQmQ5bHVTZGljejBiSF9TMEFHSXgtb3d4ZGg1Z3NCR3lBUHRVVnNKRW5HQllWdmVUaHhDWGVvSEh2ME50b28?oc=5",
       "publishedAt": "2026-12-14T00:55:35.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -69,12 +123,39 @@
       }
     },
     {
+      "id": "c9cd6a14e1ff7584",
+      "title": "[특징주] 주식매수청구 마감일 맞은 현대모비스…장 초반 5%↑",
+      "source": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Da1hvSkNvVGNkRXV6V2NySUpVX0RfN0JtY0E1ak1GLWRjdVpHdWdLc2loaXFLTTVibGdhNjNTTmdaX3p4cVphbndncUkwXzA1eHFYaQ?oc=5",
+      "publishedAt": "2026-12-14T00:08:00.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "[특징주] 주식매수청구 마감일 맞은 현대모비스…장 초반 5%↑ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "efd7c8edb571c31b",
       "title": "라이드플럭스, 운전석 비운 자율주행택시 운행 시작",
       "source": "와우테일",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtd1lUZ1JuaTJFVzJ6b2FoX0FSV2xONFBKcTloaUFVTDJjRE5rUnRQdTRnY2xLNUg4Y0hONVBGQUxBTXhoeGdQWE1ra2ppU1E?oc=5",
       "publishedAt": "2026-12-13T23:24:13.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -101,7 +182,7 @@
       "source": "전기신문",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yYmhrakFJLUpoQ20tWFRZTVhvU3Rqd1BXZmVBdjg0bXhucGpYYzBoMkE4cFU1N2RGemwtT2RDM3VVZGdzRktZeGJmSHh2ODZnQkd3bVdKWTJudkthSG9Wb2d3OXRUS3ZvbHJfcNIBcEFVX3lxTE9hTFJ6UWJlQVUwOW5NcGw4Qk42dHN5OGV1NXc3STZRTUE4YjRWM2pUSXR3czdXUkZIMG5xclFDMVdEQ2EtNnJLVXFERmEybWRsTGhMYmYxeWJ3UjN6M1poTW1tVWxObk41akphT2dDaGw?oc=5",
       "publishedAt": "2026-12-13T19:22:05.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -128,7 +209,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uZ1VVbUs1UkxaSlAtU0hEYTZMLXNXa1NRMjJHdVBoUHBIWDMzejhkMEpTaEtYSzJiX2VNSnZSdUhKbTBwdm82M2JsVDYzLUszZ2tJMGpBSGtLUQ?oc=5",
       "publishedAt": "2026-12-12T00:30:02.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -150,39 +231,12 @@
       }
     },
     {
-      "id": "5036fe159a12a548",
-      "title": "다시 불 붙은 로봇株…'반토막' 현대모비스도 살아날까[종목현미경]",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Kakg2clltUU96WlFnNE10bTVvbi1mZVlkRGJ6eWlLMExtSEdFbXg3SFpndEU0RzZVSDlKZkx2X3hpb1FlT2pEa21YbUFlWGZJNVZsNnNQOUs3Z1RfY3d3?oc=5",
-      "publishedAt": "2026-12-11T21:00:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "다시 불 붙은 로봇株…'반토막' 현대모비스도 살아날까[종목현미경] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5476a9599974a9f3",
+      "id": "2d1883baa98ae380",
       "title": "2026한국광고대상 최우수상 - 기술 급변 속 본질적 가치인 ‘사람의 안전’ 지향",
       "source": "한국일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84SXN4RmRsd04yejI0NlZSc1NGSWdTZFEtZlAxU0tpdXZVOTJySXVabG4wVVdCZVJWWUViY1p0em5BcHkwVVpWbGN6UEhnNTFVOG9wWFJpQWdUai0tUkpzcTktenpNZmxWdng2SmJOc21NSjjSAXNBVV95cUxPOElzeEZkbHdOMnoyNDZWUnNTRklnU2RRLWZQMVNLaXV2VTkyckl1WmxuMFVXQmVSVllFYmNadHpuQXB5MFVaVmxjelBIZzUxVThvcFhSaUFnVGotLVJKc3E5LXp6TWZsVnZ4NkpiTnNtTUo4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wQVBmZHRIQ0RVWnp2eUdGWFlSMHJxMmdISWUwcjRXYURWZ04wTFZaNVctZ3FYRWRJYkhrWEhyaldQMjhqeDJnNXNLTXhCSGZlWjd0Z1h5SGh0U1NfRW9XbEN1UVVtbldaZk1RanB30gFzQVVfeXFMTzhJc3hGZGx3TjJ6MjQ2VlJzU0ZJZ1NkUS1mUDFTS2l1dlU5MnJJdVpsbjBVV0JlUlZZRWJjWnR6bkFweTBVWlZsY3pQSGc1MVU4b3BYUmlBZ1RqLS1SSnNxOS16ek1mbFZ2eDZKYk5zbU1KOA?oc=5",
       "publishedAt": "2026-12-11T05:30:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -204,12 +258,39 @@
       }
     },
     {
+      "id": "6d2158f0b41cd3db",
+      "title": "현대모비스, 보스턴 다이내믹스에 로봇 액추에이터 공급 시작… CES 2027서 '핸드 그리퍼' 공개",
+      "source": "로봇신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10T1Z5dVJEMXA2MUc1akJpd0ZJTVpmNlJBQnV6dG5SUDFoTGZiS1p1Y21MbEZ4NkNFandmSWVqYnU0NDEtR3dPZjVUS1N4Ml9nRXBROVdXNWlZekY4MVN6SzhnMTdKWS04Q181cA?oc=5",
+      "publishedAt": "2026-12-11T02:30:11.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "현대모비스, 보스턴 다이내믹스에 로봇 액추에이터 공급 시작… CES 2027서 '핸드 그리퍼' 공개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "16bb73131b2da49c",
       "title": "현대모비스, 로보틱스 융합기술 공개 예정 | HMG TV | 현대자동차그룹",
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1dScnJ5dmxyd1U5a3pkRTlCOUlrQVJpRHhyTW9yWGFLelVVV19JYW5HZ1hxNy1hTXl2WllZWUtJdDNkdXl4WGp4ODY0Ry1nLWxEODQ3dmtCZkNkYkhKdmRkcHZmMVF5N3dSTHktZmJxcnEtUkl2cDhRTlZkZ203NGlrMlpsejdOaFRNdl9uMWFobVhXd2dv?oc=5",
       "publishedAt": "2026-12-11T01:46:06.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -236,7 +317,7 @@
       "source": "매일경제",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BSUlNWjRfT1pPVDc0a2k1aUZwNks2YzJJRnktcW1MU1FBVzdHSjY2ckxITHlKMWM2cW9qR2VLRlNnQVdWOTBmR296Y2xmZnkwbjdCcl9R?oc=5",
       "publishedAt": "2026-12-11T00:05:22.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -258,39 +339,12 @@
       }
     },
     {
-      "id": "5e4aceaa49bed970",
-      "title": "현대모비스, 협력사 상생보증 8000억원으로…수출 보증 추가",
-      "source": "전기신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvWXlsQk1hTlNtdGpibXRsVVYtT0stZ2l6SzVBMjh4b1dGNHR4akxKc0l6U2RwUm9HZVJVUno4TUJBdTlOS2JyNWlOWExGeUhJcVUtVE85YVZsbFdrcmNmUzhSLXBzc1lNWktJZNIBcEFVX3lxTE5RcG53Nnk1cHJtbS1pV0o5elZLUTN6a2tPVWRpenJXNzFpdTg3a1lFMk9uUk9jeFpBdFVYb2hqUGlXV2hHSGxOQUJaQ2Npb0laMHo1WWVnUjhYWmlucHlQa2VhNXItMktCOXdIbDZPblM?oc=5",
-      "publishedAt": "2026-12-10T23:23:36.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "현대모비스, 협력사 상생보증 8000억원으로…수출 보증 추가 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "357808d8696bbe40",
       "title": "글로벌 자율주행 지형 재편…현대모비스·HL만도, 수주 확대 신호탄 쏘나",
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14UGlPQVc1S3U1MnBOOU1PbmhxWUNjT1pVZTk4WXUtSWFlemVraWNvdTFnNTNseWxoTmc0UnUxODAzQUZ0b1cyeTNlblJTa0dIblNvSjJPUmZCOXV1eVh4WEpnLXM5NGtLazNRNTJkLUM0cW5nS2Rz0gF3QVVfeXFMTXhQaU9BVzVLdTUycE45TU9uaHFZQ2NPWlVlOThZdS1JYWV6ZWtpY291MWc1M2x5bGhOZzRSdTE4MDNBRnRvVzJ5M2VuUlNrR0huU29KMk9SZkI5dXV5WHhYSmctczk0a0trM1E1MmQtQzRxbmdLZHM?oc=5",
       "publishedAt": "2026-12-10T22:33:56.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -314,39 +368,12 @@
       }
     },
     {
-      "id": "b2ded5d81dc1f0b5",
-      "title": "하나은행·현대모비스, 협력사에 3000억 수혈…무보 100% 보증",
-      "source": "인사이드비나",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vQXhPYkY3cG4wYnRLbS12Rlo5MUNwOFJwamJNbzh4cy1nZjY3S2ZDNGhhMXlWUlhRMXFwOG1VV3AzMjkzclVyX0Z3amd6Q2JNRGgxX1pGS1NlVXRLOWZ1ZG9vRlp0ak41Y1pvcQ?oc=5",
-      "publishedAt": "2026-12-10T08:08:34.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "하나은행·현대모비스, 협력사에 3000억 수혈…무보 100% 보증 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "7af99b70dab86b4a",
       "title": "현대모비스 | 램프사업 매각과 로봇사업 확대, 전동화 적자 축소가 이익 개선의 핵심",
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcnF2eDI4ZUkyeXRUWG5MZHlVbXVvT2kwQ0U0Q2xDLU5GX25ubDdsSVpWZFA0dTBMUnVGVmlWRjNnOFV6OUJOZTJiRWI5RWJ3dTVnM0lyNVRpY2xyOUgwanVocTVSWlBucHlxWTY0S0JMVEp5TEwyVEhyOGxjSU02Y2Nmc0YzWERZ?oc=5",
       "publishedAt": "2026-12-10T07:39:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -368,12 +395,12 @@
       }
     },
     {
-      "id": "9263777516281da4",
-      "title": "전기차부품 적자탈출 기대…현대모비스, 달리나 [한국주식 원포인트 레슨]",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vWGhfN3hRaVVNRU44SUNzTEVqLTl4R0QyaV9wRFYySkdqVUZacnJBWER4TkJUbjdJQXRjTUpuZlJ4ZU01eThXaEhDcGJPSU02TEJMcA?oc=5",
-      "publishedAt": "2026-12-10T07:02:02.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "id": "ae14f832b050af6e",
+      "title": "현대모비스, 상생보증 프로그램 8000억원으로 확대 \"협력사 지원 강화\"",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PcWFNMG1fem5GT2tYUDRYX3pfdm1iVTdLalNId0N1dTk1Njd3QWVHclM4MHQ2cjBMdkdTbHJtc290SVdFX2VkSlhvWG5lVXZDNWJJRm84MUEzQi1GQWxoTHprYUg4UzBWNDg0eNIBckFVX3lxTE9TT2hXaHJnQ0tXQi1yRmVhVVdzVHEyRVAzZDZPblZ1b0h1ZmI0XzA3R0UxTGlIM1pKZ0N1bkx3ampVYTlFazFFY3pLR05Fb0hrbDNBUkFHMndVM3FndTZrSFJ5NjVEelVSWkVEendaSWdWUQ?oc=5",
+      "publishedAt": "2026-12-10T05:25:47.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -384,34 +411,7 @@
           "ticker": "012330"
         }
       ],
-      "summary": "전기차부품 적자탈출 기대…현대모비스, 달리나 [한국주식 원포인트 레슨] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "dd6c344239c18494",
-      "title": "현대모비스, 협력사 지원 '상생 보증' 8천억원으로 확대",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0Zk84TEFjakFNMF9iQklnZWdPakRoc21mRzY3azVac1hZajJFcHd5d2pNVmxhaF9JbEVleWRhejFDbDRUVXMyX2V6bXNaaGxWekFndmdCY3BNdTNJZTJwM3JSMEdrS2VtYU55SDU1Skc?oc=5",
-      "publishedAt": "2026-12-10T05:36:07.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "현대모비스, 협력사 지원 '상생 보증' 8천억원으로 확대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "현대모비스, 상생보증 프로그램 8000억원으로 확대 \"협력사 지원 강화\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "산업",
       "sentiment": {
         "label": "neutral",
@@ -427,7 +427,7 @@
       "source": "포쓰저널",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Yb2xxd1ZValNsWVlzemtEZ0hvZXJPS0tpZjMwa3ZyTDNzdEdqUEtieVpoaHdCd2NDbEVvdmZlejFqY3hWenN0MjhsRWRFclZESzd4WlJuZV9MODlNc3AwUnZHZTg?oc=5",
       "publishedAt": "2026-12-10T04:58:39.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -451,39 +451,12 @@
       }
     },
     {
-      "id": "d76ecde1986a63c7",
-      "title": "하나은행·현대모비스, 150억 출연…협력사에 3000억 지원",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5odXVpcjBZaFRvQkpqZ3FjMzgyTVJ4QXhrTXFmel9GeDY5QTNtYXJ3aXdPTVEyZFp2TXV3cWxHaHRlazNPOUEta1l6NXNNeXdveFNrWldyTlJYVEJSVmV6WUZVcVdFZDJoZWlj0gFwQVVfeXFMUDhvMGNOT1FNcXo0VUJ4M2tCbnlNNndVTzVBUWJmWWw1SUJIZUNoZk90Mmg5alg1WnhQZjExZXNlUHlaY0NTdlNyTng2VEhqclQ0RlBfZDYxRXpGdl9zTUpiS3BldzQ5aUZBSGdEckM1dA?oc=5",
-      "publishedAt": "2026-12-10T04:56:06.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "하나은행·현대모비스, 150억 출연…협력사에 3000억 지원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "a25412a916bc652c",
       "title": "현대모비스, 상생보증 프로그램 8천억 원으로 확대… 중소·중견 협력사 경쟁력 강화 지원! | 뉴스 | 현대자동차그룹",
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWRWQzJySDdudGdLNExvczlyYXlfU2lTR2JHMl9Ebk1TVnJrLUVfTU91enVPMkNhOHNWbEdKNXltWlRpRkE5OTZ0Z1RRVzQwdkZCa0xyY3FHcllSdk1peW4zcG40STV1WnE2OXdYQVE2eTJZNllKcU91Tk5YYndzMEpsSWV4NEc4Q3c?oc=5",
       "publishedAt": "2026-12-10T04:14:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -510,7 +483,7 @@
       "source": "산업통상부",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95TEVHRERnVDhmMUViX2dfNkpPWEFJeGI0aE9fek5yTjZGR1hRYU1GRXUwS0RSUy02TVB6Y3NSTzhiMEptM0VpeGpJYzlsOVJDbG03RnpNTnpmRWVyQVhsWmdKVXpMTWlKUWhXdlAtcktpQQ?oc=5",
       "publishedAt": "2026-12-10T02:04:03.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -537,7 +510,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTHFIR1JCM3dqdFp4anNKdFZLYTZiUTcxRWZrTTNMQ1lITmMxcms0dTc3TnJBd09TemdVUEw0OURkLThVWFkza2x5VkZoY0FTdU1MSmtRMDVrZzFqZURydS1CcmdmUEVyUHpQOXdWaGdvUXRHOWFOMV90WEcya0R2c3BnQUV2WDZB0gGcAUFVX3lxTE02ZWU0LS0zblRTclcxYVN1TWhxR0lKRXRtMXBzQ1JXWXRseTN5dGtsOU4zWExqemxEU2MwWFV4TzRMVVBxam84aUpRaXFhdzVOWVNOT0hVWWZYRnFfdXlsS0pzVFRqVU8zWWlIY3ZUTG50M1JveEJiSFRTbEJaaUpqZlRZX1p0bW9ibFBQanBDN2FEVmRSQ1kxVVBzYQ?oc=5",
       "publishedAt": "2026-12-09T23:51:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -550,6 +523,33 @@
       ],
       "summary": "다올證 “현대모비스, 피지컬AI 수혜주로 재부각될 것…목표가 66만원으로 하향\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "36137e6deef9d014",
+      "title": "\"美로보틱스 청문회 유일 등장\"…현대모비스·그룹주 주가 '불기둥'",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pZzJyc0pnR1IwMEFCZmduVF8xX084dWNYaC1MXzdQRk5OQUpsM0RLbmd0QkpyOUtvU19QSnVmUGF0ZkUyNFJqb283VzBWTW0zc3pkM1kwUjc4QQ?oc=5",
+      "publishedAt": "2026-12-09T07:52:42.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "\"美로보틱스 청문회 유일 등장\"…현대모비스·그룹주 주가 '불기둥' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
       "sentiment": {
         "label": "neutral",
         "score": 0,

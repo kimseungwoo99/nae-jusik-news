@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:16:36.980Z",
+  "generatedAt": "2026-12-14T18:13:46.179Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -10,8 +10,8 @@
   "dailyBrief": "오늘은 산업 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
     "한화에어로, 사우디 현지 생산·MRO 체계 구축…6대 협력 전략으로 '방산 밸류체인' 가동",
-    "코렌스*한화에어로스페이스, 방산 협력",
-    "코렌스이엠, 한화에어로 손잡고 방산 ‘영토 확장’"
+    "[단독] 텔레그램 믿고 썼는데…방산업체 소통방까지 우려",
+    "한화에어로, 사우디 방산 현지화 속도…시험평가 전문업체와 협정"
   ],
   "articles": [
     {
@@ -20,7 +20,7 @@
       "source": "더구루",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85UHF3SWNJbjd2TWYzNUFITnVfNUxtOGVkZjhWdDR1aGRTWm02dGNaUjFrUnZZZUVoMGNFbDlpaHFBQ2hCR0tSekZEbzdWR05Ydk5DQU5KT21ZUWh2eXBWNlBWYw?oc=5",
       "publishedAt": "2026-12-13T23:51:48.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -42,12 +42,12 @@
       }
     },
     {
-      "id": "692969208f4f7ef8",
-      "title": "코렌스*한화에어로스페이스, 방산 협력",
-      "source": "부산경남대표방송 KNN 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrUkFqazhvTnFBblFIYkRVMGhPMmVfajh0WTNhcXYtZTJEczNiUHpXek9sOHFXUnAyZVVBSUhrZ2xVdDFWTzdYVHozSy1tdlE5NE9ZVg?oc=5",
-      "publishedAt": "2026-12-10T23:34:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "id": "cd3fc654257afaa3",
+      "title": "[단독] 텔레그램 믿고 썼는데…방산업체 소통방까지 우려",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKM3ZHWGNKOWtBMWd4TVNwOWdEWHJnLVZ6YVpvM1dZVlJKRGhDVHJCd1Y4a20zTFFxa1o4bi1XT25jS1h3V2NXbEJQYWNMdnFJdFFoR1g2RF9ydw?oc=5",
+      "publishedAt": "2026-12-13T05:06:09.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -58,8 +58,37 @@
           "ticker": "012450"
         }
       ],
-      "summary": "코렌스*한화에어로스페이스, 방산 협력 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
+      "summary": "[단독] 텔레그램 믿고 썼는데…방산업체 소통방까지 우려 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "confidence": 0.63,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "우려"
+        ]
+      }
+    },
+    {
+      "id": "510aae5f1df64d44",
+      "title": "한화에어로, 사우디 방산 현지화 속도…시험평가 전문업체와 협정",
+      "source": "KPI뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XZkVISjdwbXVqTTBzWFh5ZjN1UUo4NmswWlJ3LXN3ZXl0ei1jb1huMnQ0TGV2d1BXbmhfcmJxNHNYcU1ydHc0ODdOeVlzdklPeXJMSTB6WdIBU0FVX3lxTE9FeHJCbElzSVl2SURyRUFIX1pSNnlSUEI5QUpBUnczY0FRUkg0SGdXd0xVN3U0ZEVsZDNqZVFJN0JKRUtkQmptelZaS210ZkhrTnVn?oc=5",
+      "publishedAt": "2026-12-12T00:07:28.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "hanwhaaero",
+      "stock": "한화에어로스페이스",
+      "ticker": "012450",
+      "relatedStocks": [
+        {
+          "id": "hanwhaaero",
+          "name": "한화에어로스페이스",
+          "ticker": "012450"
+        }
+      ],
+      "summary": "한화에어로, 사우디 방산 현지화 속도…시험평가 전문업체와 협정 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -69,12 +98,12 @@
       }
     },
     {
-      "id": "7963533612c49462",
-      "title": "코렌스이엠, 한화에어로 손잡고 방산 ‘영토 확장’",
-      "source": "국제신문",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRlS0JHY0lIWHlyNVhOMERnU3QzRDM4ekd3T3Y3VHpMQWpDVHk4bF9WVk9tX1Vic0lDR29yeWc4TEN5NTc0V0wzNm9uMllMNWNkVnJkcmk1ZUFQaTQ3UHFaTjNoQk5ieTlnVEhiUTlQbmtrV3hDUkNqMkV2VkktYW1xNTQ1ck1PTjJSWjFn?oc=5",
-      "publishedAt": "2026-12-10T10:20:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "id": "94a1baded321473b",
+      "title": "코렌스-한화에어로스페이스, 美 방산 공급망 현지화 추진",
+      "source": "이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGcxTWwzVVJaTWZFUy1WUTFnN0I0QUVXdjZJNDFaT2dWa3RyVzcwS1d3Q1lfN2tWRExTVXEtSHV0ZlF3X2p4WVJSdjJtdmFYUGI5VFJLcURJR3lFQ3o1ZGRwcVNNZXVYVWxvclptRzZMNC1PRHZyV2E3SlFVdWtYdg?oc=5",
+      "publishedAt": "2026-12-10T14:52:27.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -85,8 +114,8 @@
           "ticker": "012450"
         }
       ],
-      "summary": "코렌스이엠, 한화에어로 손잡고 방산 ‘영토 확장’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "코렌스-한화에어로스페이스, 美 방산 공급망 현지화 추진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -101,7 +130,7 @@
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xR0NtLUw0QnVWUjBna2FrY19EdWF4UGt6dU1aaTFHazVJVWlTbENvLWl4RkxRWGY3WExWdDBzUmloUnBscVNTWWFEcUY5ZURMUFJnMUYtbDJ4RUstUm5MUDgtN09hN3dES2lR?oc=5",
       "publishedAt": "2026-12-10T09:43:15.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -128,7 +157,7 @@
       "source": "인더스트리뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91Tk9mUHVPRDI3ZzhELXY5Vmo4RmhrUHV4STEyX2x2YVF5amRNTWlPalBuM3I5akY3WEdoaUxzQ25vRVhMVzloS002N2I4RDRZeDAzc3plSS1lWkZqZmJJaERGOG5MaEpxRU9hWkc4bFlOZw?oc=5",
       "publishedAt": "2026-12-10T07:20:30.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -150,12 +179,12 @@
       }
     },
     {
-      "id": "2f14a4ac0e3fb67c",
-      "title": "코렌스이엠, 한화에어로스페이스와 방산사업 MOU 체결",
-      "source": "오토뷰",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4akQxWEwtR1I2cVhaRlJoemZ0emQzVTBoaWw0elRlYTZSMFdid1o3eUpVVTlZZURBWDdzRFRfdGxDYVZ4aFZIUFV3WEpweVZReGZLLTRsMkszbFdt?oc=5",
-      "publishedAt": "2026-12-10T03:30:46.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "id": "4fd0bcbceef34ece",
+      "title": "코렌스이엠-한화에어로스페이스, 방산사업 협력 확대",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Fb2VmSWpPN0xrRHVGZUUwRmFLWnYta0pTYzBTOWtRSTNnME9hcC11VHdPUHFLLVdkMElmRVZKdVRsbHFOREdKSVZ4RHlsVVVoc3lpZjJqWVlpYmR5OFhUZWVyUnNuZ2xIUk9zWUtxWHFKNjQwYmfSAWZBVV95cUxNMGhaQ2pTMmxDcWdtOUtIRjNfTG9mWUJ4ckJ1TDdZaHVwbWFzUkZjdzRyQ1RiSnpKQk1oQ1I4OW5CQUFKY2VkLU1uOFZmLXdXdW0xMGd5VGdRd0t4VVMyWkZISUtwaWc?oc=5",
+      "publishedAt": "2026-12-10T06:22:35.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -166,34 +195,7 @@
           "ticker": "012450"
         }
       ],
-      "summary": "코렌스이엠, 한화에어로스페이스와 방산사업 MOU 체결 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "10eaea9e7c73a705",
-      "title": "코렌스이엠, 한화에어로와 방산 MOU…미국 현지화·열관리 협력",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRc2JMRy10Wk82cHZocUVZZm02NG9QUThNS0cxLTBJcjNsclQzUXdJNUlTZTVCVWxVSXVUMV9IaTBkVEcyLTFiUV9vaDVSZ3pWVkxMQmljUTJ0NWpH?oc=5",
-      "publishedAt": "2026-12-10T03:26:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "hanwhaaero",
-      "stock": "한화에어로스페이스",
-      "ticker": "012450",
-      "relatedStocks": [
-        {
-          "id": "hanwhaaero",
-          "name": "한화에어로스페이스",
-          "ticker": "012450"
-        }
-      ],
-      "summary": "코렌스이엠, 한화에어로와 방산 MOU…미국 현지화·열관리 협력 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "코렌스이엠-한화에어로스페이스, 방산사업 협력 확대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "산업",
       "sentiment": {
         "label": "neutral",
@@ -209,7 +211,7 @@
       "source": "ER 이코노믹리뷰",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwX0xmcklLaHVfSEl0UDBaRkVudTRPaHU1cDZQcWltVUdIOUM2NlVmYnQyZE9OOGRnQkxjM2Z1bDhHMGVKbVNxaVAyc1c1YzNGX3VLUmc2Unk0T2hTWjc4OHVlRHdBWlpLWml5cg?oc=5",
       "publishedAt": "2026-12-10T02:42:54.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -236,7 +238,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONkZZSUV1blZ6eURoYTZKZzMzeGNuR1ktaEx1alhEUUY5Tld6dXRGczc1NlFoUFZBcTNybjF2U2Z1MHlqMzZrNXVHN1ZkbWtmVWpqOXhaUzd4MVVYa3g2NkM5WURURFh1TlJwS3YyQUloSHRDYlhJMkpUX3g4TVZ3a05mRTM?oc=5",
       "publishedAt": "2026-12-10T02:25:27.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -263,7 +265,7 @@
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KNmpFcjlBUWVfQXFpLUZzU0R4bmlkZUpLU0w0T3lFVzJGazhOanJGejhmSWdJNXk3YTNndFJiYjFmSkNXYXFBMEJWMXRTcF9kTkdoUDZWRklDWHp1Zk9MM29mOFVqUQ?oc=5",
       "publishedAt": "2026-12-09T13:10:03.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -290,7 +292,7 @@
       "source": "뉴스투데이",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pcVFleWNFQmRINF9XQkF3UW9iNW5BMWE2aWhjNGswVm1jX0VtbkEzQUtlbmlzNkpxS3VMajljSEJoZWVrREwyeVR3ZHBmNm9zUndNUEl6MUVzSFZLeHc?oc=5",
       "publishedAt": "2026-12-09T09:49:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -317,7 +319,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekhVSzZFMVdDbTNHczBaZkdkekhBOXhXcEtVUDdSY1VlZkZBMWVtS0lCMlhvZXQwdnpfem9GMmJhOVJrQjZJbl9DeDQ5WjBYYzdwNW9vT3JCMWNqMmYyN0xqN0pHQUcyZU1QNzh3RXlBYUx4TE5ac29xejgwa1dzYUczOFTSAZgBQVVfeXFMT05WV2kxSUdPUEF0UjNUSUYybmxPTVZ5NUNYUVNoLVJXSGJsQVZfLXBZWmJHd0pwbWkxZ2o3Q3JsN3Z4YW1Jazc2UzhhUXNhek5hcTFNak5yLXZoRUpHSGdZeUpqLUNzZzgwdDNJeUdCT0c3SnprVnNLV2pWZlZic29fbjEtajBPdHVUMGVYSFd4R3ctNUpmbVM?oc=5",
       "publishedAt": "2026-12-09T07:18:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -344,7 +346,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaZlE2MDViWUJhVGVweUR5eTF6a04ybC1WcTEtanJVRDhZTm5lckxSdWl2M1Z3cjZhTnVrMnA4anhBSWw1Vmc0eTU1dDVjbllfVm5wa3A5elIzWDjSAWBBVV95cUxPZWlvVThQTE1STW1RVnZBTnFoQ05KbFFjdThRWFRNaVoyT0tQZ1pHNlhjaktDWk5tSUxPdUFzX2lSQkZCR01OOXpFa0pTRDNnYkRMdkRYSEhUb1VHbnFPYnY?oc=5",
       "publishedAt": "2026-12-09T05:58:31.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -366,39 +368,12 @@
       }
     },
     {
-      "id": "afca8b5b2892cf2f",
-      "title": "한화에어로, 글로벌 우주발사체 운용 기반 확보 나선다",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oZ2o1RFFRbVhxWk11ZXoyZ0RWZjVJb0pLUVNsM0N5X2ZHbTVxeHN0ZW5ZVEdGV0RsLUFQWGlZVXhIQTU5cmpPVnBqTU5WdGRRNlk5NXRIclp3TlFFcFI1Q3E5SWdObHhWNFBsStIBckFVX3lxTE5hWXBFaloyVUUxVDI5YzdQaVNDcEhlQVFoOEtFMU5HMnNTaDBHZXJzamVLOGkzLWpweF9MU2xNT3kyVUxaQXcybWp1TEtNY2l4STY3SHE0NElvZmROcG9EZURWNko0YTZ2bjNzY2t3SXVPdw?oc=5",
-      "publishedAt": "2026-12-09T05:51:46.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "hanwhaaero",
-      "stock": "한화에어로스페이스",
-      "ticker": "012450",
-      "relatedStocks": [
-        {
-          "id": "hanwhaaero",
-          "name": "한화에어로스페이스",
-          "ticker": "012450"
-        }
-      ],
-      "summary": "한화에어로, 글로벌 우주발사체 운용 기반 확보 나선다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "2ff9aa3c1bcc96e8",
       "title": "한화에어로스페이스, 프랑스 방산기업과 장거리 정밀타격 분야 협력",
       "source": "BBS",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xWnBtM3JwSUNGSW1XdW5MYVJnenlPZzZ3UVl3dDdoa1pXMGlaRXBYbTNmYVM1N1lwOEw1S0d1TjRIQ3lnY3BMQXh5VGlxZlIxVGY4NVg5V19JemZUZFJSTnd0c1pXSnpIcHAw?oc=5",
       "publishedAt": "2026-12-09T00:01:14.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -425,7 +400,7 @@
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQNVdjSkRkaF9ISFktbERCU2FuM2otaEhycWNZMWNGaV94OFVEcTN0WFVnSkFveFBuTWprajYtUjRMMklCVnV2VElfWnJvdk5QZjVueDZjdElVaWUyX2NmcUFKWDlIQQ?oc=5",
       "publishedAt": "2026-12-08T23:03:24.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -452,7 +427,7 @@
       "source": "브릿지경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03Zm9QS1VnbWF5Si1nLWlHb2NhZUcwaFJ5ZjlBRV9ldWxMVFpFRS1BZWEwRmFfcjRSOEh1RXFNd1Q5MWxsODBIZ0w0QTF0SmlzNFhvRl9uT1pZZw?oc=5",
       "publishedAt": "2026-12-08T21:01:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -479,7 +454,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYzBvT0NfclBMZXBPejl3RFJ2MHRJZzlyLXJQSTRkTDRiMm9ZYmp3VVN3VFhrTHRBUFBncHB1MlRwVXVCalZzRXFnMUloN0NTTjEzZXJBZ3RMMHhiNm5SYXlPTnc4empzNDlucC1hcU8zc2x3MENLYmNqVGgyamRnNkdNWVU?oc=5",
       "publishedAt": "2026-12-08T09:11:03.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -501,12 +476,12 @@
       }
     },
     {
-      "id": "2f6e58b97d2b1b3b",
-      "title": "한화에어로, 佛 방산기업과 맞손…EU 장거리 정밀타격 시장 공략",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56cW9CTHluZkp5RG5FbzVfZ2JUUnhrUEg3Q2dTM2FFS2U2NXVWdHA3YTF6WDBCTEh6QTFmU1VCdVpBU0hMZ0tuN3lFb3BWZ2QzUlBjbDZkM2pXZDJnWnpKdkIyOGE?oc=5",
-      "publishedAt": "2026-12-08T08:45:41.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "id": "3703f0ad8bbea9b0",
+      "title": "[기업] 한화에어로, 프랑스 방산기업과 다연장체계 사업 협력",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91V3hOTlI4NmU1VHFERWZkUnUxR0Q1VmdFNlVXTTVlZDFiQjMwbk5YN2lNOHlvWmQ4cThpS1BBRjNkNmVxUmNKV3g5STBmV3hHUVNJd3E4YUY1MWpXLXc?oc=5",
+      "publishedAt": "2026-12-08T08:43:00.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -517,7 +492,7 @@
           "ticker": "012450"
         }
       ],
-      "summary": "한화에어로, 佛 방산기업과 맞손…EU 장거리 정밀타격 시장 공략 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "[기업] 한화에어로, 프랑스 방산기업과 다연장체계 사업 협력 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "산업",
       "sentiment": {
         "label": "neutral",
@@ -533,7 +508,7 @@
       "source": "에너지경제신문",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41Um4xWU9HbzBPZUxwNW1vcFVyYWxDYTRCeGxfbEFDM1B4d2JqYTdkdVNXbzl0YTMzbmx1ZEN0ZXJxclJuV0FPZ19TUnBpR013bUtDSVhHMTRtUVU?oc=5",
       "publishedAt": "2026-12-08T08:40:13.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "hanwhaaero",
       "stock": "한화에어로스페이스",
       "ticker": "012450",
@@ -545,6 +520,33 @@
         }
       ],
       "summary": "[현장] 바퀴 단 한화에어로스페이스 K-9 자주포…탄약 운반차도 바뀌었다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "a2dc7d9eda8965fd",
+      "title": "'유럽 방산 장벽' 넘는 한화에어로, 현지 동맹 '승부수'",
+      "source": "프라임경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVFJrM1hJZUoyZmFiRThpc2ZqTFRmeWlfN0tQTE4wRlZ1bFk5MHJWR0xYVXZadEJpZVlnaThXRGZJaUxGRjVhbEY3Ymh0emtId29ZVWNtV2haOWRtMTFOUGQwTEdVdWRPY2ZhWA?oc=5",
+      "publishedAt": "2026-12-08T08:19:47.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "hanwhaaero",
+      "stock": "한화에어로스페이스",
+      "ticker": "012450",
+      "relatedStocks": [
+        {
+          "id": "hanwhaaero",
+          "name": "한화에어로스페이스",
+          "ticker": "012450"
+        }
+      ],
+      "summary": "'유럽 방산 장벽' 넘는 한화에어로, 현지 동맹 '승부수' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",

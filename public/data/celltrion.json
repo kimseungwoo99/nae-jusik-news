@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:16:36.980Z",
+  "generatedAt": "2026-12-14T18:13:46.179Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,214 @@
     "name": "셀트리온",
     "ticker": "068270"
   },
-  "dailyBrief": "오늘은 기업 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기업 및 투자 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "美 바이오시밀러 빗장 풀린다…셀트리온·삼성바이오에피스 기회",
-    "코스피 하락에도 5개월 새 27% 뛴 셀트리온…외국인 지분율 합병 후 최고",
-    "셀트리온, 세계 세번째 피하주사 기술 상용화 길 열었다"
+    "셀트리온 ‘허쥬마’ 피하주사 제형, 유럽 CHMP 승인 권고",
+    "美 바이오시밀러 규제장벽 낮춘다 … 셀트리온·삼성에피스 득실 따져보니",
+    "셀트리온, 충남 예산 공장 투자 규모 5000억원으로 확대…부지 계약 체결"
   ],
   "articles": [
     {
-      "id": "657820fafef15ed1",
+      "id": "fef5b626a4f2fdf1",
+      "title": "셀트리온 ‘허쥬마’ 피하주사 제형, 유럽 CHMP 승인 권고",
+      "source": "메디포뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vbFhVNVdWbExxcmxKZ1ctalZObUxKR0pqN1k1ZkdEMWRZVzloOXpNeFdGTzByX2hXS2JRYWVLWGs4eGhBZWFvYURPRWpHTHJsMWxjZUJXRHMyVC0wclBwNi1lLVU?oc=5",
+      "publishedAt": "2026-12-14T12:07:37.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "셀트리온 ‘허쥬마’ 피하주사 제형, 유럽 CHMP 승인 권고 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "df1117235fa00022",
+      "title": "美 바이오시밀러 규제장벽 낮춘다 … 셀트리온·삼성에피스 득실 따져보니",
+      "source": "뉴데일리 경제",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FemZlc2NESHh2Qmt1bnYwYk5kXzZ0anFHRkYtaHp1elZBMU5sX1ZCNFdvR0xsdTBlY0NYcDg4bE9aalFqRGZWdk04ZFZESERMR3dhU1F2MmYwNmVmSU9jai1XMFdTZGFwajVWTWh6dXg4bmotRTdJN1NDa9IBgAFBVV95cUxNY3NWbFBwVktvdnJBd1V2Q3czblBqeUdCUG11bTN2WmlBMmFSRUxvb3VZN0ZObno4ZFF6Z2ZVT0pGdHpfWjFoZjN0ckdlY1A4eEdIVWk3R2hqaEdWMTV6dkhNa0V6czM4ZmduYmxwZkxiTmsycVF3M1hXelJ6UEJhdQ?oc=5",
+      "publishedAt": "2026-12-14T09:08:03.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "美 바이오시밀러 규제장벽 낮춘다 … 셀트리온·삼성에피스 득실 따져보니 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "a2891f7238e1c8bc",
+      "title": "셀트리온, 충남 예산 공장 투자 규모 5000억원으로 확대…부지 계약 체결",
+      "source": "충청뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JU2R4TjVmdThPbEEyZVBBOUdVdHBMWHRydGt5ODdtSVA3MmxRd1E3clFOc29PNFN1eXJMTW9CZU4tOFo1dlc1WDlmb2Vkc3k5Z28tN1VtQ0c5YTItcWtLcW1pT3MwTGR3VDdMNw?oc=5",
+      "publishedAt": "2026-12-14T06:53:45.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "셀트리온, 충남 예산 공장 투자 규모 5000억원으로 확대…부지 계약 체결 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "수주"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "0e7aeb91115c6ed0",
+      "title": "셀트리온, 충남 바이오공장 투자금 3천억에서 5천억원으로 증액 |",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XR1hEQzE1Z0VZTVVvMDJ3bGZhZjk0Mm9QWjY5SDJmcTlnZm0yamdCSzdIcnpMRlZQNGotOWNMRWxpWUdFOU9OUm5oakxRaFpHaWIyNmpDX2g4SFk5c3NxZ0kzOEZvdmxVOEVDeFdHbGh2dmU2?oc=5",
+      "publishedAt": "2026-12-14T05:58:36.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "셀트리온, 충남 바이오공장 투자금 3천억에서 5천억원으로 증액 | 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "fde62398d4ae2a50",
+      "title": "셀트리온, 유럽 판매처 늘리고 국내 투자 확대…주가 3% 급등에 시총 9위 안착",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbEpLamxWXzdPdGhpLXdxV3FpY2JTT3hJV012OEVSUWM3VWpRZVV1QmdDX2pKRlV3WXpCVHlzZlQ3S3pzMW5qTDJBUXRTTjF4NWFMR1h5OEc2UFFYNGFnc3FXbWZfTmFOekN1Z2Z5ZDdBSkk0N0FOUjRCaEFDTTJSV1hvOA?oc=5",
+      "publishedAt": "2026-12-14T05:53:06.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "셀트리온, 유럽 판매처 늘리고 국내 투자 확대…주가 3% 급등에 시총 9위 안착 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.85,
+        "confidence": 0.91,
+        "positiveTerms": [
+          "급등",
+          "투자 확대"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "9525ea76733f433b",
+      "title": "[2027 업종별 전망] ⑥ 제약·바이오 새 기회 여나...'JPM HC·바이오시밀러·M&A' 주목",
+      "source": "오피니언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tamRtN1lUZlo5di1WVHNxVm16UkZFdVZVbXlrb0JhWWw4VFF5azNCMVJDZ0ZIS3Ntc2RBNWFVWi1rb1NMV2kyQ1FKRmFTUkRtZURSNlFLSDZrcDU0QW9LbkliMmUwOFRvTWhfVHJFZVA5Zw?oc=5",
+      "publishedAt": "2026-12-14T05:29:18.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "[2027 업종별 전망] ⑥ 제약·바이오 새 기회 여나...'JPM HC·바이오시밀러·M&A' 주목 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "c63b39a95931857b",
+      "title": "[리더십] 서정진, 40개국 돌며 찾은 바이오시밀러…글로벌 종합제약사 ’정조준’ By FinancialPost",
+      "source": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZXBPZ1FuLWNySFFxSVRIYUFjNEw0XzJDelVLaldrT3NLQ0NHWko1dGVaUTBiUm5haVJxVEkwMUpWWXlOLVB2UW1FcUFMQXl1OFc1Q1ZkaXJYbE1KM3FHaW10U2hfNmdxNGgxQUFWNk4?oc=5",
+      "publishedAt": "2026-12-14T03:41:00.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "[리더십] 서정진, 40개국 돌며 찾은 바이오시밀러…글로벌 종합제약사 ’정조준’ By FinancialPost 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "9717c19cfc8fc7e9",
       "title": "美 바이오시밀러 빗장 풀린다…셀트리온·삼성바이오에피스 기회",
       "source": "한스경제",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhYmNlMm10dU1LMXk2SVZVeXpwZEtMaGRod1lnR0JieWc5bjRhT3FoUU9JMFhqNU1nVXduMFdkeG81b0FKUml4QXFwemVrR182dHRWOUx5MW55WDFJbUdhSFh3bHpaOFBGOGVfTXFwa9IBb0FVX3lxTFBhYmNlMm10dU1LMXk2SVZVeXpwZEtMaGRod1lnR0JieWc5bjRhT3FoUU9JMFhqNU1nVXduMFdkeG81b0FKUml4QXFwemVrR182dHRWOUx5MW55WDFJbUdhSFh3bHpaOFBGOGVfTXFwaw?oc=5",
-      "publishedAt": "2026-12-14T01:30:43.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DWHlrT3RvcEFhNk02Yl94bXF5OGQ3c3Z4VkdPVVpaQW9JMDJmZ1UyN3lETHFBN3dvcVkxT2c1dmtkUnFfQ3h2NVBRNDVBTVdzNVUtcUZMMmNiM1NWRlk4bkxfNHE2emJXZEtZ0gFvQVVfeXFMUGFiY2UybXR1TUsxeTZJVlV5enBkS0xoZGh3WWdHQmJ5ZzluNGFPcWhRT0kwWGo1TWdVd24wV2R4bzVvQUpSaXhBcXB6ZWtHXzZ0dFY5THkxbnlYMUltR2FIWHdselo4UEY4ZV9NcXBr?oc=5",
+      "publishedAt": "2026-12-14T01:25:48.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -42,12 +236,12 @@
       }
     },
     {
-      "id": "226afd1237845bc3",
-      "title": "코스피 하락에도 5개월 새 27% 뛴 셀트리온…외국인 지분율 합병 후 최고",
-      "source": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jcTVBUUZiSTFkMWN4N1B4NTB4YzBUdUtKRWk4N05aRlItblVONkNSV3YyQVEtNG9GZW5yUm9TdnkwdnpON0ZtWkg1WHdoaktEYkE?oc=5",
+      "id": "32d8ab5875e10973",
+      "title": "국장 37% 빠질 때 27% 올랐다…외국인 지분율 최고치 찍은 바이오 대장주",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85N3lUbDdJa3ZKRGZ6MmVjbWZnS25mdFpBQTN0WFZPQmI3eGRaWkROSUdldmxjQ3dETG55cTM2bzdEUE50SDkzVWwyY3RpUU1IMFE?oc=5",
       "publishedAt": "2026-12-14T01:17:13.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -58,7 +252,7 @@
           "ticker": "068270"
         }
       ],
-      "summary": "코스피 하락에도 5개월 새 27% 뛴 셀트리온…외국인 지분율 합병 후 최고 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "국장 37% 빠질 때 27% 올랐다…외국인 지분율 최고치 찍은 바이오 대장주 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "수급",
       "sentiment": {
         "label": "neutral",
@@ -74,7 +268,7 @@
       "source": "비즈워치",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GSm9XbnN6TmwxY1lZUy1KaTZmYlJsUWJReGZuaXlkd3RvalctXy1LWXJLWDdfQjJtcElpWVVFVWtPRDFLenBZZ3FmV25PWTl0LTZET0dSWXJqQTQzX3Q5N0tOX2VVREQ5YXhzc0trMA?oc=5",
       "publishedAt": "2026-12-14T00:28:02.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -96,12 +290,12 @@
       }
     },
     {
-      "id": "2cddd6d5b6baa6ae",
-      "title": "셀트리온 ‘허쥬마’ SC제형 유럽 승인 권고 획득",
-      "source": "팜이데일리",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JNU9WRGd4aTlScnlJM1RhdTZ4dDNVaGxiUDV2UWpMb2dJX0dRS2xHb2ZQelc2bFpGUzN6Y3Z2LTZtM3dyeVp1QjNFeE5PZU01WHFvRkNNTThKT2RGREJZTEtKSW1HSHpZUGFMRHd3?oc=5",
-      "publishedAt": "2026-12-14T00:10:58.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "id": "a48e3d2ee1f0eb28",
+      "title": "셀트리온, 허쥬마 SC 제형 CHMP 추가에 승인 권고 획득",
+      "source": "메디칼업저버",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JNFBISmx4YWd3M3UzZ2JCS3Z5X2t3S3dqSE5PNF94UTJOdGc3eWlIR1BUeHl4TWVRczQxODdac0JNZlRvWXF1XzZjTzBuTGlPQTBLVV9pMXZWc25jdGlUcEYyQlF4WWdmeEU4?oc=5",
+      "publishedAt": "2026-12-14T00:14:31.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -112,7 +306,7 @@
           "ticker": "068270"
         }
       ],
-      "summary": "셀트리온 ‘허쥬마’ SC제형 유럽 승인 권고 획득 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "셀트리온, 허쥬마 SC 제형 CHMP 추가에 승인 권고 획득 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -123,12 +317,12 @@
       }
     },
     {
-      "id": "32ec17b3da9265c3",
-      "title": "셀트리온, 유럽서 ‘허쥬마’ SC 제형 추가 승인 권고",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmVqTVlDQm9TZkE5a2JtQk9vcjFpZXJaM3FGbloxT0d5Y0szNGJnZUUzY2JfeF92enlUWGpMVGxWbG1rM2xmQ2RxRklzTEtvOVBmRWFWRlRCXzRPaHRWcm5fTXVDZjlaTXhpcDFSVnNXQ2pXYWtXQ3hMYWlSRlJGSEFETHRXam1YbWlrdG1nbDRsTDFSU0s3N0Qya9IBmwFBVV95cUxPcmVqTVlDQm9TZkE5a2JtQk9vcjFpZXJaM3FGbloxT0d5Y0szNGJnZUUzY2JfeF92enlUWGpMVGxWbG1rM2xmQ2RxRklzTEtvOVBmRWFWRlRCXzRPaHRWcm5fTXVDZjlaTXhpcDFSVnNXQ2pXYWtXQ3hMYWlSRlJGSEFETHRXam1YbWlrdG1nbDRsTDFSU0s3N0Qyaw?oc=5",
-      "publishedAt": "2026-12-13T23:53:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "id": "f0e38b43367faa98",
+      "title": "셀트리온, 유럽 최초 피하주사 시밀러 선점…경쟁사 철회로 독점 구도",
+      "source": "바이오북미디어",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iVG1tc3JpSkRyOFZ0blM4eUxpdHFVQnNUa1luNTZqV0lxMUZaWjQ0SWw0VGpMTHJ4MGo1Q093Q3BaSnJVVkNQVDRpNWRPRW9kLXNDUGlB?oc=5",
+      "publishedAt": "2026-12-13T23:33:00.000Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -139,34 +333,7 @@
           "ticker": "068270"
         }
       ],
-      "summary": "셀트리온, 유럽서 ‘허쥬마’ SC 제형 추가 승인 권고 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0f2cbea417cb0cec",
-      "title": "셀트리온 유방암 치료제 '허쥬마' 피하주사, 유럽서 승인 권고",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tRWlfWlJzQ1pFQzFXQnVDMGRHcklyYmRhR201WHRGb2dBc2dTd1d5aXVJYjhNZmlJQzZFMkdCYjRGM1NSZHpoaThjT3RtLWlJTkJqSlZQaVJRUVJqSVR4YdIBYEFVX3lxTE0tRWlfWlJzQ1pFQzFXQnVDMGRHcklyYmRhR201WHRGb2dBc2dTd1d5aXVJYjhNZmlJQzZFMkdCYjRGM1NSZHpoaThjT3RtLWlJTkJqSlZQaVJRUVJqSVR4YQ?oc=5",
-      "publishedAt": "2026-12-13T23:39:43.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "셀트리온 유방암 치료제 '허쥬마' 피하주사, 유럽서 승인 권고 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "셀트리온, 유럽 최초 피하주사 시밀러 선점…경쟁사 철회로 독점 구도 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -182,7 +349,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHY2xFbjVsQ1VPRGc1MXlSQ3dkWDJFMWJZRW9YYlRCaXlqa2Fla0pXWmc0bGpoc1dUcXJ6Qjktek81Vl9DRU44ODBOdVNEcTBKRHBTUWlNaWFxZw?oc=5",
       "publishedAt": "2026-12-11T23:00:05.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -209,7 +376,7 @@
       "source": "기호일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04OHRBaFNldFNmSmQ1TTAzNE4xTE5CTWdsOE5iNDN3VVZqMkRoc0pwQ21EdzhPRGhNZ242Y05QRHJQRkREWl9qN0hRUzdaV2N4RTYzTXJYTUo3N2N3WWxpd3pQUF9XTFVTRmZaNTVyUQ?oc=5",
       "publishedAt": "2026-12-11T07:53:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -231,68 +398,12 @@
       }
     },
     {
-      "id": "288481adbc30b1ea",
-      "title": "셀트리온제약, EU 환경규제 대응…위탁생산 의약품 포장재 점검",
-      "source": "팜이데일리",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZeFF0UkhoUVF5UWFnNjJPOHgxNVBQenFoRG1QX3ZsdDQ3QWVDa3M4X2RuWWRydjRVdThDSUxlV21QR1VKZDdIOE5UVHktSU14akMzTTlnNDdVWjltclY3MUp3c244b1gtaXlnbEVR?oc=5",
-      "publishedAt": "2026-12-11T00:05:37.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "셀트리온제약, EU 환경규제 대응…위탁생산 의약품 포장재 점검 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "aabb4a8e746dcbe0",
-      "title": "셀트리온 실적 개선 순풍…단기차입 쏠림은 '아킬레스건' |",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzTTBwUmNKQkFTVFJqMEJjSHJjZy00aktFY2V2MXZtbTBaaWxvczhpMUtwZkpqTjFDTTRrRTQ4YndOUktUZVpuSE1rM3RTcFoxeVlmb1IyLWpKMmQ1NVVsTDZ3V0FqdHM0b3laV290ekVvTEhC?oc=5",
-      "publishedAt": "2026-12-10T23:52:19.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "셀트리온 실적 개선 순풍…단기차입 쏠림은 '아킬레스건' | 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.43,
-        "confidence": 0.69,
-        "positiveTerms": [
-          "실적 개선"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "24262cda707d9c05",
       "title": "셀트리온 스테키마, 日 국립병원서 경쟁제품 밀어내며 채택 확대",
       "source": "메디코파마",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0WlN6TnFTb1lxZi10cHlXYV9IZkw5QW1yWlBERkQ1djRFdmlNTElJV0FrV3FESFY3aV9aUEoxUlg5UTBsblVaT3NwY05YcDQ2aWc1aVc1OEpHSnlYSDd6dWdSbTN4RkZvZVdRdlI4b2UwZw?oc=5",
       "publishedAt": "2026-12-10T22:30:38.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -319,7 +430,7 @@
       "source": "MEDI:GATE NEWS",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wSDM0WXBJWGFyLWJFNFY2U0NBaW51ZS14T1hyWGFBT2NLX04xVEVKc3Z0UWdzVzhYS1V5Um9zZmZFRmQ3NHI3V1dJUlhYenBoQkRhRmRrdw?oc=5",
       "publishedAt": "2026-12-10T22:16:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -346,7 +457,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZUdHLTNxb0M2aU9PRjNQei1sMDVINzFhQTFBaldPZlMxTDBQN1lPY2pqeWpEcjk0aXZfREItOWNkZ0RzV0FRVE1pZWlYZlI4Y2Rwel9mMnlsSG96UnhwRU5hTmlLLUFKMXpKRUNkMnVsdkNZS0lXSUFkVWVDTnFMakhMNjFTR0HSAZsBQVVfeXFMTWxNNDJXd2UwYmhwTTZQcVBzNUNFcnNQR2lycWdwSS05Y2ZPT3JnbzBicHFLX2VFSFJ4ZzNONG1kN2liMmJtQjd3M1FYekJmNllTNjVrMmxQRzFZR1E1WHVSNTdjRlhlaGl0RDBOaFVvSmxfeXhUUkpMYWdfU0RsSDg1cFVGWmh5WW5WM1Y1T0ROTHRLa0lDWXI0MEE?oc=5",
       "publishedAt": "2026-12-10T09:50:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -373,7 +484,7 @@
       "source": "약사공론",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BRC1sTlpxNzFtWERuXzFBbFZyU203TnVGMUx3QzFGRmp0bmJNN3lNWmt2bDQyZ1BIVTduaDJKb0ktczVmbGU5dVZrWWJqWUJiY0p2MXplS0FjMnA5MVBwVENkUFBuWmdwc3pNVg?oc=5",
       "publishedAt": "2026-12-10T05:35:30.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -395,39 +506,12 @@
       }
     },
     {
-      "id": "d91ae9606fecbf76",
-      "title": "시밀러 성장 속 신약 확대하는 셀트리온",
-      "source": "중소기업신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEZWVCdnpkSGVwMVAtbUg1X1JtRlZYdUFMTTJxckI3bkFDVmxKVnNjSklvZmN5aXhBamQ1SWhCQ0pWa0tEV0E5MnpTendBSW1YdEZmaGxOd0s2SEZzNllILXZZdUdBdHZtQmhiRA?oc=5",
-      "publishedAt": "2026-12-10T03:08:24.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "시밀러 성장 속 신약 확대하는 셀트리온 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "195fb962d89c594e",
       "title": "셀트리온, 임직원 제안 스마트워크 아이디어 발굴",
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxZVI0LTN6SnU3bmIwNk1RelFqNHdHSmJ2OTEwLU4wSm9YbGdHVnJYc1RvakJ4dVFnNTdySXFZdkJrY0NmaUFndFNISldhUQ?oc=5",
       "publishedAt": "2026-12-10T01:00:04.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -449,39 +533,12 @@
       }
     },
     {
-      "id": "4b97b632f4d6e50c",
-      "title": "셀트리온, 업무 자동화로 年 2700시간 절감…AI 전환 '속도'",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJSktvdVhVeGppUVRUWDhLNFUwQlNfNVhXSUF6MlBtQ2xXN2d5TWhyR0RYc2MxZUhRWnJ5cjhpMTE3VTloVFlWczhtdWdpUVdHWDZnc3hxYXhncHluVEEyNXFubHdHaHVKdXfSAW9BVV95cUxQcXV4cXpZb2JFWXpIcXhzV0R5OHBtYlRQb2UwOVVmcktsS0JDWUYzQlVvYkUxYkJwcjlyOW14UHFKWklRcHlTYW55WW9uMG9IaGVXZ3Bmd01QczhDYU9VOVBRMWp4UXllMGNKSlpCLW8?oc=5",
-      "publishedAt": "2026-12-10T00:24:21.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "셀트리온, 업무 자동화로 年 2700시간 절감…AI 전환 '속도' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "c75da9112f0f4708",
       "title": "셀트리온제약 옴리클로, 서울아산 입성…졸레어 추격",
       "source": "데일리메디",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XeGIzVmFCV1dIZnRNVGFXTzhaQWlQMldYbVhyWGdhdDU4dVZ5NXUwS2ZVTC1jaVM3LTNNZ1dORnhZZ1dnX2djMG5wQXl5dmg2Um5PeExVZjllOXVVZHVIYjhIWQ?oc=5",
       "publishedAt": "2026-12-09T21:46:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
+      "collectedAt": "2026-12-14T18:13:46.179Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -494,60 +551,6 @@
       ],
       "summary": "셀트리온제약 옴리클로, 서울아산 입성…졸레어 추격 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "9c1d86e03cb548d0",
-      "title": "'항암·비만·면역' 삼중주...셀트리온, 신약 파이프라인 가속",
-      "source": "팜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kdm55bVBpd3FiYThPZWVkS2JsdG9uNHJuXzc5b3NGTkxnV3ZmOHlxQnJhdWZzNVZycXV3QWZQZ0hRekI5cHVVWGwzY0pzN09yN2p6WU82c1JoTnRXc2pvLTk5dDNnejNZdGJMTg?oc=5",
-      "publishedAt": "2026-12-09T20:56:00.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "'항암·비만·면역' 삼중주...셀트리온, 신약 파이프라인 가속 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "368c26a96ffa9914",
-      "title": "셀트리온 옴리클로, 미국 지역 기반 보험사서 오리지널 대체약 지정…실적 성장 가속화",
-      "source": "경기일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UTG03NlJwcFpBaFQxbG10TXNUZ21pamdLYkp3WHIyWldhTUg5cFIyT2t4Mm16TGJ2VXhOdmZqbTQ3eWJpeDh6cDVSTGN6UUgxQmFEM0tKVE1UcHc?oc=5",
-      "publishedAt": "2026-12-09T06:00:18.000Z",
-      "collectedAt": "2026-12-14T02:16:36.980Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "셀트리온 옴리클로, 미국 지역 기반 보험사서 오리지널 대체약 지정…실적 성장 가속화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
       "sentiment": {
         "label": "neutral",
         "score": 0,
