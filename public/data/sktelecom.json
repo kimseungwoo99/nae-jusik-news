@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:13:46.179Z",
+  "generatedAt": "2026-12-15T16:19:19.001Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -9,18 +9,18 @@
   },
   "dailyBrief": "오늘은 기술 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "SKT, AI 에이전트 ‘에이닷올’ 15일 출시...공공증명서 발급·KTX 예매 대행",
-    "‘모두의 AI’ 3사 뭐가 다를까…SKT 업무 대행·KT 복지 안내·카카오 일정 관리…",
-    "대신 전화해주고 청약 자격 알려주고···공개된 SKT·KT·카카오 ‘모두의 AI’ 보니"
+    "젠슨 황 되고, 최태원 안돼... SKT 모두의 AI 검열 논란",
+    "SK텔레콤노조, 전태일의료센터에 5천만원 기부",
+    "‘모두의 AI’ 3사 뭐가 다를까…SKT 업무 대행·KT 복지 안내·카카오 일정 관리…"
   ],
   "articles": [
     {
-      "id": "b1e08644ede53715",
-      "title": "SKT, AI 에이전트 ‘에이닷올’ 15일 출시...공공증명서 발급·KTX 예매 대행",
-      "source": "코리아리포트",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rcjZvb2tZTkdUN2NlWmd0Tk1iOFVBMmJmUVNtTFVpSGxTTHdlN0lYNTVOaU1xbzVwcmZ5bU4xZHpJMG5uNTd0YlBSVWZZRjVWUTJXUzN4b1dUQko5aXliYWI1VUF6d294S1hfak1PdzE?oc=5",
-      "publishedAt": "2026-12-14T13:07:10.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "id": "2481e1aca074655d",
+      "title": "젠슨 황 되고, 최태원 안돼... SKT 모두의 AI 검열 논란",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcjdKNUJUVTZhQmlXdWZ1S3NZd1VrZDBmdFhuYkl4bmhxN1JnVmk3eUxXMk9iMU9nQlcyV3d2N0txUG9NbU9PYUJfOXpKbmZKTWNWc19CQ25SUU1GWHdlQW05TFBjVjZQT1B2em53RHVLYUpxa01sTjY2NjdVcklOaHFNMzBVbkNZU3A1bmd1SQ?oc=5",
+      "publishedAt": "2026-12-15T04:51:36.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -31,8 +31,37 @@
           "ticker": "017670"
         }
       ],
-      "summary": "SKT, AI 에이전트 ‘에이닷올’ 15일 출시...공공증명서 발급·KTX 예매 대행 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "젠슨 황 되고, 최태원 안돼... SKT 모두의 AI 검열 논란 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.32,
+        "confidence": 0.64,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "논란"
+        ]
+      }
+    },
+    {
+      "id": "d913a4295170bc2b",
+      "title": "SK텔레콤노조, 전태일의료센터에 5천만원 기부",
+      "source": "매일노동뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpZEp5RnlXYjlrSldhM3o5ck5nRUdUeU40ZTBTYWdPbWp6cnZWUm5JN1RyMks4ZHMtVG9RNmdDNU1fUnc2UHVYT3NTSnVHOFBOOHowcGRPU2UzeTBpazd4bmFRS0pDWWsyZmNTWE1rWFQ?oc=5",
+      "publishedAt": "2026-12-14T21:30:03.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "sktelecom",
+      "stock": "SK텔레콤",
+      "ticker": "017670",
+      "relatedStocks": [
+        {
+          "id": "sktelecom",
+          "name": "SK텔레콤",
+          "ticker": "017670"
+        }
+      ],
+      "summary": "SK텔레콤노조, 전태일의료센터에 5천만원 기부 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -47,7 +76,7 @@
       "source": "경향신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VeFdRVlBxaHR2cDhNdjROUElrRlAtODFSWVhJX3VNRExEVU9yQU1aNmxkNkExdWRHQjYzY1BiVGpheEl5TkZqTlJSZEdkVk10S0pCUzctOEgwZw?oc=5",
       "publishedAt": "2026-12-14T11:54:00.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -74,7 +103,7 @@
       "source": "시사저널e",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EX21wS2p0clF0ME0xS3VZci1vWUxxVlVtOF81VjRhTzBsQkpmcU1uY3dQclBmVm9UbHVPYXR0MUpFSmlWS05nd2lKTmpOZTlERTREVTNONS1xN3dVeDBlOHp4bU1BdXkzTnZ1TUNqbFNnZllaN1HSAXZBVV95cUxNRF9tcEtqdHJRdDBNMUt1WXItb1lMcVZVbThfNVY0YU8wbEJKZnFNbmN3UHJQZlZvVGx1T2F0dDFKRUppVktOZ3dpSk5qTmU5REU0RFUzTjUtcTd3VXgwZTh6eG1NQXV5M052dU1DamxTZ2ZZWjdR?oc=5",
       "publishedAt": "2026-12-14T08:45:18.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -101,7 +130,7 @@
       "source": "인공지능신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93UDhGeTBxR200T2xXUDRoWlVfQ2Q3aURRZVBZREJFVWFRbzZZdU1xX1NKUkdtcGVXNmlTREdvcHhZTEFGOWkwcEs1c1RYNl82eExPSDVOLVl6dTVPVW1xSWtWZnM3X1U?oc=5",
       "publishedAt": "2026-12-14T08:24:44.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -133,7 +162,7 @@
       "source": "글로벌뉴스통신GNA",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xSEYteE9xX0ZjZDlfb3Z1QmdoUlpTbFJCNDFVcHlaUGFJa01PSXVkZzhGWXpFTmNuUmdRdzhrbXZuRWZlY1NTWjFDT2s0anVkLWV0RVBMT1gyajNDM1piSzRpRFphTEZrOWc4TFBkWnBrYlpT?oc=5",
       "publishedAt": "2026-12-14T08:08:39.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -155,12 +184,39 @@
       }
     },
     {
+      "id": "89d0905d2a14244e",
+      "title": "정재헌 SK텔레콤 대표, '에이닷올' 소개",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCU2gtMTJBdHltS0xrTkkwTE15NXl0cl9MMGIyMEt5b0ZTcUEtOHdRRlFscDFxYnNOZndYbFNpSDNNSFA4UnowVUQ0VEdmb2sxOTRjRmtPeEFRYkHSAWBBVV95cUxPTk52c1BrNlpNTTlHdEFSMGptbzg1YXhaUHlsMGZYMmluQ3lDSWFwZlBjZkZna3FwanZfSEVabzlzRXJXQkN1cXlYS2pFaFRWRWNTUVNWaEZJV3FQT01jbjg?oc=5",
+      "publishedAt": "2026-12-14T08:00:32.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "sktelecom",
+      "stock": "SK텔레콤",
+      "ticker": "017670",
+      "relatedStocks": [
+        {
+          "id": "sktelecom",
+          "name": "SK텔레콤",
+          "ticker": "017670"
+        }
+      ],
+      "summary": "정재헌 SK텔레콤 대표, '에이닷올' 소개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "0dc16c37971c545a",
       "title": "SK텔레콤, ‘모두의 AI’ 에이닷올 15일 출시…전화·문자로도 이용",
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IeWxMd0VRdEI4RTJRRUhfTFJmTnFGQUVsVG9EdUt5MWd1RTBzaU1MZXgtWG5va3d3X3hQN3dEXzg2ZXl4MkI0eC1wMF9iUUgyME1RWkwwejFISk9QTWZXSkQ2cDc?oc=5",
       "publishedAt": "2026-12-14T07:12:03.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -182,44 +238,12 @@
       }
     },
     {
-      "id": "1d8b5d216797c7ba",
-      "title": "[모두의 AI] SKT·KT·카카오, 외산 공세 속 시장 주도권 잡을까",
-      "source": "블로터",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rajRlZHpPdjVqODQtR2tFSmZDa1Z2Rnc5TDZpLWtQUDRmUnFMdUFGdlhoSlBFQnRLTEVDY1RPN281dlVJcFVQbTh3bklBbC1SZjJ6aDlVQXJVSjVDekJrcWtvWmdqWWVO0gFsQVVfeXFMUHRPTkR3VmRGbUhZNDAwUHM5X1RGdHdqWmdlRURwamJCZXFwSnpvT3ZXUDFqd3dHZ3pmTDZjakJGclVLcE5RWGhZaGhNUEdtUVNvVGtTQ0FRY2h4a2VlNGk4NHhFZ0VfU252Nnd6?oc=5",
-      "publishedAt": "2026-12-14T06:42:20.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        },
-        {
-          "id": "sktelecom",
-          "name": "SK텔레콤",
-          "ticker": "017670"
-        }
-      ],
-      "summary": "[모두의 AI] SKT·KT·카카오, 외산 공세 속 시장 주도권 잡을까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "522b38b376e0987f",
       "title": "SK텔레콤, 국민 AI ‘에이닷올’ 출시…전화·문자로 이용 가능",
       "source": "팍스경제TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lTEN2VENXNmZTamdVZ3lfdmdPZS1yYXpmOUtmQW9MZjJEbm5URlVTVGd5NUFCLWtPVF8yUkloY2hZc2ZjS2wzdkd1YlZickgzaDNTd2J5Y3VOcndnZTRZblhoVEppM00?oc=5",
       "publishedAt": "2026-12-14T06:38:44.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -241,12 +265,12 @@
       }
     },
     {
-      "id": "a9bbc4a3d3655045",
-      "title": "[이슈플러스] 취업·부동산·의료 정보까지…SK텔레콤·KT·카카오 '모두의 AI' 개시",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13M0wtbUU2aF9WMzY0WHd0MEVRcUtPbFp6dld2Rlc4d1RuYktOMHAxbzMwaDVKbWk1Z08wSG5veUFzNWd1d3ZzeV92TUxDdw?oc=5",
-      "publishedAt": "2026-12-14T05:10:12.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "id": "c34c976c5cf4c3f5",
+      "title": "SKT, 전화 한 통이면 AI가 ‘척척’…일상 파고드는 ‘에이닷올’",
+      "source": "투데이신문",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HS2pLZGI2MUxfNkxzdlg4a2pMME1kMThtTkpxUVZPWVNMUEFiRmozY015eUQ2aGRWNXpTRkJtd0h2MHFSd2xYU3dBbm9ocHVub25QNU1kcUkySXNaT1pOSGRRSGRQdG1qQTNRUERBc9IBb0FVX3lxTE1HS2pLZGI2MUxfNkxzdlg4a2pMME1kMThtTkpxUVZPWVNMUEFiRmozY015eUQ2aGRWNXpTRkJtd0h2MHFSd2xYU3dBbm9ocHVub25QNU1kcUkySXNaT1pOSGRRSGRQdG1qQTNRUERBcw?oc=5",
+      "publishedAt": "2026-12-14T05:18:20.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -257,34 +281,7 @@
           "ticker": "017670"
         }
       ],
-      "summary": "[이슈플러스] 취업·부동산·의료 정보까지…SK텔레콤·KT·카카오 '모두의 AI' 개시 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "aa576584b253a7b5",
-      "title": "\"전화·문자로 쉽게\"…SKT, 모두의 AI '에이닷올' 출시 |",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hSVVKeWZsUVlFT2ZUWWxJNnlPSnFleEtBeEdmZVVmR3poaFpXeDV0TDl3T2t3REIxeEdZdXdmc2VlMFVwTUlHX1piUkZnV3ozaTVpZHp2dG1WTVdPZWFHWTZHTFhEMlhxV25MaE9neDU2b2ZE?oc=5",
-      "publishedAt": "2026-12-14T05:06:12.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "sktelecom",
-      "stock": "SK텔레콤",
-      "ticker": "017670",
-      "relatedStocks": [
-        {
-          "id": "sktelecom",
-          "name": "SK텔레콤",
-          "ticker": "017670"
-        }
-      ],
-      "summary": "\"전화·문자로 쉽게\"…SKT, 모두의 AI '에이닷올' 출시 | 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "SKT, 전화 한 통이면 AI가 ‘척척’…일상 파고드는 ‘에이닷올’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
       "sentiment": {
         "label": "neutral",
@@ -300,7 +297,7 @@
       "source": "SK텔레콤 뉴스룸",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53WVVtWkJiaUNaLWhpaUJfSEdqM0swdGZLSDZ6UU5IMFZvYVlWdUpEU1NjRG5uZkN5NjVGbmk4TmdyTHlIV2Y2YQ?oc=5",
       "publishedAt": "2026-12-14T05:03:13.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -322,12 +319,39 @@
       }
     },
     {
+      "id": "99e1a053bb1763fa",
+      "title": "\"전화·문자로 쉽게\"…SKT, 모두의 AI '에이닷올' 출시",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKRkx6Z3laRnJyTUl5bWFqUXUzWFcwdUJsYXU2cmhHQVRqdGZ4R1lfUHYxSmF2VzAzQng2aldYVXpsUHlkQ1plUGMtdWVZclVnU05rVGZVME9JYnlFX0hCdkk4R05yQVREQTlZTUc2WU0?oc=5",
+      "publishedAt": "2026-12-14T05:00:14.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "sktelecom",
+      "stock": "SK텔레콤",
+      "ticker": "017670",
+      "relatedStocks": [
+        {
+          "id": "sktelecom",
+          "name": "SK텔레콤",
+          "ticker": "017670"
+        }
+      ],
+      "summary": "\"전화·문자로 쉽게\"…SKT, 모두의 AI '에이닷올' 출시 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "7dc110a612a92113",
       "title": "대신 전화걸고 기차예매도…SKT·KT·카카오, 국민 AI비서 3파전",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVY2dXOXRYQXhPRlBLZVEtM01ET0pHVEZ6REJGZlI1VjJfUWN6TlNkTzB1aWs5czFOOUtZdWlLOVNGZDE3UXpFNTFOYm5ILUVfa3RfSGZ3aTl3Rm_SAWBBVV95cUxQdFlOU1VWZUNESWN1b01lT0lpSC1YaXF5M19qaEhVam5QUi1qS3Zud2NuT1J0eXVFajEwLWh6SThHak43TElMWlhMdGVSSWswUVUya3NDY0tRaGhxdTVkNjI?oc=5",
       "publishedAt": "2026-12-14T05:00:07.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -349,12 +373,12 @@
       }
     },
     {
-      "id": "5198791c8a3b553c",
-      "title": "SKT, 전화·문자로 이용하는 국민 AI 에이전트 ‘에이닷올’ 출시",
-      "source": "서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFUThIdXZOTmx2ckszVmhOSVpEQkQwM1BpNmFzM0lITzhDc0s0NTlFQ3NIQmJ6TFNPYzFBSHRGSTJ3eG5Jd0loQ3Y4YUlkdnBnQnpGbGtGaVRmQmlOTjBaSk91Vzk?oc=5",
-      "publishedAt": "2026-12-14T05:00:06.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "id": "261f23119d2df7ca",
+      "title": "\"국민 누구나 AI 비서 쓴다\"…SKT·카카오·KT, '모두의 AI' 대공개",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVVEJfX2dMWW9EUTJXc2JmY0Y4RzhDc2lpN1lIbVNqdXZiRV9UTzc5T0VVTWs2MzAtZDh5b3VRRHpQVDhDNzlpdWRWdEVKQzN0b3lzZWcyVnlWcEtPSjJteVRUT2NjS182TWljeDk4Umk?oc=5",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -365,8 +389,35 @@
           "ticker": "017670"
         }
       ],
-      "summary": "SKT, 전화·문자로 이용하는 국민 AI 에이전트 ‘에이닷올’ 출시 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "\"국민 누구나 AI 비서 쓴다\"…SKT·카카오·KT, '모두의 AI' 대공개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "9d4db4897c607d0a",
+      "title": "SK텔레콤, ‘ZEM폰 포켓몬 파이리 에디션’ 출시",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM3BWMy14Tng5Q0V0d0d2OGxZcl9RV2FWYmItTk4yOHJjbGthbC10ckFLcFg1aWZtVEZ2N2IzWW4xeExCZ1RGczJyTklieTJoNWdhSXlTQkdtX1pWaTVyczEyX25OVkVLQnpKMnI4MHFNOG1jVGdJa1psX3hYUUNJYjF30gGWAUFVX3lxTE5yY2E0SGRxVEZBdjZJNFVTcmpVRDlKMXNtUGU0cGd1Tnk5MzBmQ0ltWEhwbEpJdzNseVBnaXdQTVpDTlhHVDZ3WXlscWtTZTllZk01cGY3SWdfYld5c1J3Ri1yV2pGckFxdnI5eEtySGpmemFoLWY0U2Z5cHY1a0dYWXZaM2lYdTlKX2JiYVhuZVU4T2V3Zw?oc=5",
+      "publishedAt": "2026-12-14T02:09:00.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "sktelecom",
+      "stock": "SK텔레콤",
+      "ticker": "017670",
+      "relatedStocks": [
+        {
+          "id": "sktelecom",
+          "name": "SK텔레콤",
+          "ticker": "017670"
+        }
+      ],
+      "summary": "SK텔레콤, ‘ZEM폰 포켓몬 파이리 에디션’ 출시 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -381,7 +432,7 @@
       "source": "전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WaEhQX1JXOHdZN0pzdGVLVTgtZTVmcTVzNmVoWFB6S2gwYWd0bG1fOGgzVGZJakdndFdmMUc3OUFwNnZFNXRMZlgtN3ozdkZOSG45czFHaWxkazZzdkpxSm4zWGtzeXVpSkV5VTBYQQ?oc=5",
       "publishedAt": "2026-12-14T01:46:28.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -408,7 +459,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zcGliR25yNTZzWWN2QXlrT2NTcVhMLTk0RXplY3JsakJmWW4zdWVsSXZwaU82SkRtS0ROYXh1ODFaUmc1ZVozMy1GLXJ6cFBabmpFMzhxRmo5XzlS?oc=5",
       "publishedAt": "2026-12-14T00:27:00.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -430,66 +481,12 @@
       }
     },
     {
-      "id": "a6bddd5f1f362ae2",
-      "title": "SKT, ‘ZEM폰 포켓몬 파이리 에디션’ 출시",
-      "source": "SK텔레콤 뉴스룸",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE13U05OaXhlS3A2MkI3OUhrT1djZXF1bUVmNTJqQWxVUWloTVVrQmxYSlE1a1BoZjd2ZlZlVTQwQl9YSzYtemxLdw?oc=5",
-      "publishedAt": "2026-12-13T23:47:17.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "sktelecom",
-      "stock": "SK텔레콤",
-      "ticker": "017670",
-      "relatedStocks": [
-        {
-          "id": "sktelecom",
-          "name": "SK텔레콤",
-          "ticker": "017670"
-        }
-      ],
-      "summary": "SKT, ‘ZEM폰 포켓몬 파이리 에디션’ 출시 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "ed0c39ae85325c34",
-      "title": "SK텔레콤, 'ZEM폰 포켓몬 파이리 에디션' 15일 출시",
-      "source": "스트레이트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52QmZmSkRJNXdJX2pCeEpuNE44UElWa2U2cTlWalVJSlNteE05MGJsenVpcnUxejl5ZktpbEFWbERFSUl4T2tiN2NmYkU2cDQyY0QzRWlOT2dkNTJZNmt0bTlDLUxmZVJEclpVTldGUmU5MEHSAXdBVV95cUxQMkFSSjdTZXowUUpxY2prLVBzaW5qcVFTWTR0bVk3NWpQU3RQQVFpcU10ZEhwY0xVemJLNDJwaEpFS0JGRDhqUnJHMGlRUUlXcmhwTnRjMlVxM2VVUDRRRHZqTWZQUEJYY2ZFQWVyd1RRa2xORDRJdw?oc=5",
-      "publishedAt": "2026-12-13T23:40:56.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "sktelecom",
-      "stock": "SK텔레콤",
-      "ticker": "017670",
-      "relatedStocks": [
-        {
-          "id": "sktelecom",
-          "name": "SK텔레콤",
-          "ticker": "017670"
-        }
-      ],
-      "summary": "SK텔레콤, 'ZEM폰 포켓몬 파이리 에디션' 15일 출시 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0acb1c4cfbe07b4e",
+      "id": "fcda81831940fb9a",
       "title": "SKT, 글로벌 AI 학회서 '초개인화 AI 추천 기술' 경쟁력 입증",
       "source": "블로터",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IUzBiTEpjdXFTY2loYWlUcVZheWdZRHdhLUVJUk1DQWRObTBIYzlEekZBeFcwQnZzZWN0cUd2N3hWc1l3SGVSNllxSVFTY1YtWlFHNGVoQ2RvdUt5MGxtWk9QdmFFbW5BaUU3dtIBbEFVX3lxTE1IUzBiTEpjdXFTY2loYWlUcVZheWdZRHdhLUVJUk1DQWRObTBIYzlEekZBeFcwQnZzZWN0cUd2N3hWc1l3SGVSNllxSVFTY1YtWlFHNGVoQ2RvdUt5MGxtWk9QdmFFbW5BaUU3dg?oc=5",
-      "publishedAt": "2026-12-13T06:52:50.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0T2RpX0kwUUs5N1ZxODkyUjRaVUNwamoybW13TV91U3JwVlJSUDFfSi0tTDdQSEh3OENmWUVINTM4RGJYSEk1c3JodXU2SzVKM2M0c2ZBLW5kWEQwTWdiWjFPTy1mbF9Z0gFsQVVfeXFMTUhTMGJMSmN1cVNjaWhhaVRxVmF5Z1lEd2EtRUlSTUNBZE5tMEhjOUR6RkF4VzBCdnNlY3RxR3Y3eFZzWXdIZVI2WXFJUVNjVi1aUUc0ZWhDZG91S3kwbG1aT1B2YUVtbkFpRTd2?oc=5",
+      "publishedAt": "2026-12-13T06:50:01.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -516,7 +513,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fWjc0NG1Hd2dWYWdSVUNFT2JVSkVUZUM0V2c4d19Gd243UUV0OF9SUllwZkFRRjI1Zkt4OEk3WmpPTVloUUZWSGpMamJsQQ?oc=5",
       "publishedAt": "2026-12-13T05:00:00.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -538,12 +535,12 @@
       }
     },
     {
-      "id": "776af6b219630f9d",
-      "title": "SK텔레콤 AI 추천기술, 학회 채택으로 경쟁력 입증",
-      "source": "IT조선",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XWnVLS25RTzQ1Zll2Vnl2T29aZzdLNHFYaVl2UDVIeU5NQkNTSkp0MWxSdzh4dDZlUGlEODc4OENjY3pKQ1FaMmFDeWc2RXJNTmYzRVNiaGZSc2F0dlRpT3l1WTc4YkRnbnJfVVdFMDlWWlFN0gF0QVVfeXFMTldadUtLblFPNDVmWXZWeXZPb1pnN0s0cVhpWXZQNUh5Tk1CQ1NKSnQxbFJ3OHh0NmVQaUQ4Nzg4Q2NjekpDUVoyYUN5ZzZFck1OZjNFU2JoZlJzYXR2VGlPeXVZNzhiRGducl9VV0UwOVZaUU0?oc=5",
-      "publishedAt": "2026-12-13T04:45:55.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "id": "ed02b915630cb456",
+      "title": "SKT, AI로 고객 취향 읽는다…세계적 학회서 기술력 인정",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqb3hrcVJzMVBXOVdlNk5VS0prZzFLVHZtTnJ6WUVtWTcwa253bGlFb3U3ZHNGOFV5S3lvaEY0QnVRbGcyOURvLVQxT2I1SFpEOTZraTJJX21GOXhqY3k3QTRHdV8?oc=5",
+      "publishedAt": "2026-12-13T04:01:05.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "sktelecom",
       "stock": "SK텔레콤",
       "ticker": "017670",
@@ -554,7 +551,7 @@
           "ticker": "017670"
         }
       ],
-      "summary": "SK텔레콤 AI 추천기술, 학회 채택으로 경쟁력 입증 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "SKT, AI로 고객 취향 읽는다…세계적 학회서 기술력 인정 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
       "sentiment": {
         "label": "neutral",

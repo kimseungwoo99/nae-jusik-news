@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:13:46.179Z",
+  "generatedAt": "2026-12-15T16:19:19.001Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -9,18 +9,143 @@
   },
   "dailyBrief": "오늘은 자동차 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "현대차와 맞대결서 앞선 기아⋯디자인 경쟁력 앞세워 신차 경쟁 중심으로",
-    "현대차, 기아에 밀리고 테슬라에 치이고…내수 경쟁력 시험대",
-    "현대차보다 기아 택했다…신차 시장 경쟁구도 변화"
+    "BMW iX3·기아 셀토스·아우디 A6, 자동차안전도 평가 1등급 획득",
+    "내년 상반기 신차 쏟아진다 … 국산·수입차 '안방 쟁탈전' 격화",
+    "자동차 전문 견적, 가격비교 NO.1 플랫폼"
   ],
   "articles": [
+    {
+      "id": "511f92c61236b882",
+      "title": "BMW iX3·기아 셀토스·아우디 A6, 자동차안전도 평가 1등급 획득",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLSVN6Y0FtcU9RM2FTbDRNTzNWaGM2enZTcGlKSVpqYmFweE15QzRIaHh3RERCVWxldkpxNUNwcDRZajdRMUV3eVdrbUFYdmhtMkYwc1A4NHY0dms?oc=5",
+      "publishedAt": "2026-12-15T02:16:30.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "BMW iX3·기아 셀토스·아우디 A6, 자동차안전도 평가 1등급 획득 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "05e3da1815c0eea5",
+      "title": "내년 상반기 신차 쏟아진다 … 국산·수입차 '안방 쟁탈전' 격화",
+      "source": "뉴데일리 경제",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QSUtoaVh3eUdmd1B5S2FJd3NzSW9USXNkNkdiRGtabFVUTkRocjNwclVpOGh4Z3BUS3NlSzd3cW1keVEtTC1MbUt2Y0NHWlZnUkFiSjMwei1qa3RLZy1jQllxRzlGQVVmTkVDbWRnMHVMeHd1OWszS1VqUdIBgAFBVV95cUxQSlg0ZUI5WHg3MDRMM0g5STdWM1hKOVgybkRrR2JJSU5icW1iS0NjQm5KbGk4RFdNMWVQVWdlUXN0bUpjZTZ1aGhaN2JGZVJ5aF9jU0NqdktIWThOMHJXeXAwVVhKQ2ZfTzRrYVRpSDhneTdiTDdnRmt5U3ZaVFBzRQ?oc=5",
+      "publishedAt": "2026-12-15T02:00:32.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "내년 상반기 신차 쏟아진다 … 국산·수입차 '안방 쟁탈전' 격화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "639183c58f8048ed",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+      "source": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBndVVxYmhHUUN6bGEzX2xCWnZteG50WFp4SmhVaHdINmlDd0gyRUc2bExUZExPQ3ltQTYtM254dHdoaXBjLWxURVRBRGs2M2JYM0V5Qk5YQzhFcXAtNXc?oc=5",
+      "publishedAt": "2026-12-14T16:57:38.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        },
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        },
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        },
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "자동차 전문 견적, 가격비교 NO.1 플랫폼 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "6a3aa23a7a20ea09",
+      "title": "기아 스포티지, 대만서 안전성 허위광고 후폭풍…소비자단체 집단소송 추진",
+      "source": "뉴스필드",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPckYzZTFwTnZxbTcxY04teDNlYWhFUktqSXA2WVBfaUN2NUE5MF9CWjM0WDFQak8tcEl6bzl6OGMtNFJlclFhbF9xTEt2NVhsZzhabDlTYVZTZWpQN2dkOXctMUtMS3FZN0xyUFlYR2p1SENBVWdSRHRNelJrU2otRHFjNFFmcEd5Y2xQVDNsTmMwaG0wRHlYR2lPOHhBVkFWaFYtXzM3TmlhZ3ljdjM3aWllQWdYZDViNjVrUHlYVzRvaDR3c0YwUEZBWV9KSHdHTkswUVQtS3ZIdGdzaHlDSVF1SFZMM2Ffb0pzejF4a3NIWDFLYk13N0ktZXBEVjV4dElTcXNWT0ZHUDh6VGN6YlR4dWpQS3NTaFhlV1dqcjBTUTZRM05URzBpbzFhQzFOLWc?oc=5",
+      "publishedAt": "2026-12-14T14:01:16.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "기아 스포티지, 대만서 안전성 허위광고 후폭풍…소비자단체 집단소송 추진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.47,
+        "confidence": 0.72,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "수사·소송"
+        ]
+      }
+    },
     {
       "id": "b63671f41d1659ac",
       "title": "현대차와 맞대결서 앞선 기아⋯디자인 경쟁력 앞세워 신차 경쟁 중심으로",
       "source": "엠투데이",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96RG1DeDhlR2pvdzJXOUZaOVNmTjJpdmRvYmtzamxKbEJSbG9obDVMQ1djUkpjbVYzYkRkaVpaa1JmRjc2QlY1d0JYcWUwVENVeFp2WjlFSDdyeGMzRVFfaFJmZzN6SE1EXzRuQVE3RQ?oc=5",
       "publishedAt": "2026-12-14T13:40:00.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -47,7 +172,7 @@
       "source": "지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vZlZNQWtEV1BIYWF1Q0JUenlicFBlR3lBeFh3RURVR0w4Ty1WVkZlR2tkWTB6cXJoekV6dnlPVTU2M21vZjZSTVJkOW1uZl9nVDVCSDJn?oc=5",
       "publishedAt": "2026-12-14T08:21:23.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -74,7 +199,7 @@
       "source": "디지털데일리",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XaFl0SUhLaWV5MWg2R2ZlWGwyeHRMaldOLXBqT2VSU3JxdER3cEZZQm5uUExPTk1kUVNZMTZ1bGl2VV90cXVwNHNVcy01V0JINUNuWUd4MzFGZm40RnkwdEpuQnY?oc=5",
       "publishedAt": "2026-12-14T08:13:42.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -96,12 +221,12 @@
       }
     },
     {
-      "id": "60125bded1b31cf8",
-      "title": "현대차·기아 ‘전기차 생태계’ 동맹 구축…수입차는 연말 신차·윈터 마케팅 ‘총력’",
-      "source": "팝콘뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MUmV0Sk04a2FpdDR0bXpGa1Z1VkJ0blVFb0MzdmZjV1RUQTU1ZzcwQWxFaXcwUHVBOExyeU1rbHI1dFVCdnR1WF95bDdaZUkyejNENjVwRFNwSWR1X1Qxem9BS2kxU1EydXBBOTdyaGM2QdIBckFVX3lxTE5MUmV0Sk04a2FpdDR0bXpGa1Z1VkJ0blVFb0MzdmZjV1RUQTU1ZzcwQWxFaXcwUHVBOExyeU1rbHI1dFVCdnR1WF95bDdaZUkyejNENjVwRFNwSWR1X1Qxem9BS2kxU1EydXBBOTdyaGM2QQ?oc=5",
-      "publishedAt": "2026-12-14T07:12:52.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "id": "f4ba825b7122b27c",
+      "title": "현대차·기아, 정부와 전기차 생태계 경쟁력 강화 MOU 체결",
+      "source": "시사오늘",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6Q3ZsSkZWRmxIQm9SRFVUSEk0SERvSGpMZTEtV292VWNlTGJ4aUxyM1ZZNVpNSFltMHd6RlltYWJRZ2stWFR5dGJmYVNBbDVzaldGRnNjZk9jeGJSZndEMW5nXzNSbWVkZ1Bn?oc=5",
+      "publishedAt": "2026-12-14T07:51:17.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -112,39 +237,7 @@
           "ticker": "000270"
         }
       ],
-      "summary": "현대차·기아 ‘전기차 생태계’ 동맹 구축…수입차는 연말 신차·윈터 마케팅 ‘총력’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "e9a01ed3606afde9",
-      "title": "2026년 12월 기준 업데이트된 현대자동차 가격표입니다.",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVBkc1J4ak8zWDBsX3JmYWs5UjltRUc1WHVVTmtKMVMwanZnOGRySGg1RkdZajNKRzBPdVUwSEgyaHBpWmhwTW1TUEh4d1k3eV9nd2ZGSHRGY1V5UzBWc3R1NmZuaDNhZHlXZGt1N1RiUXFXRFJWY2Q0QmhHdFRZQ1h4SC1uTDNLTWc?oc=5",
-      "publishedAt": "2026-12-14T06:29:35.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        },
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "2026년 12월 기준 업데이트된 현대자동차 가격표입니다. 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "현대차·기아, 정부와 전기차 생태계 경쟁력 강화 MOU 체결 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "자동차",
       "sentiment": {
         "label": "neutral",
@@ -160,7 +253,7 @@
       "source": "쉬핑뉴스넷",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vYjVFSTlOVV9Mb1NGcUpkYTkzenF2MXVNT1pOeG9kcUFQUVJtMDNQVC1HX0NqSWF4Q1BSQklfbnJleWNhN1NIc21qemp2Y0w4T1hieVl4WFExUGlxMHJPN1JiTTNTZ2Z1aW41NDhuTEVON3M?oc=5",
       "publishedAt": "2026-12-14T05:37:26.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -187,7 +280,7 @@
       "source": "https://www.mocar.kr/",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40dUgxN0NHVUN3V3BtTnU1cldPTnhOVk5VSGpvZy10dDV4aGdXek5mYVFWZjRNMGV5RXpmSGZObGNpRHdHOFVjTkRpdGhnNWtZM0xidXBiWGprblNLSF9waXlFTQ?oc=5",
       "publishedAt": "2026-12-14T02:14:15.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -214,7 +307,7 @@
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZMV8wSk8wWjZJVHQ0ZElwd1dQQ3JWbm1GcHFObHVpRHZzblU1aGJQQ3hvVWYtWGZ3LV9LWE1GYktEUG45R2h2VElRVktFZ3dTR2FyNHJoMTl3RTJrYkZWTGhKMWFKSlJlcDFpRFJCc04?oc=5",
       "publishedAt": "2026-12-14T02:00:08.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -241,7 +334,7 @@
       "source": "비즈워치",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05cmNORWU4T1NNTi12WXUwQkZzQ2ZwU1huejlzNUFfcVZkeVBIWnRWSEdyVUc0SUpfYkd1VDFnR3MwU0RmZ1hFdzdRbFB5eXFxNEZJU1dHeFZNVTBkTWN5VGVkS1BOMklyWnJLbg?oc=5",
       "publishedAt": "2026-12-14T02:00:03.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -263,12 +356,12 @@
       }
     },
     {
-      "id": "8fe69d3d0c6612fb",
+      "id": "da870ed099994eb0",
       "title": "컨슈머인사이트, 신차 구매 경쟁서 기아 강세...테슬라 경쟁 확대",
       "source": "글로벌경제신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UZ1piZGN4WFJkZUtWaXkxMU1BNUpWNEhRTlVhMVNGSGw0c1pJRlFpQkppSnp2RVlTd2hPMU8waGZUeHZUTWRlUEE3Z0FCWjFVMUkxd0haMmVqU3JPbVpQRFNrUDZFZ21wWXVGX9IBcEFVX3lxTE5fTXo0UjRZQWpHTmlDSm1mTXV2WndWMk4xM2ZramZoRVhfZWwzaU1HTE84TllEVVd4SE1DSG9GczNBUkFZVWstLVJ6Q2JXUU9fUl9SbU44b2FIdzEwLVN2WVlhbFV4ZjFTNWZDV3MzNE4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fTXo0UjRZQWpHTmlDSm1mTXV2WndWMk4xM2ZramZoRVhfZWwzaU1HTE84TllEVVd4SE1DSG9GczNBUkFZVWstLVJ6Q2JXUU9fUl9SbU44b2FIdzEwLVN2WVlhbFV4ZjFTNWZDV3MzNE7SAXBBVV95cUxOX016NFI0WUFqR05pQ0ptZk11dlp3VjJOMTNma2pmaEVYX2VsM2lNR0xPOE5ZRFVXeEhNQ0hvRnMzQVJBWVVrLS1SekNiV1FPX1JfUm1OOG9hSHcxMC1TdllZYWxVeGYxUzVmQ1dzMzRO?oc=5",
       "publishedAt": "2026-12-14T01:51:25.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -297,7 +390,7 @@
       "source": "컨슈머타임스",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MSF9nWHNaMjU4LUNiTHZETHJjXzhuMzg3S1FPV2FmU0RsYkl1b1ZUMzQzenBYS1RZdE1uem1LWUE0Rkc3YzFMMTVsMGZxR3pqMGNwVGFJN2pqRWtkSnE1RmJMVGVWTzNQV2c?oc=5",
       "publishedAt": "2026-12-14T00:02:04.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -324,7 +417,7 @@
       "source": "서울일보",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yeUlrd2lMWGpPVHVHcHAwOE05X2d3WFhBcEJRTUpaYlNFYTU0QW1VN3JHRE5xaWYxMVhFenQ0Rk5yLVozcUVrMHllZlRZamRpazZzeTc0eE9DV2gwdXdEZkd0UVBGTDk1QU1HUNIBb0FVX3lxTE4zc0JzMVg0X2JXTnN4X3lqSmNNZnFTRE1Nc21TdjZYejdFMHlQNGptamVUSl9saUJYYkFRNzRuT21WR1pWREUwaGJNa0VRak9ScmtwWERqbW1YZThwc25QR2VLY0lyZkNyNFFFQng5QQ?oc=5",
       "publishedAt": "2026-12-13T06:17:52.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -346,71 +439,12 @@
       }
     },
     {
-      "id": "4b0ff2eeba986d0e",
-      "title": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnBVYmFyRGlsMlVrU1J4NDViOGI5aW1oNDJMXzlPMzc2RW41c3d1T1JCYzBwYnl0MjR1UDhJZkJtbldCRkNFTlB2YmxnZlE5bS1OZHF0THR2dnQyZURLdTdMUmtUS3dYNW5NVNIBckFVX3lxTE1oZmZRcVBGMVQ3a2JVSlFjZExrUmVMNUYzbFlIVENZV2JIN3hSWTlMT2I1UExUQnhFd0lWbjV0X3VaMVNLOC11TE5YaldSOGFfV1ZaR1NwemJFYWR6NGRfWlJ3aFFQczg4UmluX1VNRG9XQQ?oc=5",
-      "publishedAt": "2026-12-13T04:40:15.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "1ac25a72003bdb74",
-      "title": "현대차·기아, 서울시 자율주행택시에 ‘셔클’ 플랫폼 적용 | 뉴스 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2RySFY1RVpiX0RmWnZUSEhVdVQ4STZybWtXaDZqbnRRVVVEMU9JUUpPVjU2UUk2bGVqN0N3NDdSbEhDT2FOVl9WSTE1bHJtbjQxa3FLUDFxSU0xV2hsUHQ4MG9ENHlVeHdGZzBjX0xuS2JLOHJKMFdaWFI2MG9RWGQ1VHJEbjY1NTFELUVBbmZpbEJvMHhaOURXcVNITlRhdnRFZDRHQjM?oc=5",
-      "publishedAt": "2026-12-13T02:15:00.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        },
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "현대차·기아, 서울시 자율주행택시에 ‘셔클’ 플랫폼 적용 | 뉴스 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "cbe4969557edf84b",
       "title": "美 신차 판매 7% 줄어도…기아는 2000불 더 받고, 더 많이 팔았다",
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ybXNkZHNfdWt2MTgwN2UwZWVEV3EzN3FFUHVPbExpNGhOYlZTejVRdHZQd0pZc0hQV01lbEtwRTFDX2pDYVRjVDI0MG1fdC04WGxtYnRIdTh5VnhTekNkVWxfQmZ6b21pM0owRdIBckFVX3lxTE55YUkzX0txUzJXQV9Vb3hMdDg2RzJDTXR6b2trdkxjWkxMcFJNOFVUQkRrTVhia08tbEwyb2l3dFFtbzM5YzQ2elJQTkdZRldKNDJfejZLdmlwcW81LVphXzJyZm12Z3QzMUtPalQ1MGRyZw?oc=5",
       "publishedAt": "2026-12-11T22:43:00.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -432,12 +466,12 @@
       }
     },
     {
-      "id": "865b76ea2fbf6fe6",
-      "title": "자동차 가격 관련 소식: 기아 카니발과 쏘렌토, 차량 등록비 100% 지원 혜택 받아.",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUG9CbVN5X3RpNEVLc1FySjl5NEsxNDhicWp6UENfRkFSa2lZcVQ1a1F0NnJER091dXZyUVJqanJoTjR4b1Qycks5R2g0akxMbXVJZ2wxWnlINjdubnBUZDUweExCczZOU1d3VVpQRm1rRzBOeHoxNG13OTduVW9CTnBWV0ZWaFUwb1ZjWFFCZGpUbXlqblRfNQ?oc=5",
-      "publishedAt": "2026-12-11T13:00:03.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
+      "id": "4cdb6fb180966051",
+      "title": "[2027 EV]② 기아 야심작 PV7…전기차 주도권 굳힐까",
+      "source": "Daum",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9MTnhQM2ZjakxkVmJnYVNWbEI1YWhSd1U2YlR2M1czVzM3LVpmZ3Zhbk05SXFhbTdKX05BYWxBeWZkdm9fYUE?oc=5",
+      "publishedAt": "2026-12-10T03:21:31.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -448,7 +482,7 @@
           "ticker": "000270"
         }
       ],
-      "summary": "자동차 가격 관련 소식: 기아 카니발과 쏘렌토, 차량 등록비 100% 지원 혜택 받아. 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "[2027 EV]② 기아 야심작 PV7…전기차 주도권 굳힐까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "자동차",
       "sentiment": {
         "label": "neutral",
@@ -459,20 +493,20 @@
       }
     },
     {
-      "id": "517e97004e6d9c30",
-      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-      "source": "다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZzJvQm9JYk84aHJra1ktcUI4dXppQ2huNi1aZXotVXhLVGRwcHR5Y09VWWtfZk5memdzNjlwOU9uUnI2QjM1N1pucTVVZl92VTFBMEYxUXBwdlRuR2lRMHFBclpZUGVJRDNEUVV3Z3d6dTlYUHY3Wkl1emFNQ3FlSU03eTBXUGp6WDFHWHViNnVNVUs3?oc=5",
-      "publishedAt": "2026-12-10T22:53:46.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "lgenergy",
-      "stock": "LG에너지솔루션",
-      "ticker": "373220",
+      "id": "bf8f40f95d517613",
+      "title": "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFJNd0dPSWZmY19sbHlvMjI2dXZUNGcxOTk2OHN1RVVpdW9zLWZKVlRKZU15VkxlVzA2S19SRlVrWHNRNlh3bF9JM3VfQnlueTdXWUVDT2ZBZw?oc=5",
+      "publishedAt": "2026-12-10T02:36:33.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
       "relatedStocks": [
         {
-          "id": "lgenergy",
-          "name": "LG에너지솔루션",
-          "ticker": "373220"
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
         },
         {
           "id": "kia",
@@ -480,89 +514,62 @@
           "ticker": "000270"
         }
       ],
-      "summary": "자동차 전문 견적, 가격비교 NO.1 플랫폼 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "fc519d722e732016",
-      "title": "슬로바키아 기아자동차 생산 20주년 기념행사",
-      "source": "월드코리안뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xczc3VkIxTGY4RjFQZE5uUTEyY0w5VkJVVVh5ckptRlBxU05TWWlqenBlY1JObWJtbWJqX2VqRmZXOG1haFdtQTk4UE1WT0wybER2eVRKci1Va0lUSkJKMDVpcDUxZ0VCXzVGbGZ3?oc=5",
-      "publishedAt": "2026-12-10T07:09:56.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "슬로바키아 기아자동차 생산 20주년 기념행사 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "ae3e81b4f8272f99",
-      "title": "현대차·기아, 中 중고차 시장서 존재감…中 잔존가치 ‘5위·7위’",
-      "source": "더구루",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JS0M4OU5ES3J0SWZ1cG9TNVVncTQyRzI3V3MyUS1RNVAzNGktVkhCUVpiT0ozMG56bGM0aVFDSmgwSTZkUVBiX0Q0TU53MVVzNTNyT0xCeUJ3VEVlYVFidjBCYw?oc=5",
-      "publishedAt": "2026-12-10T04:59:30.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "현대차·기아, 中 중고차 시장서 존재감…中 잔존가치 ‘5위·7위’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "9b853f7b09399dea",
-      "title": "송호성 기아 사장, 지역·기업 상생 협업 대통령 표창 수상",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3SHc4N1BMQzRUWUVVUXR2MVd2Uzd0REJtbmxiRWlZWVJ6ZGZTUWxVMTF3UFNtYjAzQzc5V2hQOGpaVk9UN3JNMkNHRV9PTUl5bERIelNOTU91SHNGNUx2OTVVWXJWSVktN1lrc3NYTFc?oc=5",
-      "publishedAt": "2026-12-10T04:10:15.000Z",
-      "collectedAt": "2026-12-14T18:13:46.179Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "송호성 기아 사장, 지역·기업 상생 협업 대통령 표창 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "e7b243dcb7182aa2",
+      "title": "신차부터 상생·판매 결속까지…제네시스·기아·GM, 연말 행보 ‘가속’",
+      "source": "팝콘뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLLS1DZmtFSWtsSE1HVUxnUVZRMU92cXB5U21iblVkNGU5cUFnczVDdU1WNnZMUTBfMjVNaVdqUkJmbEFFWUFaZmhmY204WmxKTlE0Z1VJdENleU5jdkJwQTRxbmZySTgweDh6R3ZJZ9IBckFVX3lxTE1EUFZwSzlySWJmZmlPMFl2VXZjYkZOZW5RSUxZZmR5V0lacUZ3WmhCSXpZWXBYd0hITW44Q2VEVnB4ZlBoYnFiQm5fVUZ5NEdrV2NkaW9kUzhEWm9MUFE3NzlkUXRXSFFHakZtXzNWMjJFUQ?oc=5",
+      "publishedAt": "2026-12-10T02:15:54.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "신차부터 상생·판매 결속까지…제네시스·기아·GM, 연말 행보 ‘가속’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "523862cc3431f253",
+      "title": "아기 이름 ‘마일스’면 신차 증정…기아, 2027년 새해 특별 이벤트",
+      "source": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HcjBwdDE2dXZmdnBKZmI2cWlYWV9Ddm1GSTV4bkdDWGwwa3VCOF9ST29Zb0NaNzE1OUhRNlMzVGpiYXFIOFJid0lZU2hVQzNzZlpuZS1LTEF1Vl9ZNV9sV2R3?oc=5",
+      "publishedAt": "2026-12-10T01:08:00.000Z",
+      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "아기 이름 ‘마일스’면 신차 증정…기아, 2027년 새해 특별 이벤트 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
       "sentiment": {
         "label": "neutral",
         "score": 0,
