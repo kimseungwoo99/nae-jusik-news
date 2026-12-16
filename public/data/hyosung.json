@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:19:19.001Z",
+  "generatedAt": "2026-12-16T10:01:25.988Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,103 @@
     "name": "효성",
     "ticker": "004800"
   },
-  "dailyBrief": "오늘은 수급 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기술 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "외국인이 3조 던진 날, 연기금과 외국인이 같이 사들인 종목은?(12.15)",
-    "효성 신임 대표에 김광오 사장 선임…조현준 회장과 각자 대표 체제",
-    "효성 김광오 신임 대표이사 취임"
+    "AI 우려 딛고, 코스피 '상승'...롯데·효성 '활짝', 현대건설 '뚝'",
+    "효성그룹, CVC 1·2호 펀드 민간 출자금 1010억원…혁신기업 발굴 넘어 그룹 차원의…",
+    "효성, 기술·전략통에서 재무통으로 대표 교체…조현준·김광오 체제로"
   ],
   "articles": [
+    {
+      "id": "7c3ce62d4f71d234",
+      "title": "AI 우려 딛고, 코스피 '상승'...롯데·효성 '활짝', 현대건설 '뚝'",
+      "source": "초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81VEowMHdOOTlzXzRXT1hETUhpRW9xR0pDa0RlN3IyTFR2OXdWbThpcTZqMEVWVUdmUUl6bHFzeUp6VExmWmFfdzJzMUNqNHJnTzhMT01XYlUwS1QtS2Z4dkF1cVVJMHUybzBkTFpqUdIBc0FVX3lxTFBOblBiVTFWa3NDZHpVU2VtaFB2RWIxc0ZhU2ZjMEk4ZTdzVU1OU21yZlRMc0FxallLalQ0Nkk1QkdDWl9NVFd5OWRYYUZTOUg4N1QwODZTVXo3UmpHb213alo5MjNkNW5XZzZoZTQzWTF6TTg?oc=5",
+      "publishedAt": "2026-12-16T07:19:04.000Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "stockId": "hyosung",
+      "stock": "효성",
+      "ticker": "004800",
+      "relatedStocks": [
+        {
+          "id": "hyosung",
+          "name": "효성",
+          "ticker": "004800"
+        }
+      ],
+      "summary": "AI 우려 딛고, 코스피 '상승'...롯데·효성 '활짝', 현대건설 '뚝' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.3,
+        "confidence": 0.63,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "우려"
+        ]
+      }
+    },
+    {
+      "id": "bb61aee73e218558",
+      "title": "효성그룹, CVC 1·2호 펀드 민간 출자금 1010억원…혁신기업 발굴 넘어 그룹 차원의 자본운용 역량 강화",
+      "source": "업코리아",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BWWM5eGtURE94dnVMOXJIN0hCdHpnbnZsMEszY1dsWmJiLWNCLUZzVHV2RHp1S2UzZ25JUHNsOXd2YWNkTmdXLVFmcjFXYzlmTHhSeHJ3ZTRMbEx3cEU1aW5qbWpzLW9LcmM1b1d3?oc=5",
+      "publishedAt": "2026-12-16T00:48:50.000Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "stockId": "hyosung",
+      "stock": "효성",
+      "ticker": "004800",
+      "relatedStocks": [
+        {
+          "id": "hyosung",
+          "name": "효성",
+          "ticker": "004800"
+        }
+      ],
+      "summary": "효성그룹, CVC 1·2호 펀드 민간 출자금 1010억원…혁신기업 발굴 넘어 그룹 차원의 자본운용 역량 강화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "6e93f58dbf4648f2",
+      "title": "효성, 기술·전략통에서 재무통으로 대표 교체…조현준·김광오 체제로",
+      "source": "리더스팩트",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JWDVsQklwcFNhMXFZRURBbFJLQy1Vd2ZyVkJrWnptalR1b1NOcFo5Vm91VDBjRkplc0pvaTk0bTBnOW9heEVKYXBsejlHS3cwZG16RzV4VW5FbHNpdXpPMlpxbU5adWd6UzJqMkRzT3g?oc=5",
+      "publishedAt": "2026-12-16T00:29:14.000Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "stockId": "hyosung",
+      "stock": "효성",
+      "ticker": "004800",
+      "relatedStocks": [
+        {
+          "id": "hyosung",
+          "name": "효성",
+          "ticker": "004800"
+        }
+      ],
+      "summary": "효성, 기술·전략통에서 재무통으로 대표 교체…조현준·김광오 체제로 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "82a1b0c053b7b078",
       "title": "외국인이 3조 던진 날, 연기금과 외국인이 같이 사들인 종목은?(12.15)",
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX3hNbEdHZV9YOFdCcDNvWFY4RDNFWDRzZm43cEJROUM2VERtR2FHcGFmZWFpSkxmZGdnUlJmUDY5WWJONUFHYzkyZ0VOcXdHOXRzbE9ZZ25HWTdpYW43eTA5QkdhZms1SF9QSWN6a2puOEk3Zl9WSGFLdG5nMDVUWDFOb29MOVQ2WlE?oc=5",
       "publishedAt": "2026-12-15T09:50:00.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -47,7 +130,7 @@
       "source": "서울경제TV",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jVHVQQkdkY3pvZEIzR0RjZ3A0ZUdLRDFhZzltMktDaVpoeTlqd3BwNS1UaG1CNmZFZzM2N0R5cUFqOU1NNzVFOEQ5RUlpbnRodmNuX3VlWFRSNDhUc0Q4aG1xbWg?oc=5",
       "publishedAt": "2026-12-15T09:11:22.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -74,7 +157,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XUktkNE1scEF0VDlFREJvWTNjbjZSbFlJTXZjQW5UV1hOYUtIajdEQ2NMOXFfUGUxVHY3MHBRdHczMW5VV0NUX0hEOHZKOUc4bnZHcFNYbGtyc1nSAWBBVV95cUxPNkoyUDhJTjZMT1M1NUE1UGxpOFdQdUhUWDNyUHJoZVlvRDhlcE1JeVc1TGdYbjA3M0tYdzJDaE42ZVJGeFZISXU4akhxSnUyMi1USE40SzNGc0ZhQ1pHTHg?oc=5",
       "publishedAt": "2026-12-15T08:24:31.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -101,7 +184,7 @@
       "source": "뉴데일리 경제",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DMnBEUjVkYmk1MGNZQ0NmT0lPeEZWcFB1amNwSEpsaGNmX3hWbUZ6M09qS20wWG1TSFFmU0ZZSnJ5RnlMVjMwTHF2ZVZZOHA4aGc1NXlyNGNuMHVCaTlpODQxLVh0SFhzM2p6MVJQN2RhenlMMmU0QWFQb9IBgAFBVV95cUxPVTBZeElYUkIxV2RpU1NrZlBIeldHckJPSnlMYlI3V2tMaWJEeGZ6VF9zYmZaazVzYVctS3k5WFBRd1dmejdBMmRhLThoc3d1eDVxSmhaeUUzVlNyQ0ZTM2JGV3JldFhUOFljYm13Rk1WRExCSm5BTXp0MS0xUkxrUg?oc=5",
       "publishedAt": "2026-12-15T08:19:39.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -128,7 +211,7 @@
       "source": "서울경제TV",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1dkFkRlRZT1U3RVh1MHhLbUhjRDNUaE82QV9jbVdiYzU0UzRXdGw5VXJhLV9ERWg5UE9SY2lfRkdLaW5vOV9NcXl6UGw5dWV0SHdUMkdWN2pia1RMVEtUWmY4TkdnOVZRdWlF?oc=5",
       "publishedAt": "2026-12-14T16:35:09.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -155,7 +238,7 @@
       "source": "서울경제TV",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nVUh5a0V0Qk51WUVIYlMteG1DVEp2SkFRcnVvc2hBbDd1ZVV4QkttUTlaT3M1MnZXRmc3Z3VrLVZwQ1UybzYzdmVTeE9LWXpmYzBEcTdjZzZQc0dxV1NVTjN4N3dpbDB5M3Vv?oc=5",
       "publishedAt": "2026-12-14T08:05:23.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -182,7 +265,7 @@
       "source": "한국NGO신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MT2R5MmIwcTNHRHBMN3I0SWstTXBsLWxiOE5ZZzd0ZFkzNy03YXNFUjN1T09raGlPeEx3YVVIUFRmc3plc2RlaFBoV3d4NjJseXdlMFNMMEd1emlTZUVibUQ5Y016TkNp?oc=5",
       "publishedAt": "2026-12-14T06:52:15.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -204,12 +287,12 @@
       }
     },
     {
-      "id": "602324068ae8c59b",
-      "title": "효성, 연말 성금 10억원 전달… 계열사 동참해 상생경영",
-      "source": "비즈트리뷴",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aaG5zN19Ud1g2VVNBLXNvaHduUm0yQnJzTFA4RE9OaVl6NU1hNmNzaVMxc0V3bnp2YXZVNllseHZILVlZQlI5UmlqQV9DSjFCb2V3cnFYWkxxeFBtOVhUNlVxRkRzSEdKZzNadmlTRnc?oc=5",
-      "publishedAt": "2026-12-14T06:09:10.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "id": "6790c224a285c404",
+      "title": "효성그룹, 연말 이웃사랑 성금 10억 기탁",
+      "source": "더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBVmJwRFp1aEdZR056dElyLU5ubm0waHp1QmZtWXdweGdGRU90bWFkYlhLbUdrVlpNYUU1LWV2bHllRzFVRHpOVGVhRV9XSUN5aWdaSE84bmR1Z9IBVEFVX3lxTFAxbFE2S3Y0dUYxVTRnTGR0eU9FUUNMa1B4VDJRdkRTVnVjZEJPalZMS2NpZnlfUWp3c1d5X1hETXNnZjJsWV9pNXo0VHVUbWhTUmJVeg?oc=5",
+      "publishedAt": "2026-12-14T05:25:42.000Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -220,7 +303,7 @@
           "ticker": "004800"
         }
       ],
-      "summary": "효성, 연말 성금 10억원 전달… 계열사 동참해 상생경영 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "효성그룹, 연말 이웃사랑 성금 10억 기탁 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -236,7 +319,7 @@
       "source": "글로벌경제신문",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EZ0RDNGpmYXdwWDZhVjBkaEJ6emszcEVfU2JqOUZsTklWTEFvZS1OMGh3WVRDNXlZT2t2a3U4eDhoamR5MUhac2Q5OTBWQ0MyU05IczF2Wkt5N19ydnNCekh5YURhb041MFlFb251eXHSAXBBVV95cUxPRGdEQzRqZmF3cFg2YVYwZGhCenprM3BFX1NiajlGbE5JVkxBb2UtTjBod1lUQzV5WU9rdmt1OHg4aGpkeTFIWnNkOTkwVkNDMlNOSHMxdlpLeTdfcnZzQnpIeWFEYW9ONTBZRW9udXlx?oc=5",
       "publishedAt": "2026-12-14T04:39:22.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -258,39 +341,12 @@
       }
     },
     {
-      "id": "01d10974d0daae68",
-      "title": "효성그룹, 연말 이웃사랑 성금 10억원 기탁… 나눔경영 실천",
-      "source": "Korea IT Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91OTE1aGY3bWhjS3RnTjZDN2tQZWVXblBpT2xxTjJWRjVsdzZIbHViT19LUzcweUxZWEsxMkl3a0tMbXk4VU1WU2I5UVZLbkNsVjRXMTlkaXk0S205TjdyU01vQnROX0pnWWkzQ0VYTF8?oc=5",
-      "publishedAt": "2026-12-14T04:35:49.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
-      "stockId": "hyosung",
-      "stock": "효성",
-      "ticker": "004800",
-      "relatedStocks": [
-        {
-          "id": "hyosung",
-          "name": "효성",
-          "ticker": "004800"
-        }
-      ],
-      "summary": "효성그룹, 연말 이웃사랑 성금 10억원 기탁… 나눔경영 실천 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "baf8b3debf68d015",
       "title": "효성그룹, 연말 이웃에 온기…성금 10억원 기탁",
       "source": "메트로신문",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5aXJWS2xmREw0cWNPOC1LRzhObDdpWDZCSTBBZ1BGeUhndGp1UlNlTmstZEQ1blBhcFE0elM2Y3piMzFvbWNqTFZKZ1I3VGtFRjlIbnhTc0NKeDJkc2JBXw?oc=5",
       "publishedAt": "2026-12-14T04:33:59.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -317,7 +373,7 @@
       "source": "시빅뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RUDk2bzNtaWY3eDg4dkpXWjd2dTAzM0ZlTVB0UWMyWXUwbzRSZjdBbE9Kd2wtUWw3WXdQXzFGaW5WUmxQN1NoTjJUNUFCdm9DTGN3MUF2TnpjQVdhRlhObmpZT0tBZERLR0NV?oc=5",
       "publishedAt": "2026-12-14T03:40:58.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -344,7 +400,7 @@
       "source": "데이터뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vV3V0RkF2ZEV5YXdrekw2SXJ5M2JaY3pYTk9nZmdHTE4xNVp4SVpWX21fR3Z0NFktenVqeS1JWUg4RTIxZC1pN2lIakhJcHNvczBGSHhKdnB5Q3VuREhRTk05azQ?oc=5",
       "publishedAt": "2026-12-14T01:59:55.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -366,12 +422,12 @@
       }
     },
     {
-      "id": "7fa2d8b581a691c8",
-      "title": "효성그룹, '마포구 어르신 밥상' 사업에 1억 후원",
-      "source": "더팩트",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FajhnY1lxWmdDUVB0emhjVUgwY3pJOExPUmMxb0dTbVl0NjFsLVlScVhLTWNKZG16ZkNHdFlNRE50a09SMFBjVFhrRlREYUNzb0JnLWpCNGNLQdIBVEFVX3lxTFBZOTktY3V3VWdoQzM5Tndpd3M3SVRzQWRlZGpveG5jS0hCX1lIUzRSS1BrSnJPX0FmcVgybEJMakxja1RrQ0VPQXJqQlo5VG5HV2hCNA?oc=5",
-      "publishedAt": "2026-12-11T08:48:29.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "id": "152931cae9fcc678",
+      "title": "자대위, ‘50%+1주’ 의무공개매수 제동…與 특위와 협력 논의",
+      "source": "서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WZUlVSnY5X0ZGZmhlcklVaXpCQnpOM1JtdGEyVzk2Nm9ic0c0YU5ZTTF4a2hUWHhaMFlQRF84cUVNOXBuSV9nbE9ZWmJzdjUzbkVrZnZ1bXdDTk5KdUhNZTJ2aGVkbmhtMUJj?oc=5",
+      "publishedAt": "2026-12-11T23:00:05.000Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -382,8 +438,8 @@
           "ticker": "004800"
         }
       ],
-      "summary": "효성그룹, '마포구 어르신 밥상' 사업에 1억 후원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "자대위, ‘50%+1주’ 의무공개매수 제동…與 특위와 협력 논의 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -398,7 +454,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GdzM3aldzclFhLUpNeGsxVjNGY29rTTR2TTJaQk5JbldFSkhUeWxfb3dFaFJPejFuUks5Vk9QcHNnb05UT0pnR1JyREx5NzlveWY0Wkpia0hreWlna1hmRzdmOUNWZ1JYUG1oN1R3eGZNWEhRM2Jz0gF3QVVfeXFMTkZ3MzdqV3NyUWEtSk14azFWM0Zjb2tNNHZNMlpCTkluV0VKSFR5bF9vd0VoUk96MW5SSzlWT1Bwc2dvTlRPSmdHUnJETHk3OW95ZjRaSmJrSGt5aWdrWGZHN2Y5Q1ZnUlhQbWg3VHd4Zk1YSFEzYnM?oc=5",
       "publishedAt": "2026-12-11T06:55:20.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -420,12 +476,39 @@
       }
     },
     {
+      "id": "14b4f48f1cdfae34",
+      "title": "효성, 마포구 ‘어르신 밥상’ 사업에 1억원 후원",
+      "source": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BSVNnTmNIVGNieVU1SEtKbjR0U2R6V0ZaT18tZVdXMFc1d0lmZ2w0R3RyWEh0S3NpNjY3NDlNenhtRGhKWnd1REJWVjRydUppRDloS01CMlNwR0t0bk56X2ROdGE?oc=5",
+      "publishedAt": "2026-12-11T06:31:19.000Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "stockId": "hyosung",
+      "stock": "효성",
+      "ticker": "004800",
+      "relatedStocks": [
+        {
+          "id": "hyosung",
+          "name": "효성",
+          "ticker": "004800"
+        }
+      ],
+      "summary": "효성, 마포구 ‘어르신 밥상’ 사업에 1억원 후원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "744b1a2858674a05",
       "title": "경희대병원 신경과, 전공의 수련환경 혁신…국제학술대회 수상 쾌거",
       "source": "서울경제TV",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DQ3hGWFBMdk1SWEVmdlUwcUJFSTF1aWJhdXdLX3NFd1lxWDlvUU9UVkt4UXZFNlJLNFlhRVNtcDhsLUZQUGVWWU5BMUpyVmFRTzl4VGpqc1FSaGdRN2NEMTNTb2dkNEhEMTl3?oc=5",
       "publishedAt": "2026-12-11T05:58:51.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -452,7 +535,7 @@
       "source": "서울경제TV",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83aTNRaTY0cjJQV2Z6QnV2NHdVVzMzRVNUODBxQ19LWEcwbFZhX01uemo3aFloYUFVSmg4TXlXTWlhdFpUY3lxTUlFekVGN29mbUxPbEdxeFdESUdPMWZ0NjVjd3RHZ0FOTzlz?oc=5",
       "publishedAt": "2026-12-11T01:48:58.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
+      "collectedAt": "2026-12-16T10:01:25.988Z",
       "stockId": "hyosung",
       "stock": "효성",
       "ticker": "004800",
@@ -465,89 +548,6 @@
       ],
       "summary": "온코크로스, 에이프릴바이오·오믹스AI와 이중표적 ADC 공동개발 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a2f983bb9c650123",
-      "title": "한화갤러리아, 파이브가이즈 운영서 손 뗀다…지분 9% 유지",
-      "source": "서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWSWhScGtnamM5LWpFVVd1aGtIbWVPSmhLakVQc3NDcXE4VUJwWlc5OFZNbUliYVdNb3dXbzJWMmFhTkk1XzJkelBJbXVSckd5NHZCdnlrSzU4TTUtYTVYUzQtb2dnSzlXV2tF?oc=5",
-      "publishedAt": "2026-12-10T23:44:31.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
-      "stockId": "hyosung",
-      "stock": "효성",
-      "ticker": "004800",
-      "relatedStocks": [
-        {
-          "id": "hyosung",
-          "name": "효성",
-          "ticker": "004800"
-        }
-      ],
-      "summary": "한화갤러리아, 파이브가이즈 운영서 손 뗀다…지분 9% 유지 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "743ec156fe84d2b7",
-      "title": "'조현상 친구' 안성훈 사장, 스틸코드 매각 무산에도 승진 : 네이버 블로그",
-      "source": "Naver Blog",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEc5M0wxT213MF9wdDM0bXJtSjZsQVJzRlFuXzNUZFBUMndlQkxwWlZVR0d4c2dnOHZyMlhLcG9ZWjY2Y1JoZ01ERW84SUo2bEdKRW00enZFRFlwSnVXeExjaXVZeXhETTJLZWhyT1AxQzZiUlB3OFh1Zjd6OTNRSHEwRk1lRVFhaktSYzdYZw?oc=5",
-      "publishedAt": "2026-12-10T19:39:03.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
-      "stockId": "hyosung",
-      "stock": "효성",
-      "ticker": "004800",
-      "relatedStocks": [
-        {
-          "id": "hyosung",
-          "name": "효성",
-          "ticker": "004800"
-        }
-      ],
-      "summary": "'조현상 친구' 안성훈 사장, 스틸코드 매각 무산에도 승진 : 네이버 블로그 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.35,
-        "confidence": 0.66,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "지연·실패"
-        ]
-      }
-    },
-    {
-      "id": "45dbc8ce0f901dab",
-      "title": "한 해 활동 돌아본 참여연대 송년회…박준희 아이넷방송그룹 회장 참석",
-      "source": "서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGa2UxUWhkeldhdGZiSThnZU55YlZDTG4zN3Z3ckxmWkNxbExKcmVDbXVrcHBWZV9nRXpCUWEwNVNXS19saWd3WnhiNGY5T1dmdU84a1RaQjE1SDJvcHdvNjVGcEZOeHFYS1dV?oc=5",
-      "publishedAt": "2026-12-10T12:56:19.000Z",
-      "collectedAt": "2026-12-15T16:19:19.001Z",
-      "stockId": "hyosung",
-      "stock": "효성",
-      "ticker": "004800",
-      "relatedStocks": [
-        {
-          "id": "hyosung",
-          "name": "효성",
-          "ticker": "004800"
-        }
-      ],
-      "summary": "한 해 활동 돌아본 참여연대 송년회…박준희 아이넷방송그룹 회장 참석 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
