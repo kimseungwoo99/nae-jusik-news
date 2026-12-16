@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:01:25.988Z",
+  "generatedAt": "2026-12-16T20:06:20.327Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,101 @@
     "name": "삼성전자",
     "ticker": "005930"
   },
-  "dailyBrief": "오늘은 반도체 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 투자 및 반도체 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "삼성전자, 반도체 훈풍에 평택 P5 투자 속도…국내 소부장 수혜 폭은",
-    "삼성전자, 반도체 기밀 유출 차단 나선다...AI 스마트안경 반입 통제",
-    "삼성전자, 반도체 사업장 스마트안경 보안 기준 마련(종합)"
+    "삼성전자, 텍사스 투자 181조원으로 확대…공장 3곳 추가 건설",
+    "반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결",
+    "연속 적자 난 삼성전자 완제품 임원 600명, 내년 연봉 동결"
   ],
   "articles": [
+    {
+      "id": "edf82b93811c7380",
+      "title": "삼성전자, 텍사스 투자 181조원으로 확대…공장 3곳 추가 건설",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JQTdmUGg1S1dwVVBxZjE0cHhoQ3dhWm8zQnNsekU2TjZtZHpONDRJVHlPUmFvZmpWTXlaY2pTdlZaeFBsbWtlRFFiRnZKTnFST1NmV3gyTkNqQm_SAWBBVV95cUxPQ0xtTlJ1SWlQcGhIUldLUGdwcF9wQUlLZzBXVllQN29kVTRvNFR3VEw5VDhaRmxka3hTMUJpYldsVzFFaVY3M28yVU05M2RFOXlibGREamtkWi11b0Vld0Q?oc=5",
+      "publishedAt": "2026-12-16T18:41:12.000Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "삼성전자, 텍사스 투자 181조원으로 확대…공장 3곳 추가 건설 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "376759b83a08d540",
+      "title": "반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결",
+      "source": "인공지능신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13ZFVKMkJla3BtV1lNUjMxT19zLXQ5SER4cmtJSXl0c3JVb1FQckU5VVl1SFQ2T0FvSUdzbVNqMnR0X05McWp4OXlqRkFYd203bHd5d0hlN1Y1UWJyZlEzaDYwRG1XdWs?oc=5",
+      "publishedAt": "2026-12-16T08:02:13.000Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "반도체는 수백조원 이익, 스마트폰·가전은 적자…삼성전자, DX부문 임원 600여명 연봉 동결 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "78bf85c8d38b3ca3",
+      "title": "연속 적자 난 삼성전자 완제품 임원 600명, 내년 연봉 동결",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1ZFZlQyRUhjNEhwVU9iWTA0S25KQ2JkMzJPc3RGMW9MX2pyS1dNemlmQXVIczN0NXdMUXZXeTJ4RDBybm9leDloVUczM2RaQ0w1QjNyMGM0RVV5TUgySWM3TkpsUGN2UmlKaG1TR0d5MHowR1pFYU0zQUhYbHJPR1FiVQ?oc=5",
+      "publishedAt": "2026-12-16T06:43:53.000Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "연속 적자 난 삼성전자 완제품 임원 600명, 내년 연봉 동결 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "1bad0445998294f2",
       "title": "삼성전자, 반도체 훈풍에 평택 P5 투자 속도…국내 소부장 수혜 폭은",
       "source": "블로터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PbkJwa0UtREMwaVU1dXlycnRJWjdkU3JRalQ3TnBVVGcydTBuRExaa183Z2NmQk1IYU1nZmd6X2NxZTVHRjNQM1drYmh5eUVrZXhmSTJqWmxNbWdyaGptdzVSYlN6MTZ00gFsQVVfeXFMUGV5MFBWX0NacFJYMVJ4V3BJemtkOE5rUFE0SVNIc0RFMDREdU5jbTVFVmt2WXFiUTBlRlAxZGVKb0VPSGpuOGFGdGkzY194eGhORnlsd0J3clRncWRKbnNuTWlOSXhCbEJ5d2pP?oc=5",
       "publishedAt": "2026-12-15T02:26:08.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -42,12 +123,66 @@
       }
     },
     {
+      "id": "b565aa846dc5011e",
+      "title": "삼성전자가 19조 통 크게 질렀는데…정작 LG전자에 쏠린 눈 [분석+]",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVnRzc2NGQkQySElJSkV5UW9FWjVwWHBwaHJURGR3U2NQQW9Rb3dBakItVFNMTi1TaDNESFo2RmhyeFphS1JqWDdjM0I1V3lWYzUtNV9IREhEQQ?oc=5",
+      "publishedAt": "2026-12-14T21:30:02.000Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "삼성전자가 19조 통 크게 질렀는데…정작 LG전자에 쏠린 눈 [분석+] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "e9ed38beda50a372",
+      "title": "5조원 굴리는 남자가 말했다, 삼전엔 1월 돼야 산타가 온다",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2ZJbzBpVV9QdmdFY09HOEN2WXA0aVlQS3R1bFpDQlZ1TVJQOG8zbnZCSWljdnBuNkw3SVBycVdFa1NhZ3FxUk9zOWhYTVV5UGtBV1A4a2R4Sl9jdFlTb3ZzRDE0alk3OUdHdkpYM2VjM0xsc25GeEE3c0xpQ2R5Zkxvd3NwOWxNUVJjRG53?oc=5",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "5조원 굴리는 남자가 말했다, 삼전엔 1월 돼야 산타가 온다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "5ce1096c3644394a",
       "title": "삼성전자, 반도체 기밀 유출 차단 나선다...AI 스마트안경 반입 통제",
       "source": "M이코노미뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52OFhWVTVNcjAwRGk4ZUFpOEdsMmZoekJBMUNlOVlTZEgwRkZvemxSUUUwTU1GRUY3eWlTaXB6eDAyUzBVTGZJQnBrS0VFOWxlOVBQV2FpLTNKSVRHc3hreGE2cW9MQUk?oc=5",
       "publishedAt": "2026-12-14T06:46:56.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -69,12 +204,12 @@
       }
     },
     {
-      "id": "6b869a4d36f705a7",
-      "title": "삼성전자, 반도체 사업장 스마트안경 보안 기준 마련(종합)",
-      "source": "이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcW9oQlA1V0pSdDNsVjBWYnhDaXduY2FsMnZqYzU1LWR2akNrTjdqa1pBdmI5UHpCcDhiTXdTRlVOYm5fM1ZMenozSG9kcjhSblRETmkzMWdJX0w0eUR3a09zZjN3NzY3a296Y2RJNXlrb0xvWGozMDhNY2xjZW5SUw?oc=5",
-      "publishedAt": "2026-12-14T06:34:58.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "id": "36c3078fa9f14345",
+      "title": "[특징주] 삼성전자 '리벨리온 투자' 검토 소식에 관련주 급등(종합)",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sYlVPVFlub0NPRDZsdUh0VkxCRUgxdklBTkZPd0lXajN2Z1dDX1VGSWZJN1gyUEVLNjcxMEo4ck5MMWRGRUNrTWppcW9nZVNXakpVNGZ3ZUhUbzTSAWBBVV95cUxQTmJZb2xFTWxBZ0p0SkpGUWY2Y1MyVnFIUHRFTm1GWEhvR3VVUnFHZE9wa2trU0NFNTZ1eWlvWFdJQ1c1dTlGRlVFeXBKOVFGZW5pYUhiTjFfQy0xbkdQRGY?oc=5",
+      "publishedAt": "2026-12-14T06:42:47.000Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -85,7 +220,36 @@
           "ticker": "005930"
         }
       ],
-      "summary": "삼성전자, 반도체 사업장 스마트안경 보안 기준 마련(종합) 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "[특징주] 삼성전자 '리벨리온 투자' 검토 소식에 관련주 급등(종합) 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.55,
+        "confidence": 0.76,
+        "positiveTerms": [
+          "급등"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "e01732503d2705c3",
+      "title": "\"반도체 성과급 막자\" 임단협 앞두고 갈라진 삼성전자 노조",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNmFUWVdMVUdfdWxqVVFURk5iZWVhbFJmMW1qYmRZLURjWXZWVWlHT3lYZTU3Smd1LXRsZWxhRjJydUJJN2E0U2dhcTdmR3FrNEtXSXQwUVFFYjVJVFI1RGdSU3daN0N6V3dFTWpvemNNckFQM1hZLUlRTzZ3SHBkMkJ5Yw?oc=5",
+      "publishedAt": "2026-12-14T06:19:01.000Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "\"반도체 성과급 막자\" 임단협 앞두고 갈라진 삼성전자 노조 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "반도체",
       "sentiment": {
         "label": "neutral",
@@ -101,7 +265,7 @@
       "source": "뉴스투데이",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rVmRIenRKMm1abzA5MmZBTXdUcVZMU1ZRM3pkUW5CcTdZQncxN3BDaml0RXRialVZSF9wT1lWS0hNWWw1VG1wZ2JEYXNsQkVOVlZfOFlBYlUtYUtGUUE?oc=5",
       "publishedAt": "2026-12-14T06:00:00.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -123,12 +287,66 @@
       }
     },
     {
+      "id": "4059b1df1bc593af",
+      "title": "스티커 붙여도 안 된다…삼성전자 반도체에 내려진 '금지령' [지금이뉴스]",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpaTUtYkg2NlpFTnpyRUFDUzVEZ2NnTnVwVERoY1duclJKQ214ZDV2V0I2ekZoMGZLbGpvY083dGdRRk0tejhMbFl4VmtONnRsTVpHM1d1UlBlS1U0X3R3bURjMXV3Q3ZkSFR0V09QRXBZSGFTc0E?oc=5",
+      "publishedAt": "2026-12-14T05:20:00.000Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "스티커 붙여도 안 된다…삼성전자 반도체에 내려진 '금지령' [지금이뉴스] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "6a838ca27e9679f8",
+      "title": "삼성전자, 리벨리온에 3000억원 투자 추진",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsc1ZFZ2NhSEc2OHRzLVlTemJWejFYTHkyT2x2VnI4eE9FNlU3SjB3T2RDSzBEOC12Q1NvSHMxdlg2eDRSQTZzaGVSSmsxNXQzQjU5LWg1YjN3MEdmVXZhLTg2Y1JRdw?oc=5",
+      "publishedAt": "2026-12-14T05:19:22.000Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "삼성전자, 리벨리온에 3000억원 투자 추진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "350120ce2a06b69f",
       "title": "삼성전자 반도체, 스마트글래스 조건부 반입 허용 추진",
       "source": "뉴스토마토",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rS3dwNE00WWJ5RGswSV9CTEoxSE5qZnI1aENjVXJCS2FETnl3UUp2emRSTXNtNFZDS0QwcWNLeFRscTB4WHVGNklEcW8yV2tBM0w1MjJlWTZZZ3djWlJGag?oc=5",
       "publishedAt": "2026-12-14T04:52:36.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -150,66 +368,12 @@
       }
     },
     {
-      "id": "990f257fc3568d47",
-      "title": "[삼성 인사 결산①] 삼성전자 반도체 사장 3명 승진",
-      "source": "자본시장뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6MWRZMFJaeVotdXFhQXJuZDlxcFpZeHFxOFJraTlJcVN1TldCaTlyNVpna1BGbWhsSDc4b1Bpa3ZhWFlBbjBRTlJxMzUxSWVEbVRDZFJ5YU45am1ZTjZtbzhOdFRBQlk?oc=5",
-      "publishedAt": "2026-12-14T03:00:00.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "[삼성 인사 결산①] 삼성전자 반도체 사장 3명 승진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "4e228dc248295a94",
-      "title": "삼성전자 반도체 사업장, ‘MDM 설치’ 자사 스마트안경 반입 허용⋯시점 별도 공지",
-      "source": "이투데이",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UUHNLRnh0N3BnRzRhdE5tY2phQzUxaUx3T1p2Yk44U05HSDhWeFU4SWVwcUsyb0RjY1NWVGxTQThRdTlVUVNFaVFOMFJFeUU4Rjg1bQ?oc=5",
-      "publishedAt": "2026-12-14T02:45:00.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "삼성전자 반도체 사업장, ‘MDM 설치’ 자사 스마트안경 반입 허용⋯시점 별도 공지 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "84943d2f01eded8a",
       "title": "삼성전자 반도체 부문, 스마트 안경 사내 반입 제한…산업기밀 유출 우려",
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHZwZFBRTnF3SWFsSUdONng5NnMySkc4MTE3RE40Yl9teDdkbUx1WUllRGJVRmhORHVFeXowYVVIU012aHY4RWtqYXdEbzNWT0NKSzJ2aDhsdXRxenYtSmg2d05nNTM5WjMtUEdNcDJGTjVKcURSci1YY09rNS1VZVpLSQ?oc=5",
       "publishedAt": "2026-12-14T02:31:39.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -238,7 +402,7 @@
       "source": "한국일보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FNGxsNVE0OXdSb19ycjN5RnFHbXFKZi1LeEpYa1pvT1dRS1YtR1BKaXU2eVFxazdPVDZkRXRqdUhXbFIxSmxKaTJ5UC1wQWZsb2VtOElWLTRTaUl2RHVNR0wydm83WERvanJHb1FR0gFzQVVfeXFMT2d3ZmZkaGs3YktSRmFiWFllQXVwdlo5OE9IQnA5MmhqckhycmF6eTRJcERvcU9fa1pCUlZIYThCXzlKb1hWaDhEM1VPN1A3MDNUSGNmdWFmWk45U2M4cG9xRENsYlhoZnduYmhjTjlWUE9HQQ?oc=5",
       "publishedAt": "2026-12-14T01:55:00.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -265,7 +429,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OVENWMUswSnV5LVNscXFtSGl3OE5LZDlqSmhZNjZwSHJlQnRuWU5MeXJIVWZvY1pLM1RONl9aMGZwNEVfYWdoWjYtQThTNHljRjVIZGs2R1VEdw?oc=5",
       "publishedAt": "2026-12-14T01:50:37.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -292,7 +456,7 @@
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41cjFqcXFhVEUyeUVNZS1NZHNsQ0ttTEZud0RGdXlRbE9TRW42ZnN1d3Z3UWstalVOYzRCQzdyTkhZTE5MZUYzTXVJb3BuTXFpN3RuQTdUWTk0VUZDV28yOFpZMnQ3emc?oc=5",
       "publishedAt": "2026-12-14T01:28:00.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -319,7 +483,7 @@
       "source": "중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iODBfajRBYmdkeEJHS3lDXzNsS1RtcmdVT2R1aEpLZjBrRTFiTkV6eVZWX3hFQ0s5dWRUaDIwN2ZLVW0tZWxfQ1RzMHJ0c0s3RFU4ZDhB?oc=5",
       "publishedAt": "2026-12-14T01:13:02.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -348,7 +512,7 @@
       "source": "뉴데일리 경제",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MQzE1VUYzdjFtYlU3aFFmRkRlUU1MMGlDanJyYUdJbzE4dDNkMHlGby1BMUg0Y0oxcjNnb3BLdFoxYUd6SDRLZWZjOXJHM3p2am9WbV8tS1pMSV92NGEtT2N3cVJzWFFJSTNvblF6V2ZKazVETWRHYUExUdIBgAFBVV95cUxPVlVQWm5ram1vRnRnLUdwLThTU0pfekVsakdTVGxvVnh2M0lJUkpsNGphUjBJc2hhSWdCaFpWQ0M0QXc0X2JINHJNcFlhX1ZkeHk4MVl5VFVmdVdxTUphamVaWDVYb1FKeHZncGRrYllrUzBlU3lMQjNNaTd2Vzc5Qw?oc=5",
       "publishedAt": "2026-12-14T01:11:04.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -375,7 +539,7 @@
       "source": "프라임경제",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CQkRzaGZRMEQ1ZnZyeTJ4eWZlSlp5LVpkdXNZMnh2NjdyLUUwampxMG5hVXFKX1lsZEI3eERncWxLMDNldllqeTcyOWJ4eV9rWTdfc2FnaGtFTG1oWFY2bVZJcjd5SXFUM1Ztaw?oc=5",
       "publishedAt": "2026-12-14T01:04:44.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
+      "collectedAt": "2026-12-16T20:06:20.327Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -387,33 +551,6 @@
         }
       ],
       "summary": "삼성전자 반도체 부문, 사내 스마트글래스 반입 막는다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "97c5a7b1802ec34a",
-      "title": "삼성전자, 반도체 사업장서 스마트글래스 사용 제한",
-      "source": "SBS Biz",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GVHh3ck9FYmI0bWVZaXhqUG8tejRNQ3FFTEpfOGg1NFlfVy0wWVd3dXdwSXpOZ1hUV2tRNXdQV3FLMjZaTUI4VHc2U2VaUXNHcWcw0gFYQVVfeXFMTkFHUnhPdng3bnlQeFhqQThxdnFDTkppeGx5OE9uXy1GTENIZEtyZ3N6MUFrbGlIbnA3Q2FHU3lXMVR2V2UzYUY1NjJndnh4ZEpYVTJKMndpZw?oc=5",
-      "publishedAt": "2026-12-14T00:36:00.000Z",
-      "collectedAt": "2026-12-16T10:01:25.988Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "삼성전자, 반도체 사업장서 스마트글래스 사용 제한 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "반도체",
       "sentiment": {
         "label": "neutral",
