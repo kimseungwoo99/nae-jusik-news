@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:06:20.327Z",
+  "generatedAt": "2026-12-17T02:56:04.408Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -9,18 +9,72 @@
   },
   "dailyBrief": "오늘은 기업 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "[2026 IT결산⑥] 두 번 미뤄진 카카오 인적분할···계열사 분쟁에 주주 설득까지…",
-    "AI 비서 띄운 네이버·카카오, 주가는 5%대 급락",
-    "카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시"
+    "카카오뱅크, 마스턴캐피탈 인수…내년 캐피탈 자회사 출범",
+    "알리페이, 또 카카오페이 EB 발행…골드만삭스의 블록딜 사전공시 '우회로'",
+    "[2026 IT결산⑥] 두 번 미뤄진 카카오 인적분할···계열사 분쟁에 주주 설득까지…"
   ],
   "articles": [
+    {
+      "id": "dda80db9d583410c",
+      "title": "카카오뱅크, 마스턴캐피탈 인수…내년 캐피탈 자회사 출범",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DVjFfckxfeEE2dENkY0lfZXVYRjFBNGphbXp5b19IaklPREhNLVc2ZEtDOFRtaGtCTjZfaC1UN2FQMzBzTUlBdUlibjJMTUJvRjlwNWN3ZlBwV2fSAWBBVV95cUxQdXBGT3FzRllWQVVEWTJBa2c1YnhPMzBla0RCeXJ5RmtQRDliOE1KNlpiSFJwTVg0Tld2S3owa0lnQlZoNVNVX3U2RU9ILXdTN0I4WGJhR2JEMS0zZEJwaU0?oc=5",
+      "publishedAt": "2026-12-17T02:33:59.000Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "카카오뱅크, 마스턴캐피탈 인수…내년 캐피탈 자회사 출범 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "65ddec38a4212a53",
+      "title": "알리페이, 또 카카오페이 EB 발행…골드만삭스의 블록딜 사전공시 '우회로'",
+      "source": "인베스트조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazBvMjExeUNZbEtsTmx0ZWFMaW83VzFxRkZreHJ2NktOSlJQQjdIODcyU0ZwSzVpZnJfRGhkcHN0cUVQUG1HWUl3UHNrcXpXWDFENUNVVENLd0laTkpvV2FyV28wTms4WTVrQUhiVXV5Wk55TnJFM0FuaV9PaW1hTFdoOA?oc=5",
+      "publishedAt": "2026-12-17T01:02:00.000Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
+        {
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
+        }
+      ],
+      "summary": "알리페이, 또 카카오페이 EB 발행…골드만삭스의 블록딜 사전공시 '우회로' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "28d435eddb8c758e",
       "title": "[2026 IT결산⑥] 두 번 미뤄진 카카오 인적분할···계열사 분쟁에 주주 설득까지 ‘첩첩산중’",
       "source": "시사저널e",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJSDQ0ZVpmNXF6R2NNalkwb1lMU1dxZjRnUlVyZzliZzFxNG5VY29xd1hNbWpzd2VmUHlhY3RLeXpsbk1XTUZzanptdWZ0cml3SlRGS3R0anNhM25JbVNDNDFsekgxeWYxbVpIeEFxSXdkQdIBdkFVX3lxTE1ucVhYdmxRNE14MWd0LUZXQ2lIRVZ3eFNGMkdxek1VbmJXQmQzbE0xaXhXQUtwOHNJOE8yQWxGUGI0TlFIU3hOanA5dVFNLVFYVWgxNG5yWUN1eEM1NWt0YXJiMDJtRXlMbVlHNzBMZ2VrVVBsTEE?oc=5",
       "publishedAt": "2026-12-16T08:15:34.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -47,7 +101,7 @@
       "source": "OBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YTE5FU3RWemtJTF90LVVRTEkxNTYtMF9MVHhIU3M2XzFWUFoyWFlZbFoteU05cmtTTVVQTXpQYXRUd3FoTFEyVzNuR1pQcFg1QV9FakpZVTNodVFramlMWnVQUlBrQWRVSXc?oc=5",
       "publishedAt": "2026-12-16T08:05:12.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -76,7 +130,7 @@
       "source": "AI타임스",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1heDYtLW1HVXhxNlFiWi11U21taXVPdzAwR05nX2RONkdpYkREdzZhUUczNDlPbVljb0doYXhLQjBadnl1Q0E4NGVEUnNQUmZOUVdBVGtHQXE0OGN0V3BiX29jWmJTeGdEdFE?oc=5",
       "publishedAt": "2026-12-16T05:46:27.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -103,7 +157,7 @@
       "source": "한스경제",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VS3UxVlk1SFBydDc3aG5RcVhESDhKRzF1NTVWR0ltSlhfeVZ0eHYtOGZVYkgtb1ZfV1M1Y01QcFVsN1JtR0hhR1lMX3dsRE9ITkwycTYtN0dYaE9fMUNNV0Z5T1hZUFJsNUNJ0gFvQVVfeXFMTzkwZWE0Wkw3VDNmTjQzYXYxOThtZmk2UWlfRWZzd0lERnlkckVqdWZjMExiQVVjQ0xOVE5ucVNuaWd0d01BOXlqZ01pYTV3aWRfQmI2dXRwakFDV0JkR1ZKQ0lhTVhnWGFCS3BtWWFB?oc=5",
       "publishedAt": "2026-12-16T04:00:00.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -125,39 +179,12 @@
       }
     },
     {
-      "id": "512a0b825a0b0d79",
-      "title": "[모두의 AI 출격] 카톡 안에 AI만 4개로…카카오 톡톡박사 '양날의 검'",
-      "source": "딜사이트",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4WUwxVjFmQ05zZmlyWWJKMG5OVnJtSXZQbE9zWGFRNTFMOXBqb3d4RVFvUnMxWEdEYVRqT0k1WHIxZXhGeUZJRVA3cEJQeGs?oc=5",
-      "publishedAt": "2026-12-16T03:11:25.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "[모두의 AI 출격] 카톡 안에 AI만 4개로…카카오 톡톡박사 '양날의 검' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "a6655e7825e512e4",
       "title": "[모두의 AI] 카카오 '톡톡박사', 어디서 찾고 어떻게 쓸까",
       "source": "블로터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iQmZsc1hVQTk3N1M5V3diNHE0Q2lsVlZpQ1h6WkdjODh4TWJzS3NQemJNUHhueUwxbWJnNWpUMDBPX3ZwUkgyMVpkSkppekNwRldRT1hvaHl6UnlvUTdCZUxTNHB2bmRX0gFsQVVfeXFMTlJhaGt0OXdmdi1qbl85OWoxQ2NlczM3UXJXZXN4bk5VNzYtTWdMYTFtY0NPYk1DTTVWNnNyai1uYmhZZk95azdPVW5WUTJ4cDlMQ0FkN2QzMTQ1TzdyS1FWT2xkRGhZeVpONnFy?oc=5",
       "publishedAt": "2026-12-15T13:20:37.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -184,7 +211,7 @@
       "source": "Daum",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1HbVJ5b3ZlWHhuTF95UDVUVkQybUtlbVR1RWtZUUR3WEF0NUJtOUVOcjFkaTdoRnNmcFlFeUJGcWlNX1VIQXc?oc=5",
       "publishedAt": "2026-12-15T09:00:10.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -206,68 +233,12 @@
       }
     },
     {
-      "id": "e4253548cb455eb8",
-      "title": "카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZYU8yYWViMHctcmx5RlFQQzdpd0ZlRmhHTlcydl9mUHNUNGloNTNyZVdHQTQzaXA5d0J1V01EWmo0RUR0c1k2S092TWt6UQ?oc=5",
-      "publishedAt": "2026-12-15T07:26:00.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.35,
-        "confidence": 0.66,
-        "positiveTerms": [
-          "성과"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "883df61874bb3e84",
-      "title": "전화 걸어 시황 묻고 카톡으로 등본 발급… ‘모두의 AI’ 써보니",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaXZWUGdqMzVLVTB6SDBMeUlBM0o0MGZ4UjJUakFLUHZHV2d2QzhkTllDTFVTLUpxOVY5VHZVeEY4Q1Y2T3Iwc0F6RFJkVjVvT1NJQjVZWV9vUkZSUlNEVHNna3Y3R2tkd1duUTY1Z2c4NFE5Sm1LblRPOWdQZEFVamp6MA?oc=5",
-      "publishedAt": "2026-12-15T05:25:59.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
-      "stockId": "kakao",
-      "stock": "카카오",
-      "ticker": "035720",
-      "relatedStocks": [
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "전화 걸어 시황 묻고 카톡으로 등본 발급… ‘모두의 AI’ 써보니 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "dc0aaf1b4b8cf721",
       "title": "'모두의 AI' 첫날부터 일부 차질…KT·카카오 서비스 한때 문제",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVY0M5d1BBQkZYMG5oWTNFc3I1UG9qblV5MTlQYk9lVjJpZlVzNUQ5dmJhTlN0Qjh1T3NpX1pKcmJWVXNZVGN4UDlCWUgtZjZJdTRpNkJaUVVHdknSAWBBVV95cUxQUm5vbGpoUzdBeTNmOGR0VXZUSmRwLWdrMERlMXE4b1pHaDdFTlhiT2d6QWk4LS1DT1cxd0F3cE9mbDFPVk1JYTZIaGU5TlFKaVlUcUF2eV9GdUFuTlljcWs?oc=5",
       "publishedAt": "2026-12-15T01:39:59.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -289,12 +260,12 @@
       }
     },
     {
-      "id": "cce2532b6a59b1d9",
-      "title": "대한민국, 전 국민 에이전틱 AI 시대 연다…SKT·카카오·KT ‘모두의 AI’ 출격",
-      "source": "인공지능신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93UDhGeTBxR200T2xXUDRoWlVfQ2Q3aURRZVBZREJFVWFRbzZZdU1xX1NKUkdtcGVXNmlTREdvcHhZTEFGOWkwcEs1c1RYNl82eExPSDVOLVl6dTVPVW1xSWtWZnM3X1U?oc=5",
-      "publishedAt": "2026-12-14T08:24:44.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "id": "6c83d0403aaec388",
+      "title": "카카오뱅크 AI 이모지 퀴즈 정답 (12월 15일)",
+      "source": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1acVpxNmtIbUE3MXJidUI4T0NBM290MGN0NlY2OWtzQXNnMDcyN08wZG8wWUNxRkhxZ25JWjEyTzhFTEdGZFVhZEh3dlE1RnZCUWV4TEVn?oc=5",
+      "publishedAt": "2026-12-14T23:48:00.000Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -303,14 +274,9 @@
           "id": "kakao",
           "name": "카카오",
           "ticker": "035720"
-        },
-        {
-          "id": "sktelecom",
-          "name": "SK텔레콤",
-          "ticker": "017670"
         }
       ],
-      "summary": "대한민국, 전 국민 에이전틱 AI 시대 연다…SKT·카카오·KT ‘모두의 AI’ 출격 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "카카오뱅크 AI 이모지 퀴즈 정답 (12월 15일) 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
       "sentiment": {
         "label": "neutral",
@@ -326,7 +292,7 @@
       "source": "딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YSDJNOEVHR3dXWVdFeUFvcnBQNnk2Rmx1M0ZRNXN4c3YzZkZQN1hSUlVZbkZfbnFmR0xGSEVfOFBhcFVRRVBaWmY5TjJfejQ?oc=5",
       "publishedAt": "2026-12-14T08:22:52.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -353,7 +319,7 @@
       "source": "지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zVzdWalIxVC10alNFYnMtRzNhcFhGQUt4Tm1sUERSTmtTOVZRbElPVGlpR05jRDR6Skd0SG51X3JWQkpRbldPNTF2NjM0bWpLcldlMmhB?oc=5",
       "publishedAt": "2026-12-14T07:19:18.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -380,7 +346,7 @@
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kOG1kWXBCdDltRmxqNERrdFd1V3BoTWozZktGeDN0T0pva016cW9NRDN4bWFTWHdIcWE4cU05MVZNakNpcl84RC1lQ0wxMjk0eW9OTTBURjQwUERjNWFoYW81QXY5MEdvajAweERMdkE?oc=5",
       "publishedAt": "2026-12-14T05:00:16.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -407,7 +373,7 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzN2ZJcVEzdVdIaV80QVRwSThGWE00TDlNMVFCVXhUY25FeFB3b2pWY2EzdlR5QTNkR1drcURYWk5wd3QzdE0xZFdPRWFSY0NvSmVaNHY3TElHdERVWGlod05GOW83VzTSAWxBVV95cUxPMENrVXE0R2N3cjdlcXdiMmtSU1JTSXJhUzJla3ZWM2R2QlhKUE9DRFBsay1hZW5qN3JuV3NObmsxbXJWeE5JWUZPVWJlQ3lmT1I4S3o2bzcwT1Z1SE1DLWhFVHNoSFRtNklvYmQ?oc=5",
       "publishedAt": "2026-12-14T05:00:00.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -429,12 +395,12 @@
       }
     },
     {
-      "id": "261f23119d2df7ca",
-      "title": "\"국민 누구나 AI 비서 쓴다\"…SKT·카카오·KT, '모두의 AI' 대공개",
-      "source": "연합인포맥스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVVEJfX2dMWW9EUTJXc2JmY0Y4RzhDc2lpN1lIbVNqdXZiRV9UTzc5T0VVTWs2MzAtZDh5b3VRRHpQVDhDNzlpdWRWdEVKQzN0b3lzZWcyVnlWcEtPSjJteVRUT2NjS182TWljeDk4Umk?oc=5",
+      "id": "e4141c9510f8319e",
+      "title": "SKT·KT·카카오 '모두의 AI' 국민 일상 바꾼다",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VODQ1cWRYcE9HYjIybFcwLVpuRGpBY1ZfSnRSWGJGWTdSb1FZendUR0pWYk5NQlVBZjVXTmZwNmxwVFU1MzJQUUQ5THlvZw?oc=5",
       "publishedAt": "2026-12-14T05:00:00.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -443,11 +409,33 @@
           "id": "kakao",
           "name": "카카오",
           "ticker": "035720"
-        },
+        }
+      ],
+      "summary": "SKT·KT·카카오 '모두의 AI' 국민 일상 바꾼다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "261f23119d2df7ca",
+      "title": "\"국민 누구나 AI 비서 쓴다\"…SKT·카카오·KT, '모두의 AI' 대공개",
+      "source": "연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVVEJfX2dMWW9EUTJXc2JmY0Y4RzhDc2lpN1lIbVNqdXZiRV9UTzc5T0VVTWs2MzAtZDh5b3VRRHpQVDhDNzlpdWRWdEVKQzN0b3lzZWcyVnlWcEtPSjJteVRUT2NjS182TWljeDk4Umk?oc=5",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
+      "stockId": "kakao",
+      "stock": "카카오",
+      "ticker": "035720",
+      "relatedStocks": [
         {
-          "id": "sktelecom",
-          "name": "SK텔레콤",
-          "ticker": "017670"
+          "id": "kakao",
+          "name": "카카오",
+          "ticker": "035720"
         }
       ],
       "summary": "\"국민 누구나 AI 비서 쓴다\"…SKT·카카오·KT, '모두의 AI' 대공개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
@@ -466,7 +454,7 @@
       "source": "카카오",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NMGZyYklrcHozcmdEWDB0ZW1ST0JiNExyVlh0NllwMloyb3U0ZWIxVmNkbE1BZ1pDM3d5SXRfRzQ3bV83dW01dDFPeW9tVjVqYk1lS2t3?oc=5",
       "publishedAt": "2026-12-14T02:01:17.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -493,7 +481,7 @@
       "source": "매일경제",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZeWZwX1B0WUdXTWNsMmtza25rMUtrQ1VIRU52SmFFcDJRX0JZWF9OZVJjUDJaVlVmQUc3V3ZwZTctN2hoRlhsNk1fZE1UZmFSNzBMMjh3?oc=5",
       "publishedAt": "2026-12-14T01:43:41.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -522,7 +510,7 @@
       "source": "지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aOWx4dWJPVWtYb3ZXbm96UXdBQzM2aURueW9MNXpCYzQ4Y2daUkhzRWFnVmJUQWVad3VCOW10dXRLUGd0M2ZxTnZ1OFZqdlZRWUhYVDNB?oc=5",
       "publishedAt": "2026-12-14T01:40:46.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -544,12 +532,12 @@
       }
     },
     {
-      "id": "63b755d267916dc0",
-      "title": "카카오, 구글과 협력… ‘인텔리전트 아이웨어’에 카카오톡 탑재",
-      "source": "인포스탁데일리",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLdV9DcHdHRzdDdHlWb3RaTFhvT1VsWU5NX3R2dWgzeFJiUnRIeC02T2pZSkdQY3RDVndyZ193WGZMbFhNOHk0UWRUOWRsNWpkd3ZJLUZ3cW5KajFMcGNwQlFkNV9mbUc3eFNhMFlYb0p4czNEZkE?oc=5",
-      "publishedAt": "2026-12-13T23:27:48.000Z",
-      "collectedAt": "2026-12-16T20:06:20.327Z",
+      "id": "4005c48e63702d12",
+      "title": "당장 정답 확인하자… 카카오뱅크 AI 퀴즈 '12월 14일' 정답 공개",
+      "source": "위키트리",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mWl95c0RIeU44b05idHpBeVkxTlNhRDAyejN1VWo1U2dHMHR3Q2Z2VzBVUFo4ZXJ5cloyQmxVMjljQ09SUjhfMTVtUEl6SXBZZE54UWVn?oc=5",
+      "publishedAt": "2026-12-14T00:51:00.000Z",
+      "collectedAt": "2026-12-17T02:56:04.408Z",
       "stockId": "kakao",
       "stock": "카카오",
       "ticker": "035720",
@@ -560,8 +548,8 @@
           "ticker": "035720"
         }
       ],
-      "summary": "카카오, 구글과 협력… ‘인텔리전트 아이웨어’에 카카오톡 탑재 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
+      "summary": "당장 정답 확인하자… 카카오뱅크 AI 퀴즈 '12월 14일' 정답 공개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,
