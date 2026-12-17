@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:08:11.726Z",
+  "generatedAt": "2026-12-17T17:00:30.207Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,80 @@
     "name": "NAVER",
     "ticker": "035420"
   },
-  "dailyBrief": "오늘은 기업 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 투자 및 실적 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "메리츠금융지주 | 해외주식 거래 점유율 확대, 2027년 이익 회복과 주주환원 지속성이 관건",
-    "AI 비서 내놓자마자 주가 ‘뚝’…네이버·카카오 딜레마",
-    "네이버 AI 비서 '버드', '생태계 락인' 확실하지만 디테일은 미흡"
+    "원익IPS | 삼성전자 P5·SK하이닉스 Y1 신규 투자 확대, 2027년 이익 성장에도…",
+    "전진건설로봇 | 중동 전쟁에 따른 수출 지연, 북미 인프라 투자와 2027년 매출 회복이 관건",
+    "메리츠금융지주 | 해외주식 거래 점유율 확대, 2027년 이익 회복과 주주환원 지속성이 관건"
   ],
   "articles": [
+    {
+      "id": "17e154e0974de7de",
+      "title": "원익IPS | 삼성전자 P5·SK하이닉스 Y1 신규 투자 확대, 2027년 이익 성장에도 업황 정점 우려",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmxXR2hZYW55X1RrQkItMndiZEZ4bnpOblgyTU9tNHVuUnpvZ05yQ29nVmFpQmFxNm9BczQ3ekFGOG1fVDQ2M3FzQUQyOE5OdmExaXJZdllJYmhLM2c1OXJlei1VcTNXNnNQSlZ0bmZxaHVkQTNFaDhVQ285UjdPU1VrTVRvaTVU?oc=5",
+      "publishedAt": "2026-12-17T07:08:00.000Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "원익IPS | 삼성전자 P5·SK하이닉스 Y1 신규 투자 확대, 2027년 이익 성장에도 업황 정점 우려 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.78,
+        "positiveTerms": [
+          "투자 확대"
+        ],
+        "negativeTerms": [
+          "우려"
+        ]
+      }
+    },
+    {
+      "id": "18eb925c0be3df62",
+      "title": "전진건설로봇 | 중동 전쟁에 따른 수출 지연, 북미 인프라 투자와 2027년 매출 회복이 관건",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPODFYS2c4WjNNVlVXVnFhZ3RMRWoyd2VWbzRiRDliVzVFczZiSXJycXB5SWdPNnUtSW9jSFVaNDhPRFBNbk43T3ROTnlud1BHMjhEbUJnUk1aTFBiaHMtOEVTS2FTVTV1VkpTd0Zfc0FUakU4ZVJjUU1tRlI1UUlZWnlMQ0ZUb0xG?oc=5",
+      "publishedAt": "2026-12-17T06:32:00.000Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "전진건설로봇 | 중동 전쟁에 따른 수출 지연, 북미 인프라 투자와 2027년 매출 회복이 관건 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.35,
+        "confidence": 0.66,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "지연·실패"
+        ]
+      }
+    },
     {
       "id": "b1957d0d066f5cf9",
       "title": "메리츠금융지주 | 해외주식 거래 점유율 확대, 2027년 이익 회복과 주주환원 지속성이 관건",
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTlTdGE2dEtLNjJOakF0blM1d0VwVjV4bVFiQ3E2U0NRLXhPa2VWRG9vVEhXb0ptTjY0RVMzQW9tOGVKcWpWNy1yZ0NNMGg1SWxCVW1QLXlCLWN5NHhsZU95aUxOek1wOXJhVXpVbnp1eVNxLWpBdDV6WG03UjV0SHdsWGJTbU15?oc=5",
       "publishedAt": "2026-12-17T05:45:00.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -49,7 +109,7 @@
       "source": "매일경제",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iWWt5N09FSkJmRWp5RGNTV2M3V1QwSkVJMVB5eHJ1OWhyQllRTG9Jd2d0YXVZc0Q2WVZKYVdFalBrZUdBY3lGcmxtaF9mc2J4bmk0ejV3?oc=5",
       "publishedAt": "2026-12-17T05:24:54.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -71,39 +131,12 @@
       }
     },
     {
-      "id": "99248dd1c80a759b",
-      "title": "네이버 AI 비서 '버드', '생태계 락인' 확실하지만 디테일은 미흡",
-      "source": "뉴데일리 경제",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtc2s0Qjl6NTdBMEpJREJ0V3lnNmxxTUltbjBlMWNhTDd4TzVIejl1ZWtMaVRLMEJnZXdIUkJJZVFPOUNKZDVrX0h6MXE0WlJ5ajZwbXY3NHFtRl9La2ZLaFJfNE1kMldBbG5vcnRnczlBRkpkUU9oUWVnb9IBgAFBVV95cUxNMlo4eG1EVWZyX1hSU1VGbURNSFhzVElTYVF3OGxkNVhmMGJSczNJZmx2Nm9iLXYwMXBpRVh0V1FjV3dlSWJjWXg0M3lpUVYxaXVwb1VvNGNiOURtTGNKV19fZEtVMkJmUHA1U2tTcE5wWC02N0djN3NZUXUzX2puaw?oc=5",
-      "publishedAt": "2026-12-17T01:46:32.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버 AI 비서 '버드', '생태계 락인' 확실하지만 디테일은 미흡 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "b957fd0f94a40d57",
       "title": "[리포트 브리핑]NAVER, '버드, 날개를 달아줘' 목표가 260,000원 - 하나증권",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zQTNsVGgyR1h6OEZSRHVUdW0zSmNTNUtJOWVmU18xNy03emZEcUdQel8zcnZkZWlsRV8taVBuU210TlFSX0Q5bjN4NHUxME1WalVGcTdFR2I5U3oy?oc=5",
       "publishedAt": "2026-12-16T23:30:00.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -130,7 +163,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBESG9MSHNwcDA0MmVCaHliVnVWSVIwMFRDeUZyNlZqU1U0ajdIVFE4cWxIR1pIeWRQTTZKQXJiVDJ6VV9RNlZfR3V4bkZaRmZicF93ZFJIT3Jzdw?oc=5",
       "publishedAt": "2026-12-16T22:09:16.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -157,7 +190,7 @@
       "source": "MTN 머니투데이방송",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuMi1SSkxhb0R1ZU9xSlNzcTRNdUlkM1BXTEVHUjNtZUgtNFJsbUtYM192aHRLQW93MVFfcldkTEowOWhST3k5ajlJSzktMHFJYy0zR2pqX2pUZURpWEI4?oc=5",
       "publishedAt": "2026-12-16T09:54:33.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -184,7 +217,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5waXUzLUFWOEM5LUpqcHlwOHpyTEtCUTF6TkhrazFtMmI1V1pYQ3ZUam85VmVKWmpRRlVtbE1nZjgxdHpIN1NuYVBqelN2V3hJOFhYcGNSX3dnV3Rt?oc=5",
       "publishedAt": "2026-12-16T08:59:00.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -213,7 +246,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GSy1oU3FxV0k2elBseThITTREbHdVUWFGSHFGZnNKUXNhbzU1dnoyM1JqdzVYaUNzVENMcTFFbVU1NW01UFdYSUppdl90SHQ3SlcyZTNSRnMyQQ?oc=5",
       "publishedAt": "2026-12-16T08:36:26.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -235,12 +268,39 @@
       }
     },
     {
+      "id": "5a931703bf72fcfa",
+      "title": "네이버 API로 '일사천리'·PC 버전은 언제?…AI 에이전트 '버드' 써보니",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WLWRuYzg1a1BVUWhsWjVMblZkZ2ZsNWQtLVNOU1lVTzZoNHhJaGZ6ZUVkdWJ0WmExa2pYSzZIaUlCcmpZYVBNSWMzNHdDUDZQcU1BTU9IMmhDbXdtdTZRdDBGN2REQ0XSAWxBVV95cUxNaWFuckthbGJvWUc4eVpZcEpTeW5QSEFjanlyZWxaVHVsSkJEa1huZUthYkpxSldGeWVCZ3FYSmlucnFjaWlxWDlCeTlVQUxXNVBMdHZRdDYyOWZDM0NUZjF4cld1UjZ4VW9MY3U?oc=5",
+      "publishedAt": "2026-12-16T04:07:25.000Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버 API로 '일사천리'·PC 버전은 언제?…AI 에이전트 '버드' 써보니 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "0c96f8933958728f",
       "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전",
       "source": "AI타임스",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90eFNqWWJCN0g4WVR0SDlMamN4QlBtNy1MVDVkRzhCanlRb3pGbFgtd05JN3ItY1dFMldPdHJZd3BUaGd5b3hJNGoxSnpIYWE2NlR0R2U2X0dFUHdWTlRFb1I3aEotRklkV0E?oc=5",
       "publishedAt": "2026-12-16T02:54:24.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -267,7 +327,7 @@
       "source": "Navercorp",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xUTF5NnVaakd0OFVTMjJBZVZBUXRnZEljM3BCSUhjUVFCeHAxS3R6YlJZQW9XemxaU1l3cUMtY2JCRUpsUWRIVFQ1bDUweWRJR3ExT0swQUo3QTE4eWFDZzVzQkpMTFlkM3VkdQ?oc=5",
       "publishedAt": "2026-12-16T02:50:07.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -294,7 +354,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONTBMN3RlcFRUMUpGeVd3MldXX3VJOTJ6QjhIOXFaeDA1ZGgtalV4WDliZlBHYkZMQVlrZmVQR0NXZXo1YTU2N1E1MkJUaHluUW5vZS1hbnJqR3lrQkNsOEg0UG9jcmlUV1Y5dlZRZ0lhaUpnY1dadFpZUkp3ZmFUV05sanFoX3dDbkpKUHdqMEY?oc=5",
       "publishedAt": "2026-12-16T01:48:00.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -321,7 +381,7 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbFg5N1VXSndTRERPYVlFSnVUM2VPeEEtTnhzUmZhNVJxRVlPcU5DMXBRUFl0MjF0RFhXaWZRa1BQVnhRSEhDS1RPTkJwanc2eHNIN3M2LUhRWVA4ako2eFFYM2ZVbHZENnBwMGZMdk9VaDlabS1nU0ZJOU9CSmtONkRjOA?oc=5",
       "publishedAt": "2026-12-16T00:32:54.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -348,7 +408,7 @@
       "source": "지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jTXBrTHdCaGVJUGRqMVFXekhHVGVOTmJqMzNvcFROVmJvRmo5VjFYSVNPcVBOUFdpZ1pDaVBMZGMxcDMyLTluemZqUmt1bURXb2xxbW5R?oc=5",
       "publishedAt": "2026-12-16T00:30:38.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -375,7 +435,7 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HSWNEa1ZmSDg3SWszemNfaWJwLVRna1lKUDRyMnV5MXhMekdiQnhOVThDd2hjeWdqUXhoTXk5bU5PZWZIdUxyRFFLaXctbXYzLTVGSkZwVWJvM2liNlVFWXUwbkdvSXfSAWxBVV95cUxQTEczRXdDVll6V2xyaXRvTEhOMGp3SHBVcDBTOUpIU0VLSXRSSEVlbnh5RE9YVVFUY0syNE9fRTFPSUZwTDhfMkRDdHR4WXJvMlFqc0VnQlRVYUJoUlBsYzVuOHBKUkdIbmM2WjM?oc=5",
       "publishedAt": "2026-12-16T00:11:52.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -402,7 +462,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxS3hUeVdNdkNJbF8zeElRODlIWTl4U1Y5R2hNVFRoekFCU3dOQWJra2pxLTBkalBIWDUtdmlHdmduckwtU2hoNkZ5YW9TMzNfckQzQXJWNUpxemd6?oc=5",
       "publishedAt": "2026-12-15T23:53:00.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -424,12 +484,39 @@
       }
     },
     {
+      "id": "a9b2fa6506e5dc02",
+      "title": "네이버, AI 에이전트 '버드' 출시…예약·구매·길찾기까지 대신",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yQ0RXZEhLYTZoTF9zN1VBSngzem40YjdyMmVJa2Q3emc1REFOOTk5cmhyM2UtNGxnczVQWEkzcFptY3NKaWNweVU1QWlTMlZPYk9jSVlXSW5hcjZ5?oc=5",
+      "publishedAt": "2026-12-15T23:53:00.000Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버, AI 에이전트 '버드' 출시…예약·구매·길찾기까지 대신 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "a8d2f369c53756a0",
       "title": "네이버 AI 에이전트 '버드' 베일 벗었다…친구와 약속 잡고 식당 예약까지",
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nMEpDZTBXZ21majI1SzdjZThrNThjSUZSM2JSbXB5VGRPajVSYWtUM1Jyd3JTRlNwMFhpNzFwZlc3NnItS0tpbWRCd0UzZw?oc=5",
       "publishedAt": "2026-12-15T23:49:19.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -451,39 +538,12 @@
       }
     },
     {
-      "id": "78c0fde06e5a1603",
-      "title": "'AI 비서' 경쟁 가열…빅테크 상륙 속 네이버 '버드' 내일 출시",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nTl8tNUVPVzlUSnktVG45YlFQVWxDcV9zMXp0NUdNOEVnWDh3NjE0Tkhlc0dTWHQwWk91aXVJT0NuU2ExN1UxNWN6UXY0d2lmanFRT1BwekIwMUHSAWBBVV95cUxOei1vMWlDLUpuWDh0X01HVnhCMU5HVXotaHE1b3psU3U2RXItelo1T2FrRV9Pekk4XzZib3JjdkRWZkFfSlVuVnZXN1lVOERoVHlwQjNqYUlVUXU5R2VGTVQ?oc=5",
-      "publishedAt": "2026-12-15T08:21:34.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "'AI 비서' 경쟁 가열…빅테크 상륙 속 네이버 '버드' 내일 출시 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "2541048612093cc4",
-      "title": "SK하이닉스 | HBM4 공급 확대에도 2027년 메모리 가격과 주주환원이 관건",
+      "id": "b679ad92ce83cb03",
+      "title": "좋은주식 손절 고민, 주가가 세 번 반토막 나도 워런버핏이 지킨 가치와 가격의 기준",
       "source": "네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMm02RGpwLVhYT1Vma0tKelZndnNEOERGSjR0QTNSNWFlZEdFMS1ZTUJRZ1hYYjhIT2RGdG1uX1RhajhnNFg5MUdPdzRpSHZDSkN0QU9hVC1URkZqX1Y3Z0xOWkhuaV9lM3c0OEI2ZWhkTlEteWF2NGhZd1ZPMHJpMXE2cDlqV2dC?oc=5",
-      "publishedAt": "2026-12-15T07:12:00.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVdPMkZzLXVsZ2hFclRZaXZpbWlhU3BMWjRpeGtLQkVYbVl6NG1aSjJLeHBKN01sLVRDcXh5QkZlZU9GYUlTQmRMazAyVG5vZUdGeXQ4ejEyS0VaRzVkT2ZibDZ6SEJTYWV3YTdBM2pBV1dCcVFaQWZZem1UeThBdTlLS2Z2RTI3Y05ZVmQyT2ZaQQ?oc=5",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "collectedAt": "2026-12-17T17:00:30.207Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -494,62 +554,8 @@
           "ticker": "035420"
         }
       ],
-      "summary": "SK하이닉스 | HBM4 공급 확대에도 2027년 메모리 가격과 주주환원이 관건 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0c09b0cd58dd07f9",
-      "title": "NAVER, 1조원 물류 투자로 커머스 성장 지속성 강화…단기 격차 축소는 제한적-IBK",
-      "source": "인포스탁데일리",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVXVLVkJRV01BdmpYUzR6dU1PZ3V4LWlTc0VPN1pMVGQ1RTRBZlYtMDNnVzgzWXVkOWhsT1hBbEFJdkNXNGFnZ09DbTdkNmp0NTVXM08wNlhLUndERTBoUFRHRzdQRW45NVdMVk12SE5mT0JCV3c?oc=5",
-      "publishedAt": "2026-12-15T01:33:32.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "NAVER, 1조원 물류 투자로 커머스 성장 지속성 강화…단기 격차 축소는 제한적-IBK 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0ca91f23ab70758a",
-      "title": "네이버 블로그, 올해 글 3억편 쌓였다…새 블로그 283만개",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lMzhtLXNoUGc5US1tbkgxYXl6aWNFVXFjOGJremprQmJpX2l1dHZnTHpRYWpRSFZYWFdOQ1V0Ulg0RlhtYjRXcWhvSDJ3eEM0WlVlUVFQQmtHcERX?oc=5",
-      "publishedAt": "2026-12-15T00:53:00.000Z",
-      "collectedAt": "2026-12-17T09:08:11.726Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버 블로그, 올해 글 3억편 쌓였다…새 블로그 283만개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "좋은주식 손절 고민, 주가가 세 번 반토막 나도 워런버핏이 지킨 가치와 가격의 기준 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
       "sentiment": {
         "label": "neutral",
         "score": 0,
