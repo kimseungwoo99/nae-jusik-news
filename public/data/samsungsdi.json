@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:59:41.430Z",
+  "generatedAt": "2026-12-18T16:34:08.535Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -10,8 +10,8 @@
   "dailyBrief": "오늘은 기업 및 산업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
     "삼성SDI, 삼원계 배터리 타타대우 트럭에 공급 … BYD 대체",
-    "삼성SDI 타타대우 전기트럭에 원통형 배터리 공급, 중국 BYD 제품 대체",
-    "삼성SDI 원통형 배터리, 타타대우 전기 트럭에 탑재…BYD 대체"
+    "삼성SDI, 中 BYD 제치고 타타대우 전기트럭에 배터리 공급",
+    "삼성SDI 타타대우 전기트럭에 원통형 배터리 공급, 중국 BYD 제품 대체"
   ],
   "articles": [
     {
@@ -20,7 +20,7 @@
       "source": "뉴데일리 경제",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHX1psY1ByVzVnbGFLZUxuSG1OWEQ2cDVLSDEtV01pX1czSTA4LVZidHNTdFI4QWx2Z2JfendyU08zSlpQdFZxNjBsZ2JVYnhyOW9kcmpac1RZMnhNSENwblZHVnRxVkIzY2F1YTJMQTN5Y2E3N1dFM1ZKZ9IBgAFBVV95cUxNUEw0emlVb0ttNlBYYWgwSXpQcE14Y2tReHdjLWdTa29nR1N0czZhVDNzczZVNDY0cHJ3d09KY1Nya2tzMW5pS3pJTUZGTVc4cWJPVlpSV1A3YUVfS0ZxRzlUam5HMGdCN1REbFdQZVBndFlEd1NtQlJid1F4ZlM4Xw?oc=5",
       "publishedAt": "2026-12-18T06:55:59.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -42,12 +42,39 @@
       }
     },
     {
+      "id": "0558b20d9b0adce6",
+      "title": "삼성SDI, 中 BYD 제치고 타타대우 전기트럭에 배터리 공급",
+      "source": "뉴스웨이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fTkhFN1dLcHgzalVYT3FPWEhIWDB2anBUUnhtZF9sUDFXOWVYeHh2OGxxNE43enZBMmxnX1RiakdkXzJfaW1weVU4UDVqbU9lTENFbGhDVTEtZ1RYWHpvMmxsXzdwYUZ4dWc?oc=5",
+      "publishedAt": "2026-12-18T06:18:31.000Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
+      "stockId": "samsungsdi",
+      "stock": "삼성SDI",
+      "ticker": "006400",
+      "relatedStocks": [
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "삼성SDI, 中 BYD 제치고 타타대우 전기트럭에 배터리 공급 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "5a25739d73feab36",
       "title": "삼성SDI 타타대우 전기트럭에 원통형 배터리 공급, 중국 BYD 제품 대체",
       "source": "비즈니스포스트",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmWUxzRFdOYnFqQjFicTFmbDZoa2FMUnRnS2lBNE9scFR2eF9XVzFsQ1lRV0cwWVVqODVuRUp2RzdQMjBmYTNVOFdPUTA4TTJWalAzeXlwdFRKblMxRjhUM0Fzbms2eHd6bG9NUGdKTE92Y0E?oc=5",
       "publishedAt": "2026-12-18T05:46:50.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -69,12 +96,12 @@
       }
     },
     {
-      "id": "4664ff918395bef8",
+      "id": "d9ddd5e3821605db",
       "title": "삼성SDI 원통형 배터리, 타타대우 전기 트럭에 탑재…BYD 대체",
       "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXNZdVlkTF9rQW5leVBXSFBBcVlDNndmZ25WTk52YlY0VXhQVWRKQ3NrZ3haSG90aHY4UFp1d24tYmttdzNUcTVGZTVLREY4S2lYM2ZWNjBhMDBvS0FmWHhjblBfcmhDRVV3bUdBZk5SMjlzUGpyQVRXYlN5ZkZnelJyQ2Y?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXNZdVlkTF9rQW5leVBXSFBBcVlDNndmZ25WTk52YlY0VXhQVWRKQ3NrZ3haSG90aHY4UFp1d24tYmttdzNUcTVGZTVLREY4S2lYM2ZWNjBhMDBvS0FmWHhjblBfcmhDRVV3bUdBZk5SMjlzUGpyQVRXYlN5ZkZnelJyQ2bSAZgBQVVfeXFMUFVrZ1YzYkcyZy15eHlEdDJvUTZTVURNVU1TWFpWMWRHSGJFMXJta1VlckZVQmVBNy04Y0pvTHdKTzVjdmd0aWl3QWpMUGZqOF9HMkVJRzVlSFNBUGFBbU14cFJ3TFd2aTBHZlUxNWtheVN0Wk92ZTR1cmJUUXhBVGNPa2ZSU1JlVDVKeEJpV1VoODIzUzcwajc?oc=5",
       "publishedAt": "2026-12-18T05:39:00.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -101,7 +128,7 @@
       "source": "이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ic05JUUJtNVBNUXVSX25YVjNzQUk3SFFpU1VzTGhtSkg0Z0kyb1FMN1NsRmtsWDRaUkdqXzU2c3NEaEhfZzFUTHI4aENLTFU4X1RhWA?oc=5",
       "publishedAt": "2026-12-18T04:36:00.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -123,12 +150,12 @@
       }
     },
     {
-      "id": "02519787d171f2eb",
+      "id": "9c587d71616bde33",
       "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
       "source": "다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeTU5SzdtOXo4YmM5N1NCeWp0ejQ4Nl94d2c3UEVDbTVaNm1EX0UzRlRqM0dBa25Ib1JlNzJzaTl2NjBKSDlDb1JiYjg4alNIc2h0QWZ3Wm95UF9wcnJDdk1OdUt6TnBvTWVvenFFc2xuYjZYN1NKQkVZa2Q0Nl81SF8wRkxFY19UZEY5dFl3NFJzTTdoZVE?oc=5",
-      "publishedAt": "2026-12-18T01:22:12.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHc3UHJpMUlRRUppY08zdC1xZjRQUFBMOTYxYVlVSzBWTGpya04tNks3cWFWR2xiZDFsdGd3eHJzbzJqUFl1XzRQMHJyYjdWT0pYQkJrR1RXUlRUdTEzNTBudUFtbjR3OWQ1elJwclJtY1c4VjJPc2Q0a2xCV2JXZGxzVVdLeGN0c2JJcTAyemxITVJEVkVqMTR3?oc=5",
+      "publishedAt": "2026-12-18T01:39:10.000Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -170,7 +197,7 @@
       "source": "매일경제 마켓",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xOGZvdXNTbnk5Mlh0VGdhcHpsQzhid0tyQ1JWWEs5bkFPVmNLRThueDVYb3lYT1N5M25TM1VZZnVvWVJzem90dGYxZ3hNNi1kR1E?oc=5",
       "publishedAt": "2026-12-17T16:17:09.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -192,41 +219,12 @@
       }
     },
     {
-      "id": "371406e371bd3e86",
-      "title": "말레이시아 주지사 \"삼성SDI가 배터리 공장 증설 제안\", 삼성SDI \"정해진 내용 없다\"",
-      "source": "비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaWFoyQ3loY2kyZENrVC1HWXNWUkZWcWJsYXAzMDRhMzlLcXQxQUlsUHIycWRtWmxYN1B2cGdPemIwMkFEMTVQbUI2UDdSNzFGV2dPdEhIQkFpWWk3WTEzSFpyX29aZ0x6Q0lFbGZCaXlUV2c?oc=5",
-      "publishedAt": "2026-12-17T02:37:50.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "말레이시아 주지사 \"삼성SDI가 배터리 공장 증설 제안\", 삼성SDI \"정해진 내용 없다\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.3,
-        "confidence": 0.63,
-        "positiveTerms": [
-          "투자 확대"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "f0b0aa35881b456f",
       "title": "말레이시아 느그리슴빌란 주총리 \"삼성SDI, 대규모 증설 추진\" 깜짝 발표",
       "source": "더구루",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oN3pYT0trdVplMlN5c1lxNE9nUU9vOE5INkcxSFlXTmRvdXZxUllrck9VRzIyTWZPeF9UYy1EbDdLZkZmNVIyT2lnN2wxT2x5XzlsNVVxZ2JJNi1aeFE?oc=5",
       "publishedAt": "2026-12-17T00:34:34.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -255,7 +253,7 @@
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWcTBEbFF0X0pPM3BHVERlS1FnckNvdkl3bGJmX2Y0TUxNSDdZX3dVaVZkV211Z3l3cnhUeVJETWh3TTE2NmlaNl9Jb3pJaXNxX3BSYWRRd1RaWjljN1d2MkUwRFJZQQ?oc=5",
       "publishedAt": "2026-12-16T10:24:55.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -287,7 +285,7 @@
       "source": "한국경제TV",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsbl9LRGlsVDlSTWNUVnd3WkJfb29JQTJnb0VUME1wRlpPN1VqdC1xUUVES1JuM1V2S0k4VW8temQ5S1hvcWNVVUFDMzh1U0VTUWRpMlM2VEJRLU9SZGVJSEYxOUFjZ0pORFd4ZGtNUkJVQWNwOWxz?oc=5",
       "publishedAt": "2026-12-16T10:20:00.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -314,7 +312,7 @@
       "source": "더구루",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83TzZxTkNEYXZKQlNGUFQ1NUNlVnZvQ0hTT1NQR3RJeG0wc3RBWHFmbXMwRHVVMEdCZzVVSEcyb3VzeXJYM3VTeTFwN01NVkVzMmRaakFlRVdxbEt6WHlLbWp3NA?oc=5",
       "publishedAt": "2026-12-16T06:49:07.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -341,7 +339,7 @@
       "source": "한국신용신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DQTNtZjk4cGZQUkVmcFlnbW1FWUFHTXVjUXpLNWVJbHBzUm01STY0dUJaU2dsOF9iS3ozcXVuMzJTeWkzS2h1Tm9ySlB5LUZFWlVEZWpnc3FtVnk2Z2U1TnBRdk5wbDJ6U1ZB?oc=5",
       "publishedAt": "2026-12-15T09:25:00.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -370,7 +368,7 @@
       "source": "블로터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EblRtUndiaElSNUlXa0x4ZGpoSXNrUmZCZlRFdXBMQ0NKcHA2bV92ZUlFbnlWZDJxU05ILWJCdWsxOEJ4M21rblpMUGMzWjBiZ0FzenpFTFJWbkl3bDFYQ1dVeXh3c2ZQ0gFsQVVfeXFMTTU2Y2hueklTZ1A5dW5rSWFyel9aZEVGdm9md3dNNEpZTVItUnhwUWtpOWs1d2J2bXR0SWw5VTlJTVN2UUpMQTBUX2JxYnZ1UW9fREZtUkxxdmtnVDJHVDNNREhvQlF1M0R0MTRF?oc=5",
       "publishedAt": "2026-12-15T06:36:42.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -397,7 +395,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmNTAwMi1pRFZSNldzbm9BNVQ3emVOcXF5a1VXM2lBOWNvTEl4NUZKaHFSUG5HMUZjakRkTFU3LTN1VkdCUEVubHFGUl9vQQ?oc=5",
       "publishedAt": "2026-12-15T01:48:21.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -424,7 +422,7 @@
       "source": "IB토마토",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fTHRGNW5xVTJjMThGWEllVFVZbmtaamZoN245RVhWWEtTN3R4OTd5VnZxWE94ZEZjTUlCQ3YyQnF4TXdCbEFnV2g4dFlmaENNdkt1di1FYlU1UUZEd3g3elg2YjY5VDBtSmc?oc=5",
       "publishedAt": "2026-12-14T08:40:00.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -451,7 +449,7 @@
       "source": ":: 위즈경제 ::",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50N0RHNHZTUmNjM2ZXdkRUQ2RHOWllck1jRXA4RmlwWC1CWUxRdUdTbGxWcUtLWkJUekxETHF6MWtYMWxiZVA2TVdPWi1sWFRDY1lxdA?oc=5",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -473,68 +471,12 @@
       }
     },
     {
-      "id": "55df0bba06abaa2a",
-      "title": "거세지는 배터리 가격 공세…삼성SDI, 기술로 ‘정면돌파’",
-      "source": "ER 이코노믹리뷰",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xOFRFSnJPVG1PMGVOLWRnNnJUWGJwcUZ6Qk5fYzJQU1NSVGxuVmY3alp2akxGUUJ6TWpKQVpZNGlSZVFvYktiOElpS2JpVHVrLThxT3IzUERpOENaTFptbGlwSFcyRWptM25SVA?oc=5",
-      "publishedAt": "2026-12-14T07:16:21.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "거세지는 배터리 가격 공세…삼성SDI, 기술로 ‘정면돌파’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.35,
-        "confidence": 0.66,
-        "positiveTerms": [
-          "성과"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "c03b64e995e13484",
-      "title": "에코프로비엠 10만원 눈앞·삼성SDI 8%대 점프…차세대 전지 온기 확산",
-      "source": "핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOQ1laU2dHa2JiVWdLbFR4VkJuMFpWTGczVjhjd3E0RWQ4UTZZQmpjOFV0ZUhVd01pcE55d1I1dDdCeEMtS2g5N2V4YmRtSU1ReHIwWkxkS3lEUVVRM0hmYkhLSERlNjRfZzRBMU5aT0N5YWhDSTBR0gF3QVVfeXFMUE5DWVpTZ0drYmJVZ0tsVHhWQm4wWlZMZzNWOGN3cTRFZDhRNllCamM4VXRlSFV3TWlwTnl3UjV0N0J4Qy1LaDk3ZXhiZG1JTVF4cjBaTGRLeURRVVEzSGZiSEtIRGU2NF9nNEExTlpPQ3lhaENJMFE?oc=5",
-      "publishedAt": "2026-12-14T05:47:04.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
-      "stockId": "samsungsdi",
-      "stock": "삼성SDI",
-      "ticker": "006400",
-      "relatedStocks": [
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "에코프로비엠 10만원 눈앞·삼성SDI 8%대 점프…차세대 전지 온기 확산 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "d4ca03af26a43873",
       "title": "삼성SDI 무음극 나트륨 배터리, 헝가리 현지 언론이 주목한 이유",
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUEzWkJpSV9DanlFSURxV3hwZ21qM1FMTGFWSkdVYUd2dnZlUUVJRVRIdzd0NFYyYjNaR0VrUjNrVmxiWWRJQ2hKWkFyT1l6bktacjZlei02QUxYQlVyNUM5NFJuUlJCU1ZTcEltejhGc1N2UzVQNksyOG1wY1o1R1JR?oc=5",
       "publishedAt": "2026-12-13T21:32:46.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
@@ -561,7 +503,7 @@
       "source": "한국금융신문",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91SmdudjhPa1JpME9oOHlMenJBV25qcGpTYVRtdk8wbEFJUkZKMGh2c0lSMWRFd1ItaU9sR0RyVmxfM2pYcll4S1JvM2tzWThFaXYycE5mTHhwSFQ4cmowSW5mYXBIWHNybE1xaU1TOUloV1RUZzVYY2F2U2k?oc=5",
       "publishedAt": "2026-12-13T03:00:00.000Z",
-      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "collectedAt": "2026-12-18T16:34:08.535Z",
       "stockId": "samsungsdi",
       "stock": "삼성SDI",
       "ticker": "006400",
