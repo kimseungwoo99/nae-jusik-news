@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:52:20.374Z",
+  "generatedAt": "2026-12-18T08:59:41.430Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,128 @@
     "name": "현대모비스",
     "ticker": "012330"
   },
-  "dailyBrief": "오늘은 투자 및 자동차 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 실적 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "현대모비스, 1.6조 주매청 감수하고 램프 매각…투자비 절감 관건",
-    "현대차, '더 뉴 싼타페' 3856만원부터... 현대모비스, 램프사업 분할 예정대로 추진…",
-    "현대모비스, 1조6000억원 매수청구에도 램프사업 분할 추진"
+    "신차 부품 매출 12조에 이익률 0.3%···백철승의 현대모비스 과제는",
+    "현대모비스, 1.6조 자사주 안고 램프사업 분할 강행",
+    "엔비디아·애플에 삼성까지…현대차그룹, '순혈주의 탈피' 속도"
   ],
   "articles": [
+    {
+      "id": "447cf96f3b03a3f0",
+      "title": "신차 부품 매출 12조에 이익률 0.3%···백철승의 현대모비스 과제는",
+      "source": "시사저널e",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WUjFEeUdDdkZUeFFLQmQtUU5sbDNody1BY0ctTkJqWWl3OU1wUUtRQlF5Ykp0Z2NHZkVNVTM5VHgtcFI5NE1LX1pReGVySHZMWXlzVnRxbFNZNURYVVpndlVyRFJPZGFXWnFlVGhrZV93QdIBdkFVX3lxTE1sTEhQcXN4dVdWYktwQmdGaXh5WFpEYjAtdjNPWU84OG1ReERrajJuV2dVQXIyeU4xTHM4NmtSYW9NeV9iWjBTT3M2QThXZ1c2aU9jVHJ5SWc5cjcyRFN4U0Zqd1dKUWVuMGxUTGQtV0VORXhLcHc?oc=5",
+      "publishedAt": "2026-12-18T06:46:38.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "신차 부품 매출 12조에 이익률 0.3%···백철승의 현대모비스 과제는 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "9d3ed498301558bc",
+      "title": "현대모비스, 1.6조 자사주 안고 램프사업 분할 강행",
+      "source": "파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TRzJEangyVEJPUkdDUWtwTC1wSzFhTHdoRGtWdkd6eXZNUkN0d2J2dHR5VlZxbExIb2hYZTJjQUZxS1VzQjkwc1FIYmRvcTdhelZabE5abVVmbE5KR0J3b1BwbEhOdGhrVEh5dTQ0MHAxdjFT?oc=5",
+      "publishedAt": "2026-12-18T05:24:51.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "현대모비스, 1.6조 자사주 안고 램프사업 분할 강행 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "f6eef308fdac64f2",
+      "title": "엔비디아·애플에 삼성까지…현대차그룹, '순혈주의 탈피' 속도",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JRV93UzJ4SC1hcnZVaENlZ0h0cmlWVFg4WTN3NjRSSFBSNHNZUm41UWRTUmtROTY1WWt3RzVYNGVzWmpJcU5HRWpPbWtrRTFST2dfQjQwUXZjbnFOb0wtU9IBeEFVX3lxTE03WkJDMUNtTGsxTlp2MC05LVNxR2xxWGlYQW9fNUZ0cFdjWWM2YUpNZGVIMGpCX1VDV0pEUnp3Q3JkUTJOaGw5VFVkLW9qcjVmZmg1Ym5MTHd0SGN0aVNlcEhNVW9lWkN1eXNsTWZuQ0o2ek9rSktKQw?oc=5",
+      "publishedAt": "2026-12-18T02:18:06.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "엔비디아·애플에 삼성까지…현대차그룹, '순혈주의 탈피' 속도 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "1ce1fb154e0457c3",
+      "title": "현대모비스, 1.6조 주식매수청구에도 램프사업 분할 “예정대로”",
+      "source": "대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zU1lsMmZPdndKbDNqYk9ubjlSWVBDLVJuZlFFVS1fdEVEVWFfWWQtWlNDZzl6TVJMRFdMU0p1ZERVU3l1SC1YU2MtRTdSTEowMmRmYkdyZWNfZ2cxRWpnei1HQzdneWM1ay1oVVpCaTlSOVE?oc=5",
+      "publishedAt": "2026-12-18T01:48:18.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "현대모비스, 1.6조 주식매수청구에도 램프사업 분할 “예정대로” 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "5b5d3767b3c69304",
       "title": "현대모비스, 1.6조 주매청 감수하고 램프 매각…투자비 절감 관건",
       "source": "인베스트조선",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNWRZbm41YkU4YWhkZ1dPcVRfckVmOWNiRzE4MFMwQ194bnNzaVhWeGNnVnJKeGszMWJZQmY5cUdRdVFBN3k0UHF1dmlLR0h4b3JpRmFLYzhqb0VHMXhLTV93djVSMmo5Uy01VjJVb1N0VjlXS1o0MDhWWUJtcEt5ZjlIbw?oc=5",
       "publishedAt": "2026-12-18T01:23:00.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -42,12 +150,54 @@
       }
     },
     {
+      "id": "02519787d171f2eb",
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+      "source": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeTU5SzdtOXo4YmM5N1NCeWp0ejQ4Nl94d2c3UEVDbTVaNm1EX0UzRlRqM0dBa25Ib1JlNzJzaTl2NjBKSDlDb1JiYjg4alNIc2h0QWZ3Wm95UF9wcnJDdk1OdUt6TnBvTWVvenFFc2xuYjZYN1NKQkVZa2Q0Nl81SF8wRkxFY19UZEY5dFl3NFJzTTdoZVE?oc=5",
+      "publishedAt": "2026-12-18T01:22:12.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        },
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        },
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        },
+        {
+          "id": "samsungsdi",
+          "name": "삼성SDI",
+          "ticker": "006400"
+        }
+      ],
+      "summary": "자동차 전문 견적, 가격비교 NO.1 플랫폼 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "cf14e9690ccf92d1",
       "title": "현대차, '더 뉴 싼타페' 3856만원부터... 현대모비스, 램프사업 분할 예정대로 추진 외[시경Today-자동차]",
       "source": "시장경제신문",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JM3FKUjg2QnVROUpGQmNaRHMwVVU5QzA2WjRzSVd5Zl9xZVJlS1RibFJJVHQ4LVp5bGNqelBQQTN2a1ctQ08xNEI1RGRQakxvYVN5bUZEUGpOREZBSkd3cXg4ejA2dldZY0pVQ3Biejk?oc=5",
       "publishedAt": "2026-12-18T01:13:24.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -69,12 +219,12 @@
       }
     },
     {
-      "id": "a737e8f7708386de",
-      "title": "현대모비스, 1조6000억원 매수청구에도 램프사업 분할 추진",
-      "source": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVlo2SFlzdEQweC1IaWhXY19PMi0yUERIeGxScFV5c0ZYQ1VUb2lWWlM5dXhBUl9wMlluamhDcXhLdXZZaE1Rd19CT3E1ZlhBaEE?oc=5",
-      "publishedAt": "2026-12-18T00:55:12.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "id": "42345c756c035e02",
+      "title": "램프사업 팔려다 주주환원 '잭팟'…현대모비스에 무슨 일이",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vUzFkWjFHLXM2Uld4RFBDcnd6SWxZcklhd2R4MWRwVTl6djFiQjFIMkxrS2YtbXA3WkY2Z3hnRnZvTWZTcGxVQjVVOXpGcUVsalBzMWJ4XzBMdw?oc=5",
+      "publishedAt": "2026-12-18T00:56:39.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -85,8 +235,62 @@
           "ticker": "012330"
         }
       ],
-      "summary": "현대모비스, 1조6000억원 매수청구에도 램프사업 분할 추진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "램프사업 팔려다 주주환원 '잭팟'…현대모비스에 무슨 일이 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "5f52db329df110eb",
+      "title": "현대모비스, 주식매수청구 1.6조…램프사업 분할 관철",
+      "source": "톱데일리",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tNkhYb29iZ19yYTh2X2FUeHhseFI3eXhmVHY3c1hHdC1LSWhIVG50dDBUc1Vzb01LZTRybjNsMXg2NHhMQzFrMEFldUNnZ2JC?oc=5",
+      "publishedAt": "2026-12-18T00:52:00.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "현대모비스, 주식매수청구 1.6조…램프사업 분할 관철 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "e95b684d432fbbe8",
+      "title": "완성차 `주춤`, 부품 `질주`…로봇이 바꾼 자동차株 지형도",
+      "source": "매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16QnJBc0tzTnljQkZ2RDNGS3dKOFZwUlFnZndIMW9Bd0NPVGttZ0tGaDh0SVhFS1ZLUHdZTldJTmtJSlNCRjUzVWZPMUhEdTNOSi00Z1R4Q1lVZTl3OVNwSXJB?oc=5",
+      "publishedAt": "2026-12-18T00:35:10.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
+      "stockId": "hyundaimobis",
+      "stock": "현대모비스",
+      "ticker": "012330",
+      "relatedStocks": [
+        {
+          "id": "hyundaimobis",
+          "name": "현대모비스",
+          "ticker": "012330"
+        }
+      ],
+      "summary": "완성차 `주춤`, 부품 `질주`…로봇이 바꾼 자동차株 지형도 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -101,7 +305,7 @@
       "source": "녹색경제신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YNzY5VHlmLS04eENOeDlaX1RpTmNCdXFPTmc1b2dqTFhYaEZCMl9yX0RKMjdJSWFiYmEyWk1BYlNIbk13RHdWU1JLcjJNVnFSRkJld2cxZ3NPd0d5NVBka010bGRaQUYw?oc=5",
       "publishedAt": "2026-12-18T00:33:37.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -123,12 +327,12 @@
       }
     },
     {
-      "id": "2074ff28432ec3d4",
-      "title": "현대모비스, 램프사업 물적분할 예정대로 추진...자사주 소각으로 주주환원 확대",
-      "source": "생생비즈플러스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qUUtodTY3Q3VHSG1sRVY1RzRtbVZOQnZsN0ZKR1ZnNGhjbmFJbVdkLWlWbVE3aGFjMjJLV1JWbjBRVWQzaDc5NWRuZFhGQmZMVmVJdC1XeWdxZUFRMWJlUnJNSkRvVWU2WC1RWQ?oc=5",
-      "publishedAt": "2026-12-18T00:32:13.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "id": "7d2d974f7472ea1c",
+      "title": "현대모비스가 끌어주고 인포뱅크가 밀어주고…스마트카 대장주 드디어 터지나",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxLWpSQTJSS3ZWN2djdVJuSzlib1ZuX3lvNkMtTXdwQlQ4dWJ6X2dEMG5KMW11VWpRMmNqOC1la3RhVkV4aUJPM2lxRU1KcmxMNVItSnZyRGxpby1ZLU1pQmdWVHk3M2wzNHlxM2RSRmxsd1XSAXdBVV95cUxNQ3NpWXFJbFdNMER4Umg0REd3M3c4WVJSTzY3UXcwZWdqdGJLTF81SHY5RFgyckxGX08tUUpsYzNXVjZzeXdkWXhMMmlLc0h4bVh5Ry1uR3JTYU5sUHdVQzhORmlfSmZpendLRzN0WWYzUmhScWM2dw?oc=5",
+      "publishedAt": "2026-12-18T00:25:18.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -139,7 +343,7 @@
           "ticker": "012330"
         }
       ],
-      "summary": "현대모비스, 램프사업 물적분할 예정대로 추진...자사주 소각으로 주주환원 확대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "현대모비스가 끌어주고 인포뱅크가 밀어주고…스마트카 대장주 드디어 터지나 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -154,8 +358,8 @@
       "title": "현대모비스, 램프사업부 매각 예정대로 진행…1.6兆 매수청구 감당한다",
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kN0d1c0d5bFpwcXBLc0dSYUJ3ZjBjdmo1UU0zVzVKZW9xSGtTcl9qRi1TWnlHcFkzOWNoUXFoNEtad2pWTHBLQ1FkS19UQkU0Rnp0dS1OODFSUnZfTDIwV2hscFBrRXpiVHhYcl8wY3U?oc=5",
-      "publishedAt": "2026-12-18T00:25:30.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "publishedAt": "2026-12-18T00:25:00.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -182,7 +386,7 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGSWEwTmRoYjgtMFdVd1ZNblBWdUF0U0s0cklQaW1MUXJ2dENPdlVqbDlUMGZlUEtXN3RqOUtuVFNzd21fOFVBMjI4NHNsMWlKRXcxRDRUdzJfTFZicUwxdkRjRDBSX3lQQ1NMQ9IBckFVX3lxTFBWdFNReVFFN2tQNmJOX09nY0E4Umg4bTdQSDY3aTlhaUxwWm9XVnliSGtaMWpVRWpKOTRIVTlpTTdCMmtyU3VCcDFZRWxNaEZFTFZjVml5TmNyZ2VLal9MUS1PVGtzZlE4SGw1V2dGaDE2dw?oc=5",
       "publishedAt": "2026-12-18T00:23:46.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -204,12 +408,12 @@
       }
     },
     {
-      "id": "f8bc1567c9885ff7",
-      "title": "현대모비스, 1.6조원 주식매수청구에도 램프사업 예정대로 분할 추진",
-      "source": "서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IVkI3dDNLWFhUZEJBZ1ZhRmJwREpNc1dNMWtSbC1nRHFuM1MwQ196VzZRX0pfcjVtbzFFc3didXlOaS1oYTFWQW5ST1FGTGtRZDEwWTFheFZreHdFUFJXSVNBWnI?oc=5",
-      "publishedAt": "2026-12-18T00:18:49.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "id": "09ebfe42962cfcf0",
+      "title": "현대차·기아, 광주 자율주행 실증도시 상용화 협약 체결",
+      "source": "딜사이트",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJRjlSZ0taWUFXWVpmUGpHMElwcks0VTl4RE5ySjM1RjhhQjBqMmVLODZDMHlVYVBaellxTFNRTEF3X1BUdUpxZlc5WUI4V0U?oc=5",
+      "publishedAt": "2026-12-17T23:53:03.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -220,8 +424,8 @@
           "ticker": "012330"
         }
       ],
-      "summary": "현대모비스, 1.6조원 주식매수청구에도 램프사업 예정대로 분할 추진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
+      "summary": "현대차·기아, 광주 자율주행 실증도시 상용화 협약 체결 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -231,12 +435,12 @@
       }
     },
     {
-      "id": "7e2b7602f9c5524b",
-      "title": "현대모비스, 램프사업 예정대로 분할…주주환원 확대",
+      "id": "2515913357d5988a",
+      "title": "한투증권 \"현대모비스, 대규모 주식매수청구에도 분할 강행할듯\"",
       "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rZkZNbnBxdk9wU1laUUhjRTluck9wNU5KNGxUanVyS3VDQktQQlBBZ3Biazh3b3YxN0JUYVVOSVVDTU5DRHRCa2FaajZrdTE5OUdpVXZQR2hWdmfSAWBBVV95cUxPSEFFTHpPLXZNQm9mSXQ3UkVnREFNZWxua1RScVg4dllaa0dDQ3JleXZYanBBV1hlTnh2dHBQUkZzMlBrb2RvR1FWS2EwNEZ4cVR2VVpQZldtcHdCcmdiWEU?oc=5",
-      "publishedAt": "2026-12-18T00:08:42.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOOUg2MkpvQlBsNEdaMG1CY3I0Ry1vWGlzQU1kMzZ6UkU4Vng2djFvcERiUE43N3NYMlQ2clc4UTRVSThXd2tyM3FUal9aQ0ZSLU0zMUF2R0t3SDDSAWBBVV95cUxNUW5RZFp5TzZ0UmZpdnQ5c0Z6dVRCUUtjZVdwNjhMRl9jeGRwakxwUjhDNmgyY3I1djNBOHo1NmQwRmgyWmNnSkVoSUJQTW9OOFpMNnJzcHhlZkhaeXpjWHE?oc=5",
+      "publishedAt": "2026-12-17T23:38:09.000Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -247,7 +451,7 @@
           "ticker": "012330"
         }
       ],
-      "summary": "현대모비스, 램프사업 예정대로 분할…주주환원 확대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "한투증권 \"현대모비스, 대규모 주식매수청구에도 분할 강행할듯\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -263,7 +467,7 @@
       "source": "매일경제",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNYTFNUzNiSmY2ZFJJblE1WnotQlhYUmMwR1M2Z2Y4U0FRNm9UYjFaNHJTNktqWWFrUG56dFdsUTYzcjB3WnVpYWVfMGt4TWxZNjd5eW13?oc=5",
       "publishedAt": "2026-12-17T20:00:00.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -290,7 +494,7 @@
       "source": "전기신문",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aanA4WGtzRVhKUDByOFlPRTEwekVZS3NOWHRKN0RjNV9pMGkxLW9EV0NiMjM2NVhYQmlDMkVNbWRRTGUwNkxjcGhaemlVX2l0Sk5jN2hORjVOTXpKZ0cyTXdoenFYVjNDNjUxTNIBcEFVX3lxTE96eGNaeGIyU3RCVzJDY2xwbk5FVEM2eThuY2JoTDB2MzM2ZU5jNFdEOFJWYmh2WmpKdDJMdUVYZnhpZkZPMTEwQm1jU3NjNDdLRWJEcGJ2MmR1bTFVeV9nYS1Yb1dXRXo5YWhtTHllMmQ?oc=5",
       "publishedAt": "2026-12-17T15:24:18.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -317,7 +521,7 @@
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96Yzh3Qlhla19hMEN1Rmh4dnM5UVRfR3pYOXA3TEJ6N3lSZ3BtQUN4LXFwN050dmhIYXNCUHRRU0hwcjQ2MW5UYWUzSnhqTmpUQ3NWejMtUVFGMEFublFER2thMlJ1bEE?oc=5",
       "publishedAt": "2026-12-17T12:45:00.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -344,7 +548,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFb2VGbXhxZnlKd2dNanlWc1haOWhGQlZPTTVFM1JZVExYR2haTjh6c3g0eUhReFgtbUk5aG5tSzJSa0lNT3R5MnhmcXlHS1hZcWNmaUQ4ZTdiQWPSAWBBVV95cUxQa3ItQmFja21pbm91cW9UTjczeUlmVllNZ0YydDFJdVR0aWxCNk9pZDlNTHpQejdUOFIyTzdoUGFBNzRlcEowTHNLT25FT2FVajkzUUd2WGYyR2g2NWUzLUk?oc=5",
       "publishedAt": "2026-12-17T12:13:52.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
+      "collectedAt": "2026-12-18T08:59:41.430Z",
       "stockId": "hyundaimobis",
       "stock": "현대모비스",
       "ticker": "012330",
@@ -356,200 +560,6 @@
         }
       ],
       "summary": "'엘런슨 32점' 프로농구 DB, 현대모비스 시즌 첫 연승 도전 저지 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "d82cf929b86740c1",
-      "title": "현대차·기아, 광주 자율주행 실증도시 상용화 위한 민관 상생협약 체결 | 뉴스 | 현대자동차그룹",
-      "source": "Hyundai Motor Group",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXRZS0dmaXlSaWw3WmZkcHVITHVfRm9iQnZhUFZMSXlVcFJlMlNiVFoxQUpQM1R2eUZwek5HaW4wYUpUZ1d0cExqVEhIZ2NPem5oRVNzamU0MG12M25CYXZ0UjZQcWtSdzJ1enRPT1Joc0xfZkJVWUtVYkFGZDFaalMyZlpkQjlmT2lTUjZTdDloOGQ3MXBhdjFvalI5cGdpQnNqNzBHSHlUWV9aVVhNcVB5Yw?oc=5",
-      "publishedAt": "2026-12-17T07:30:00.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
-      "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        },
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "현대차·기아, 광주 자율주행 실증도시 상용화 위한 민관 상생협약 체결 | 뉴스 | 현대자동차그룹 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "94f6187f0be5e976",
-      "title": "[THE COMPASS] 램프는 팔고 전동화 출원 줄고…엇갈린 현대모비스 특허 전략",
-      "source": "한국금융신문",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UY2hpakxGWV9wbFoyR2c2eXBDT2hyZzdHelM5SG5KRHBRVGZRbnhvNEhVZUZNd1pRSWJVWXNoajQ0NXZMNVBOVWg0amh5RzA3SUhZdUNkTnRhcU52QzhHUUs0V1BiUUpJZTZCRDZ4M3luUjRqLWkxSkNFLU4?oc=5",
-      "publishedAt": "2026-12-17T05:16:33.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "[THE COMPASS] 램프는 팔고 전동화 출원 줄고…엇갈린 현대모비스 특허 전략 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "c99a30566be2fe22",
-      "title": "[특징주] 현대모비스, 39만 1500원 기록하며 2%대 상승세",
-      "source": "재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tc0VaalRReEZNZnBhN0VVRmstSjNfWl8xbWZzYlBPYkkzbUlpRnVKMnhNSUxrRUFDS1drVFpGdnF5emI3Wmd1WUF5SQ?oc=5",
-      "publishedAt": "2026-12-17T02:00:14.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "[특징주] 현대모비스, 39만 1500원 기록하며 2%대 상승세 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "9e4247046eb737cd",
-      "title": "[투자노트] 로봇이 바꾸는 자동차 부품사… 현대모비스·에스엘 주목",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmZEeU03SUdaSTFHd0hnX2UyTk9IcnlDWVJmMHRVMTRYSWl2cW5XSXpKVG91ZXFtdUhpeFd5U3drSnpjV2xDcGZfMUdpb0tkZ2RBclhVVENFa2F5amVZWWhFVVBxeV93WUUwQmhXZ3Zva3Brcl9HS3JYZElCa0Y5a05wNUdCdW9n0gGcAUFVX3lxTE9uRWd2SENpZWo5bWVpaTAza3NfcmttNlJFZGJXRXRlZk0xMWkzb1dteUJwWDB5Wm5PdVRLcWZZb3V4VE9MNjFzc282YTRmYUNaZFo3QllOQmZyZjY2d2E4LW8wRDBkcXpiVzJ1ZjdpWUdqd0pjdGtXQnNDUEJsdmhqS1hkWlB5VG53UllVX0xrVjZuVWhzRHdSTW42Xw?oc=5",
-      "publishedAt": "2026-12-14T22:37:00.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "[투자노트] 로봇이 바꾸는 자동차 부품사… 현대모비스·에스엘 주목 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "65e8ad8149feb6c5",
-      "title": "‘운전석 비운’ 자율택시 상암 달린다지만…판 키울 열쇠는 E2E 기술",
-      "source": "서울경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96MVZweUc0VFpfU016QXZsSnh5dmdxcmxjUEJ1ZGxCc19ONHJWelhSQ2llRGFjSjRGR1BtOTh3MzdzTTlFYmFYWEk5b2ZOSnNoUXfSAVNBVV95cUxOaXhJWGxmWk1EdnFRR3BSMngzUzFOY3FGbmFzOWlrX0JSZGtYY3VqemllVDZfaVcyamZPb05BdnB4M2h3TXF5ZGk4ZXJuUDhJMjhiaw?oc=5",
-      "publishedAt": "2026-12-14T09:37:03.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "‘운전석 비운’ 자율택시 상암 달린다지만…판 키울 열쇠는 E2E 기술 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "1f9bfdceea3d34e9",
-      "title": "현대모비스, 램프 분할안 가결∙∙∙매수청구 2,300억 원 넘으면 철회 가능",
-      "source": "한국M&A경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuNWFFalJCNzlxN2EteFFVMVRxS0dOWjZ4RnlQSG82X1BnOVdkWmlvS0Uwd0pYaFFmR3lfeHdSQ01nRU1yeENrOFF1Q0hya2RxeEpMVFFMaGZ6QjlBeDN3Q3Ztb3ZIQ2QyOFE?oc=5",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "현대모비스, 램프 분할안 가결∙∙∙매수청구 2,300억 원 넘으면 철회 가능 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a69b399403a9045b",
-      "title": "[심층분석] 현대모비스, 형보다 나은 아우가 된 비결",
-      "source": "위클리서울",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WOGtlY082X3E0ZjgxcGdxQ3pHUWVhS0ZkX0JOSjVSQjFqU0lHaEl5YXBmdS1NUHFJenhKT09rcHQ5MmFhYk9GdmlzMDBJTTlwS21STzJtc0ZVRS01Y045VV9TMnVzYmhNQTVUMktB?oc=5",
-      "publishedAt": "2026-12-14T07:15:40.000Z",
-      "collectedAt": "2026-12-18T01:52:20.374Z",
-      "stockId": "hyundaimobis",
-      "stock": "현대모비스",
-      "ticker": "012330",
-      "relatedStocks": [
-        {
-          "id": "hyundaimobis",
-          "name": "현대모비스",
-          "ticker": "012330"
-        }
-      ],
-      "summary": "[심층분석] 현대모비스, 형보다 나은 아우가 된 비결 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
