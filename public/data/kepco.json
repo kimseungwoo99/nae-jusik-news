@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:48:11.303Z",
+  "generatedAt": "2026-12-19T08:47:37.708Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -9,18 +9,72 @@
   },
   "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "대책 없는 지역균형 청구서에… 한전 노조 \"정부 지갑이냐\"",
-    "프로배구 한국전력, 우리카드 3-0 완파하고 선두 탈환",
-    "’우스만·쇼 33점’ 한국전력, 우리카드 잡고 1위 재탈환…IBK기업은행, 현대건설 완파"
+    "'돌풍' 한국전력 쫓는 현대캐피탈·대한항공…여자배구는 '구관이 명관'",
+    "한국전력, 653일 만에 수원서 우리카드 잡아…5년 만에 선두로 3라운드 진입 [어제의…",
+    "대책 없는 지역균형 청구서에… 한전 노조 \"정부 지갑이냐\""
   ],
   "articles": [
+    {
+      "id": "92b297638be97998",
+      "title": "'돌풍' 한국전력 쫓는 현대캐피탈·대한항공…여자배구는 '구관이 명관'",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ISEo4aHZ1Y2VMWHF2V1hXajVzSUdrWnFBQmZtN0sxRGYzSlNhTUdkSEJYMFo2eFdPTTd3cHdOaG1tdGFnMzhQUEpONlkxbXFkYkk3YzE4OXE2c3I1RC1LQ9IBeEFVX3lxTE8yWlZWRGk4Tm9SX1pEMGYwQzZEVFpDUWdrc19iVnV4YWVYUmhqdEtaSWM5Y3lUU2c5YW5MWlhHOGJfa1FpZ3RaaGloa0g2V0V3eXE3MDlMU0tPVWRFSmZVemgwSEI2VlVsOUZZZDkydU1ZV1F5SlV2Wg?oc=5",
+      "publishedAt": "2026-12-19T00:53:06.000Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "'돌풍' 한국전력 쫓는 현대캐피탈·대한항공…여자배구는 '구관이 명관' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "91b626169c406205",
+      "title": "한국전력, 653일 만에 수원서 우리카드 잡아…5년 만에 선두로 3라운드 진입 [어제의 프로배구]",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pSkxrYkdhdHhLMkVUck1QeldrN1FranlRbmF5VVAzbjk0UzlSRzJzSUZQWnNseEp3VjhJTFlxTWFWaS1vMlZlT2RCQVR0Mk9ZRjJhOEIwY2hIN2VKRE1kTG5wV1pNc3dZcnpFMWFsSDhia2l50gFmQVVfeXFMTWczWnE3dHU3Qm5TeXpPZHJidlNPbklzZV9RTVJHNVVxLUduX3liWHNURU1KdGt3SVVpNFBsN2xYX21OeUJRVnVCWVZCdm9xMUxjcWtvQWtheThEa1V3Q2VQUkZlcjZ3?oc=5",
+      "publishedAt": "2026-12-18T23:00:00.000Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "한국전력, 653일 만에 수원서 우리카드 잡아…5년 만에 선두로 3라운드 진입 [어제의 프로배구] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "0c56f1fba6570476",
       "title": "대책 없는 지역균형 청구서에… 한전 노조 \"정부 지갑이냐\"",
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRWFsNlE0SFdzb0VpOXp3SFpCN2NrdWlKU0UybFNnY3I0TUVpQWt4anVobUJaWmQwVlg0WE1uZzJNNy04ZVU3R2J0X2dLV2QxVkY1aVhoVlBLSlBFVE51WUdaQkhCalpHT25LeVJNM1BFM2ZtVjNuZTVkXzZveFN6TjdaYnJYT1BySU1nbnlR?oc=5",
       "publishedAt": "2026-12-18T15:34:00.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -47,7 +101,7 @@
       "source": "동아일보",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yTEtDbTVZM255TWlDcWtiMmZNbWJtNDR1UXJIaDlxSS1OUDRIeFVjOHgxWUlZTE44TzlMVHdpSlJDRXdwUTRYR1NsOVhJS3NoRmtONDJHX1JDTDlMWU1HM2pQVUVfUkdJblhPalcycnF3NFBM0gFmQVVfeXFMUDMzOHdYb0xWdndreHhSb2k2OEtvY05ydFFMdkUxRGRTVHZYMmpRb3lqaVhSOUQtMXBIOEVEWEdQdFBZS3B4ZkUtNkJkdFVlTmdOd0F5RUxCUEx4UFpqem5rZ3RhQnZ3?oc=5",
       "publishedAt": "2026-12-18T15:01:31.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -74,7 +128,7 @@
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aWm1hcTkzYWNBYURVMDZUb3BxRTdXczh2Mk8zOVczNFBSbHFEbF9lMkI1T0ptM0IxTGYxY05WVXEzbFlBM1ZqdU5HeThIUGNNQXhGYnNHQkRuWDFGSm00VjN6QlVfUjA?oc=5",
       "publishedAt": "2026-12-18T14:34:00.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -103,7 +157,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBUnBlSHE4UHB5RUM0MzRDWUxmOU1qeFpkOS1DR2V4VGpaVEdiNDU4UldneHUtanlPUzJmUXVpQUw5RWZXTG5zdXRiYlZSUzgwTDBfc0ZkQndCNF9RVlZDNtIBYEFVX3lxTFBBUnBlSHE4UHB5RUM0MzRDWUxmOU1qeFpkOS1DR2V4VGpaVEdiNDU4UldneHUtanlPUzJmUXVpQUw5RWZXTG5zdXRiYlZSUzgwTDBfc0ZkQndCNF9RVlZDNg?oc=5",
       "publishedAt": "2026-12-18T13:28:23.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -130,7 +184,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyVU5uUEJDeGZxdTVocmg4YVBkUWtfMjFqWU5fWjRTUnVuektmazNWU0NWZ2d0NlF6RE1CajRhQ0NsNXlFaEM3NmJVckhFcEVCeFRjRTNzUDhpYnY2?oc=5",
       "publishedAt": "2026-12-18T12:08:00.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -159,7 +213,7 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FT25MYVlsZzZ6N1dlX2h1akVkV295d0FrQ01kSDJQQjQ0aDhBc1RsUUw4YmlraWxJYjBRNWtmWlpXVUhwQmZaVFBobjM4VnNHLVY1Zk5FLW9lQUZHLTN1YlZRRUVFdnZOMXfSAW9BVV95cUxOZTlySUR2SUtXeU1Ccmp5ak96bnVacjh4dVZveU9EaWEzbmRYLVpxdVk5VXdQbVA4VjNpWEVhc0tBX1BtcU55RHNfUDdXUWFrSlQwWF96eTZyLS1YQS0zYVluaC1GSDhkVmhLTXV3MVU?oc=5",
       "publishedAt": "2026-12-18T11:54:03.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -186,7 +240,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KSndES1lRampfSUJPZTlZYi0wSkwzbXowb2g4ZThfdHdsSk9ibFpRRFdLVXo0cTlZNlRDMjZ5WHhiVTcwTHpzRmZ5NDFvTVlXUTJ2ZFdWTGROU1XSAWBBVV95cUxNdXhuZ1FpUHdISGcyRmdkaGthWUZyWnJfbWpQcmpqSExXbnUwMW9wMEhsdG1hRGFGcnNTQnJWVHBwMW5nbU9KaU1laTRESFJoMHNlYk9vVEFFT2JCeUI4aGc?oc=5",
       "publishedAt": "2026-12-18T11:52:44.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -213,7 +267,7 @@
       "source": "뉴시스",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSSERkRzU4bmRZNVpJR3ktb2xHRkRuTUswMmdzd1cwNDZId0k2RjlwNnBWaWhub1l4RHZfd1MtUGZnZ1BsVUc0ZnZLbkV1ZjhJRHBhYXdBcC1xSWpiZ3Nvb25tUWxWNGlBMUQ5NURFalZNLTVabW8wX9IBeEFVX3lxTFBSSERkRzU4bmRZNVpJR3ktb2xHRkRuTUswMmdzd1cwNDZId0k2RjlwNnBWaWhub1l4RHZfd1MtUGZnZ1BsVUc0ZnZLbkV1ZjhJRHBhYXdBcC1xSWpiZ3Nvb25tUWxWNGlBMUQ5NURFalZNLTVabW8wXw?oc=5",
       "publishedAt": "2026-12-18T11:47:40.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -240,7 +294,7 @@
       "source": "지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZR05IMlhWbG9fYlRFd016dG10eVNZU29mclhLbVV1RDcyN3VtMjREZVZib2JaaVp6dG9TQjYzZF9mUzk0NHdkdk9SeDltSVZaZXFyY293?oc=5",
       "publishedAt": "2026-12-18T09:14:43.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -267,7 +321,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Kb2tFeDNCdVVpSHF5NFA2OWt3Skc1bXdCdTFjUFNPNXpvalZvSkVsTG9lc1pMQ0VMM0FPZDJtZmFVR3pfYVdLYmdPQXVrZ29kNmk3M21neTNOZw?oc=5",
       "publishedAt": "2026-12-18T06:04:57.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -294,7 +348,7 @@
       "source": "일렉트릭파워",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YUFhnYUpEYmJXU1AyYVdPY29GQjVHd215SDYtUWMtVHl6T2V2Z05SeFhhTnp1dU1jbTcxd0hsQXJ3SU9XbFQxNUdqRHpQUDVHT18xOFZkUk53dDc2ZF84X3FCODNnZw?oc=5",
       "publishedAt": "2026-12-18T05:58:00.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -316,12 +370,12 @@
       }
     },
     {
-      "id": "b77b4c6e9e071aad",
+      "id": "6ad5cd99230e99f7",
       "title": "“한전, 정부 지갑 아냐” 지역별 전기요금제 표결 일단 무산",
-      "source": "한국아이닷컴",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JeGFiM1p2QVA4SkFwWkd5eEhpOVMwcWV0ZGxranc2YjRLZEJBenJCQU1qLVVHMy0zTG1rLWNuZTV1Vk9YeEdEM05qT0djMEhqVTM3U3BIeHRRS3Q5ZnlOb1FZVGJJY0hhc2Y5RFZqTdIBb0FVX3lxTE1JeGFiM1p2QVA4SkFwWkd5eEhpOVMwcWV0ZGxranc2YjRLZEJBenJCQU1qLVVHMy0zTG1rLWNuZTV1Vk9YeEdEM05qT0djMEhqVTM3U3BIeHRRS3Q5ZnlOb1FZVGJJY0hhc2Y5RFZqTQ?oc=5",
-      "publishedAt": "2026-12-18T02:42:04.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "source": "주간한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fYVpwaU55LVJjQWFNaE1fcDl2NU1sOHNka0RnRHpUUzd6X2FyNDJmS0lQVHljZHozeTVpLWR2YXA2YWotQ2FZNTltM056REk4SzIzVUxLQzFWcWJSdHlLanVzbDRaSTZxVG1wLWtYeXXSAXRBVV95cUxPQjRxX1BFdk1qYXJOV1JfUWRuVjVzZVN5TmxlTGNLdDVYbUJMbmFfejV0Skc0Y1IzQ2tQaUtyMjlFYTlyN0RBV3JOT3lwa0o0Qjh3ZE5QdjM0endiWlI4Rkcyd2JQMjJlQTBRRTRxUTdEVlpZSw?oc=5",
+      "publishedAt": "2026-12-17T22:20:17.000Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -350,7 +404,7 @@
       "source": "산경e뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvUWJWZHIySVo0NEZrM0ZYNzgxWU1XVnlrZzVfM3l6ZlBWaGNDR25vbkVWazR3UnZFN1NpN1hXdWczRlZBM2txREljT2t0S0VNQ2hmWk53aGFnaXhWOVJrN3VIbllzM1U?oc=5",
       "publishedAt": "2026-12-17T15:24:01.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -377,7 +431,7 @@
       "source": "전기신문",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iU0d5Zko3bUpoRDNUM25aTWQwdi1JdDFWQjItSHA0Qm5hUFVHd2JmczJGTXNSZ0pnbmlTSjFtQ2o1dlJyNGdZak5leG9ITTlIMFZPbUZpOThYNS1zWXJiVU1ULUdVOFpZZ1VBRNIBcEFVX3lxTE5fZ3dQbktGd25yWjlyNGVhem8zbHFTOGd5bWgzTUNJUjJiVXBMRHF0U016RG5yX2ZTQnVVVlktY0xJdU8wQkw3YnVyaUtnX1F5dlp4dlA0V1NMSndaa2tsMWNTNHQzVUxaMnBuLTFJcGg?oc=5",
       "publishedAt": "2026-12-17T13:21:38.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -406,7 +460,7 @@
       "source": "에너지신문",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyLTZmeFFjcmMtd2xROGFkMllHeHNCa1N4elh4SE9DSU1FQnNfYUxlbzJUUzRSdnRWdGxVamlMeU5FaXBjMWxLUGlLbTl4cTRCVWtWZmJ4UGZqeW9IWDJSSkNzaWRlWlpBQXJMME9MUkFrUQ?oc=5",
       "publishedAt": "2026-12-17T10:23:47.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -433,7 +487,7 @@
       "source": "에너지신문",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XRFFuTnVCWlNsdzVxNFV0TFVrZmZ6ZHM0Q0VSVlZCdVZUVVhWZDY3SzVuYXVROTM0dHd3YW1KNEd2cTlycl9UaGxKZXpvNURlNHV6REk3TmdQcDdSNGxYaGdrTDZxTFh3R1MxZS16UF9uZw?oc=5",
       "publishedAt": "2026-12-16T09:44:34.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -455,12 +509,12 @@
       }
     },
     {
-      "id": "95e85a4cfb993806",
-      "title": "한전, AI로 변전소 운영 지능화… 전력망 안정성 강화 추진",
-      "source": "에너지데일리",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Rc1RTdDg3Q3BySE1obXJ4bVBRbFdNWWUtN21XaWM5Nlg2V2ZkUU1seUZpbFZGSVRjSVVhbzV3TG5XdTdEdzJGTzE4aGo1VkZMc3FmanhsdHVNUkx2UUVkOVRPcmtvUFUxWVV5aWJncDNWdw?oc=5",
-      "publishedAt": "2026-12-15T05:50:34.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "id": "5a5a3f42e8cea458",
+      "title": "김동철 한전 사장 \"호남 반도체 클러스터 송전선로, 장록습지 합의 끝났다\"",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vLUlhZF9lelhiMUwzSm5tNU5SQzNCLXRtTV9mZ2NoSmF2QXVMUFBuWktPRGxlbnRJSzV5N1JFMGtnYnhSbVRkQk5TSnQzRkNiNUpwUVRRaDNISzI1Q0NaVXlCajlGZw?oc=5",
+      "publishedAt": "2026-12-15T07:20:01.000Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -471,8 +525,8 @@
           "ticker": "015760"
         }
       ],
-      "summary": "한전, AI로 변전소 운영 지능화… 전력망 안정성 강화 추진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
+      "summary": "김동철 한전 사장 \"호남 반도체 클러스터 송전선로, 장록습지 합의 끝났다\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -487,7 +541,7 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fOGs2S09xeExqQVAyQjdiRTZXRndLZzNQQ2ZCUXJkME9GMUtoVFRTRHlvSzNCODZiYmx1S1BoQ3hhV0lfZXphakp3aDN5SV8tLWNkUUlqU2dpXzF4NnhJNEpRV2NUUUx3X1HSAW9BVV95cUxOeXFhaFBhbHZTWi15MEhmaWQ2R0hoYUZRRzRlNl9NYUZmMi1SNmZwOGM0Rjl2LXRBb2pPM1Ywb1duWWxoSlZndUpiZUtLWHhyYjNYM2U4ejVmTkFGYnBDNTBwNmxHRlkybjNLZERsSEU?oc=5",
       "publishedAt": "2026-12-15T05:10:41.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
+      "collectedAt": "2026-12-19T08:47:37.708Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -500,60 +554,6 @@
       ],
       "summary": "한국전력, 오픈이노베이션 통합경진대회서 '최우수상' 수상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "fd0e6fb03d68e30b",
-      "title": "한국전력산업중소사업자협회, 박진규 전 산업부 차관 등 3인 자문위원으로 위촉",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzFUQ2Zubk1iR2hfVDFkYXRFQnJMT2tQaXlJaVoxUWliSU45aWJTemQySC1FRlYxS3hhRkxZTnFZcWo5UUtVQlJ1QXpZZXY1dEVhVzQyQ2Fnc2JTMThtTUFUZFY4RVg1S0VqRFZJSlMxbVJid3FreF9NN3JVVnZZdEtYdFTSAZgBQVVfeXFMTmp1YWUtZXhxQmFGX2pZUWNWX3RxWGtyX0xNcjdkandEck5xa3BkMTV4cTMwNmJuQXVKdzFxYnJpT3RzUTFlWVQzRUlTcjhKd1c0X2N1TWVxTTdnZWVGMy11ZGlwNXR1U3BFT3QyeE50cU50cGtSUEF6ZzlDZWxTbGNnWWhTMklpV0ZhNzlBMV8yVUJBcVp1R0E?oc=5",
-      "publishedAt": "2026-12-15T01:58:00.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "한국전력산업중소사업자협회, 박진규 전 산업부 차관 등 3인 자문위원으로 위촉 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "c2ac3a60ec9be751",
-      "title": "한국전력기술, 해양 SMR ‘반디’ 시장진입 속도…부유식 원자력 발전선 개발 착수",
-      "source": "에너지플랫폼뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TTDhoeU5aXzdDdFNEOXlTU3kyeXBNczB2a3hkNHMxa04tQ29ENlhlQTg2eTBlZDc1Znk5SGtKNDd3LUFDRkc1czA1MmxpU3BxNW5kWk9BUHdwRjBNM3lmbnZVbVBSVUd1NU1OedIBcEFVX3lxTE1Hem1IdjU2V2pRWmtzeGtzMWtNcUtISG0zcVJDMDhSVHV6eUE0SEFjYmpxWDVtMGR2dkxJWEt3OF82SFNfdXVpOWV3SVgxZU9UNEh0c3RlS04zRmlDb0NsYW04bkFVNGxSZDZQdm0tM2Y?oc=5",
-      "publishedAt": "2026-12-15T00:40:23.000Z",
-      "collectedAt": "2026-12-19T01:48:11.303Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "한국전력기술, 해양 SMR ‘반디’ 시장진입 속도…부유식 원자력 발전선 개발 착수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,
