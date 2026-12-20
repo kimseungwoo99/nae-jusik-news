@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:39:10.408Z",
+  "generatedAt": "2026-12-20T01:33:58.309Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -10,8 +10,8 @@
   "dailyBrief": "오늘은 기업 및 실적 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
     "[2026결산/금융] 이자장사 넘어 성장금융으로…금융지주, 체질개선 시험대",
-    "19.6조 벌고도 인력 줄이는 은행··· 30대까지 내보내고 신입 채용은 '뚝'",
-    "해약환급금준비금 규제 완화···KB·신한, ‘주주환원’ 날개 단다"
+    "[오경이 뽑은 은행 10대 이슈] 포용금융 속 '역대급 실적'…AI해킹·세대교체 후폭풍",
+    "19.6조 벌고도 인력 줄이는 은행··· 30대까지 내보내고 신입 채용은 '뚝'"
   ],
   "articles": [
     {
@@ -20,7 +20,7 @@
       "source": "디지털데일리",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JOTZaME90VlpUQllfemJpdzFWeXN0blEtUWk5UFlpVEtfTmR2RlZXQWFaQVVyZGtxdTJvVlV3cW1fVDNVdFlNVG4xUk5NZXd2YmN2NDJOUkhIMlNKZ0NNZVJmaTE?oc=5",
       "publishedAt": "2026-12-19T08:00:00.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -47,12 +47,39 @@
       }
     },
     {
+      "id": "1b9d63db9178d78c",
+      "title": "[오경이 뽑은 은행 10대 이슈] 포용금융 속 '역대급 실적'…AI해킹·세대교체 후폭풍",
+      "source": "오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGaXkwcEFOOGxoaHJZbmtPVTFnX1VqbnFxc1R0VEpaTTZYMXFwSFd1MXZraE1ORHdCXzdEMlozeEJkYUlUNk16cHFoOElVVW9BaXFkRk9fa0dxWXdxMEVteDNFWGxBNWUybDd3V2N0WWVERTg?oc=5",
+      "publishedAt": "2026-12-19T02:00:00.000Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
+      "relatedStocks": [
+        {
+          "id": "shinhan",
+          "name": "신한금융",
+          "ticker": "055550"
+        }
+      ],
+      "summary": "[오경이 뽑은 은행 10대 이슈] 포용금융 속 '역대급 실적'…AI해킹·세대교체 후폭풍 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "105d7faf7aa62ca0",
       "title": "19.6조 벌고도 인력 줄이는 은행··· 30대까지 내보내고 신입 채용은 '뚝'",
       "source": "그린포스트코리아",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02a1JFWWdVXzNrMU1HODZVQUdFUVdwZTVYWW5qM1dfU3FrZXpLVjlhbXN0QnFqaVFaWDhrNG11MllhbkRvUmNaUGt1UW5vcG5rX2tGUzFwdDFpVHQtUG9xRnBVTFBhN1Y3Y05rTmwtMVBDTFdKWlHSAXpBVV95cUxOSzNQSUZmdkljWDl0cnhwd0FhSHUydXQ1LVZPdnl5V2RoMzUyYno5N0laWnhDeGE2OUN5VE5xd1ZlLVRmOWRzYk4yRnd1YVNTenFYZ1BBOWdYTFBUb0JIVGhmSzQtSDZrckY5NEVGMFhGUEE5ZjNpSE5qUQ?oc=5",
       "publishedAt": "2026-12-18T07:17:18.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -79,7 +106,7 @@
       "source": "시사저널e",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSbk53cEpycV8yeU5BQ2F6YUtabUlIVlYwY2tKRFBqVkxnWW04OTJTcWFVWGpLaHd0SlY4Um8zSzlXYldMOGhRdGdmc3pUbkxPWmU2YldQNmduUVQ0Tmp6WG9FNGZlS0IxN0VWYnc5bkZ0UdIBdkFVX3lxTFBfeHR1R3FnLTRsWEZyUlh0YThfLU9IQ3NaaXBkMlR0UjNMUk9aMTg1RGU1aEw4T3ZXbjBGS3dxNGk3Q3hzTThLLWJIT2pER1NwYlk2ZGNVU1dQeGZtb3JsSzFlZ1J3Wk0yajJ1V0lTNDFxazhkX0E?oc=5",
       "publishedAt": "2026-12-18T06:29:39.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -106,7 +133,7 @@
       "source": "뉴스저널리즘",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJQVU5QnUzNnBJNWxvM1FhM1pncVBudEJUSWZtakh1SVZ1RWpLa2xjMFktODQxckdzVGxTdGdwY1U1UjFkdkdIT1hUX3IxRWFTRWhfbjVBZDJmOVd5SE0zVTRqWmxoNG82SzZv?oc=5",
       "publishedAt": "2026-12-18T00:20:00.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -138,7 +165,7 @@
       "source": "www.cio.com",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQNFpsZ1NWTFFDc1ktSEFzUGFRTHl1anRHTVd5MHhWY19rTmNzTWRVdU80a0tLRXZPcm9ScTFCUlE2dVlnTWJyb2tpSVc2ZHN2UU90UHVJd1NmWWpkZXNIMmtkWkJTY3ppYzAzdVBNcXI5SjVtMmdCVm44TmpDampSVS12ZjNMbWZYdHhKbFM3UTRqeUdILVBpbHlVM0ptQkNGVlRjcEQwTTFSSjBNekNyYlV5YVpBQXhvSi1yWEw3cXpTQW1hQ29hZUhNSGRVdjhMZWtPX2dCNk5vSkh0UEdtZ0tuNndrNnluMVpEOFU4SVU3aC1GaDRjb01kV2ZGOE5nRFo1MkVfQXowV3B4cTljanY0eC12Y1A5eHJzWUVvSmNsUlA3eDdxQnR2YnpBMVJuM3l3eg?oc=5",
       "publishedAt": "2026-12-16T09:39:26.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -165,16 +192,11 @@
       "source": "아시아투데이",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ONXBjbnBXOC1WMkNnemYzQlZneHlwRHBPNk1FcHEzS0FyMHJ1d2VWS0xGanBuanBYSHAxV0JjU2FGOVZ5Q0RqR1dsd3RvSElKbW8wR2RrWmpKRWpmYzFCcmlmYi00TzRpbUExVUdR?oc=5",
       "publishedAt": "2026-12-16T08:53:03.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
       "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        },
         {
           "id": "shinhan",
           "name": "신한금융",
@@ -197,7 +219,7 @@
       "source": "경인방송 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zYWU4aGktMGhPZDZsNV9qMkgzVnozYkgzVkNMOGlINlZzT24xaG1TVm9zQUdrdWZXUWtqRk9WNzFTcXN2aS02WXQzV2RESDVXdDctOU9Bb3lrSmhnbE5jRlNVSzfSAWhBVV95cUxPalh6LVhKY3I5Y1B0ZUxHdm1UejRMN2U3anRQNndNNTg5eE1tTWFTbkNtMmw4ck5kWmhXUHQ4RzlhOEpOcGhDM0RBazl6azRMTEI2Nk9fLWxwTEhySmZBZ08zN1JHUzdIaQ?oc=5",
       "publishedAt": "2026-12-16T07:26:43.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -224,7 +246,7 @@
       "source": "에너지경제신문",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSU9udEh6cVJMckdtRzZ1M3BhTXVaU3NvVUlzbTJLUFZRWUxQNXZITDlzU25GTkZJWEpXQjZBSzBnMkZNV1ZMQ0Jjc0E3TW5DdWNtN1NpYU1PRmc?oc=5",
       "publishedAt": "2026-12-16T06:12:52.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -251,7 +273,7 @@
       "source": "IT조선",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GRl80NnotRkJNd3hhcWk4c0VqYW5hMnE2TXRLV3BMT0NfMHJYMU5tSW54M25lbTdGanJvTm5FUWxaa0hTREk0N0hLOVpWa0Jhaks4RmhkX2NvWWc3YzN3UzE0T2hwbExEd3pDN1k0cTDSAXRBVV95cUxPVkRTMEJQbDNvSVV1eXVFb0ZRUy05aDhpN1lKRzU5VVFFYjA1cmM4cW01czRMRzNGUl9ZNThzRHlnMldzNm0zd1JrcUUzczBGQUQ4dVVxVUhzYVQwd0tNVHJocXBKeEZHYkVTVUlVMGM2bERoMg?oc=5",
       "publishedAt": "2026-12-16T05:17:58.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -280,7 +302,7 @@
       "source": "디지털투데이",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UaWlUaHgwLW90bE9Ca0VVWDFyeFlId1ZMV1JEQlUxdEZTMWNrTXFtMjZ6UkNtZmtqaHFIcHllcEpOc0lyRUVVZGZ3eXcweUgxbW5hLVlNSlJmaEJVX2M5Y2dWSlhSQ0ZKby0ySjBUUVlNWUE?oc=5",
       "publishedAt": "2026-12-16T05:14:39.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -302,12 +324,12 @@
       }
     },
     {
-      "id": "71e038d396172176",
+      "id": "1a180c7602209ea8",
       "title": "스틸리언-신한금융지주, AI 특화 금융보안 인재 키운다",
       "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12MzBpT1hqVXZCeXMtQnBRQnVjcXNGalE5VlFMbUpRaEpLTXdJemdWNDVKYXRoVFBPRl90LU5tUkk5cWV4NU5tMnVfS0RMQkZocFV4YUpWX0dQY003VnVIcDlR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OdWswZHlPMm1hTWNUNDZ2YkozaGlycWI1UWNsQUVGRElsdWtmV0tMTHlaQWoyU0FkbENtZTN0MmluQnl6U3pYMloyQ21KSWd6cHp6N1VyZnNGdENod3B1RVNhUFBacDQ?oc=5",
       "publishedAt": "2026-12-16T02:11:33.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -334,7 +356,7 @@
       "source": "주간한국",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nN2huMW0tbVR1eDdSSnVMa3pzR3NGVjNrOUdKU003eVIzMHc2REswS2tQMXo2c2xFSksxTmRMc05NenotYjdIa1hYd3hxTVRFTXhsNnl6Z0h3cXFTRnZIZ3F2cWlRVWdNN21iOVV4MzjSAXRBVV95cUxOSnJNamtNc1JRTnpBMElTMEV1TEtKQnF1T1c3Zy1TekxUTHJkRTdJaklOYTQ3ZlVpVG04TlVMTWxxYjZ0bUNTdFRsRzlibld3TFBDTWJYRklKQWl4YXZoSl9vb3AwekFiTFBvZ1Q2RERwZ29EQQ?oc=5",
       "publishedAt": "2026-12-16T02:05:06.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -361,7 +383,7 @@
       "source": "테크월드",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCaW50cGZmVEVlclpSb0dnU2FxLV9EaXk4VDI4aHpSNkpnU2tYUWprbWRFaGVWVDVxSEFBRTdROFJHRTFTQlFDcHkxV3ppeXRkeXhhRTN1TTl3eF8zQ3FCSXNTUjBndGZ6?oc=5",
       "publishedAt": "2026-12-16T01:44:38.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -388,7 +410,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kaHRCOVBUcmxkZlhreEg2QUZxX1Z6WVJrUG9pb0xLMjRHQ1YtMUxZT0U2QkZGbXBOTlZ4MVhBU1BENGVoRThDODdFVnk2QQ?oc=5",
       "publishedAt": "2026-12-16T01:33:00.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -415,7 +437,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vYXdtTXhVdUJCZnZMc2xVSmhrVjNBTGlRR01iS0RMY2RybE1nVmVhWUo1Yml2RnFHTTBzRjhDM3E5elNxNU4tY2JMVHJqNmxKcnlpbm1FVl9SUm5ERXc4TdIBYEFVX3lxTE1vYXdtTXhVdUJCZnZMc2xVSmhrVjNBTGlRR01iS0RMY2RybE1nVmVhWUo1Yml2RnFHTTBzRjhDM3E5elNxNU4tY2JMVHJqNmxKcnlpbm1FVl9SUm5ERXc4TQ?oc=5",
       "publishedAt": "2026-12-16T00:50:17.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -442,7 +464,7 @@
       "source": "비즈워치",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSm1RaGFwbUFwdS03ZWYtdzZlVXNvNV9yaG1ILXNJRklGUERSQWpHdjdSZ2FFLWdNZE8xcTlwSzRtN21MQW15bDF4dHZDc3dJQ1BZWXRjN2F6NnNqakxjME9nT0IyaDZ4VFlB?oc=5",
       "publishedAt": "2026-12-15T23:20:02.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -464,37 +486,32 @@
       }
     },
     {
-      "id": "07fd8e1db98b6bdd",
-      "title": "[2027 금융산업 전망②] 21조 벌어 사상 최대 실적 냈는데… 은행들, 내년엔 뭘로 버나 By FinancialPost",
-      "source": "Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHUDhCeC0zSHpPbXhRcVk1NTJjWmlkU3FrQzI0bjBfV1pVRnVpSnFJZzZONk92ZjBsUjBpVDFyaWNyUG1fUF9SOGhxeHhmbWp5X3dVNi1aUDR0RGxnbEZPbkhGMW9FVFJiVnIxLWhlSzQ?oc=5",
-      "publishedAt": "2026-12-15T22:17:00.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
+      "id": "ff3e5c5f76e2ae1b",
+      "title": "신한투자證 \"고려아연, 4분기 실적 부진에도 3월 주총 모멘텀 주목\"",
+      "source": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iS1BOZHhoY0c2MmpfRmZVQWxBMU9PQzZRd0FWSUlrV01nY1ZkNHNnTzE1MVFrVl85c2dtVkdVeDVCcDdLRGZHYllDVEFZWFV5bll4aQ?oc=5",
+      "publishedAt": "2026-12-15T23:07:00.000Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
+      "stockId": "shinhan",
+      "stock": "신한금융",
+      "ticker": "055550",
       "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        },
         {
           "id": "shinhan",
           "name": "신한금융",
           "ticker": "055550"
         }
       ],
-      "summary": "[2027 금융산업 전망②] 21조 벌어 사상 최대 실적 냈는데… 은행들, 내년엔 뭘로 버나 By FinancialPost 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "신한투자證 \"고려아연, 4분기 실적 부진에도 3월 주총 모멘텀 주목\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "실적",
       "sentiment": {
-        "label": "positive",
-        "score": 0.35,
-        "confidence": 0.66,
-        "positiveTerms": [
-          "성과"
-        ],
-        "negativeTerms": []
+        "label": "negative",
+        "score": -0.42,
+        "confidence": 0.69,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "실적 부진"
+        ]
       }
     },
     {
@@ -503,7 +520,7 @@
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCRll6Z0ExV2pGZnhjZVNiQmo3WFVyZkVWWHdwUW8wM0hadDRCaFRLSFpFazFyLVN2RWhNSGt6aEF3SmlGMVdDMzQzOUpZLXdlTjNNWHRPUmlTQlRROVllTEdqQzdERTY4?oc=5",
       "publishedAt": "2026-12-15T17:59:38.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -532,7 +549,7 @@
       "source": "녹색경제신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpcFpjdXVhSmlTUG1ZdDY1d19YYzY0MVZnXzNlTWlaR1duQTdwYU15bjVISl9BdU9OU0RONzc3TkFJd3doM2hZRGR4X0ZYRFlFOVNZTE12QUJCbDNuOS14MkVQVDFnWVk?oc=5",
       "publishedAt": "2026-12-15T09:01:36.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
+      "collectedAt": "2026-12-20T01:33:58.309Z",
       "stockId": "shinhan",
       "stock": "신한금융",
       "ticker": "055550",
@@ -545,33 +562,6 @@
       ],
       "summary": "7월엔 2.3조, 11월엔 4.7조…은행 채무조정 실적, 71%는 '만기 연장' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "497bd0022b03c8fd",
-      "title": "4대 금융 순익 20조 시대 눈앞…금리·비은행·일회성 비용에 성적표 갈린다",
-      "source": "오피니언뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fempmcEllQ3FXVGtiLUhsWWZ5RFVqOTJOeFQwSFJWTkg1TFN5NmVTTXBYaVNzcEY4UmtVbm43MmpkWkdwaUJBYzhTV2xnUU13UVRMMUYxVUNaSXNLYnVPSmN3NW1DenAtdzNHOWtLRXVqZw?oc=5",
-      "publishedAt": "2026-12-15T07:02:30.000Z",
-      "collectedAt": "2026-12-19T15:39:10.408Z",
-      "stockId": "shinhan",
-      "stock": "신한금융",
-      "ticker": "055550",
-      "relatedStocks": [
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "4대 금융 순익 20조 시대 눈앞…금리·비은행·일회성 비용에 성적표 갈린다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
