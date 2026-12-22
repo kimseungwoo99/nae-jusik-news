@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:37:53.392Z",
+  "generatedAt": "2026-12-22T14:43:39.232Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,47 @@
     "name": "셀트리온",
     "ticker": "068270"
   },
-  "dailyBrief": "오늘은 기업 및 산업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 산업 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
+    "셀트리온, 4중작용제 임상절차 앞당긴다…비만치료제 시장 공략 박차",
     "셀트리온 'CT-G32' 주요 독성시험 완료…美 IND 제출 예정",
-    "美 바이오시밀러 빗장 푼다 … 44조 '키트루다' 시장 경쟁 격화되나",
-    "美 바이오시밀러 대체조제 빗장 풀린다…삼바에피스·셀트리온 수혜"
+    "셀트리온 셀린온 바이오가드 리프팅 스킨케어 7종 세트, 1세트"
   ],
   "articles": [
+    {
+      "id": "c82aa18098747dc6",
+      "title": "셀트리온, 4중작용제 임상절차 앞당긴다…비만치료제 시장 공략 박차",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YbC0wWmNGXzhXaUU4QlR4T2p1b1I5TElwSHFCa294X3JTTDB5ajZLRkQzUDZnOHVFMUpaenYzUFhTc05wb0Z4RXlvbE1JQTZ5ajRrRWdfcTZGQ2JKUERpUi1rZzc2VnYzQnc?oc=5",
+      "publishedAt": "2026-12-22T08:31:00.000Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "셀트리온, 4중작용제 임상절차 앞당긴다…비만치료제 시장 공략 박차 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "fa07ca34293ba01e",
       "title": "셀트리온 'CT-G32' 주요 독성시험 완료…美 IND 제출 예정",
       "source": "MEDI:GATE NEWS",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zVlJPWWN3b0V5VzRlZEFJcUNrTFZkSEZXcWxhRVhleUEwTUVvOGNnYnZhaUZzcTdPUHlCVjNWSVRCcS1XU0g5MGRtQWZzeVQyWVpQRFE3QQ?oc=5",
       "publishedAt": "2026-12-22T02:07:00.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -42,12 +69,39 @@
       }
     },
     {
+      "id": "acee93f19d0bf227",
+      "title": "셀트리온 셀린온 바이오가드 리프팅 스킨케어 7종 세트, 1세트",
+      "source": "toss.im",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9DZFJwb1UzWlJkQVE3Ql81Wkt6RWptY2twUnQ1QUxWam9OZTNyQUp1c0J4Zlk2cnRmQV9rWWxLWQ?oc=5",
+      "publishedAt": "2026-12-21T19:30:00.000Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "셀트리온 셀린온 바이오가드 리프팅 스킨케어 7종 세트, 1세트 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "f599c4f587c640d0",
       "title": "美 바이오시밀러 빗장 푼다 … 44조 '키트루다' 시장 경쟁 격화되나",
       "source": "뉴데일리 경제",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44Q044N3pJd0MzWlZURGJQZFY4WXZNZms2dU8zQl9uSm1aaURTdVZUbXctdDV6LU9VTUZDWWpBWHlQS3FfcHRhZmFPb0djYTFuelVDVlpZVDVvUkczUnhuOTIxeTJ5R1MwNGtpS2FLMF95T29CdF8zXzJJVdIBgAFBVV95cUxOXzBUems2R2tPQWthZ0doN1pJM3NmNVE3VmpnYVZYQ1JvRE5NdmdHaVVKaHRHUXAxSTY1QzZDREdnWDhleFBGZGxHMldPby1EcnY1elBBTW03dHFHcS1pM0xCTzNJQzNQRmtpa1lWZEZJaGc0d0ZhczhFMVdfZHV0VQ?oc=5",
       "publishedAt": "2026-12-21T08:23:19.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -74,7 +128,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVc1pScHNibE8zNlc2dWhLVUZ0NmJqUlFyZHFsdGc5X01hZ1VpQ2pjOWpZZS1DOE9sbEtfVHU2bG02UEhjSlk5dnFPLUs0UQ?oc=5",
       "publishedAt": "2026-12-21T06:07:43.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -101,7 +155,7 @@
       "source": "Investing.com 한국어",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zV24yN3B0dXVKYXNENDlZR25pcm96UE9jTmx2Wk9ZZkhGemtGV1hSVEFDd2hoeW11bWh0U2ZLWmxiUGRReEM3cW1uTUJKVXdtU0lvUmJyczkwaU4tb281TG9XR2ViQWpiY3JGcjF1bXQ?oc=5",
       "publishedAt": "2026-12-21T05:55:00.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -130,7 +184,7 @@
       "source": "브릿지경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iNkRDN05Kcl8zbFBSUzVXYjk5TVhUbTlfSXk1MHhyUkx5WHpDODR0S1ZpNTgxUlczLUNIOG5RSVA4U2hWU3BxOGxsZl9neDB4RDU3NWM4aUFWZw?oc=5",
       "publishedAt": "2026-12-20T21:54:00.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -157,7 +211,7 @@
       "source": "아이뉴스24",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13OXVQVmhKaG9fN2hOcUVKWHl6c3BuWHROOUVNWldmY2FfaXltMDBvTEJpMWNFdFZSYWpJR0NRTzM0XzFDaE5oNjNhM3pnQTQ?oc=5",
       "publishedAt": "2026-12-20T13:51:35.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -179,12 +233,66 @@
       }
     },
     {
+      "id": "3d91c74af522fe6f",
+      "title": "[특별기획] 셀트리온 5000억 투자…협약식 뒤에 숨은 이야기",
+      "source": "굿모닝충청",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IY2cwWDFhdTZOU3NvVXFXSVJWMzBrWDhKUFA5TS1lcXJPWkFzWGRiQ25ES2VKTWY5cWZodnY4UUhwSE5Pcl9HRHdHTFVGT2xQTDUwQ2xwbVRQSUp5dTI3Z3B3QUZYdmlPUGNnTWFfelZYUQ?oc=5",
+      "publishedAt": "2026-12-20T08:36:28.000Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "[특별기획] 셀트리온 5000억 투자…협약식 뒤에 숨은 이야기 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "ba3f71fe4a003a75",
+      "title": "美 '임상 간소화 호재'에 셀트리온·삼성바이오에피스 향후 행보는?",
+      "source": "이코노미스트",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nV0duaXhMNUwzR19ZQW9BWEJkbTV3cW42MjhNbFc5T2FDVGFxbDNKUUM2aU5hdWw0VWV6OTdyRlBxcGtuX2NXYkI0cFlFYzJPWC1USEFETHdGZHNvSHZEdEJR?oc=5",
+      "publishedAt": "2026-12-19T05:42:00.000Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "stockId": "celltrion",
+      "stock": "셀트리온",
+      "ticker": "068270",
+      "relatedStocks": [
+        {
+          "id": "celltrion",
+          "name": "셀트리온",
+          "ticker": "068270"
+        }
+      ],
+      "summary": "美 '임상 간소화 호재'에 셀트리온·삼성바이오에피스 향후 행보는? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "cac06d4c0e8d09bb",
       "title": "[바이오사이언스] 바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자 위기",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10YllMY3oyTWNkVThlTVkxblk3akdablBiY0tYWS13SnNROUZoMkpQLWlYdFRjcThOaGFFcFJWSy1BUHFFTEVZOFlyQmZoOF9iaUtwaGxtaUR0RTJzdS1vWNIBYEFVX3lxTE10YllMY3oyTWNkVThlTVkxblk3akdablBiY0tYWS13SnNROUZoMkpQLWlYdFRjcThOaGFFcFJWSy1BUHFFTEVZOFlyQmZoOF9iaUtwaGxtaUR0RTJzdS1vWA?oc=5",
       "publishedAt": "2026-12-19T01:00:03.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -213,7 +321,7 @@
       "source": "아시아타임즈",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KTjhLQkRaSmY1SmhJMVoyb1VrbFVVM0xuSml4N1Z2SC1DUVRVa0J1RHEwOFNuQUlpR09RaTlNcC04eTZWakhSeWV6T0Utd3BVSjZ4RkQyX0RhZFc5MGc?oc=5",
       "publishedAt": "2026-12-18T08:00:00.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -240,7 +348,7 @@
       "source": "더바이오",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xa2M5S1BaZWZOWXh1NGsyd0F0UVItdDZ2OHpIUkJISjFuSlVpZ0NPdjF0T1YtQlVzRkJLUUdJWVZWeVc3LXpIYXc0WTBuUVVaTXpJTTdIamtheHlCT01sM2h5Umtya0dUUkxPN9IBcEFVX3lxTE41VkhkaUlVRG9fR3JmYnNvR1VVek9ETVJpd1ZyREQxbDBQQ19NMTN2aThKVlZOSDM4TXYzVkdLaEQybFkyejRGX25RcEZnNTFpTXpnTnBrOFI2RFFfYnZYY2Via3BnQXo3Z09WZnFsaU4?oc=5",
       "publishedAt": "2026-12-17T22:30:00.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -267,7 +375,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IaDMyMTVqMU5Zb09PaEIwdmZFdmtPOE9QLXNnQVd4SWNWWXdpRVpYci1HY0RuUFptaTRpajN6RGF6WGREOFAtZnROTFlmVk1PcXI5YWVzOFRxcUXSAWBBVV95cUxObU9oSmhPN2g0QWhnZkFuRHEwMG5uemp1LWFsa0dOVEs0NkNFUGpzN2pqTFd5TlRMeGNPYmpWMFJ3SzlpaHVaRDlXdklsM1NMWndVUEFJT0xLdU4wYjRoWEk?oc=5",
       "publishedAt": "2026-12-17T08:02:20.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -294,7 +402,7 @@
       "source": "코메디닷컴",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE42RTE0QTloeW1PY1FiTXJMeU9OMWFac0hDemJNLVpQSC1neU9BVDQwNnE1OFFHNHFDSnRHdzlkNVk0QQ?oc=5",
       "publishedAt": "2026-12-17T02:33:00.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -321,7 +429,7 @@
       "source": "바이오스펙테이터",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXdGx2U3V5RHkxZWMxVTFtSHhfd0JsWnpNT0ZXQUdzXzRCMkUzYkExQTNHbWVEbnpzUFNxMHZlckpDQzQta25PV2tTRjRkR2NUMS1jS0MtYw?oc=5",
       "publishedAt": "2026-12-17T01:47:00.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -348,7 +456,7 @@
       "source": "인천일보",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfZnlrSlRvSVlET0kxUlJ2Q0pFUnpvVkNYNWwwLUF2NWdoNjZGb1ZBY243U1A1T3M0c2VRTDhpS3ExdFFjWlJaQmxuSzhmeEQxRUE5SGlNcWwtUGdYWXg0dV93Q0tESVJVdGJNMEFuLXk?oc=5",
       "publishedAt": "2026-12-16T08:58:00.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -375,7 +483,7 @@
       "source": "오피니언뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FekY0aXhRUWpIVFlCR1gwMTc3NnNUeXFJX3VIR0lHWEFhb2x6RHdnWkdmZ2I5d1dONXpxSFFJYzYwa1F6aTBJbS0wcjlZNE1UalItRTdIc3VzZldNV1ZfMXhwcF9sTHMyOWFnTmNIb25zdw?oc=5",
       "publishedAt": "2026-12-16T06:13:43.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -402,7 +510,7 @@
       "source": "바이오스펙테이터",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01eUV6VFExbHd5MUYxMzBHQ0RTcl9BYTRYNjU5U3FtNW9EdTJRZ1FwSnFBanlBaUZoSkxycFFXakxIQzdtMmFvcmJaMmpmUk5ENllJcXNKTQ?oc=5",
       "publishedAt": "2026-12-16T05:58:00.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -429,7 +537,7 @@
       "source": "메디코파마",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ucElDVE42MVlBU3B3TFJIMWJfUnl3d0VieVVIMVJmbWJzVUFiSXctU2RETVlwNUdXNlYyZFB3Y3dFaENIbjRYZ3ZiZ3dyOWtNVUVScGxnWEZDTzFUdXVNM2pSOTExakRweXNrUEpDQkw2dw?oc=5",
       "publishedAt": "2026-12-16T03:00:00.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
+      "collectedAt": "2026-12-22T14:43:39.232Z",
       "stockId": "celltrion",
       "stock": "셀트리온",
       "ticker": "068270",
@@ -441,114 +549,6 @@
         }
       ],
       "summary": "셀트리온 '앱토즈마' 美 수요 증가로 공급 제한…이탈리아 긴급 수입 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "1c540c7d97c19dbd",
-      "title": "[데스크 칼럼] 서정진의 셀트리온, 총수의 기업인가",
-      "source": "세이프타임즈",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnYXZOTlpWNnhtMjdrZy03RjlkYXEySVdnbG1NZE9wcFd1R0RycmxZQTI0cXFja2FveV9sQUhZV2hUNUZhemUxbm44bHpnSU5tYmE2b2cwamlfN1NvdmMzQXZ6WmFOR2RvX2t5SnVGSdIBc0FVX3lxTE9nUmpteVZMc0p3eVBnQ3R5U3dYbDJzcGtfWThEV2loYjdOZ2pyQVRDY3Y4WFhMWlVaSHJ1YTUxbnUyVTJyX0dLRnJOVkRmTTQ5NUdTUVNCa2xxWFQ2OGRESGlnXzRSN2VqRWdhTS11cHlJQlE?oc=5",
-      "publishedAt": "2026-12-16T01:22:05.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "[데스크 칼럼] 서정진의 셀트리온, 총수의 기업인가 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "b5feba7f41c12d06",
-      "title": "美 바이오시밀러 빗장 풀린다…K-바이오 수혜 기대",
-      "source": "비즈워치",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tTWh4X2FMbUxJQVRhSXljeEV5ekFQaXNVbC1PZ2ZlSEtzTk8wM1dyWVZUT2t0ZWVxTXBsQTU4OVJITWxWNU1UNHRIVUJ4SFRtRURwdzVqdHFqRjJPMG5jdHhmWGVBbUxqX0xmVlRPNA?oc=5",
-      "publishedAt": "2026-12-15T23:40:03.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "美 바이오시밀러 빗장 풀린다…K-바이오 수혜 기대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "df6cee86b2943357",
-      "title": "셀트리온, 자가면역질환 신약 비임상 결과 첫 공개…피하주사 개발 가능성 확인",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFOTcxUlptUEx3Y3NHOVNQbFdBWWNUVWNfb2c5eUJ1dUVLeUVWa3dMRVItT0FhTTdZRWNJeFBVbnY0ZHU3V3ZMNGlqVVJTQmFTblVZRW90eU9TZw?oc=5",
-      "publishedAt": "2026-12-15T23:28:55.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "셀트리온, 자가면역질환 신약 비임상 결과 첫 공개…피하주사 개발 가능성 확인 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "4c554ffc7474aebd",
-      "title": "셀트리온, 자가면역 신약 ‘CT-P77’ 비임상 결과 美 학회서 첫 공개",
-      "source": "팜이데일리",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iOFplMS05YXo1N2Z6cG4xOGhobkdMODVoeHZuVUhSTTM3TmFEbkRhd04tM3RVYnVKc3pUQy1qNnF6NEhxZFhxVTgxLUNXTXNmdXJNeWV5Y1RQWE1OX2I5NVpYNDZmZFNQeVR0UlB3?oc=5",
-      "publishedAt": "2026-12-15T23:05:34.000Z",
-      "collectedAt": "2026-12-22T03:37:53.392Z",
-      "stockId": "celltrion",
-      "stock": "셀트리온",
-      "ticker": "068270",
-      "relatedStocks": [
-        {
-          "id": "celltrion",
-          "name": "셀트리온",
-          "ticker": "068270"
-        }
-      ],
-      "summary": "셀트리온, 자가면역 신약 ‘CT-P77’ 비임상 결과 美 학회서 첫 공개 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
