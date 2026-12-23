@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:43:39.232Z",
+  "generatedAt": "2026-12-23T03:00:04.415Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,49 @@
     "name": "KB금융",
     "ticker": "105560"
   },
-  "dailyBrief": "오늘은 기술 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
+    "KB국민은행서 36억 금융사고…직원 업무상 배임",
     "KB금융, 오픈AI 손잡고 'AI 기반 보안' 강화",
-    "[포토] KB금융-오픈AI 협력 방안 논의",
-    "KB금융, 오픈AI와 그룹 차원 AI 전환·보안 강화 협력 논의"
+    "[포토] KB금융-오픈AI 협력 방안 논의"
   ],
   "articles": [
+    {
+      "id": "b8efe468bc0fe1fc",
+      "title": "KB국민은행서 36억 금융사고…직원 업무상 배임",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jN25RalBJck5qSC1sZzJRQWFNXzVhUEp6eVI2RDRuOWl6THAwd0NlSHFzUzFfTG9XcUEtTlhMekVIRndCbVUzRjZub0pBMGNFTTVia1FjTUkxcjQ2Q09Ec2ljamR1S2c?oc=5",
+      "publishedAt": "2026-12-22T12:20:00.000Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        }
+      ],
+      "summary": "KB국민은행서 36억 금융사고…직원 업무상 배임 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.47,
+        "confidence": 0.72,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "수사·소송"
+        ]
+      }
+    },
     {
       "id": "a3f2949fc285f5c0",
       "title": "KB금융, 오픈AI 손잡고 'AI 기반 보안' 강화",
       "source": "파이낸셜뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKRi03Nk5TbHZMNmltTVZQNGlJUFRYVENWOU10ZHVkLUVJWFVFQjlPVFRSdzctOTZkM09iOGVsNTJ6WndoYTY1Vm9mcWYtVEhHdWRZb2swY0Y2dw?oc=5",
       "publishedAt": "2026-12-22T09:22:00.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -47,7 +76,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yNmlYdDhNNnpnbnZCNEtoOWtXVDJ3ck9CcDJQQ1hSRDEzZUd6ZEVjZzFLMWdoLTliUkpOY0JoaXJtN18xaE1XcExSdGpiY3pMa21GMER6LUMwZw?oc=5",
       "publishedAt": "2026-12-22T08:48:02.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -71,10 +100,10 @@
     {
       "id": "d79b28f0aed05c84",
       "title": "KB금융, 오픈AI와 그룹 차원 AI 전환·보안 강화 협력 논의",
-      "source": "BBS불교방송",
+      "source": "BBS 불교방송",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15V0JRQ01FLWdTWU1heVVYMS1UVjhGNHk0M1ZxcjFUMUItWVA4U05ZaDFBcUUyUmJQQW9XakVmYzVZSUdnbWZ3aXVXM1phc0dzYlhVYmh2TnVGbkJyQlg0ajFDcGItOWo0dTdz?oc=5",
       "publishedAt": "2026-12-22T06:27:37.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -101,7 +130,7 @@
       "source": "PRESS9",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kVS04NE9SeFdRNFZlYXJtUlZKYlhobDFERTFZT3Y4blZ6MTAwUTdMWkZUY3NzRTJSZkZYUGc1M0tjaDFhLXVpYWhRbUk1Szh4cnRDUk9abktEYzVkN0x3cnBha29xQQ?oc=5",
       "publishedAt": "2026-12-22T05:06:20.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -128,7 +157,7 @@
       "source": "전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YY29iZTN3NTNJWlREMGhXTmJ6aUJxSHdwdWp5Z3B5M3g1bzR4UjRKeGo3WnVNZWJULTRUUHRKbUg2MndoZDF4WVZRWTVuTGdwLU10bGFsLUJYNkM1NzU5aGtYY3p6YkNIcHlQa1I4WQ?oc=5",
       "publishedAt": "2026-12-22T04:45:00.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -155,7 +184,7 @@
       "source": "지디넷코리아",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xVmJPeTBXNlRPMVJsV241Z0lfOWVTRVkwZjNNa19HOTBhQW5mS29ITFUzVXRpRFNCWC12b0plLXhjQnNVbktmVDFhSVVpV1JEZV9oTENB?oc=5",
       "publishedAt": "2026-12-22T01:31:02.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -177,12 +206,66 @@
       }
     },
     {
+      "id": "c20d82a486cf51eb",
+      "title": "KB금융, 오픈AI와 금융 AX 협력 확대…보안 특화 AI ‘데이브레이크’ 도입",
+      "source": "인공지능신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kSXdwVzdYeUpKeTFKUzJQU0c4cWNZS05yc0x4MENEdXlwM2VWQ3ZDSmo0MnRPS0YtaEV6aEI3SGdjVDhPYTFEbm5Nd1cxNmJJeVZhOUU3MmlZeHFSTDdJSHdVQWc4d0k?oc=5",
+      "publishedAt": "2026-12-22T00:56:56.000Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        }
+      ],
+      "summary": "KB금융, 오픈AI와 금융 AX 협력 확대…보안 특화 AI ‘데이브레이크’ 도입 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "e49191a5c39cc008",
+      "title": "[2026 증시 결산③] ‘예금’에 밀려 17兆 벌고도 금융지주 주가는 ‘울상’",
+      "source": "시사저널e",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YcXF4Z0hDMjljN2ktNzhBSFZMZ3ktZVRvckZEaHVHSnJtblBrUk10ek9TLVV5REJtcWxFRGUzdkt6TTFMVEs2eVg0OXowVk9EMDF1WDlKbUF0V0gzcVJxLUlNbVp6cFZYcUlZZ3RKLXNLd9IBdkFVX3lxTFAtdGlXZEsteTJ3M1NOVzVaRzJvdDhHRXZxbEJBZFVpbGFMcXU2ZlhMNFFkcUw1dzhBa3F3eWI3S2NZTWVobkFLNnk0dldsNVBKaVViNmstblNtOFFjYjFjUFA2ZkdHY3luOVlNTUF5cDU4OXRUSHc?oc=5",
+      "publishedAt": "2026-12-22T00:48:20.000Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        }
+      ],
+      "summary": "[2026 증시 결산③] ‘예금’에 밀려 17兆 벌고도 금융지주 주가는 ‘울상’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "46b07da4eacfc1ad",
       "title": "KB금융, 오픈AI와 AX·보안 협력 맞손…보안특화 모델 도입",
       "source": "이데일리",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ3Z4Wlo2NmxmTzNndEhpUE5taHNKdjRWeDlqNTJuOUtyMGhKZ04xSW9vZzl3NkU4NzlIUlZ3dW92bnd1YVgwS2NDeHQ0OVBBcFZuOXA2RGhfN29GUW14QkZ4bUNNRUcyODVwTjEyekpITmhkajA5aTJLRVcyd1Q4eA?oc=5",
       "publishedAt": "2026-12-22T00:00:04.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -209,7 +292,7 @@
       "source": "뉴스;트리",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5N0J5WVk5U2xsRXlzRGxaWUc4NFFQLUtTVDU2VGtRbURVdkFJNHdBY0RqMkRIc2JsbVBCa25NT3IyWDRCSXVRRmMxQnlkSEJ0MWlIdFpJTnF4ckMtVTVuM3N3?oc=5",
       "publishedAt": "2026-12-21T07:49:52.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -236,7 +319,7 @@
       "source": "뉴스퀘스트",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IaElTMXZUNkl6eE9hRVJRQjVWaGZub0QwblJ1N25NV0NsUkNLLTkwdXhfRVNYUzBNMjhfbWR4akU3QUVsSmJaWEN2R2JwcmpFOUVLNTZUR09uYV9xM0NROFhCbUVWb2tZcklhVko1QQ?oc=5",
       "publishedAt": "2026-12-21T06:50:13.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -263,7 +346,7 @@
       "source": "뉴스토마토",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVcWFmZEhEY216RzBZNUtxQXJrY1RTX3lBNGlPdmpqQTJhZlVpaml2MDN1dmFTUTVCbm9MNm43TmlGaF9ZM191eEtybjVsUm1rZl91NXdvTWJOT2dwX015Ug?oc=5",
       "publishedAt": "2026-12-21T05:55:25.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -290,12 +373,44 @@
       }
     },
     {
+      "id": "a919e2ddd6050bb3",
+      "title": "[2026 수첩을 덮으며] 역대급 실적에도 고개 숙인 금융권...AI 해킹·지배구조 개혁에 '격동의 1년'",
+      "source": "테크M",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pN1pmSG9jUE5pU0h5TjgtUzVUSmUxLThVenZSQ3pnV1dOQk90TkRRTXNodjViclh4bFA3OHNhRWlJNjNJNFNLOHZWVjluYm9wSTZZS0pYMk9URXdpa2t1MVhXTUY5QdIBakFVX3lxTE11bTVjUXpPX0lfbi1Obm9aWnFuTHZzWGtGZ3IxbzE5N0txVG9kMmo3a19mdWNwamZrX3NXZ2ZUSDFraWxBemp0eDhpSHFzazJaNFNZQldjZk9QOVNQWkh3clpxZlhoZ01TQ2c?oc=5",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "stockId": "kbfinancial",
+      "stock": "KB금융",
+      "ticker": "105560",
+      "relatedStocks": [
+        {
+          "id": "kbfinancial",
+          "name": "KB금융",
+          "ticker": "105560"
+        },
+        {
+          "id": "shinhan",
+          "name": "신한금융",
+          "ticker": "055550"
+        }
+      ],
+      "summary": "[2026 수첩을 덮으며] 역대급 실적에도 고개 숙인 금융권...AI 해킹·지배구조 개혁에 '격동의 1년' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "80dea929ebb6a322",
       "title": "실적도 주주환원도 강해졌다…KB금융, 은행주 판도 바꾸나",
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1haVl3QlhjRXVoTWtUUGNnNjd4UWxVSF9jcGpqbzdWLUZfQlQ0OWNQZXA3ZU1fLVFJRkRPM0Z0VGZsWkxrXzJkMFc4MUNUejMxRzlYNEJxVmpNMlU4STQ4SllRVUtjcFM2aFJzd2hvYXRzMjTSAXdBVV95cUxOR2FWa1VibzBGbk5hd1ZxQmVhSWVFM2FkNEtCeC1OczlBSzR5cGU3TTVzTzhqVFJ4dUVMM3FRckRuM29hY1JlUmZVVXduSnpZdGlWQVFlQWpBVEE1R1ZrYU1JYmZJdk5oRUYtQktHdHp5MExSd2U0OA?oc=5",
       "publishedAt": "2026-12-20T15:05:00.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -317,44 +432,12 @@
       }
     },
     {
-      "id": "48a2a3b8d87c9344",
-      "title": "[2026결산/금융] 이자장사 넘어 성장금융으로…금융지주, 체질개선 시험대",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JOTZaME90VlpUQllfemJpdzFWeXN0blEtUWk5UFlpVEtfTmR2RlZXQWFaQVVyZGtxdTJvVlV3cW1fVDNVdFlNVG4xUk5NZXd2YmN2NDJOUkhIMlNKZ0NNZVJmaTE?oc=5",
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        },
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
-        }
-      ],
-      "summary": "[2026결산/금융] 이자장사 넘어 성장금융으로…금융지주, 체질개선 시험대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "2a8cc479290e178e",
       "title": "[2026 4대금융 명암②] 역대급 실적 뒤 과징금 폭탄…4대 금융 내부통제 고삐 과제",
       "source": "뉴스저널리즘",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJQVU5QnUzNnBJNWxvM1FhM1pncVBudEJUSWZtakh1SVZ1RWpLa2xjMFktODQxckdzVGxTdGdwY1U1UjFkdkdIT1hUX3IxRWFTRWhfbjVBZDJmOVd5SE0zVTRqWmxoNG82SzZv?oc=5",
       "publishedAt": "2026-12-18T00:20:00.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -363,42 +446,10 @@
           "id": "kbfinancial",
           "name": "KB금융",
           "ticker": "105560"
-        },
-        {
-          "id": "shinhan",
-          "name": "신한금융",
-          "ticker": "055550"
         }
       ],
       "summary": "[2026 4대금융 명암②] 역대급 실적 뒤 과징금 폭탄…4대 금융 내부통제 고삐 과제 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "bbf4506a33ee4dda",
-      "title": "KB금융, AI 자산운용 전문가 이현경 KB자산운용 대표 후보로 발탁",
-      "source": "인공지능신문",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHU0tFeE12R2FfMXBNZllSYTZ5dXNvc1gzRXNxdnF6QUpqajM3M211ZVRQTUhmdm12elBWWVhFNUJPZS1qVGdNcDZLeGZEakZPei1DcWlSVXZNRVZ4M09lVHV3OFZFdjg?oc=5",
-      "publishedAt": "2026-12-17T12:31:32.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        }
-      ],
-      "summary": "KB금융, AI 자산운용 전문가 이현경 KB자산운용 대표 후보로 발탁 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -413,7 +464,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12TEdQZVdQVDhUX0E2RVhHM1BQY1IyRUppSFVzRmtCZlY2ckVFT1ZmMWpFZk5TRnA1Y1N2MVF5WnlTWW9rTm05ZE1JNkZaZw?oc=5",
       "publishedAt": "2026-12-17T09:59:29.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -440,7 +491,7 @@
       "source": "한양경제",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YbXVYSnhPZ0p1emduLWhicTdDTl9CelpKNHdadGlvNXQ4QUxuNW1XYnBENnRDY1haQ1ZVWXh5RnNmNUFOSXRxV3N3UFNxTURxNTQxTlV3YzRaYVlYWWJRMUpHWlRscVJRLUpTNGNCRGkwUQ?oc=5",
       "publishedAt": "2026-12-17T09:32:30.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -462,12 +513,12 @@
       }
     },
     {
-      "id": "1fa21e16614b0f0f",
-      "title": "KB금융, 역대 최대 실적 눈앞··· 주주환원율 60% 가시권",
-      "source": "그린포스트코리아",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vSHRLOGNZV3lNSklrbUd1Y3RjVmtScnVYTmlfcjRWVXZjbFF3WDg0MmhtSC1ZN19fUDB5U2dkVmF3SzZkMlZIVVlTbTFQR3VoX0N6MzhoRk1haVYyLXh3dlRTQUxtWHp5NXpaRTdjS0ZhTDltVXfSAXpBVV95cUxOcGxHTkRjTWd0eHNtZ2VqN3pLMDYtRXBGbDdwYTc3RTlyNDYtV3l2dHAzNkpvaTF6TWlZaXNwdjIwQmZ3MzdCdnBFNWpxYzJlMUhVbUVIek9zaVVMZVhYQTdEM2V3ckhRa2d3ZklCSmp2QlZ5X0dJY3V6QQ?oc=5",
-      "publishedAt": "2026-12-17T09:04:09.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "id": "0a8778ae99ea4058",
+      "title": "키움증권, KB금융 주주환원율 60% 가시권…역대 최대 실적 전망",
+      "source": "https://www.ppss.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEU3JtbmxINWtOSDlsQUs1NFhJeUExUzlRNWNSVndQeXk3aUpFa09KcWVHWmZ1VVdMcFVGTm9weGpsQ0FDcmV5ZXdrUS1rb1BaNks0WmZXaVlqYlQ0ZHo1RDNmNnk?oc=5",
+      "publishedAt": "2026-12-17T06:30:31.000Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -478,7 +529,7 @@
           "ticker": "105560"
         }
       ],
-      "summary": "KB금융, 역대 최대 실적 눈앞··· 주주환원율 60% 가시권 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "키움증권, KB금융 주주환원율 60% 가시권…역대 최대 실적 전망 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "실적",
       "sentiment": {
         "label": "positive",
@@ -496,7 +547,7 @@
       "source": "조세일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TdEZPLWN2MGtmbVZiY2p0Mm1ZSEJ6TTZpeVdaMTdzaWQ2dk12eTgycks2akhlbVFuVnVoMGZtTjlFUy1uYkVOaDlIRHBTZDVZbFVFOVQ0dkRGX0ZOUHVzSENQZnZ6RUpLNXRkNnRkdw?oc=5",
       "publishedAt": "2026-12-17T06:21:25.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
+      "collectedAt": "2026-12-23T03:00:04.415Z",
       "stockId": "kbfinancial",
       "stock": "KB금융",
       "ticker": "105560",
@@ -517,62 +568,6 @@
         "negativeTerms": [
           "급락"
         ]
-      }
-    },
-    {
-      "id": "3b0496c22d26cee0",
-      "title": "ROE 11%·주주환원 60%…KB금융, 최대 실적 눈앞",
-      "source": "데일리머니",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Rdy12aEwxcXkzWWtvSG5mM2xwM05FbkptMXZHaDhhUVNveVNSRDZ4QkVESGEyb1l3MHpCOVFOVmpMaldVTU1DSldaWW54NkZld0t1NnlhenI4MHdZRDloSVN3Umhab3E0a3hnbVpPNzlDZlZPSmfSAXZBVV95cUxOUXctdmhMMXF5M1lrb0huZjNscDNORW5KbTF2R2g4YVFTb3lTUkQ2eEJFREhhMm9ZdzB6QjlRTlZqTGpXVU1NQ0pXWllueDZGZXdLdTZ5YXpyODB3WUQ5aElTd1JoWm9xNGt4Z21aTzc5Q2ZWT0pn?oc=5",
-      "publishedAt": "2026-12-17T03:57:02.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        }
-      ],
-      "summary": "ROE 11%·주주환원 60%…KB금융, 최대 실적 눈앞 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "b26e075777729e77",
-      "title": "키움증권 \"KB금융, 사상 최대 실적 경신·주주환원율 60% 선도 전망\"",
-      "source": "타임뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01b01FWlBUX3RVeU44M0pDYmdRVzFpMVZPQ1NfVUxvLWF5U2ZLS2xZR3lBRDJHUXBqQ3MzOHN1aWFzWG8yV2Q2alk4elRXb0N5bUJvTQ?oc=5",
-      "publishedAt": "2026-12-16T23:50:16.000Z",
-      "collectedAt": "2026-12-22T14:43:39.232Z",
-      "stockId": "kbfinancial",
-      "stock": "KB금융",
-      "ticker": "105560",
-      "relatedStocks": [
-        {
-          "id": "kbfinancial",
-          "name": "KB금융",
-          "ticker": "105560"
-        }
-      ],
-      "summary": "키움증권 \"KB금융, 사상 최대 실적 경신·주주환원율 60% 선도 전망\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.35,
-        "confidence": 0.66,
-        "positiveTerms": [
-          "성과"
-        ],
-        "negativeTerms": []
       }
     }
   ]
