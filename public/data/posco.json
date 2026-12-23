@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:00:04.415Z",
+  "generatedAt": "2026-12-23T09:42:12.467Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -9,18 +9,74 @@
   },
   "dailyBrief": "오늘은 기업 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "POSCO홀딩스 27만3500원…호주 리튬 합작법인 지분 30% 취득 완료",
-    "POSCO홀딩스 1%대 상승…포스코 그룹주 대체로 강보합",
-    "최근 5거래일 POSCO홀딩스 주가 상승 전환"
+    "포스코홀딩스, 장인화 연임 심사에 ‘소통능력’ 평가…정작 노동자 목소리는 어디에",
+    "50만원 찍었던 포스코홀딩스⋯주가 반등의 열쇠는 '리튬값' [찐코노미]",
+    "POSCO홀딩스 27만3500원…호주 리튬 합작법인 지분 30% 취득 완료"
   ],
   "articles": [
+    {
+      "id": "81a80f73dd8c86b1",
+      "title": "포스코홀딩스, 장인화 연임 심사에 ‘소통능력’ 평가…정작 노동자 목소리는 어디에",
+      "source": "뉴스필드",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxObzI5QXJ1Yzl2Z0tpajNIR3hRRDJrZlBxVDhfOGRWM1ZmTmpWMjYyZURoUUpBR0FXSGplajQ1aDFaaVVoYjEtNzNNdUpUTFRlRDliOXRJYXFpeEVNVGp2ekIyMG56RUpMTE13YjFVWmxHZTNJalRjYVJXQTZlNkhOYWxtSXU2QU9xdkI3NHBRRThJZ0cxMlZXS1loOEluT0ZBWEVhRlBIWkRVQ0tqektsZnVCQmY0MUJEd1FuWnBuc3pzQVp1NFdBdWVZZWF6Q2xoYW5FUzNiZ1VCVGExYW5jV1JWaGl0LVgyTE5PV3pQOGlYQjk4Wm1vWElHS0lFYmhPMzR6UGRpZmo3OFFpLWdkX2x4TTFuNUtFdDN1Vnl0a2ZkLVFNUnRuUlREZVlkT09hQnc?oc=5",
+      "publishedAt": "2026-12-22T05:25:42.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코홀딩스, 장인화 연임 심사에 ‘소통능력’ 평가…정작 노동자 목소리는 어디에 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "113ee7bb49250b3a",
+      "title": "50만원 찍었던 포스코홀딩스⋯주가 반등의 열쇠는 '리튬값' [찐코노미]",
+      "source": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrclAtT0VCeEJMaEJMOUJaRXJ1dHFTTFhoQ0tDTExhdm11c0l0NFhpR1pzeUZCUmRVV0tKd0p3MG9meW5DUGlhVHNUY3FpSDNiWU5IRQ?oc=5",
+      "publishedAt": "2026-12-22T00:25:00.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "50만원 찍었던 포스코홀딩스⋯주가 반등의 열쇠는 '리튬값' [찐코노미] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "반등"
+        ],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "543d487220f473f8",
       "title": "POSCO홀딩스 27만3500원…호주 리튬 합작법인 지분 30% 취득 완료",
       "source": "잡포스트",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWR09VVnllZmdjTTdoWEQ4ZEh0Y3R4Q2hjOHlsZzM0MVdFcWd0QXctSE9Vd3NER2UyUjlBb20wVG1oX1o2MzZILUxJeVI0ZTdfU2RWdUk2NjU2RDVGS1lkMGVpTThDaFNoSzN5SVZB0gFyQVVfeXFMT0JuaXZUYU9FcTV1TDBaTmtxcFBTaElHUU1lb3JzcDNoeWhtc2lDX24wSFZCYTVJRmdTV1JFbHJ4eXZzNVJKeHBtSjRfeDRhcTNiWDh3T3dnc25wRlFRZXZaTTNCeF9oS1lIcTU0NU4yazR3?oc=5",
       "publishedAt": "2026-12-21T05:28:43.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -47,7 +103,7 @@
       "source": "CBC뉴스",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tYkxnZmFHRlJZOWtqMTBUWklDa2hTSzNVWW5ZSS1pelhBTWdMakFaMGE5NDVnSTEtOFJjakVQaU54OGFuc0ZrV25fZy1TeXBrRy1DTWQybG9fZDYxc2Z2ZnRKWWs5Q1Nt?oc=5",
       "publishedAt": "2026-12-20T03:10:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -69,12 +125,39 @@
       }
     },
     {
+      "id": "2a92a5e3501f5d01",
+      "title": "포스코그룹, 연말 이웃사랑 성금 100억 기탁...세상에 나눔의 가치를 더하다 > 뉴스",
+      "source": "더코리아",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56R1BpTU0yRWlDWVUyZkFYVUI2YUx1SjNIN0V2NW04SVRPUVBGU2pvSlc0M04xTTQ3cmdYVXNLR1ZsbzFxT0prdmxNdw?oc=5",
+      "publishedAt": "2026-12-19T05:18:37.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코그룹, 연말 이웃사랑 성금 100억 기탁...세상에 나눔의 가치를 더하다 > 뉴스 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "d2ade15462f98b2c",
       "title": "최근 5거래일 POSCO홀딩스 주가 상승 전환",
       "source": "중앙이코노미뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SUDhzWjRyRzRQdGVpbHpYMk9mN3pJZWdFZURWeFpiZ1JFMGVjSGZUUFFPZHlPVmZmZEpHUFMxYlotQ0VYNXRYSjBWSHJIc3AyVXBNQUt0cTRZd3E0TEsxQlJTVEtfTGQ1Z2tmdXpsQmRMUQ?oc=5",
       "publishedAt": "2026-12-19T02:54:46.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -103,7 +186,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DMUR0SHFQaG5ib1RLaEFlY3RzSlJqaUczNmRkdm52Q2RoRkF4X09URGRCa0JEaTJjWGxXaV9qODItelY5Tk9DQW16MFFpYVR5dXB2ak1yLWFsYlQwdVRlTXhtdTFwSEtKM3FRNkNGTVZWck3SAXdBVV95cUxQTUtOb3hvT3I3eTM5aVpaaF9CNXNQX0NEWlVxMTFGRml1bVRKVjgtcUNPVzlCM0RXbk1XUnQ4NUU1WXJCTzdjN0FUV3loMC1oWGRMRzl3d09uRjlDdFBzLWVVNzhfVUFJQ0ZvcUVMR1BoX1VFVi1DRQ?oc=5",
       "publishedAt": "2026-12-18T05:57:18.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -130,12 +213,12 @@
       }
     },
     {
-      "id": "c39b06b37d5655e0",
-      "title": "포스코홀딩스, 차기 회장 선임 절차 착수… 장인화 연임 도전 공식화",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQmw5X0hORmZqalNkai13U1plY25icnFRaDZwc21wY3JxUjdWMy1Qc1NRbDdUeTk0ZDVfQXJPVHo0WlgtbldDczBmZzJNQXlBVjM4bW9OTHpoSlA0LURGSEVNYVZUbXE2b05pOXdTbTNvdjZVZGZPZmc1ZkRKZWMzY2FmcFXSAZgBQVVfeXFMTThhSVJUZ19faUMwM1A1bmJZVmJQQ0wxcW9tVU01ZVlCaV95VDl0RU8wS1U4U1o4QVRkeTRZMGVtSU9PRUNJYzd2bV9xT3lDVmMxX0hsLVVnUFZxdUJYMFdDNlRFeEdLR0t0ckhFeUZOYjhUanNLdENMM1NHUzMtSUpMbmJ6dWFFSURIY1ZGM3Q3NXF1WlR1QjM?oc=5",
-      "publishedAt": "2026-12-17T05:11:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "id": "7a8d054291f7a422",
+      "title": "장인화 포스코홀딩스 회장, 연임 도전 공식화",
+      "source": "CEO저널",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvaU1VU3hKZFl4ZVhybmpvMm5BOUxnWHVLOUJxNHZNblczMDRGN2ZzcFhnTlJlWnlaYnhsaEs4aHNBRGdEU2tqRXJsWjRQaTFEVWxLSDh5bnRHWktEWHNNREc2RHZRYknSAWtBVV95cUxNc1FhOTlTVktQWTlHY183eW96YnN2RTViZjJzNmdKM1RZZWhIVEZJN3cyaGs1cjdmaUR4NVlEYVBRQWRKSGx4T2xiUnVaSVh3OV80UjBZREJ1dGZrY04xcVhLRUl5MHR6NHBlVQ?oc=5",
+      "publishedAt": "2026-12-17T07:26:33.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -146,8 +229,89 @@
           "ticker": "005490"
         }
       ],
-      "summary": "포스코홀딩스, 차기 회장 선임 절차 착수… 장인화 연임 도전 공식화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "장인화 포스코홀딩스 회장, 연임 도전 공식화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "4f5427719f38be69",
+      "title": "장인화 포스코그룹 회장, 내년 3월 연임 도전 공식화…포스코홀딩스 차기 회장 선임 절차 착수",
+      "source": "매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WcC1VNGRGd2dCV0dzLTNrRkdSMzgtbGltcXMzVGlNYVNJc2d1REJIaDhZd1Z3d3Uxc1FQMURHRlF2SU04eUlvRHR5VURZNV9wbE9icmZkMEtzMlRmcnFueWVB?oc=5",
+      "publishedAt": "2026-12-17T05:36:47.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "장인화 포스코그룹 회장, 내년 3월 연임 도전 공식화…포스코홀딩스 차기 회장 선임 절차 착수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "e98051bb0c95edc8",
+      "title": "포스코홀딩스, 차기 회장 선임 절차 개시… 회추위 위원장에 유진녕 의장",
+      "source": "경북신문",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54cVRkZFp2dkJVV0Roc21CeFVxV1l4Z0VTdWh3dzV6ZXVBenIwbHRBQnlCMTlyT2pCRF9HaFFRNnQtWENCZ0NIdFJGQXNERzJQN21FMVN3ZzY?oc=5",
+      "publishedAt": "2026-12-17T05:32:00.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코홀딩스, 차기 회장 선임 절차 개시… 회추위 위원장에 유진녕 의장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "d9fbb035de68b717",
+      "title": "포스코홀딩스 회추위 출범…장인화 회장도 원점 심사",
+      "source": "자본시장뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzZWx6emZidnJGd1RKaGVLYkJyVTB2X3NjSHNwaEtuNGlNUVEzcGhGejhualBvNTdPb2Rpelk5ZnZJeDg3aUxHNWdJWlcxMi1mN3R0b1lyeHcxT3hITEEtRGZQMkVLZzVD?oc=5",
+      "publishedAt": "2026-12-17T01:30:00.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코홀딩스 회추위 출범…장인화 회장도 원점 심사 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -162,7 +326,7 @@
       "source": "알파경제",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tdGdOTTJOWmRRbXRzVDE0MENoSGZ3aDFDa1Ztd1FmeHhBSGphRHROWURfZUtOdWlYZjdxSmMwdEs4c0xKdTkyR3NjcXZUT2hTaE9aSEdiY2x0QzBvdlN1bmM1TDQtZFMtNmhxcGtB?oc=5",
       "publishedAt": "2026-12-17T00:35:39.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -186,12 +350,39 @@
       }
     },
     {
+      "id": "a33655272fc01ec6",
+      "title": "포스코홀딩스 회추위, 차기 회장 선임 개시 ... '포스코型 新지배구조' 기준 적용",
+      "source": "파이낸셜신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JYkFqclZ4VllVWktSbV91ZWRWcFR1bkVjS21EQVYzMmRsOEh3Rm5HLXBIN0E4NnFDSURSZUpybnBGRXJ1TTdSbklrYUVjVWZHWkFMREhRWTFrQzB3RVVnTEFRbnBMLVZQSk5V?oc=5",
+      "publishedAt": "2026-12-17T00:32:00.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코홀딩스 회추위, 차기 회장 선임 개시 ... '포스코型 新지배구조' 기준 적용 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "94e09398398ea5bf",
       "title": "포스코홀딩스, 내수 지켜도 수출길 막혔다…리튬도 가격 부담",
       "source": "파이낸셜뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9weVlpb1Y1T0VJTVh3MlhUUDIwWWxDQlg0QXlqZmlnUU5NZlRjRVNtT2pWNmE2MGNEbnFGMmVQQ2dpYkdUVXF3VXRpeS11SUcxZ3M0bWZhY1dBZw?oc=5",
       "publishedAt": "2026-12-16T23:40:40.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -218,7 +409,7 @@
       "source": "PRESS9",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ib1hhRC0zT25RSE50ZElkYnZzY0toOXl1OFd3bGswSmZFYm8xYTR5N0JWRllaQ0V5Qm9yWU5iVjdlUW12ZXd1LTJ0X2NhYktoZHFaY2lKbGVHbFhBUzVnWXY0R3RsUQ?oc=5",
       "publishedAt": "2026-12-16T23:35:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -240,12 +431,39 @@
       }
     },
     {
+      "id": "0b5912cb28ca0a5c",
+      "title": "포스코홀딩스 차기 회장 인선 착수…'연임 우선심사' 없는 첫 시험대",
+      "source": "뉴시안",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCZ0FYbnNKd2JNSHJNZ256TkJKV2V4OWF3Wkc2VHFzbkdZc0NxeHFYcTJwdG9BdWZ1cC1QM0Z4Skk3aklQc29CZ3Znc3doaEh6Wi1GRWtaUHlkOEJURldzSnRjUHRfTjRKd2RmbA?oc=5",
+      "publishedAt": "2026-12-16T23:05:21.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코홀딩스 차기 회장 인선 착수…'연임 우선심사' 없는 첫 시험대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "cffd3996358d4c0f",
       "title": "포스코홀딩스, 차기 회장 선임 절차 개시…장인화 현 회장도 동등 조건",
       "source": "서울경제TV",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YS3NDejZ2ckg3YlRSTE9Ud2FrVzRnVGRXTHp5QlB1MThpOG9pbExTRG5INWdBdE9xblRrTXJsa0FiUU5EUjhuZzhnd3ExS0xRUDZLaTROb1F3dkNlZ3pxbVBCX1I?oc=5",
       "publishedAt": "2026-12-16T12:44:53.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -267,12 +485,39 @@
       }
     },
     {
+      "id": "b001da8c14b90752",
+      "title": "포스코홀딩스, 차기 회장 선임 절차 착수",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rRzAteDJCQXFmUmRxb2tsQjRwanpqNFRmQUNVdGFyc0ZfUG5Oa3huV295V1Z5Y0JSZUJLaWRMYnpIemRwN2tvZklQYXp1UlFBR2hncUZBbUF1OWdoX0VjeXVHR3poUQ?oc=5",
+      "publishedAt": "2026-12-16T10:27:24.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코홀딩스, 차기 회장 선임 절차 착수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "4697b0b8b0bd1cfe",
       "title": "포스코홀딩스 회장후보추천위, 차기 회장 선임 절차 개시",
       "source": "www.hidomin.com",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzanZUd2VCQ0lWRVJIaUg2Y2Fya0ZoYzZQR1ptZVJ3ZUFUQ0dVenFoT1JLY1IzWDBuNlN6aVJaU192aFYtVTZuWk5DQ2pBYmI5dEZnZUVDWUFxVjd1T0hPSDNFRXJmaG5qaHc?oc=5",
       "publishedAt": "2026-12-16T10:10:03.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -284,168 +529,6 @@
         }
       ],
       "summary": "포스코홀딩스 회장후보추천위, 차기 회장 선임 절차 개시 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "69f5d7dedda56ddb",
-      "title": "포스코홀딩스, 차기 회장 선임 위한 '회추위' 가동…장인화 회장 연임 도전 시사",
-      "source": "조세금융신문",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hQk9kUWFyUGJIa2YwWUJFOS1iWDd3SXpwWTZ4WkZ6VFRmb1AwcWFFWGpRY1FIVElvODNHT3ZJYzh5OTVXaG5qYkRseFlIMFVja0hJbjgtWWtpcHMwV2wzUDg3VQ?oc=5",
-      "publishedAt": "2026-12-16T09:29:43.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 차기 회장 선임 위한 '회추위' 가동…장인화 회장 연임 도전 시사 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5105bdd30e6f57b2",
-      "title": "포스코홀딩스, 차기 회장 인선 착수… 장인화 회장 연임 도전",
-      "source": "대한경제",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrY2lmdWxkT3VmSlFoNkI1cjh5R1FlWlhnSWpiRE9yS3ZhMVhGUkFudnlyd001SkZjbzkxVDgwdVJDd0tGdzFGR09FR3BXcUhNVTJPZFFqVXlCanhvVmVtaWFKRUJrT0tGZGRYWEo2VkVncTQ?oc=5",
-      "publishedAt": "2026-12-16T08:56:52.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 차기 회장 인선 착수… 장인화 회장 연임 도전 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "c67334b60d2f8881",
-      "title": "포스코홀딩스, 차기 회장 선임 절차 공식 개시…‘신지배구조’ 기준 적용",
-      "source": "경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvdTVuMWFubU9yRWRyNnB2OERidTBkdkYwRk01VDVFZEM3UXpOcVlSVFNjNFNiWlJObXU1d251c0F0bWQxX1dfczQ0ZTNZR0hTS25nbnBoQTE5Zw?oc=5",
-      "publishedAt": "2026-12-16T08:42:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 차기 회장 선임 절차 공식 개시…‘신지배구조’ 기준 적용 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "212d7e10b5a76e9f",
-      "title": "포스코홀딩스 회추위, 차기 회장 선임 절차 개시…장인화 회장 연임 도전",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtVFlYMEJ0YWRNVHNPMjQ4MUNCSDZ1RTNIelFlZW5NcVVsSUdHY3g1eFZCbWpVTnBtRVM1S2hjTjFBV1hNUDJRY2VaSTNQQQ?oc=5",
-      "publishedAt": "2026-12-16T08:27:06.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스 회추위, 차기 회장 선임 절차 개시…장인화 회장 연임 도전 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "9456cdc6bf21be0c",
-      "title": "포스코홀딩스, 차기 회장 선임 개시…장인화 회장, 내·외부 후보와 동등 심사",
-      "source": "매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DeXRMa0tYSjJyVDZ3T1l1d0hsYzJuS05vRlNVUmpMb184UTdwR0JHejVHY1BSMVE3X2g2c2ZjUHRBQ0YyTklSLWJsMzhwOGJ2Z0xTdmtKa0FSM2RFUXdROGN1aGc?oc=5",
-      "publishedAt": "2026-12-16T08:10:17.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스, 차기 회장 선임 개시…장인화 회장, 내·외부 후보와 동등 심사 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "88a2343f15081d4a",
-      "title": "장인화 포스코 회장, 연임 도전…차기 회장 선임 절차 돌입",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pQWhieHRYQWRsVUR3QzdoOEU3WGNabVctRkxWX0F3RmxUR2dPUGZkNE1RWllFTWNZaWRIanlaOXpKaWxMTG5WcXpZY096dnJGRmR5NVBnOEN3Smxh?oc=5",
-      "publishedAt": "2026-12-16T08:10:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "장인화 포스코 회장, 연임 도전…차기 회장 선임 절차 돌입 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",

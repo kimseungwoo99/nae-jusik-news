@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:00:04.415Z",
+  "generatedAt": "2026-12-23T09:42:12.467Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,128 @@
     "name": "한국전력",
     "ticker": "015760"
   },
-  "dailyBrief": "오늘은 기업 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기술 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "한전 해킹에 군사시설 보안 자료까지 털렸다…확인된 문서만 400여 건",
-    "[단독] 한전 해킹에 ‘비공개 군사자료’ 무더기 유출…“안보 위협 가능성”",
-    "한국전력기술, 원전 도면 읽고 발전소 입지 찾는 AI 발굴"
+    "수자원공사·LH·한국전력, 감사 협력·공공건설 상생·위성 안전기술 확산",
+    "SK텔링크, 한전 전력연구원과 스타링크 기반 안전관제 사업 추진",
+    "한전 품었던 나주, 에너지기관 2차 이전…'에너지수도 속도↑'[공공기관 이전]"
   ],
   "articles": [
+    {
+      "id": "356da67bd6a88e93",
+      "title": "수자원공사·LH·한국전력, 감사 협력·공공건설 상생·위성 안전기술 확산",
+      "source": "라이센스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WVVhmY21wSmFCdkdiZVNXLWQ0YmdDMDJjelhuUUFSLWZIRk5kWC1ZT3ltd05FeXRjZDE5QVdPdUpoMnZLZXpRUExEQlFxSTlNMUdjZTNFUUxsOEpnZmVvZVVQQ0UwMm1zNnVn?oc=5",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "수자원공사·LH·한국전력, 감사 협력·공공건설 상생·위성 안전기술 확산 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "521687ff361e3d79",
+      "title": "SK텔링크, 한전 전력연구원과 스타링크 기반 안전관제 사업 추진",
+      "source": "정보통신신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sUUE1NWNlZ1gyZl9sUFZ4LTQ2ZXQ5UU9zZFpoTUx1ekJ1Q0dVTE00MEQzQ1VUSnhIY05abjlEcjdxek5NcEVSNDU0RHR5eWxqQzhCMjJqMldadE5zX29td0owY1hvdlE40gFsQVVfeXFMUFpUdnFqTFc1Vmh6Yjg1OERRa2t5Q190ZXJwMU1ZS1c3cDhwdmZQWlZ6Wi1Jb2xyUXFlQ002Qk02cUoyLWhCOHRHT3F1WHhPajlWREdibFh1VE9ic2JrOThxdFRTUVRCcXBRQ3BK?oc=5",
+      "publishedAt": "2026-12-23T05:14:52.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "SK텔링크, 한전 전력연구원과 스타링크 기반 안전관제 사업 추진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "d9a445b65d420077",
+      "title": "한전 품었던 나주, 에너지기관 2차 이전…'에너지수도 속도↑'[공공기관 이전]",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JOVRiT0huWk12OC1KQU5hdTM1bnJ0RGVGR3V1dnNjbFpmaEFJSy14VjJQSGlFQnI5QTZfUkdpTDNIVlFwZDc5Rms0bjZGYlpTUUhEekV1eS1GSWF6ekVnQtIBeEFVX3lxTE81QTlGQnB1NW51bE9xbFhFR0I2aGJQU3JpSDdocUMwUHpnR2trVXhURGFCU2VWMmNwSENyaTViWV9QS2lvN244ZGxVWGJYelhSMVViM09ZUDdRVjNJNnBXbzVuVGQ2a1hRaUNUN0JsQXVtX2ZIc09uYg?oc=5",
+      "publishedAt": "2026-12-23T01:48:31.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "한전 품었던 나주, 에너지기관 2차 이전…'에너지수도 속도↑'[공공기관 이전] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "34236ac3b8dd2f55",
+      "title": "한국전력기술, AI·데이터 기반 엔지니어링 혁신 가속화 한다",
+      "source": "에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKdDF4RFUxZEdtYl94Yk5lYlVTbkNqNmZRTmo5d1VBU0p5MzFqS2xJU2lyVC1OaFRTblI2eDB6bjhmSlhmX0lpdjZoS3lrYURqdmN2UFZndmJVeTRBU1pZYXdINFo1cGtOVjBySlNydVlEQQ?oc=5",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "한국전력기술, AI·데이터 기반 엔지니어링 혁신 가속화 한다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "d4c6d6f9df19e536",
       "title": "한전 해킹에 군사시설 보안 자료까지 털렸다…확인된 문서만 400여 건",
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yWFQ4bmRzMnVDdVA5SUF0SlIzaDl6T1l5MGxjUExkc29iZ1dfQUlfWFVMWXZZcEx2OFlJZkhfZDJkdDlCN214STVKdGtqVUhWR1lkVQ?oc=5",
       "publishedAt": "2026-12-22T13:44:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -47,7 +155,7 @@
       "source": "KBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nNE8zaHd6Y3p4aG04MFlDSXhKdWhmMWhiOVQ4eHRnQ0QtbnJrblFwN0JLc25tNFdhYzdDNXRlbUQ0R09GTXZEN2l0MmZHZlN2M3pLQ21hMEdHSjA?oc=5",
       "publishedAt": "2026-12-22T12:15:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -74,7 +182,7 @@
       "source": "전기신문",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLeW5va0dWOFNBa1k3SVNhdnlxZl9RN3RMb1Z1VUN6RnBXSy14VWtCRHBUWmp1WS13Mk5Qdzk1SFloZnI0cFl5bGZSOGRtLXgzQWR5MkZXNktHajhOU25HUU9wb20xa1J1Wks1VdIBcEFVX3lxTE1uZk1admdteTZ0QlNRZ25ZbXdFYklQRnc4cVJiT09JUmRuaHE5S01Qd2J5ZW1iemVwYUZRTkdTLXlnblFuWEZtYlRkRF8wd2FQUk5xWmVNeDk2SG1UOXU5Sk8tMlpTaWpEWTYxOGNMcC0?oc=5",
       "publishedAt": "2026-12-22T12:09:50.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -96,12 +204,39 @@
       }
     },
     {
+      "id": "ffc9062766159c62",
+      "title": "[단독] 한전 해킹에 ‘비공개 군사 자료’ 400여 건 탈취…부대 도면 포함",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wTm1aY2poLWJianFQN1dwYzNnZ3IzbEZITWhWcGs5WWpEYUdzd2otLUJpWTFPclJHZHFPcmFvQXF1MG1Wd2hhZGtKbGFLd180Qm5aYTVLTXRWMlk?oc=5",
+      "publishedAt": "2026-12-22T10:08:00.000Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
+      "stockId": "kepco",
+      "stock": "한국전력",
+      "ticker": "015760",
+      "relatedStocks": [
+        {
+          "id": "kepco",
+          "name": "한국전력",
+          "ticker": "015760"
+        }
+      ],
+      "summary": "[단독] 한전 해킹에 ‘비공개 군사 자료’ 400여 건 탈취…부대 도면 포함 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "7bbb36c3e6331cfc",
       "title": "한국전력기술, 원전 설계도 읽는 AI 개발 나섰다",
       "source": "에너지안전신문",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oNUVxV1BXWnpJc0IwV3dFYTlOakFXXzgwSWRHNVBMVldyVlFTanNMZzZfdGdaa1RuX2FBYTlRSGJwRkx4Z0x5X2s5dHJtbGVJcWZJTzFfNVJQTmF6a1NBVHRlaHg?oc=5",
       "publishedAt": "2026-12-22T09:19:21.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -123,66 +258,12 @@
       }
     },
     {
-      "id": "d288264d631dbf2e",
-      "title": "한국전력·한전KDN, 안전관리 2년 연속 최고 등급과 ESG 4년 연속 AA 달성",
-      "source": "라이센스뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tR2ljdk5ZUWJQRnlObUg5dnlCcDBwRkFEREp1S1ZYYzYwZ3I2ZFdCcVNlQjdXNUpyODZyWWRsRHBCMzZVN0t5Z0t3NkRwREt3VWU4X1VkT3RnWl9kTUE1UWRMVEtoSEdneWJR?oc=5",
-      "publishedAt": "2026-12-22T08:33:53.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "한국전력·한전KDN, 안전관리 2년 연속 최고 등급과 ESG 4년 연속 AA 달성 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5845dfd32e4bf26a",
-      "title": "경복대 산업안전보건학과 한국전력 경기본부와 안전보건 업무협약.. 전력산업 안전관리 역량 강화",
-      "source": "베리타스알파",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKOGdLaDFrNWZPQi1Obmo0SGNYT3hBOHF2dDN6ckQ2UGhEVWtrNUFHcXV1cEkxem1jdlpkdFYxVm5kUXZFaVh0R01iNlhEU1ZqQ0pzN2VBMTREdkNWVjUybnQyRm5tRTkxUVBLVg?oc=5",
-      "publishedAt": "2026-12-22T07:59:07.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "경복대 산업안전보건학과 한국전력 경기본부와 안전보건 업무협약.. 전력산업 안전관리 역량 강화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "ded219b9be5c26f7",
       "title": "김동철의 한국전력, 3년 연속 사망사고 '0'…국토부 안전관리 평가 '매우 우수'",
       "source": "팍스경제TV",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2c2YxY0Z0VE1VQVRpeGtJbi11cWlZSUtBTkc4VXo5VjlIZFNmMldDV0psNnAyX01zVDhlaExwaWZSaEZSVjlMUzRkZ3IyelFPQlRjbG9FOUtJNzdjVF9iZFhJdWRtTXpT?oc=5",
       "publishedAt": "2026-12-22T06:13:56.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -204,39 +285,12 @@
       }
     },
     {
-      "id": "57ad7e34126958b6",
-      "title": "산업 지역별 전기료·LMP 내년 4월 도입…한전 재무대책 상반기 발표",
-      "source": "기후에너지데이터뱅크",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fckhpWEtFUFlsUXZjYU41Zm5ZQ3ZaN1l4WW9CUG5UUGQ1V1FVRHM2dC05Y2lBQlhsWWUxYW1XaUlaU0pma2M4TktnWVlaWUZjN0xveUwzS1dnYjdRTEE?oc=5",
-      "publishedAt": "2026-12-22T06:10:03.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "산업 지역별 전기료·LMP 내년 4월 도입…한전 재무대책 상반기 발표 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "7680653c87ade1c3",
       "title": "한전 해킹에…삼성·LG 스마트홈 이용자도 전력 사용량 '깜깜'",
       "source": "www.ebn.co.kr",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZN2x2ai1IZzZsTG1za05GdGZ5SUw5RUl2b0lINF9UOVBBVjNneFhORHpsYklDd0hGY0hIbThpNXdQYnh0cW1kVC1FSWNyTGVvTGZ5SXAyOTE4a1ZPVXFPSnZvcWY5VnFx?oc=5",
       "publishedAt": "2026-12-22T04:49:02.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -263,7 +317,7 @@
       "source": "웰페어뉴스",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qOWlabmdfR1VqbW9WaTZjNDdhMXhreTdid3VrVDV0VVVaUFE1bkRtTXZaZ0JtR2FVc2ExYVhpdjBjN3pGS2s0MnFUS2FfYWUzWWR4bWhlelRZblctcnIxMzZaQzRIS0RnMUZqRXQ0SQ?oc=5",
       "publishedAt": "2026-12-22T04:37:42.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -290,7 +344,7 @@
       "source": "서울뉴스통신",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nYzhOc3JhY0puNU5Hdldjb1djVTUxdEMzMmozVWpJeXEtZEVaMmRrQmJwMkhUVC1pQ1ZjMnlWOHpVanRZNFg2M1Y4d1NTa2FLeDlGZ1VDWWFTNGtWLWREZUlMSUNwWG9SdnJR?oc=5",
       "publishedAt": "2026-12-22T00:31:27.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -317,7 +371,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QNlIzckEzMnJBUlNwOHhjTFdNT3dhRlkzRC15T0dNS1BWd0VOSDBGMHhocGUyS29kT0NKVEhpNDdBSklkX3RDekZVdThhajlUOHJ0QS1BaGQ3NXQ5?oc=5",
       "publishedAt": "2026-12-21T10:47:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -341,39 +395,12 @@
       }
     },
     {
-      "id": "c11b9d1b120f7e52",
-      "title": "재무 부담 커진 한전…˝전기요금 지역별 개편˝:동아경제신문 & daenews.co.kr",
-      "source": "동아경제",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9VdTJ1Rmhzak1zbUlmQ3AwcmdlZDkyaHhrQ2ZyNjgzcDdpc2xGN3dqMmVnZjk1a0R3RnJjZS12NUxSQWRGYXfSAWJBVV95cUxQM1BGdTQ0N1hQd2hvbUNhV01TUUU5Zi1PZUpZVjR5RGg1Y1JBVV9tU1JZZXZSbUp6bUxiSDg4NE5GUzZWY0xnOGF3bVdqektIREN6dXVnOXlBZXdHU3EyQjdhdw?oc=5",
-      "publishedAt": "2026-12-21T09:02:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "재무 부담 커진 한전…˝전기요금 지역별 개편˝:동아경제신문 & daenews.co.kr 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "889877455985be67",
       "title": "한국전력, 동서울변환소 인허가 절차 착수…\"주민 소통 지속\"",
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12SXB1SGFjc1g3bHdqMkdOUnlSQkdHeUNjbm9xLWREZ2lnd3lNbkFnREhPTkctMWt6QmM2elRzc0dISTEyX2x4eEJtb1NIc2pYSmlRNC01YXh5VXlIUUFtcjVuM25aTTJ3ZFdB0gFwQVVfeXFMTUg5WnRQZWFRSUJvUWtPWGtRLTNYbG13VFB3SVIzSWZFSlA1OUt1amx2d3NjTWJCMG8xRkRKWklBRTdVWE10RmJRWjdkb0I0dFhlTnNOTjg2RVFaSXJ1aTJGTHpFcjFIYmNNMnZ4U19peQ?oc=5",
       "publishedAt": "2026-12-21T08:35:26.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -400,7 +427,7 @@
       "source": "에너지데일리",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5dVN5SGhTa0RuNTZLNjRQR3RTX1ZnUkdmUnVaSTBpVS13cnRtQXotRVVHMzh2NkE4cWJWV3V0aGc4WVZJOGNBSFduSk85N240TFRwbzNpYjdULWItNEZjcWdUMVBYWXZNRXptT2JvTFNtdw?oc=5",
       "publishedAt": "2026-12-21T08:29:44.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -429,7 +456,7 @@
       "source": "매일노동뉴스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbGloQVVxejlTZE14ZDQtSC1GZVJ4MUk1bXd4VlpqM014LV90UXlWamlvOHlTeFdMLU4wcEtvYmhLWjVPSVl1VXlfa20wczdtUlBHVGlNZy1hM2hFSkNseUlIRTJ2V2xoSGRSU0U3NFk?oc=5",
       "publishedAt": "2026-12-21T08:00:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -456,7 +483,7 @@
       "source": "시사저널e",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tbWlrNXEtdnJ1cG1vaFJZS1ZWYldyMHVXMHBjUlJyQTdrbW9jdzJqSUhNb3IwX1NOblVlUHZILTQ0SHdoc09DbXM3TUc3SWFTR05vY1NlSUloOHBmbUl5b0FvUGZDUEhQOVZXLVhwZEg4Z9IBdkFVX3lxTE9DQ1RuTTk3RjA2TkRpNER2Y0pmcWpDMHMwMC1GWWlNOTI5SXI1S2hwZHh0M1h1cURpMjN4YWdoQkZUT3drU2tLYXVtRmNFYU5FRzBqNFpmS3NVbzNMRGxITGhJNWpIUWV0bk1SUnc0SE11NmM2QXc?oc=5",
       "publishedAt": "2026-12-21T07:49:38.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -483,7 +510,7 @@
       "source": "동아일보",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96MHhrSE9qQkZfNlppYmRLa3Vxb2hPaFpQSXZWNmJabk05U05lbWV0MHZvX2gybjREWDVuRjVkZk5mQUI5QVQ5ZHdONTY4UE91eU1OSE9ZODBmelBsRnBPSV9qbVFQMFhSYU5ETnIwWGNNRVQz0gFmQVVfeXFMTlVsNWZLZkczYmxQY0l6X09kSDhDRnhNYng1U0JNbFFRd2hDOW5WOUFkeE1Na2NxckJUems3ZXNlWmZ6UTRrMWVlanpsSnJPZGxtZkVjOWN6RmJwbi0yaWtoWlJ1bERR?oc=5",
       "publishedAt": "2026-12-21T07:38:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -510,7 +537,7 @@
       "source": "비즈니스포스트",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DaFhHQm1lcDFVU01sNFNsVjkxVVpnVjdKYUwxOGg2WXBuLTFsaEhLRVJSaDZiLU1lWGtaWDFTdkJGS0tXTFdfNUF2LUlQVnB5bXFuYzRuVjhTZnBuWWhhWW1zQS1lQ09falljLVgtWTZNbm8?oc=5",
       "publishedAt": "2026-12-21T01:21:58.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
+      "collectedAt": "2026-12-23T09:42:12.467Z",
       "stockId": "kepco",
       "stock": "한국전력",
       "ticker": "015760",
@@ -523,33 +550,6 @@
       ],
       "summary": "한국전력 연료비조정단가 19분기 연속 동결, 유가 상승에도 전기요금 고정 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "08c816e3969e2d4b",
-      "title": "[장중수급포착] 한국전력, 외국인/기관 동시 순매수… 주가 +2.68%",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ETzNvaDJjUmtqUV9DdlN2TUFfZm0zTGtMb2pseHRxeGc4RE1VbWdZZHNaakZQaVIwZ3BNYlFvQmhkZzZqRjl3UHZZTWdRSkFxOV9fX3ExdFM5Yzdx?oc=5",
-      "publishedAt": "2026-12-21T01:17:00.000Z",
-      "collectedAt": "2026-12-23T03:00:04.415Z",
-      "stockId": "kepco",
-      "stock": "한국전력",
-      "ticker": "015760",
-      "relatedStocks": [
-        {
-          "id": "kepco",
-          "name": "한국전력",
-          "ticker": "015760"
-        }
-      ],
-      "summary": "[장중수급포착] 한국전력, 외국인/기관 동시 순매수… 주가 +2.68% 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
       "sentiment": {
         "label": "neutral",
         "score": 0,
