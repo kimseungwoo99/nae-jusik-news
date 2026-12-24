@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:53:22.913Z",
+  "generatedAt": "2026-12-24T17:29:53.089Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,101 @@
     "name": "SK하이닉스",
     "ticker": "000660"
   },
-  "dailyBrief": "오늘은 반도체 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 투자 및 반도체 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대",
-    "SK하이닉스, AI·반도체 펀드에 100억 달러 출자",
-    "SK하이닉스 \"AI·반도체 펀드에 13조4천억원 출자\""
+    "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
+    "SK하이닉스, AI·반도체 펀드에 13조 출자",
+    "SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자"
   ],
   "articles": [
+    {
+      "id": "802160fa68db6eab",
+      "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRWVnNG9wUzFNUjR6aW5fbG5TbFBnc3RlOHVJMTRrWUxHekF6dGl3clRDd0NVYkYzektzSW1LMVF5STFQMVdVQUZNT2UwaUxqR1B6aWM0OHpmM0E?oc=5",
+      "publishedAt": "2026-12-24T12:25:00.000Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "c92e949a3271f905",
+      "title": "SK하이닉스, AI·반도체 펀드에 13조 출자",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zaEdYU0xtUjVsWTZjTW5UN0hRdWhtdnc0bGNkam9lVkNqcmdILXlqZEl4NlNZYlhHdmlMRGw0TmduWXVsbV8xUzFrblhWQWtDbWc?oc=5",
+      "publishedAt": "2026-12-24T08:10:06.000Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스, AI·반도체 펀드에 13조 출자 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "34c61ddc6bb4812c",
+      "title": "SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자",
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUXRTREhtYTBPd1VzSVBLY3VBVG1sSFFhY1Jpcndza0d3MGlITmJQWTY3NnlqOGFYYXlvRkdVeVJmUlZEVnd1ck1xNm9fNTd3RmVaQQ?oc=5",
+      "publishedAt": "2026-12-24T05:49:00.000Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "bbd52939afee883e",
       "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대",
       "source": "인공지능신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EeGc0T1p6ZzV3bG9QODlBX3NYdDVBQ1I5WlV2ZlVGLWkwMFYzR1RRUm53MGIya09CVWJnQ1p6V0M3T3BMSExzcWFqcm12S2tJb01iQzRxazctT2hGZTBycENNYWNyeGM?oc=5",
       "publishedAt": "2026-12-24T05:27:13.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -44,122 +125,12 @@
       }
     },
     {
-      "id": "a912b1f29b9e227f",
-      "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자",
-      "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84VDlhZEZ0eFZWZFpWM25fZW02SDRnSUVJaVBhcnRlNzVkRW5MS3VKbml5Z2pYeHNBNklpeTFDOFg4dVFCYnNSSlJLdElVU0xVZS1LRGZnUnZUd9IBX0FVX3lxTE5qdVRnOS1qQnE2SGR4Q0Y4S0pic09ObTl0dkRVZUNMeEtUQk1XZE5iamg5bnRjYzZjS05IZ3JPaXZWLUNNWm1pRS1VU2JybXk4bWxvaWJsVmI1VzBlZzg4?oc=5",
-      "publishedAt": "2026-12-24T01:34:00.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5c4e9872127c4bea",
-      "title": "SK하이닉스 \"AI·반도체 펀드에 13조4천억원 출자\"",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xUGpkUC12b2FTcnZFZVdVUVpWU19XR0JvZWlydjVxLTRlSldyMFlRdC13M3lfRG5pRWdOdlVmTHZuc2xpcmh1Mm80MmRpV0ZqRjBDanRfLVBkMklNZzlCbk9CZHl1cDA?oc=5",
-      "publishedAt": "2026-12-23T23:56:00.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "SK하이닉스 \"AI·반도체 펀드에 13조4천억원 출자\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "0b38d3715930f141",
-      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…자금 운용 다각화",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81cjZXT2hXeER1Skc2T2FJWnhVM3JvZ2N4Q1lPbGRWYTRQNkJpTGx6UXEtWTBvWGZXUUUwV3VsQTZ6WlpheTRqOXpkUzJSUQ?oc=5",
-      "publishedAt": "2026-12-23T23:28:38.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…자금 운용 다각화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "294d45cdf92f4a1e",
-      "title": "SK하이닉스, 강남 르메르디앙호텔 부지 매매계약 체결…신사옥 건립 추진",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EQ040dUJIRElEQXgtNjlxQWc3NUs1WjhjenlDNEtUQU4ya3BwZmZ0bThCT1VCdGdZQ2VRRWFWQ1pxemtLUlpSRmxmZkxKWERQd19jaExKUm81Y19o?oc=5",
-      "publishedAt": "2026-12-23T23:20:00.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "SK하이닉스, 강남 르메르디앙호텔 부지 매매계약 체결…신사옥 건립 추진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "수주"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "42492dd40eca8e47",
       "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTG1nd2FBYWZyVmY5ZnlhR0xnbkdJZHEzdnlNYWNVT0kxZkN2dTlSR0pzdUliSjNfRlpIU0djMjJmUUZ0Mlh3Wlg1Yl9hUWFVZHlycjZLZDJXck5rVkc1N1hhbnRCUU9hRmY0TERDeE1qM1RpazdTR0FiczcwVFdJYWpTQQ?oc=5",
       "publishedAt": "2026-12-23T11:18:06.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -181,39 +152,12 @@
       }
     },
     {
-      "id": "d86094f43e4361e6",
-      "title": "용인 SK하이닉스 건설현장서 40대 노동자 머리 끼임 사고 '중상'",
-      "source": "KBC광주방송",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82eEhvUmtWTk5Zb2trZW5McjdGaldjdWJCMEZRdF81X3ZFNTVLQ1YtcGYzUDNHdFE3cWs3RXNxWmtTRE1GY3lYNnRQOVlsR256TmlvN0lzYUpHWHNfb2lGOQ?oc=5",
-      "publishedAt": "2026-12-23T06:40:02.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "용인 SK하이닉스 건설현장서 40대 노동자 머리 끼임 사고 '중상' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "df1be30459c565d6",
       "title": "용인 SK하이닉스 반도체클러스터 공사현장서 끼임 사고",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zY1M4WlNHUWxUR0VBa2RzMnBUZE9ubThubkNzcWpUWmJxNWRsVmQyaG9JektvdGJBV1hzOFBKMERJOEVoaFlPVHJqY1BqVVJZc0dHdWFZcExJckXSAWBBVV95cUxQME55ZjZOLWo3dUV1ZmtoQmZWNkxvdllkLWZ1RzB1TUJvSHhUTmFLZVZGT3BxZ28wU0s4dTZobEhTZXpFZlJLUzVBaVQ2d3c2c21rLV9EWXFjTkVDcDhWYUk?oc=5",
       "publishedAt": "2026-12-23T05:22:13.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -240,7 +184,7 @@
       "source": "시사저널e",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tbm1MaURsbGRpaUZGWXF3VUtzQ2xjSkcyenFERFN5bmF6UkJMZlFsSkQyS19rWEd5WUZPU2Z6QUcxQ2RZNGVJZmZMTUdXd3B1X2dVSTZCNUhjcU1RdFBTOXY2NlYzS19tY0tuRHlLT2pRQdIBdkFVX3lxTE8tTWg5aWctc1J3RzZuRGRDOUhOX0VGM29pcUgySFNxLTdkY2l3UUhqc0ZmUEJTMVNVd0R6ZUt4d2JScUNiOERwTFdEUHpiZ1ZoUzVYMG9WdDByYmlFMUhDQ2F6cnBWeFFQSWxyYzBBbnU2ZlNTUFE?oc=5",
       "publishedAt": "2026-12-23T02:15:07.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -266,8 +210,8 @@
       "title": "SK하이닉스, HBM 공급망 손질…美 의존도 80% 프로브카드, 국산화 나서",
       "source": "딜사이트",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BRWtGT1FPS1FmWlpTN0tseFdCclhvYnFLck5lcE15a3otdTNYM3JyNEtNbU1majQ3QkhuVUJhM1dKUEljd1pXTFo1TkxSU0k?oc=5",
-      "publishedAt": "2026-12-22T22:00:00.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "publishedAt": "2026-12-22T22:48:34.000Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -294,7 +238,7 @@
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUS1wZ0NTYmpWbmFhbFNxMmFXOWRIemZJVFBUZWUwOEZrUTJYRkZCQm1WWHk4YWgxb29wUmwtZDdtNl9tYm1Hejg2WmNGWGhPMVpGQ2N0bkJZZm4tMFp5MHpvYjdOSWFMcEhRQXBtdVVXb1MxUGY4eWhTS3hkMDJIZm5GM201bEdE?oc=5",
       "publishedAt": "2026-12-22T18:45:00.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -321,7 +265,7 @@
       "source": "뉴스필드",
       "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOS1YtX2xMa0lCbDVYMlhac0JrTmNvSGpvX0xMeWozSjNnT29TMjEtQXVFTmtwRk11amJPQnlrV1JNMEUxNkd4Wmw4aVAtVlowLWZobFpoamt3VDVsendUYkFWSWNtRE9ScnpFcUJrSGVYNUlDMzJKa2E2ZHZJRmw4NjAzWEdXSWQ2eFNIdkNHaUl1WHRqYy1ZR0s3T253UnpaUkh5T3MtNHBkTXNEb1lpTjliZGo2WVJzRjBwVFBjN2xaOENXQlZNckZwSVBYWU1CbEhmc1dkUFJXckVyd2t1OU9uNGNBOVZxYk1CSHpaUmUzdjZiYWxZdVZLRVRBRDNQNFBoOG5oMUI2LXFrb0dpdUlWWW9tSUtGWl9hUHR6eGtMV1JKUHRqcXdjbnBUTUloUzl2bC13?oc=5",
       "publishedAt": "2026-12-22T14:36:25.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -348,7 +292,7 @@
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMloxSC1yUVFSODBmYTdEU3N1d0hITFpxUGhJUF9YVXlSSVRGVU5ZcGkyYTI5dXRuUUNJanF4OS1VUjZ1blU2WlNzSFJ0ZGRaX2h5cXhhRm9mUk9fTVJvX2tPZEhEc29sTEZOUzc5QkY?oc=5",
       "publishedAt": "2026-12-22T10:34:00.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -375,7 +319,7 @@
       "source": "CEO스코어데일리",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DOEZVa1lxTnM2bnhwVTVxU3YtRFZONVBNUDBQQUJwNDc5N195R1drTUFEUTRTZWlqbTBkd1Z3MkV2VUp0QW5jOVkxd2ZqQmIyNTdZX1dxOXhic1JNTTRyYTBPbFVzNmVr?oc=5",
       "publishedAt": "2026-12-22T08:40:26.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -402,7 +346,7 @@
       "source": "전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFcVlFdy1FWTUwWnVfQzVGVklaWXlzRUVtM1J1R2hTN2dqdGhlMFl3TTRwUGJMS051ckNTeTlSWXBwU2p1RTRJMnpkTERhZTNXTDMtNjlfNjZ2UEpTUVAzM2U5V3hLX3ZnQl9KVTVURQ?oc=5",
       "publishedAt": "2026-12-22T06:46:18.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -429,7 +373,7 @@
       "source": "오피니언뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fNW1PckVMdFV1YThtanFvR2NveVM5ck9wOGMxQk56VmQ3T0tkX1VIT3dxamhqN0UzbEo4dVc4RTBKeXRSSk8tUGEyaVlmMzJ6UWctb0tkLTdOSVlvakZPZU5GV195RFl6cm1MU09HRjlVQQ?oc=5",
       "publishedAt": "2026-12-22T06:18:49.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -456,7 +400,7 @@
       "source": "뉴시안",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVXRwSlJFQ3UtSzExZmJOX245YTF2MmdLU1A4bVBkWTJkNzFJc3Q1U2hGNVFCZTNYTHFpdXhOc09xa3pmcHRIeURCRmVmMWFPcVJzY0tIZ3J6VXNxNHZDc3FHRnBOWHpNVzY4cw?oc=5",
       "publishedAt": "2026-12-21T07:45:22.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -483,7 +427,7 @@
       "source": "조세일보",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02M1VmckVEalhEU1BJWXlUeldFajA2RFNwOU4zX0RGLVNBdklWektDQ0JaTnlBUUdDV19QWng5RFZtYnc1TzU4dUV3dFVYN3c2VmZKSGxKdkZCdkFpaXRB?oc=5",
       "publishedAt": "2026-12-21T07:38:16.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -510,7 +454,7 @@
       "source": "경기신문",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uYmVIM2N1bU9ZYldvVkJaNHFleUVkazh6NHpxblp1Z043YkxfRXBPdzZJX1Q3ZDFEUmhwbW1WR2wxMWszYXVDT1J2LV9CTVBhTW5fTG05ajBhSUJUVTR1dnBn?oc=5",
       "publishedAt": "2026-12-21T06:36:13.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -537,7 +481,7 @@
       "source": "녹색경제신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5c0g1UW90ZHloenZQNnY0LUVKLW93UmxZU255ak1TODdSSnplakRlMTJSLXVnX3NpdlZMRERBUGI0VDZZSjlyOHdQRVVGSUoxWG1kNml2R25aVWprNEV1QUdFVTFlVmNR?oc=5",
       "publishedAt": "2026-12-21T06:00:54.000Z",
-      "collectedAt": "2026-12-24T09:53:22.913Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -550,6 +494,62 @@
       ],
       "summary": "삼성전자·SK하이닉스, HBM 완판 이후 경쟁…추가 물량에 가격 프리미엄도 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "07ead90bd12c69bd",
+      "title": "삼성전자, 내년 HBM 출하량 점유율 40%로 1위 전망",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLNUZqeFRNRjU1V1JlUERtSnZ5eGZ1cE5Ea0JKajhoclQ5WlcxbDJ0SUtqU0hEZ0s1UXFncWUxVnBQUGdiWUdYNlBWZmhHR2FveXloOVhDSlNuN0HSAWBBVV95cUxQZ1piYlViaUw5bEFIVHlfVTJpMEZPemtPN3J2dklzZWhTaC1rSG1sZDBvT3JhemhhcDhEZ1dKREY4aHVYbmY0NWZ2ZzBPbWRtU1lLRGVGdHZZY1ZTaDBfYWk?oc=5",
+      "publishedAt": "2026-12-21T02:32:13.000Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "삼성전자, 내년 HBM 출하량 점유율 40%로 1위 전망 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4,
+        "confidence": 0.68,
+        "positiveTerms": [
+          "점유율 상승"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "4c4d4c000c45e4ea",
+      "title": "SK하이닉스는 딱 1년 군림… 삼성전자, 다시 D램 왕좌에",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlZxNW5MQk1MTVpXVnM1d1o0ZjdSV0N3dDE2Rm1sM21BUXYxOGxhNmRvYXlVa2t1NmNRMTFTR1JCUkxNY0Z3aUNTSkVGZFJuNzNGNWNPTWl0U2ZuMHhTVk9KaWJYcEIzSXVGRlhzbUwwOWdlWkhRZ1hWbWhocFVKTUwxNA?oc=5",
+      "publishedAt": "2026-12-18T05:08:58.000Z",
+      "collectedAt": "2026-12-24T17:29:53.089Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스는 딱 1년 군림… 삼성전자, 다시 D램 왕좌에 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
