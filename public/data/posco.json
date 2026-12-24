@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:40:46.244Z",
+  "generatedAt": "2026-12-24T02:58:31.172Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,47 @@
     "name": "POSCO홀딩스",
     "ticker": "005490"
   },
-  "dailyBrief": "오늘은 기업 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 수급 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
+    "포스코홀딩스 주가 상승 중",
     "포스코 장인화 회장 연임에 '소통능력' 부재가 발목잡나",
-    "포스코청암재단, 미래 과학자 육성…연구자 3명에 10억원 지원",
-    "포스코청암재단, 국내 과학자 3명에 3년간 10억 지원"
+    "포스코 노조가 원하는 차기 회장상은…'신뢰·소통·안전 경영'"
   ],
   "articles": [
+    {
+      "id": "22d252e10db18bf5",
+      "title": "포스코홀딩스 주가 상승 중",
+      "source": "아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04Q3JKellqOGlEVFdxYUxnejE3eW1oMzBET09IelRRUXVHME1QRFp3dEZseFFFNFQ3S2lENjV6RlMwNml6RDktUW5OcmhhajFmWDMxRVk1MzBnbFY3?oc=5",
+      "publishedAt": "2026-12-24T00:11:37.000Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코홀딩스 주가 상승 중 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "bd88eef545001178",
       "title": "포스코 장인화 회장 연임에 '소통능력' 부재가 발목잡나",
       "source": "영남경제",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tX0tTSHphR09kbWJTR0JVWXQ0Y2cyemEwZWRFZWZzQUgyaGJjZEotZHI2SVRhb0hBUXQ0ZWx0X3dZVlRDQWNISngxbGRrMXFnOUVKbkpWZkhHNk1qRTFZZ1Juc091RUk?oc=5",
       "publishedAt": "2026-12-23T08:58:40.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -42,12 +69,39 @@
       }
     },
     {
+      "id": "59e81f897ecc2843",
+      "title": "포스코 노조가 원하는 차기 회장상은…'신뢰·소통·안전 경영'",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUYWhFYXRUbE9hQ0NmQlhoUVRfWTJ6YlJWcEh4NU1RazljbnNUVjZ4RElGa29lbm9JRk43d2JMTG1sNE1tT2RVbnhDVUpjYjhmWm5zR2xR?oc=5",
+      "publishedAt": "2026-12-23T07:44:23.000Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코 노조가 원하는 차기 회장상은…'신뢰·소통·안전 경영' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "8f927f10542d66bc",
       "title": "포스코청암재단, 미래 과학자 육성…연구자 3명에 10억원 지원",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EMG1vQ0ZXT2VHLWo3b084LWZlRnZyVmxSUF9SbUNvMWpfYU1SUTVzSlNDa0NrMXBOei1HUGNoT1dFUDJMcjFsYlItNndxd2p3ei0wU1otY0lraDd2?oc=5",
       "publishedAt": "2026-12-23T07:35:00.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -74,7 +128,7 @@
       "source": "파이낸셜뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zSFhuRjkxUWFxaENfVk12eHpjSl8yWWpfX0cyM3plOWVNWExLcHB6LTVSWjVHVVp5YzhUZTllR0VOTjV1cnEyeUZxMzdjejF3RzJMUXFuaDFLQQ?oc=5",
       "publishedAt": "2026-12-23T07:03:09.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -101,7 +155,7 @@
       "source": "포스코그룹 뉴스룸",
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNNTQ1UlNwU2Rxdmx0Q0E2VVhtTlFJbEVJM3pBMUdFVV8yblZGMU5xazNTUmtlR242SjJKR1hnYmoxWjJTT243VzZ1bjhVSEhMVVJtemhKRG15ZkNJQUJaQURsbVgtbFJNSnR1VDUxcGh5Q3NzZzBVSTViVXl6bnlWUnR3M2duVFJLZDNoMzdzRUFBZzlhZ2pORjJlZHBZbDlYXzlJa0VrOFhVUWJhV25KSndmWjUweXZGc01MSDFWSFpVdzlfS1hDajc2Qk1OSzVjdmZ5cjhzdzhWa0hnUm1YZEdtMFh5b0NsWG9jbVdvajhQLVRmaWNiek5jdVU0SF9aRG1GOEo3bFJRVDZOamZxdFFQd29vRi0wMlZlbWVzczFuSDZMRDEtOHNoOU1lamVZZFVtbTR1b0dTa04zSTBBT1pfMmtRZw?oc=5",
       "publishedAt": "2026-12-23T06:56:07.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -128,7 +182,7 @@
       "source": "블로터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tMnpncGhINGJfTllPMkVsTUZKN01CdGlpR3BMWmhQUUNERGh4WF9pRkFiSjVNSUpZQWxlR0wwYnBZSV9YWnJBUWdYQlRXQUZRdGpTaTF0WXFPN0FkMU82UkxJMjVfNEV40gFsQVVfeXFMTkZla2tlWFBURXdPWnpvUmpHYXNoeG15LWNJeUJ2T0RIeTZuRW1ZSnBjckxaV20ybkFFUV9mNjlsQXhGVGxkcEJ3ZzlXR0JFNWp0eTllUFExMWc2aXlLamtnZDhrY0xTa3h5Z3d0?oc=5",
       "publishedAt": "2026-12-23T06:08:28.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -150,12 +204,39 @@
       }
     },
     {
+      "id": "794243f6e3f2a829",
+      "title": "12년 전 염호 찾던 장인화…포스코 자원기업 변신 이끌다 [송호길의 재계 막전막후]",
+      "source": "스마트투데이",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PTVZFelpzTEZkbTd3eTBMam9rbnY0ZEs1VUFMUFo0Q3N4RVdhM0Y3SzV0djlZWF80OUNpZWRhRlFBazZLdW9DU1ZucjRIX19wOUR3Z3hxanpQU1N3M3dF?oc=5",
+      "publishedAt": "2026-12-23T06:00:00.000Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "12년 전 염호 찾던 장인화…포스코 자원기업 변신 이끌다 [송호길의 재계 막전막후] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "ad26acd83d673b51",
       "title": "POSCO홀딩스 28만원선 올라…리튬 지주사 지분 취득액 1조원대",
       "source": "잡포스트",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HSzVKTlpVQXEzZ3U5X3p3aXZvblgzTGlzZUFPZ2d5LUZidnU0bk9qVzVjS3RXcTVFbmxkd193dHpvaE5yTlZlc1dhb0p6S1BvbloxdmxFdU1IMm1peXJUalNEX0pncVlkdVpqWUdB0gFyQVVfeXFMT2dRT3JBYVhaVzNlN0pQTjIxVkpLTGNlbi1aeGxHZ2dvNjNGQklrbFUxT1pRell6bzlrVGk0eDVjZnZXa3JyWjBiQkFNbXNLa1RaTmxBMkxjUG1HbzBqNHhVbV9XN2sweUdoOTN4MFlyMDVR?oc=5",
       "publishedAt": "2026-12-23T05:16:59.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -177,12 +258,12 @@
       }
     },
     {
-      "id": "c2830b5b7f5d10e8",
-      "title": "포스코홀딩스 주가 상승 중",
-      "source": "아시아뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GRnhOWldjS0wwWHJCZGtBc2YzRlQwSGVTcEhQYUdTc1RRenJxazRROHUwaVo1SHl4MnBTMlIwZ01sUXg2ano3UWtQWkQtd0NZNFM2NWRFNGdJaXFCVFBNQTdVRXFWS095ZzJXd3lpMUdhcVho?oc=5",
-      "publishedAt": "2026-12-23T00:13:10.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "id": "cb82ad13aed7267e",
+      "title": "AI·로봇 인재 육성…미래 제조업 경쟁력 강화 초점 [2026 헤럴드 일자리 대상_기술인재양성 최우수상 포스코홀딩스]",
+      "source": "헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsWUhSRk1wdE1jSE1ZSXpaYzZJajhpTzg0UmVoUl9nZEgtZ1lmMm9sVF9RMkliX3l5Z0p6VFl4OTRTa2J2ZDVoR0xkYVlfV2xfbk9WckZB?oc=5",
+      "publishedAt": "2026-12-23T02:41:50.000Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -193,8 +274,8 @@
           "ticker": "005490"
         }
       ],
-      "summary": "포스코홀딩스 주가 상승 중 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
+      "summary": "AI·로봇 인재 육성…미래 제조업 경쟁력 강화 초점 [2026 헤럴드 일자리 대상_기술인재양성 최우수상 포스코홀딩스] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -209,7 +290,7 @@
       "source": "뉴스필드",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxObzI5QXJ1Yzl2Z0tpajNIR3hRRDJrZlBxVDhfOGRWM1ZmTmpWMjYyZURoUUpBR0FXSGplajQ1aDFaaVVoYjEtNzNNdUpUTFRlRDliOXRJYXFpeEVNVGp2ekIyMG56RUpMTE13YjFVWmxHZTNJalRjYVJXQTZlNkhOYWxtSXU2QU9xdkI3NHBRRThJZ0cxMlZXS1loOEluT0ZBWEVhRlBIWkRVQ0tqektsZnVCQmY0MUJEd1FuWnBuc3pzQVp1NFdBdWVZZWF6Q2xoYW5FUzNiZ1VCVGExYW5jV1JWaGl0LVgyTE5PV3pQOGlYQjk4Wm1vWElHS0lFYmhPMzR6UGRpZmo3OFFpLWdkX2x4TTFuNUtFdDN1Vnl0a2ZkLVFNUnRuUlREZVlkT09hQnc?oc=5",
       "publishedAt": "2026-12-22T05:25:42.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -236,7 +317,7 @@
       "source": "뉴시스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4MGVLcEF1ZkZ4a3NJcE9tNUZjOXZPd1owYm43MVlCV2hjcU9pbWhBVVNpUlJEN2YxMy0ta0FDaEVPa2RVQklmT0dLZE5SakJTOHVSN3p1bDQ0SlFMRjhPVdIBeEFVX3lxTE5LN3hZUjVuT0E4ZHoyUU5lSmJwcEdMbjgwS3JVWXlSOE5LYXdQS0RFVXNHSmVGd2VCa3o3aG9nMnhpaDJWXzY3U0RmVFRCYUlFTWVFR0lQTUhXdzY2ZFFXYzVNbXZmNElldkM1RFZCWG5Vajl0cUpCNQ?oc=5",
       "publishedAt": "2026-12-22T02:43:35.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -263,7 +344,7 @@
       "source": "이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrclAtT0VCeEJMaEJMOUJaRXJ1dHFTTFhoQ0tDTExhdm11c0l0NFhpR1pzeUZCUmRVV0tKd0p3MG9meW5DUGlhVHNUY3FpSDNiWU5IRQ?oc=5",
       "publishedAt": "2026-12-22T00:25:00.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -287,12 +368,66 @@
       }
     },
     {
+      "id": "3821f743eef4646b",
+      "title": "포스코그룹이 2027년 조직개편과 임원인사를 단행했다. (왼쪽부터) 김성태 포스코홀딩스 재무실장, 김영규 포스코퓨처엠 경영기획실장, 김동윤 포스코홀딩스 인프라사업관리실장, 변상칠 포스코홀딩스 중국전략담당, 백두진 포스코 미래철강연구소장. 포스코그룹 제",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMi6w9BVV95cUxOMjNlZjNuSmY5Yms4RlNfUG9waFR2TDBpLW0tSm9ja0s4Yks5SDBmS1Rkd05xTEllWjJJYUtvWWtIQnJwdng5RExWNl9lVDJwWlpwRFk4OXdSbVVONEN0OGlUM2pkRlRhQW1Qbkxzbm1VWC1Qb1B5QjUxZGFJTTNxUTN2aUdlUXJ6RDFJQzVuOEJMcGtCNlJEcm9GTTRpdDNDQlZEcEM0WmVydXVrX3hMY0wwQmRXQzVUX1FrNFFWa0JMYlNJeVo3TG5STVVYOXNqdzNhMkIwZ2ZZdVF1c3lPYzdkUmV3WGlCTk5Hb1hiejBXWTd6R2VtQVVuSUkwdHRpS0VfS0JmY0t3cmZvNjA5dE5GMGQxa0ZOenVOWnY3Qk04WEtocE1lbGp2eUJxTjE3NUNmNjJBeDQtOHJzX19Ga2xXa3dvX0gwTThBYmFOV2RZemhyd192R2ZkZTJVSDBSY18zM3F1MUlMZTVWdmdYX2JQS3J6VGw1Y0kxY0NvWTZ5NkRIMmZOQW9WeHB4OUZGT3hMeFNaVE9aN0EwVnBYVjVIakJxZkwxNnVXbGFCSkE0QkJOQl91X29uT0ZYc1JzZEp5TDZTNmdsU1JzajZUc2dWd0MwRkJBeUZUeEk5eE1YVmZfQjF1XzZqZUJ1WXdZYWh4Z1QyOXZsN25HQzgxQ25ZVFRTQ1BiZVNmb1NzYUY4aFJ6RDR5MlRUZ0ppcHZiZVk0UUJBWWJOOTkyaTBqZlExMnJYaE42cmFrM0s5OUV1Y3JJV3RXczN5WFVFa3VGSHhaZzhqZnRmRDNxLVhNWEpaRDdwUVdWSFlyWkY0RUl0bU1jdnFCX2FrTUE3VV8xVG8tRVdEbS12Y3dVNElyQmlqWHJxRGt3NUVSYVlXMHJEbGw0d0R4WWNPeEdTU0l2ZzBtT2xpeGtOUHVWdWp6LVh6c1hKajZGU3FJRmJ1UVlUVmM2Q0gzaFRhQWhlV3V5UUE1NDRHWmRQN3YwQXlmNFFnQTB2OVo0U1UyMEhxOU5yTlptMTU1bEt6V1RObDFsUUhZcjRjTFBLdUdKUzNqQkpDS0pRcjBncmtJMDdRUHJjZGhWbF9MVFB0Y1FFWE1RNWhPMFpzMWg3NWtBcjRGbVc1dnVVQ1JlUHZnbDlRb0pSNFM2OEZiWVZlMWNLRlpwYTBaUW4zZlpzV1haU04zUnZyaXFSUjUyajVXcGZSQWdtQWJkYTgwMmw1ZWhCUTZCNU5QTjNsWmZiSTJESUROZk56LTg4NXMtUUNFOGNNUERBSDZpZFJ5b2MzWDhpUDIyVHBtOUdqZkc3Qktxc0xNaF9kTXF1SmRDQVB0R29mak9CYUpzei1BbTEwVnVBNnFGaG5wZ3JKRjN1RFZhQThKWlRvZ01KWmVfcjBub2NoRVBCVmxCOFN5NlRDTHBXNVdtYk9IWG8xWnhzcEY0WVRfRGczaWU1eFY5ZDBDRml0SUNxZVRaMkpMTEtsSkhYWGJLNmhUaWhnUXZHZWFkY0pZZlZaSGhfSlRzdFRGWG9WbzVMZ0M0SGdsSEl6MTQ4OFVyVm9CYVU1aDFLNUVEQnZXZXc5cEtnLWpIRGowT1E5a0stZW1JaU54M1dZZjJxQ1pKMXRPOUc2Nmk2NGZCZUNRSE1weFNpcDV0REJESW1aUFRjMk5wcG5KZFUybm1zQy0tbGc0VFdBX0FyT2ljZXgtVzBCRmp2dWRnQVVNVTdjWDBCWWREVmNVcGhQeGpHc3FnRG5tdVFIZUgydGtWdFhQeXRfNjVoVnhHYjlfRTZmSzBfa0trY19FX2ZoRVdPY2RRZENoVUJudjhaSzFsTnptOXhOZmthY1A1Q3NMSm1lM01TQzM4c0x0aEl6V1AtYi0yd2ZNM1NVXzN2VmgxTjF0YXFQc0o0a1d2aDRVZXpaUm1mVEdJV0lzUEdLTVdJXzByVVZhaFFEal94QURkVlFldjBoQ0dmOEJNeGt2ZHk5ZC0zQTFqdXktZUhzRmJib2YwcWYzMnlFSnZNeG8wZVhBMmtOOC1tMDJrdEIxQkRjOWJlR1RZWXVjU2p6bU04a0paRDRwTktpalJoRlMzUjgyNXVFYzhpNzVXcEJmeXhvd1BJQ3VtQlVmcXNxSmpXQmhnMzVzTXVMbWtMeTQ0bHBTWWo2OW01bWxhNmxGcFU0YzZ5eE5iS2cxcW5LZGZCYjBEZGVidkJqVEtLU2pqWGxrUFR2enBxUmMwR3gtYkdabzlCVWloNHhVamY5eWlQTXNBTGtLdGVyalZqbG05dHpyTlM5ZFlyUmhKM3lqVXZiNVg0ODMyTllENVhwaDZmSTEtZjBKeVBaQk5WaGtsallRZGlsbnJRSFhOYWNhSWNtRzFWYlU3QnRrWXVPYlM0a1RUQ0RVTGUydVNtd2huSUt2V0YtWjRXV09QR2EtOVdoLV9iZzhIcmlBaE5zLXY5LTZQOHV4RThQZmVZQ05lTkRCcUJtQ084SmJ2cVhfdnVzaXlwU215SGJRa1F4dEgxMzA5dnVUWlRINzM2b2V1WXRycFM3bW1RbGFtNHlDemlSdFgwNTZwVTQzVTRIS1FDblMyLVUzM1RWS2QyMlBXVGh3TExBal9GbUFNNjRyVVpTSXFyajJadFlYYUJoYnhXY0tHa2dBWEN1T0M1NU9vaFJ6OTlCNXZ6WXVTOWdSTENVUV9uVjVxMURrRmVFNA?oc=5",
+      "publishedAt": "2026-12-21T15:57:30.000Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코그룹이 2027년 조직개편과 임원인사를 단행했다. (왼쪽부터) 김성태 포스코홀딩스 재무실장, 김영규 포스코퓨처엠 경영기획실장, 김동윤 포스코홀딩스… 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "a5c13d79c6d6b639",
+      "title": "포스코그룹, 연말 이웃사랑 성금 100억 기탁…1999년부터 누적 2220억",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ET29EcHZGazdoQ3RGNVlyYUNzSm1RVjdDamJVcTIxT1pCWENNRmNhVlJ2RTk4ek1SYzVuME5WXy1qY2hjYzVXbTI0ekxqbHZoX2IwbjRWYTVlU1JEXzJyR0tpTjA?oc=5",
+      "publishedAt": "2026-12-21T07:47:32.000Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "포스코그룹, 연말 이웃사랑 성금 100억 기탁…1999년부터 누적 2220억 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "543d487220f473f8",
       "title": "POSCO홀딩스 27만3500원…호주 리튬 합작법인 지분 30% 취득 완료",
       "source": "잡포스트",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWR09VVnllZmdjTTdoWEQ4ZEh0Y3R4Q2hjOHlsZzM0MVdFcWd0QXctSE9Vd3NER2UyUjlBb20wVG1oX1o2MzZILUxJeVI0ZTdfU2RWdUk2NjU2RDVGS1lkMGVpTThDaFNoSzN5SVZB0gFyQVVfeXFMT0JuaXZUYU9FcTV1TDBaTmtxcFBTaElHUU1lb3JzcDNoeWhtc2lDX24wSFZCYTVJRmdTV1JFbHJ4eXZzNVJKeHBtSjRfeDRhcTNiWDh3T3dnc25wRlFRZXZaTTNCeF9oS1lIcTU0NU4yazR3?oc=5",
       "publishedAt": "2026-12-21T05:28:43.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -314,12 +449,39 @@
       }
     },
     {
+      "id": "21552de059bfd591",
+      "title": "[최부건의 시선] 포스코 회추위 막전막후…장인화 첫 시험대 By FinancialPost",
+      "source": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUSWRqQ21HMWRZMEE2bGhTQ0tXT3FONF9NSlEyQ0hTOUJIcFB3N3RHUlo5Q2wwZE5aWFczeURwOXM5OXVWZXgxQzF4Y0hXZ2Y5NUsyelFoRXQ0VC1WbEpiS1BGY1BSZ2RPQVo3ZE8wY1I?oc=5",
+      "publishedAt": "2026-12-20T21:49:00.000Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
+      "stockId": "posco",
+      "stock": "POSCO홀딩스",
+      "ticker": "005490",
+      "relatedStocks": [
+        {
+          "id": "posco",
+          "name": "POSCO홀딩스",
+          "ticker": "005490"
+        }
+      ],
+      "summary": "[최부건의 시선] 포스코 회추위 막전막후…장인화 첫 시험대 By FinancialPost 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "bffabb5801fce4d8",
       "title": "POSCO홀딩스 1%대 상승…포스코 그룹주 대체로 강보합",
       "source": "CBC뉴스",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tYkxnZmFHRlJZOWtqMTBUWklDa2hTSzNVWW5ZSS1pelhBTWdMakFaMGE5NDVnSTEtOFJjakVQaU54OGFuc0ZrV25fZy1TeXBrRy1DTWQybG9fZDYxc2Z2ZnRKWWs5Q1Nt?oc=5",
       "publishedAt": "2026-12-20T03:10:00.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -346,7 +508,7 @@
       "source": "더코리아",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56R1BpTU0yRWlDWVUyZkFYVUI2YUx1SjNIN0V2NW04SVRPUVBGU2pvSlc0M04xTTQ3cmdYVXNLR1ZsbzFxT0prdmxNdw?oc=5",
       "publishedAt": "2026-12-19T05:18:37.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -373,7 +535,7 @@
       "source": "중앙이코노미뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SUDhzWjRyRzRQdGVpbHpYMk9mN3pJZWdFZURWeFpiZ1JFMGVjSGZUUFFPZHlPVmZmZEpHUFMxYlotQ0VYNXRYSjBWSHJIc3AyVXBNQUt0cTRZd3E0TEsxQlJTVEtfTGQ1Z2tmdXpsQmRMUQ?oc=5",
       "publishedAt": "2026-12-19T02:54:46.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
+      "collectedAt": "2026-12-24T02:58:31.172Z",
       "stockId": "posco",
       "stock": "POSCO홀딩스",
       "ticker": "005490",
@@ -394,172 +556,6 @@
           "반등"
         ],
         "negativeTerms": []
-      }
-    },
-    {
-      "id": "cd6f1312efb6263e",
-      "title": "2차전지 소재주 다시 움직이나…POSCO홀딩스·LG화학 거래 집중",
-      "source": "핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DMUR0SHFQaG5ib1RLaEFlY3RzSlJqaUczNmRkdm52Q2RoRkF4X09URGRCa0JEaTJjWGxXaV9qODItelY5Tk9DQW16MFFpYVR5dXB2ak1yLWFsYlQwdVRlTXhtdTFwSEtKM3FRNkNGTVZWck3SAXdBVV95cUxQTUtOb3hvT3I3eTM5aVpaaF9CNXNQX0NEWlVxMTFGRml1bVRKVjgtcUNPVzlCM0RXbk1XUnQ4NUU1WXJCTzdjN0FUV3loMC1oWGRMRzl3d09uRjlDdFBzLWVVNzhfVUFJQ0ZvcUVMR1BoX1VFVi1DRQ?oc=5",
-      "publishedAt": "2026-12-18T05:57:18.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "2차전지 소재주 다시 움직이나…POSCO홀딩스·LG화학 거래 집중 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a2cf1151f8efc4d1",
-      "title": "계급장 떼고 붙는 포스코 회장 레이스…커진 장인화의 연임 리스크",
-      "source": "ESG경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TNlJYMnRqbEtVNmJhYkQ0N19LUVVaVnJ1anVJM2V1d0tNN3M1enFiN0NCRkxfdWVuSjRTZWZPbFJqeHJudUxfQ1E3Qm9zcFpiZzNBM19QdmxsLVgzeFdzcFJIWW5oRHVVWTBhSg?oc=5",
-      "publishedAt": "2026-12-18T02:33:42.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "계급장 떼고 붙는 포스코 회장 레이스…커진 장인화의 연임 리스크 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a8d831bc9f38f731",
-      "title": "[더나은미래 경제브리핑] 포스코홀딩스 차기 회장 선임 절차 돌입, 장인화 연임 도전...반도체 호황 힘입어 기업 순이익 229조 ‘역대 최대’, R&D 투자 100조 돌파",
-      "source": "더나은미래",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TMXdPVFlXbTI0UloyTG1uNlZxb244V2o2ek9abnVNMl9zbUExbm9fdlhsTGpSd0xxY2l3LTdyMk0tY3hIUmQxTmdVd0k1aVdQY1E?oc=5",
-      "publishedAt": "2026-12-17T09:25:00.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "[더나은미래 경제브리핑] 포스코홀딩스 차기 회장 선임 절차 돌입, 장인화 연임 도전...반도체 호황 힘입어 기업 순이익 229조 ‘역대 최대’, R&D 투자… 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.35,
-        "confidence": 0.66,
-        "positiveTerms": [
-          "성과"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "4f5427719f38be69",
-      "title": "장인화 포스코그룹 회장, 내년 3월 연임 도전 공식화…포스코홀딩스 차기 회장 선임 절차 착수",
-      "source": "매일신문",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WcC1VNGRGd2dCV0dzLTNrRkdSMzgtbGltcXMzVGlNYVNJc2d1REJIaDhZd1Z3d3Uxc1FQMURHRlF2SU04eUlvRHR5VURZNV9wbE9icmZkMEtzMlRmcnFueWVB?oc=5",
-      "publishedAt": "2026-12-17T05:36:47.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "장인화 포스코그룹 회장, 내년 3월 연임 도전 공식화…포스코홀딩스 차기 회장 선임 절차 착수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "d9fbb035de68b717",
-      "title": "포스코홀딩스 회추위 출범…장인화 회장도 원점 심사",
-      "source": "자본시장뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzZWx6emZidnJGd1RKaGVLYkJyVTB2X3NjSHNwaEtuNGlNUVEzcGhGejhualBvNTdPb2Rpelk5ZnZJeDg3aUxHNWdJWlcxMi1mN3R0b1lyeHcxT3hITEEtRGZQMkVLZzVD?oc=5",
-      "publishedAt": "2026-12-17T01:30:00.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "포스코홀딩스 회추위 출범…장인화 회장도 원점 심사 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "e2f56b406218e52d",
-      "title": "POSCO홀딩스, 철강·리튬 업황 회복 지연",
-      "source": "알파경제",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tdGdOTTJOWmRRbXRzVDE0MENoSGZ3aDFDa1Ztd1FmeHhBSGphRHROWURfZUtOdWlYZjdxSmMwdEs4c0xKdTkyR3NjcXZUT2hTaE9aSEdiY2x0QzBvdlN1bmM1TDQtZFMtNmhxcGtB?oc=5",
-      "publishedAt": "2026-12-17T00:35:39.000Z",
-      "collectedAt": "2026-12-23T17:40:46.244Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        }
-      ],
-      "summary": "POSCO홀딩스, 철강·리튬 업황 회복 지연 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.35,
-        "confidence": 0.66,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "지연·실패"
-        ]
       }
     }
   ]
