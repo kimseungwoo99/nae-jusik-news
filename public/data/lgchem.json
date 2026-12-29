@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:31:00.672Z",
+  "generatedAt": "2026-12-29T15:31:28.359Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,74 @@
     "name": "LG화학",
     "ticker": "051910"
   },
-  "dailyBrief": "오늘은 기업 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 자동차 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "[THE COMPASS] LFP서 한발 늦었던 LG엔솔, 소듐에서는 다를까",
-    "LG화학, 6년 소송 끝 OLED 중수소 특허 지켰다…SFC에 80억 배상 판결",
-    "[장중수급포착] LG화학, 기관 15일 연속 순매수행진... 주가 +1.31%"
+    "콩코르 판매사 LG화학으로 변경…대웅, 자체 제네릭 맞불",
+    "석화 재편 마감 D-2…LG화학 대산·여수 2호 ‘안갯속’",
+    "[THE COMPASS] LFP서 한발 늦었던 LG엔솔, 소듐에서는 다를까"
   ],
   "articles": [
+    {
+      "id": "5b435194e9f5be9b",
+      "title": "콩코르 판매사 LG화학으로 변경…대웅, 자체 제네릭 맞불",
+      "source": "데일리팜",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nT3NxUmVuU3EzMlVyUmNQRVlhUW9CVjNqZUZYcFdFOVBfeS1Cc3FPaGFQNGV3T2pWX0tuVVJ5ZE9IemJMRThHOEROR0tPdkxU?oc=5",
+      "publishedAt": "2026-12-29T15:00:36.000Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "콩코르 판매사 LG화학으로 변경…대웅, 자체 제네릭 맞불 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "0721d74fa34bc6f4",
+      "title": "석화 재편 마감 D-2…LG화학 대산·여수 2호 ‘안갯속’",
+      "source": "서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZT0RxZVc1aUU4Z0k1cXJpZDM3N3BqWjJ5dnZocUg2QTFPNVZORW9nT19nMzZvdVdNbVBnQ2NyZzFKUENEQTZIWGlJQzBzanR4YkhMeVd1MVM3V1EtbE1pRGk3QTY?oc=5",
+      "publishedAt": "2026-12-29T08:58:39.000Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "석화 재편 마감 D-2…LG화학 대산·여수 2호 ‘안갯속’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "b4b77081b9bcfdb7",
       "title": "[THE COMPASS] LFP서 한발 늦었던 LG엔솔, 소듐에서는 다를까",
       "source": "한국금융신문",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mYW1VWkpnWmVoaGc5bkdZMkgydTRzVjdIYWJfMmhvYmw0SDhTTHgxQ1c5dWFpV0VwNXFiT01FQTd2aEJ6dTRWQmdBVW9EUk5IUkg0bDQ5VVZPY1U0d191UVJPdGE2NHFhTldHWGtMd1VNazU2LXhjalBCZW4?oc=5",
       "publishedAt": "2026-12-29T04:22:11.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -52,7 +106,7 @@
       "source": "센머니",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96WmpjT3NkTloxS1FvNzYyVDRVTGVnc3IxRE12VWRETFI5ZHpMajg5LUZEaEZPZjVEMkFOR3I0LWtwNFhLd3gxNnZyU1VMbTg?oc=5",
       "publishedAt": "2026-12-29T02:01:01.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -81,7 +135,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mSnc2NGRZNVhZZ00yM2s3ZDY5bkhiaGZwd3pKZUQyRnp4dGFUSEdaZEx5RGN3eVkxeDNZcVJNbmtTMURNVTZMQ1BuZkRZWkFmQXBPMVVEWG91Q0RG?oc=5",
       "publishedAt": "2026-12-29T01:16:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -108,7 +162,7 @@
       "source": "CEO저널",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVG9TWUxMNWZuSXlRclg2eVJFcWVtczVDVUItQjk2SDdLNkRkOXRUTkU5WHl2TDNKd3MyM3kzN3RvQ0xQQnBILUJkdmtYS1ZFM09ybU10Q0ZBNURtUFlDMnE3ZGVwb03SAWtBVV95cUxNWW9XQTFuRlFjLVV5ZEJxRTEtS241MWdIaUVjMDE0NktUeGNDRDk1bmVFOHplSWJGcng4eUtISkVSY0RFdnpTa2lueEUtMlRPNXJZQjFxVXZqM0JQMnIwaW1JWUFmSGx0YzN5bw?oc=5",
       "publishedAt": "2026-12-29T01:12:18.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -132,12 +186,39 @@
       }
     },
     {
+      "id": "833d10b2ce010cb0",
+      "title": "LG화학 통풍 신약, 中 3상 모집 완료",
+      "source": "PRESS9",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WOE1SVll3a1FENmVkQldWeWx1X0oxNWYtZVNQV0IzSXBQUFlNX3Z1UjdSX1pJX0FPTTlSUkJQUHJaR0ZtbzVWQ3liMW5vaE9tajU1MXpLdkVuV0k1RWpJNnBfcVFuQQ?oc=5",
+      "publishedAt": "2026-12-29T00:04:58.000Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "LG화학 통풍 신약, 中 3상 모집 완료 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "e6be3a76de64f5c9",
       "title": "LG화학 통풍신약 3상 들여다보니…200㎎ 요산 목표 달성률 55.4%",
       "source": "메디코파마",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0OWx5NGs2U0ZqSm9LUmZYUFNWWjQ0XzVESkFkVUtFbGpaczBlVnpQWE0zTkY3NVNDRzJzazRMSWFvXzZPMUNoTl9pVDI1VnJDaEhIM2tWdS1wN1BIckI5SzktVE1HVFVjdGJDYWE2RjVXZw?oc=5",
       "publishedAt": "2026-12-28T21:55:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -159,12 +240,12 @@
       }
     },
     {
-      "id": "a224199cc817472d",
-      "title": "[단독] 이탈리아, LG화학 항공유 싹쓸이…1조 안방 뺏길 판",
-      "source": "한국경제TV",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oOEpBTXpFMnlQMV8teHpSemk5d09ybGY5c1BxMnRjcFU0N3d2aTFpTEZZeEgzWW5KVnpyc1VMbGFSVG5Ud3pXT0x0Z0pOR2JvbTRaOExOVUVYMGk4akI0aDhwMmo3MzdSTXNnWGdHa2VrZ0E?oc=5",
-      "publishedAt": "2026-12-28T08:54:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "id": "954073b2083f5347",
+      "title": "[코스피 지수선물 옵션] LG에너지솔루션·LG화학 상승…2차전지 선물 차별화 뚜렷",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xRGdraHVoTHJQTUdacFVXMlROUzZGd0FKR2g3VGpjd3J2Um5YTFlHVndreGVmWjhHQ01rMWF3ODFmdXhVUXVLcTluemlCNnZETk1IQVlhNTh2dmdjTXNWdU16SzhyVmZ5OWctMW1CdjdzMGM?oc=5",
+      "publishedAt": "2026-12-28T07:44:15.000Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -175,41 +256,16 @@
           "ticker": "051910"
         }
       ],
-      "summary": "[단독] 이탈리아, LG화학 항공유 싹쓸이…1조 안방 뺏길 판 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "[코스피 지수선물 옵션] LG에너지솔루션·LG화학 상승…2차전지 선물 차별화 뚜렷 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
+        "label": "negative",
+        "score": -0.4,
+        "confidence": 0.68,
         "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "265ec2b0c23a7f34",
-      "title": "[2026 리와인드] 산업⑥ 전기차에서 ESS로…K배터리 성장 공식이 바뀌다",
-      "source": "스트레이트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96UGZGMTB0N0d6OVNkQkZveS1Ba1JmQW5DV3Rha2VWd0N3WGpXTXdSelRuc1lXMDAtVkRJc2JyU05kZVRTMUZsY1Z3bGJpZzVTdjZzcHB5ejJRRWctVGIwX2owVW1WdDB3a3BwUlFNclI0bmPSAXdBVV95cUxNTEY1ampsRnk3QjVQUjFsaWQwM1BnaTdYaXJsb09mMFBfeHQyR0VoWnd3eVNEa3cwSmtSaWoyQS1XNTBmc2NIMlpIU1V4WmJaRDhXWG9ISDBKUUNHZXpOYXRkWmMxb1RMdWtMSl9tRmJrUzdVOUpxdw?oc=5",
-      "publishedAt": "2026-12-28T08:07:44.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "[2026 리와인드] 산업⑥ 전기차에서 ESS로…K배터리 성장 공식이 바뀌다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
+        "negativeTerms": [
+          "고용 문제"
+        ]
       }
     },
     {
@@ -218,7 +274,7 @@
       "source": "비즈니스포스트",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAteVNvVlpEOFJTZDhNdFVVZlZFRXcwdDFLYUhucDBWWm00YWNSV09tOUU1YzlqaHE3T09nYW9nWGJyVngxZ3NCU2FDVzRqTVhEcnE5R21RWWw4MG9aS2xudW9RQzA0WjZFUlhuSWdlbFQzeVk?oc=5",
       "publishedAt": "2026-12-28T05:57:07.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -245,39 +301,12 @@
       }
     },
     {
-      "id": "119df0a2ac169e00",
-      "title": "헝가리 이어 구미도 정리…도레이 분리막 사업 구조조정",
-      "source": "디일렉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FcElOaGNtUnJkbDVXZ0RLY2VReDgxaHEtNDBTTVpqX1R1NmdLaGRzTWQyUXVoT0hMNUw5bThPV1k4cWdGVmhzUFhiTy1LZWZ3OE1HUFFJOElvSlluRnFHMlJYTkc1UQ?oc=5",
-      "publishedAt": "2026-12-28T05:42:35.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "헝가리 이어 구미도 정리…도레이 분리막 사업 구조조정 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "37d1b575692b7ca2",
       "title": "특징주, LG화학-리튬 테마 상승세에 5.15% ↑",
       "source": "매일경제 마켓",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNMWpWYkRuUGg0NDU0aFNiUldkUEIzcUJKc3VHbldLd3ktR0dXVXB6Rl9OZVJiN2xTa1gydWtPaGtEUVZlSEJFLTJJanJKNVlTVVE?oc=5",
       "publishedAt": "2026-12-28T01:03:20.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -304,7 +333,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0ya1lHVmNQM3J3MzBMaEFyeG5LeXJEbVNnVzhDSGJSUy1TcmhZUEU1RExfaDFLckpvX01VT3dRSmlKdkdMOXZiVVFVa19XVllCa0ZXQ25QcVdISmttMmxjYWh1RGZ0Ymw2THhoX1FrSGV3VGM?oc=5",
       "publishedAt": "2026-12-28T00:56:45.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -333,7 +362,7 @@
       "source": "핀포인트뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hZE5DWUJCQURtaWh1bHg4TjJJc2Fic2pFRV9aQ2M2eUdmenlHcExpWHRKWlg0eWtvNERkQWlsLVhEc0E1elRsYjJSblItRDZPNzlGclltMElqQWNTS1BIZW41SDBuUFNTbEVEaFlKdVVNc00?oc=5",
       "publishedAt": "2026-12-28T00:43:17.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -362,7 +391,7 @@
       "source": "OBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13b1NxYlZQSDRRRW1TdFcxaGZRRW1xTnh2MHdnYlFHMk14dmRVS0dIcXAzdVkzNHUxNHg1U3JhVmkzckd3ZlRialFjakxRZnp4bUdtc20xVGhHbjNLMGstNDRrY050Uy1nc3c?oc=5",
       "publishedAt": "2026-12-27T23:34:20.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -391,7 +420,7 @@
       "source": "뉴스클레임",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NVXZQR0hTM2RZdHUtVGgxVjI3UlpzbG5kaUxLTWZDRUVBampiVDk1NU4tLU80bWRmNVJfLWVaU2t2YmZtZjJjXzhBNEVwUngxY205R3hxWktNZzBycHMxcXhBM1YzeERyc2tYZnQ5TmbSAXRBVV95cUxQRnBLS1M2cHNoTXpxMHgwMDlva2xlTE1wOUs3TVUtM3lrOENWaUxoODA3YTNGcWlpdERqeDdPVm1YMGtYZVFyd09oOUNpUFptTk1QT0hnN3BZMVRTUHE4TVFYTll2Z3ViSFh6VVBDUnllblVaTQ?oc=5",
       "publishedAt": "2026-12-27T22:13:33.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -421,7 +450,7 @@
       "source": "브런치",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGNGVFc19HRkY4R2kzYVNFeG9uTXJrZEt3OFBYUF92ZDhRUlFZSHNjeDY5NWtBY3MzYXAwMk10R2M0YXNPa0g4SzRxazRyeVo1Vmc?oc=5",
       "publishedAt": "2026-12-27T11:03:12.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -448,7 +477,7 @@
       "source": "전남일보|진일보",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aZW9jaUdWY0VJMkkwTGFYSVVEdDFSLXhmWkQ1TGRzQ3U2Yy12RkVGRUZuZTFNSV9tVXF1SnptXzFWbWxhbzNFRHdmdGtpbnBQQzRqWW1LanlEWHgzOFUtcDZaMnJMQ1ltcGdiLUhaMA?oc=5",
       "publishedAt": "2026-12-26T02:21:30.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -470,12 +499,39 @@
       }
     },
     {
+      "id": "f3da9b56c929975e",
+      "title": "[리더십] 김동춘 LG화학 사장, ’전사 사령탑’ 본격화…스페셜티 속도전 By FinancialPost",
+      "source": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SdVhwNHgzUkhDLUROdXQ4OEp3NDZad0pFT21OUWFzd2JuWGZWMXRNeDRhM24yXzJ5V0dBOUEtMEpBZUVTSUhBd2lfdkZUX1VfRHdjd2tCX1F0a2JGcWd6X3N1TU5tMV8weG1zcmloRWw?oc=5",
+      "publishedAt": "2026-12-25T22:45:00.000Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
+      "stockId": "lgchem",
+      "stock": "LG화학",
+      "ticker": "051910",
+      "relatedStocks": [
+        {
+          "id": "lgchem",
+          "name": "LG화학",
+          "ticker": "051910"
+        }
+      ],
+      "summary": "[리더십] 김동춘 LG화학 사장, ’전사 사령탑’ 본격화…스페셜티 속도전 By FinancialPost 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "ba9cf17bcf44b6f9",
       "title": "AZ 16조 리듬 인수계약 뜯어보니…LG화학 비만약 득실은",
       "source": "이데일리",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObkxDSjduQWNYcUpVMEM1bndIMU0taHNlNTBkT3ZRbGhORWlBQ1JxMUFxZzg3aEtmTFdvWXh0UVBQMk1lY2RiYnR6VlFkSm1qWkRZamVnWDlKcmFrOGNLUWdVbWNsbFVGaGZyb2ltRjdYdHFxYUJpSGZjZS13bHlQVw?oc=5",
       "publishedAt": "2026-12-25T22:21:02.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -502,7 +558,7 @@
       "source": "시사저널e",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4TlloNVYwTWViUjI2dmx6eUhHUV84V3NlcmR0cjFBSm1RY2tBOG8zdWdvd3AwcHAyMGsxaUFVWXE0cUJ3SUI1TFMxZTNla054Q2tacFlLNDNXcXllNlI3OWxIRFhUcU1COG5wNVVxUUctZ9IBdkFVX3lxTE9SdjhKTUZYQmFMUFBMbXljTHI0OGFZaXROck1qaUlQN2x6ZklreDFRbTlRbTVvdndzSS12RllBZzJXb3dnc1RHam42WTRJcHJxNGtTV3RYaktEa1ZySmFYNGszV004MkhnaFVZUHFndVNYbjR3OHc?oc=5",
       "publishedAt": "2026-12-25T00:45:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-29T15:31:28.359Z",
       "stockId": "lgchem",
       "stock": "LG화학",
       "ticker": "051910",
@@ -515,67 +571,6 @@
       ],
       "summary": "다 쓴 전기차 배터리는 어디로 갈까···커지는 배터리 순환산업 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "3ae89543c2234eb5",
-      "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwUzJJZkxIWHdsSThOLUUzdnZnSXlIbkFjVDUwdkFOdzRfaFg2V2J0THZwOHE3cHFuVW5XVFctWTh5QktyTE5ac0E4SDZucTRMSU1VS2RhRXRNTW_SAWBBVV95cUxNNE05dlR6RFhSU1phRC1VdnM0VE53ZmFsc0xDQ01GRm13MHFMemVpVzhJNUc0c0plems2TmhwWlpEaHNBdEIwS1drd3BlRk1GMDNCdFZJdy1wamsxbklaQzA?oc=5",
-      "publishedAt": "2026-12-24T22:05:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "posco",
-      "stock": "POSCO홀딩스",
-      "ticker": "005490",
-      "relatedStocks": [
-        {
-          "id": "posco",
-          "name": "POSCO홀딩스",
-          "ticker": "005490"
-        },
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "산업",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.38,
-        "confidence": 0.67,
-        "positiveTerms": [
-          "반등"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "db6500f39bc720b3",
-      "title": "실적 양극화…전자·CNS 웃고 화학·부품 울어",
-      "source": "톱데일리",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvelFENW9qNEtZTF96R3Fvbk92VUxKYUNtQ1p2Y25iczNQUzhaOGZsRmNtM0wyRDk2cU1aY2lFWHhNV3VyUERZdXJsb29sZHlP?oc=5",
-      "publishedAt": "2026-12-24T07:28:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "lgchem",
-      "stock": "LG화학",
-      "ticker": "051910",
-      "relatedStocks": [
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
-        }
-      ],
-      "summary": "실적 양극화…전자·CNS 웃고 화학·부품 울어 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
       "sentiment": {
         "label": "neutral",
         "score": 0,
