@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:10:16.318Z",
+  "generatedAt": "2026-12-30T14:48:43.527Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,20 @@
     "name": "삼성전자",
     "ticker": "005930"
   },
-  "dailyBrief": "오늘은 기업 및 반도체 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 산업 및 반도체 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "[특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합)",
-    "삼성전자, 자회사 세메스 두고 테크윙과 메모리 핸들러 공동개발",
-    "삼성전자, 4Q 영업익 127조 '사상 최대' 전망…내년 매출 1천조 눈앞"
+    "삼성전자, GaN 생산장비 DB하이텍에 매각 검토",
+    "삼성전자 반도체 생산현장 하나로…디지털트윈 기반 통합 E&S 관제 구축",
+    "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페…"
   ],
   "articles": [
     {
-      "id": "de5f5723a7637b7c",
-      "title": "[특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합)",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nV0lVaDRYOF90eFlPVlY0NkhwakpqVjVXbWNwbURkU0o5MlZ1OEVmQVA2VE9tM1RJb3Y5WjJTd2NiQndvRHptNVBkckpGcm80a3JCRWZZWG5sRm_SAWBBVV95cUxQODlaV1VwNnY3b0dVQ0dZUDFncVRvcjZaLV9iVEVXdDlJM2FRZ3hKeUNaNkdyVUI0QjlDT3ZpY3M4X09ZU09uenlWdnVaQkVMSml2cHdjMnUzT2tKdjlodUE?oc=5",
-      "publishedAt": "2026-12-29T06:52:09.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "id": "74619c12a9fa1e2f",
+      "title": "삼성전자, GaN 생산장비 DB하이텍에 매각 검토",
+      "source": "디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NNVp5NDljTTFHMGhsa1dUZm0yZkt5OXhRMjJXMWxhSTdjRlV2RFhnSHRHRHBtMGtfdEZIcm96ZTJZNFliN2NGX2NhNlotV3FRTFE1U0RocUNOQTJ6dGNtaEFsekFTdw?oc=5",
+      "publishedAt": "2026-12-30T07:55:39.000Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -31,15 +31,94 @@
           "ticker": "005930"
         }
       ],
-      "summary": "[특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합) 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "삼성전자, GaN 생산장비 DB하이텍에 매각 검토 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "5f889b198f4f1892",
+      "title": "삼성전자 반도체 생산현장 하나로…디지털트윈 기반 통합 E&S 관제 구축",
+      "source": "파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPaTNvX3lwN2NjTkNkYm5Bc2EzWHg1MzAwM3ZnQVNQSUhxSFVsNXR0eWZselh5eUhGVFN5MW15cDMxTWdkZ09zUTBnTFhrWlpDRTlTMmhsbk5TT0lvS3hFMFBaakF2UEhNbmRXSGQ2MEpRd1NM?oc=5",
+      "publishedAt": "2026-12-30T05:46:48.000Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "삼성전자 반도체 생산현장 하나로…디지털트윈 기반 통합 E&S 관제 구축 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "96460beed1b239e1",
+      "title": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdEhZa2sxcFRvSXFMcmZXeEdHLWdfZXNrejB3OHRrRnR0dDZBNmVHaEVoU21jUUtGZUtmTEtCSUhwaXJmTkFZalZ6X21uNUhNU1BNbkNSbFVGejBHNVFhd0VQN3BDbDhDV244OHg3SEFoMW90ak5tOGlBSWJVWUx5Yk0tdmxsNXFwVFZr?oc=5",
+      "publishedAt": "2026-12-30T00:27:15.000Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "삼성전자 새해 파격 할인…최대 700만원 혜택, 갤럭시 S26까지 포함된 2027 삼세페 총정리 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
-        "label": "positive",
-        "score": 0.43,
-        "confidence": 0.69,
-        "positiveTerms": [
-          "강세"
-        ],
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "673c0cff4a3a2ac2",
+      "title": "삼성전자, 美 텍사스에서 TSMC와 ‘반도체 대전’ 벌인다",
+      "source": "주간동아",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iQ3cyeTI3eHI2NlZEYTZsdFUwQVIzVTl6c3BlRW5oZHI3UGsxR3NFTFNZc29ubE1rLUhnSTdmUVN5UTY1SUZKdVZ5bVNkWHFfN1I0MlV3R2xsT21qSmhVcjNKR24?oc=5",
+      "publishedAt": "2026-12-29T08:09:14.000Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "삼성전자, 美 텍사스에서 TSMC와 ‘반도체 대전’ 벌인다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
         "negativeTerms": []
       }
     },
@@ -49,7 +128,7 @@
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcDFqR2FhNElCcDB5UEI2T3pLZjR6eU1ZNURneEoyRUxUSHEwZk1KTlJ4WXJNVzdGUkZNa2RJZEVsaUgyUU1WZjRMWXNoZjAxRFdWdm5sNXZ4LTd2OGNiWmVEcnZoQQ?oc=5",
       "publishedAt": "2026-12-29T04:10:03.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -76,7 +155,7 @@
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EYTJ4SlB6Yk1zeklTdzMxSmVCLTN6QUd1S0ZyWnc0b1NuVHVCa2dDTHhpUEd5ZDBWLWJnLUh3Y0FsVEc0ei1TQ2pIVVdHSUQ4bW1NeGZKR3pZQVQyUDVSdjhRWmhSbERSTld0dm9EeHk?oc=5",
       "publishedAt": "2026-12-28T22:50:00.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -100,12 +179,39 @@
       }
     },
     {
+      "id": "585ce0e823009edc",
+      "title": "\"삼성전자 100주 있으면 53만원?\"…오늘 샀다면 한푼도 못 받는다, 왜?",
+      "source": "매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93OHQxT20wTUUyZlBqZUw4Zi1DNXFacTNub0xwRnNrWmVuMzhPUk4yRDU0eXdWUEg1UG9ZU2VWRXlwdGVVM2tSU1dsVjV2VXZOZ01QNTdZd1NoOWJkU2cwVk93?oc=5",
+      "publishedAt": "2026-12-28T21:16:49.000Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "stockId": "samsung",
+      "stock": "삼성전자",
+      "ticker": "005930",
+      "relatedStocks": [
+        {
+          "id": "samsung",
+          "name": "삼성전자",
+          "ticker": "005930"
+        }
+      ],
+      "summary": "\"삼성전자 100주 있으면 53만원?\"…오늘 샀다면 한푼도 못 받는다, 왜? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "2048a94b605194fc",
       "title": "삼성전자·SK하이닉스, 호남 반도체 입주협약 내달 7일 추진",
       "source": "아이뉴스24",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zcjJRT0NSYUtMVl9ZODdVdURwMFplZGZzUmhxNW1CVmFQUmhndF9TczNsY0pwOVdFb2Q2dlozNmNkZnJMZ05DR2Etdw?oc=5",
       "publishedAt": "2026-12-28T21:00:00.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -132,7 +238,7 @@
       "source": "매일경제",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EeWt3dmtqNW94MF9VQ19UdDRNSG9BeWFsdTNKQkFXcktBYm9OV093czI4VTg2eGU0TnhfOThzUlQ2UDYzN3lpWW1UaTg0SU9FejhVdXB3?oc=5",
       "publishedAt": "2026-12-28T04:08:56.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -159,7 +265,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTmM1aDFoTVc0RmplTU01U1BrWG5ibVhMbEpaTk80SjVBM2NnUUtvc29oNEFNQU9sR1YxREpXbVM5bFMwYmVJeHY4UFhydnR5OFF3UG1BU0hCYjJ0MW85Rk9fdHpxeUJIWUJKb1hRSmRhNWM5a2VKNHliLXFKaGlBRFhB0gGWAUFVX3lxTFB5dDlYbGpVWFdRX0VMd2FxX0Vab2h4YVIyLXdKWnhCQW5GYVJ1WDRyZWxaQTJ2UlgzU2FaaF9Icnl2dDljTHpiNzYtQW5fNkpQVmpjaWtkUGhoVldkT2llTmxFZ052TXJoRFpEV2xCb1kyX0dHUGlDemlDdl9jRlFvM2s1Mm4yMXVmSnFGQzVEY21OUk5fUQ?oc=5",
       "publishedAt": "2026-12-28T02:26:00.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -186,7 +292,7 @@
       "source": "YTN 사이언스",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13cnpZcHNZWE90YnFqWm1BY2ZKUFNMTjE3WTZYWDRYRXVXNHZjak5XTVptQmpCT3BqM1E5enJ0dzg0OGpRdlVPNDEwbkM0NTd6ZHlwS1A2cFY2N0tHSzByay1MM083NTNvbFg2MVVmLUQtS2pFQlhrWkp4MFB2ZVU?oc=5",
       "publishedAt": "2026-12-28T02:02:00.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -213,7 +319,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFBuX0NRcUdDbks2TmlNN3JJM0xUenFGZkRfbkNVMU5IQVQxYmoxNm1HeFpHV1liQUtrVGNRaW1QVlVfNGNQelY2MFFQMUZLR2NMSUQ0OVFFa3JiQ2RJcGJSYnZXb01CUjc0VnRPV1FlMThLZDdfUnRvUHh4d3dmVzdB0gGWAUFVX3lxTE1INE13TXJIckxNTGgtcGh6WnNkOTJpYmhScDB0Y3M4LXJCMzNGWGNmTncwMmgxVFlNYzA2VDZHSy1BYzFxZGdVcjNDdVFOczlaaEVtT1hMS3BGUlhzSVFHcFV2Ym1YdjBkeEpIZVZLSG05NlRKSEFMeVdlellwTUQ0bWw3eW5UQ1RzMjZrMEM5aFpyRUJ0Zw?oc=5",
       "publishedAt": "2026-12-28T01:37:00.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -235,41 +341,12 @@
       }
     },
     {
-      "id": "de0dd54f7a2063c0",
-      "title": "[특징주] 美 대중 반도체 수출통제 강화 우려에 삼성전자·SK하이닉스 동반 하락",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5peFRFbTU5VGlyeEd6RVpWeDcyRnhVQTliNzd0Rnh6U3Y1TC1rMmtGUG1SZ1hlX3RSWHhxejdWbjBld191Y2R5Zl9odzRjUGxsRm9qTFRobVcwODQw?oc=5",
-      "publishedAt": "2026-12-28T00:40:00.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "[특징주] 美 대중 반도체 수출통제 강화 우려에 삼성전자·SK하이닉스 동반 하락 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.3,
-        "confidence": 0.63,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "우려"
-        ]
-      }
-    },
-    {
       "id": "971d03139dd3f195",
       "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
       "source": "한양경제",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5",
       "publishedAt": "2026-12-27T23:52:40.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -296,7 +373,7 @@
       "source": "이데일리",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW14NWk1cjNwcW5sSWxuUDhzMVJYTlE5bW9KeVJUVElTZ1pOTXZSS1lpRFp4UWVNNmJ2aU1zSlRRVlY1eE1HR1JWei1OVUZhSURvQ29yek1oejU4djVrYVg5djJJdjgtRG5GVl95Y25nT2JEamE3TUZwdlZYZXJ5aw?oc=5",
       "publishedAt": "2026-12-27T23:41:33.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -325,7 +402,7 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTjSAWBBVV95cUxOVFNrRDJoSktJTjM5Y0NaOHR1QUYtU21pNVpwVjFlY200alR4VlZBMnRfd01ZbjFhcmNpajhkZW93RHNUcEdkdGRuNTFhcW1xSUlXNjZoTk92NE5EOXdlV2w?oc=5",
       "publishedAt": "2026-12-27T23:39:54.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -352,7 +429,7 @@
       "source": "한겨레",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
       "publishedAt": "2026-12-27T16:05:00.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -379,7 +456,7 @@
       "source": "서울경제",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pRTlIWHRfTjFBSmpNMHFLbWM2X3ZHVzl0TlFScGFWVWZNaFhSU2NZRlM1MXZKd3NNMGQwNmZTV0YxVWRaTUtFVjNiWG1UWUY0Y1HSAVNBVV95cUxONDZpblFGVkotbkVTaEFhVGlHU2ZXQVBZQ3dTWTljdF9IQkJNNFpOYVlqNUk1UXktRGtjbzhpRDdYWnJPNzhONXBFTHBsWVFLY3FoNA?oc=5",
       "publishedAt": "2026-12-27T11:04:03.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -406,7 +483,7 @@
       "source": "세계비즈",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92bURpbEJGOVdaS19SZ2t4X2l2d0V1NWZMNm5nTkw1QmNQVU5YQnFFcU5fUlQ0Uk4zb29KdmZLcE4yYXpWeHJPTHY1RElCRmxEMWZ1cW8wV2M0dw?oc=5",
       "publishedAt": "2026-12-27T10:47:24.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -433,7 +510,7 @@
       "source": "뉴스웨이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fYld4MXl6Z3dPZ0xuandfV3EwNkdqT09EZ1FhaUtNZGlwSDRzR01PM2F1cUxkS2hKbW1iZm1IbFBwVFk3dndSemhwMklkYkFQQlZHX0dFc2w1aHJyWXJIUFZvMUVuZXNCWFE?oc=5",
       "publishedAt": "2026-12-27T10:30:35.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -460,7 +537,7 @@
       "source": "보안뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TMjI1YnV0ZkppU2V5UFZ0Rjd1UFB5MnBabTVNcTZ5MW1XNWV1YXB2MWVKUEw1bWVpSzRpOXdMb1c5dzlhX0xOX0VSckNPc2lTWllYNjRsNVdsQ2pBbmJuU2FaVjRnM3RpNkdv?oc=5",
       "publishedAt": "2026-12-27T09:49:18.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "collectedAt": "2026-12-30T14:48:43.527Z",
       "stockId": "samsung",
       "stock": "삼성전자",
       "ticker": "005930",
@@ -473,87 +550,6 @@
       ],
       "summary": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출... 개인정보위 조사 착수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "386d052d787f6385",
-      "title": "28일, 삼성전자 배당 마지막 기회…살까말까",
-      "source": "스트레이트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zRDRuNHFCb3dPV2FLWkd0SGhIYjJxZWdMOTNERlhvSTN1cDVpc3NxOFZva3JPSzZNX2FEdEZWOXhleEhqcTk5STlFV25ZZ1d0LWhkVVVHSjFkUEJCLWtCM1NQTG00Ung1UzVEd2xXUFZuLTjSAXdBVV95cUxOYmZXU0VycU1rZEZGWENfTDlpeUFEYmxidFh6dkhzSjVqNjEyWV9kb2tmeFYzNjJUNXpndG9pdEk1Wk1VWk1vR0NJZURXdlRaLTV3VGdYTm1fRjE2VG5fdUQ2VHFBd0tmUHBtdmJBcVpDTDBVa1NJaw?oc=5",
-      "publishedAt": "2026-12-26T11:56:55.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "28일, 삼성전자 배당 마지막 기회…살까말까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "730f58846ec6e3cf",
-      "title": "삼성전자 '더퍼스트룩'서 휴머노이드 로봇 2종 시연…K팝 댄스·전구 교체·손가락춤 선보인다",
-      "source": "뉴스웍스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OYlk3anh5WG1YVko5d01ZMnVDOVFsdjJJc0pQV2ZMbmZUZ2xxSUxZV1lSZFBQOHcxNzdkNVdIUUExbFpvQnJoZ0JZa0tzVFJrTVhybExxdXl6aHJHQ00taWlJZVp1bTBKLVY4Rl9kNNIBc0FVX3lxTFBsY0hLazJwQWdab2Z1U2tVT1dNczVDTzl6ZkxsLW9oLWxER2tTWEVGT1d5Y1NPcHl0RlZ1dUcyZlh5N2RVcTlxUkxrcC1IQ01hZE9ZR2pGQk8zbW96ellyNmswMWVxdVVDQUE2RHFZb3cwaDQ?oc=5",
-      "publishedAt": "2026-12-26T02:42:09.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "삼성전자 '더퍼스트룩'서 휴머노이드 로봇 2종 시연…K팝 댄스·전구 교체·손가락춤 선보인다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a789ae316257b2ea",
-      "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85cFAwVGdQXzVZTTlWNW9nbzhGV0RHWklTN3JkLXVsdE95ck5URFRBSFU1emk2RkNHY3VIbnB1VXk2cTgxSmdSc2lyM1VaUQ?oc=5",
-      "publishedAt": "2026-12-25T06:00:00.000Z",
-      "collectedAt": "2026-12-30T03:10:16.318Z",
-      "stockId": "samsung",
-      "stock": "삼성전자",
-      "ticker": "005930",
-      "relatedStocks": [
-        {
-          "id": "samsung",
-          "name": "삼성전자",
-          "ticker": "005930"
-        }
-      ],
-      "summary": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
       "sentiment": {
         "label": "neutral",
         "score": 0,
