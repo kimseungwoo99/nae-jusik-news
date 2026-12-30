@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:31:28.359Z",
+  "generatedAt": "2026-12-30T03:10:16.318Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,101 @@
     "name": "NAVER",
     "ticker": "035420"
   },
-  "dailyBrief": "오늘은 실적 및 투자 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 수급 및 실적 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "[투자 공부] 실적은 좋았는데 주가가 빠진 이유: 장전·장후 발표 읽는 법",
-    "네이버 D2SF, ‘피지컬 AI 데이터’ 오픈그래프랩스·‘기업 AX’ 리추얼리 신규 투자 l…",
-    "[계좌인증] 주식 공부 안 하고 5,300만원 수익 본 방법"
+    "NAVER 주가 상승 중",
+    "실적·금리·AI 투자로 읽는 내년 시장",
+    "텍스트·이미지 넘어 '현장' 공략…네이버, 피지컬 AI·AX 투자 보폭 확대"
   ],
   "articles": [
+    {
+      "id": "2940c890bab0fb0d",
+      "title": "NAVER 주가 상승 중",
+      "source": "아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12YzV6d0NHcFZLdDZmMVdsNGpKOGlUbnMzejExcXpibHZucDdvN1Jwbkp2bVh2bUt1YnJGNUhrQml0aWZUcS04R3RpSDBuSDVzeXctWU1PSGsxTzZt?oc=5",
+      "publishedAt": "2026-12-30T00:14:07.000Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "NAVER 주가 상승 중 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "51628756d2f33bb1",
+      "title": "실적·금리·AI 투자로 읽는 내년 시장",
+      "source": "네이버페이 머니스토리",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoTTlxejdVOGhITGlLRnI5WWh3UndrRlNfMl80bjItRVZtWV9FaXY0YmNYN2RXX3BQc2lidEpIN2RlM0puU1I5cm5kZURLZ0xSMVE?oc=5",
+      "publishedAt": "2026-12-29T23:53:30.000Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "실적·금리·AI 투자로 읽는 내년 시장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "7fa2dd57f0ca3d99",
+      "title": "텍스트·이미지 넘어 '현장' 공략…네이버, 피지컬 AI·AX 투자 보폭 확대",
+      "source": "블로터",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8teE0tX0M0VHJhUURCSGVWREwyVGV6V1NOa3I5ekpKd0QtZWprMGx6T1MyYnpqQTM5bU5URU1ZLXFQbjNsN29HZHNQdXc0TnB4Wmkzak1yMFFXR3dtUTdmMlNQUzJhMEl40gFsQVVfeXFMT2I0cWFsX3NCSmRfdlNXY0Z4OC1LeTZzbkpsWHpLYXZCY1BsX09DOERFbkF0QjlkeUdNUV9mVFhseENLcWVEdllsMTl6SkduM3prZEx3RFBZVnZEV2lfM1VQT2VIZVlYQnNNYWF2?oc=5",
+      "publishedAt": "2026-12-29T09:48:35.000Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "텍스트·이미지 넘어 '현장' 공략…네이버, 피지컬 AI·AX 투자 보폭 확대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "11adc7e9ee5ff70d",
       "title": "[투자 공부] 실적은 좋았는데 주가가 빠진 이유: 장전·장후 발표 읽는 법",
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZF9pc1FLcTZnQUpWdDFDNDFKd1lmbjFvcTRHekxkV29iTlV5WDJzbVlYVnBwNHNUc29NcmJnTEFDUDVMa1N0SVVoaHI0UjdPVkRqN3RvQ3MtNTB1MHVFcDZ5Q1Rxb2huc1Q3U1cyNndmakdOM1ZlRk5qcF9EQXFVaXNXMWpBWWNUakIyNHZWMHRZX182?oc=5",
       "publishedAt": "2026-12-29T02:34:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -42,12 +123,39 @@
       }
     },
     {
+      "id": "f1ca1caae928ea64",
+      "title": "삼성전자 주가 전망 27만원 vs. 69만원…엇갈리는 이유는?",
+      "source": "SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpUmd3ZUM3WTctWjFPOFNnYkN4Q2Z4STg2dC1naDI2LUREeEFjYWRzdHB0VDZRNUJUZHRLWHFvTmljQWd1NVlkR0gtZE1zQXNIcTM2MWhiMmlZdTEtOUdGRlB6a0Q4bmPSAVhBVV95cUxOcG96ZnB0SldnUGM5dlNLSXlheC1xSk1McW9qQVg5RDBtdVlXX29vVGVBdk9GZk1GTHdJRDBrb2s5YUtDUHpaUGVjQlk3UGZqT28wb0tFaV9Y?oc=5",
+      "publishedAt": "2026-12-29T02:23:00.000Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "삼성전자 주가 전망 27만원 vs. 69만원…엇갈리는 이유는? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "1fe8074ad8908aba",
       "title": "네이버 D2SF, ‘피지컬 AI 데이터’ 오픈그래프랩스·‘기업 AX’ 리추얼리 신규 투자 l NAVER Corp.",
       "source": "Navercorp",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MZ29BWk9wcXVoOVJkRGJlak5YeWFEUzZxTDdScE16ZlIzenpMWU5ZR2NrWDhLemJQX05VdXJSSnVWaUE3Q2pfWU4wYTFZVWQ0eHFoaS1OUy1IZnBYWk1IdlFvTlhzWWR5dVdJXzA5UWtpUQ?oc=5",
       "publishedAt": "2026-12-29T01:48:29.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -74,7 +182,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTU8xRHJUeHdQNGg5SVU3by1YLVRpc0h6a2JhanpMZWo3ZFFRYmtfWEg3LVhQVVFUSnRhSEttZDUwU19WTHdJbUxwSXU5VjcySzlhdzFJeDQ1cjZJQmFlc2ZqRmZkOFIwT0o2UlN5V3ZiVmJBTGYycDRBbmVYYXFzM20tU2Z6RXJJTk9F?oc=5",
       "publishedAt": "2026-12-29T01:06:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -101,7 +209,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5keXp5eTBaYkU5Y25JemNucHZEVzBZTGxiaHVlYy1RbTgwcGpaZWxzUnZyN0tTcm5CMkc3dG1hZ0gwZ2ljVS11b2JzRTBDOWJmeW5uTDMwSFg4ZnY3?oc=5",
       "publishedAt": "2026-12-29T00:54:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -128,7 +236,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2UlZaSE5OUzZNUkVQOFZMei12czdITjJSQ0dtOVhwb1h3QUVQdHlNeVFkM0hySm16MHdtUk0wOThBM3p0TWVXWUNyQ1VfU3hWTnBFdnJnNU8tbzRS?oc=5",
       "publishedAt": "2026-12-28T23:23:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -150,12 +258,12 @@
       }
     },
     {
-      "id": "86567e50a8b6c007",
-      "title": "AI 비서 '피클' 주간 이용자 300만 돌파...네이버 '버드' 약진 주목",
-      "source": "AI타임스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZaXNFTjViTWNIVElsTzB2a2RQTzJhd2V1dTVRX0t5dlA1MjNyblZrZGtPQUF6aFd5ZzAySnA3UlZOYk1QbE9KUldyRTlCQXJaVXFReVdUMjFuTVNEZm15OGxscGp0TVZWYkE?oc=5",
-      "publishedAt": "2026-12-28T06:21:47.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "id": "aeca6d54a6948b49",
+      "title": "KB국민은행, 네이버 AI 인프라에 4조원 공급…GPU 금융 선점",
+      "source": "PRESS9",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44MkRoZzRRSm5kcmUtNXpjX3pVSWEyMXhfNXprWDlra3NsYlpHV2lWTmpJYjU4M2FvdW1iRTNtUUVzd3VJQmdYYTc2aENKN2RZRXBtUXIwSkpIcWpLaVB6c1FleElydw?oc=5",
+      "publishedAt": "2026-12-28T22:00:00.000Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -166,15 +274,40 @@
           "ticker": "035420"
         }
       ],
-      "summary": "AI 비서 '피클' 주간 이용자 300만 돌파...네이버 '버드' 약진 주목 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "KB국민은행, 네이버 AI 인프라에 4조원 공급…GPU 금융 선점 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
       "sentiment": {
-        "label": "positive",
-        "score": 0.35,
-        "confidence": 0.66,
-        "positiveTerms": [
-          "성과"
-        ],
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "a80af575484b2575",
+      "title": "[종목상담 주식민원처리반] 공모가 19,500원 대비 주가 저평가 구간 '아크릴'",
+      "source": "MTN 머니투데이방송",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFRW9tNGZYTzRwdC1UVnBBVl9PNjQ4VktQbnBaQUg3MU9EaWU5bXlCRjI3UWdRMERsMW1MdWtsdGRmbUVxel9ycVo4alNTelhFYnhCYlU4M2VHZFJXVVJN?oc=5",
+      "publishedAt": "2026-12-28T09:42:20.000Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "[종목상담 주식민원처리반] 공모가 19,500원 대비 주가 저평가 구간 '아크릴' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
         "negativeTerms": []
       }
     },
@@ -184,7 +317,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SkVOTzVRU0hBNXFzWmJibFpmTk1PYTdFQnkzS1RFWExWZExGS2xHWDZQOVhVYk1qcndIVnFTUER2Z1dONkN2SWk0RDdoX3FJeFN4VFdId1MwWmFLbW5pOUhVcW5icERCMnMzbWpnVEVlc0dHTVBJemx1bw?oc=5",
       "publishedAt": "2026-12-28T05:24:08.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -206,12 +339,68 @@
       }
     },
     {
+      "id": "080b9872fc643137",
+      "title": "AI 비서 ‘피클’ 300만명 돌파…네이버 ‘버드’ 약진",
+      "source": "전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQ0c1TmJkOFBiRkpCNUkxQXphbkI2cDRwbG5MNHRQY2RMNEx1YWtGNl9HMlQ0OVFQMjNfc3J6QzV5djlDMFE0dkpYUlJ5VG9vRmF3bjRsLUtkV3djQXJtdkN6bnpnRVRINHdjT2RjWQ?oc=5",
+      "publishedAt": "2026-12-28T04:52:14.000Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "AI 비서 ‘피클’ 300만명 돌파…네이버 ‘버드’ 약진 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.35,
+        "confidence": 0.66,
+        "positiveTerms": [
+          "성과"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "8cf6936893ea3bb8",
+      "title": "한국인 사로잡은 AI 비서…피클 300만명 뚫고 네이버도 급성장",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qdkFxaGpORHAyckRhc0VzZ3RfanpXMUVqQmp3RVI4RWRWMjZ6X3hvR1JqVzh2UW5JQk1rWWRobElEOUpncTl2ZlB4Tmh0QXZUeHU1OUNTUGV1UQ?oc=5",
+      "publishedAt": "2026-12-28T04:50:52.000Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "한국인 사로잡은 AI 비서…피클 300만명 뚫고 네이버도 급성장 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "e96079acf6d52709",
       "title": "\"네이버 AI 쇼핑광고 이용한 판매자, 광고전환 매출 125% 많아\"",
       "source": "매일경제 마켓",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uaV82SW5fZVE3YUNYSTNiMGl6NkNIUXBpNlJQanVsM1ZjZTdlMTR6eVUxdFdQRVR6ZTlibmk4d2pmUDhEUUpreV91cThVdGJqOHc?oc=5",
       "publishedAt": "2026-12-28T03:51:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -238,7 +427,7 @@
       "source": "네이버페이 머니스토리",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVVDZHV20yMW4xQXdmSDJZckxEaWNodF9jWTJGV1h0SlJYbno4eVZrV1lCOFNqZWN0ZnhLTWVmdFQtZE5EaHpRcWNIX3dxVzJBczZLU2pqOFI?oc=5",
       "publishedAt": "2026-12-28T00:14:56.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -260,12 +449,12 @@
       }
     },
     {
-      "id": "ad55c34cefe17467",
-      "title": "NAVER 주가 상승 중",
-      "source": "아시아뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40V193bF9DZTVmSF9ENktYU1RrNmZ6bzZvZi1KTGZ2cmNQQW1DYjhtUTVyV0hIa3A0NUFOVm5pUHNGNzdJVHE1MnJfRWk3Z2IxNF9KVUhPT2dLS1BxcXBNYWFlMzlnVTl2Q2tCNUQ3RkU3bW9R?oc=5",
-      "publishedAt": "2026-12-28T00:02:41.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "id": "271858ae270b9209",
+      "title": "검색창 대신 대화창…네이버·카카오 AI 비서가 바꾸는 이커머스",
+      "source": "에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ya0cwVlV6dG5JRDN5bzVfQk1faEpDUzJnb1BJZXhHbkd2LWlmbks4NlUwLXhDTEdNN3lJV3R2RnduOHNTZEtJdnJObl91REJib3JhMFNRdDJ2V09INUtoT3NBSQ?oc=5",
+      "publishedAt": "2026-12-27T22:35:00.000Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -276,8 +465,8 @@
           "ticker": "035420"
         }
       ],
-      "summary": "NAVER 주가 상승 중 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
+      "summary": "검색창 대신 대화창…네이버·카카오 AI 비서가 바꾸는 이커머스 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
       "sentiment": {
         "label": "neutral",
         "score": 0,
@@ -292,7 +481,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SZERHcGdJWGNhRk5qTC12VkFpWjJnSGNBNm1ZMVAtbDh2WXZuY1hzNllzNlZDWVp4eWRGS21oYjlqbWYyWlZXMmJVV3lSUHRQOU1jUVdsVWFrdGkx?oc=5",
       "publishedAt": "2026-12-27T04:37:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -314,68 +503,12 @@
       }
     },
     {
-      "id": "a8b36c148937192b",
-      "title": "코스피 5,500선 돌파, FOMC 피벗 기대와 AI 보안 경보",
-      "source": "네이버페이 머니스토리",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xa1VWMnVreHlBT0VmdVJFXzJObmNNWVVaOVdvU3U1OGxIOWZoalB2YnAtQ2lyZHcweHBHeXpEeGpsUEpRai1iVDNMTkxkYXdrT3c?oc=5",
-      "publishedAt": "2026-12-27T02:36:29.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "코스피 5,500선 돌파, FOMC 피벗 기대와 AI 보안 경보 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "positive",
-        "score": 0.35,
-        "confidence": 0.66,
-        "positiveTerms": [
-          "성과"
-        ],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "abaf5dd143649d94",
-      "title": "[데답 종목 인사이트] PER 3배인데 비싸다? 메모리주가 가장 싸 보일 때 생긴 일",
-      "source": "네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGgtdk1qa1lHUk5LdzllNUtMTWs2bzFhSHBaR2tpSklrWk8wbmJMcFVqVUdrbHNhNXVLaEp2YmxGUU9ZWUFqV04wWDdVb3hlQTYwTHlMNHB0dWtoVHo3T25hczc1eWZpZ2NIVUswV1IxblZWa0hoWEM4VmtZOUtTcGVkMFFEVkhaRkRKdEd0WDc2TzN4?oc=5",
-      "publishedAt": "2026-12-26T03:27:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "[데답 종목 인사이트] PER 3배인데 비싸다? 메모리주가 가장 싸 보일 때 생긴 일 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "d5e8d60c50e85b86",
       "title": "제가 8,500만원 매수한 주식, 마이클 버리도 매수했습니다",
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVjlpUGpyRS1TYVcxNm9MeEp2YkVuQ0ptQ1A4WEowbFZYMmpuQWUzTmRkN3ZnX3lDMzlfeE1qV2hXNHFHTlJmMFhBemJlMmhmSU9lbWJ6akt2VV83UnlfanJrMHVtekYtZi1kZkltdjdZYjZPM2lVNFFLakhMU2dLVUo4LTdrOTZYUHlV?oc=5",
       "publishedAt": "2026-12-25T12:13:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -402,7 +535,7 @@
       "source": "매일일보",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04ZllTZ3RNbzFmZmJMYVlVN3Ntalc1SDNXQWMtNmpQZnc4TkRXMEJZUkpkbENHZmRxU1RzZGFfdXNDT1d4dDQwckxDNUNjTzJNQkl0NmJDTjBZckRkMkZyTjE4cEQ?oc=5",
       "publishedAt": "2026-12-24T07:26:45.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
+      "collectedAt": "2026-12-30T03:10:16.318Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -415,146 +548,6 @@
       ],
       "summary": "네이버 AI 비서 ‘버드’, 출시 일주일 만에 구글 생산성 앱 1위 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "49f5df922533a751",
-      "title": "묶는 네이버 vs 쪼개는 카카오…엇갈린 ‘AI 생존법’ [정지은의 테크킥]",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HMEtvVnBWWGE0cVJndnVac1JPaERjWnZnci1Zek5welpBSjNORkVTVnprWTVQVUVmUlNKemlvdzg5d2VGMS1KaU9UZzVIN1NfLVYxVlN6Z3lLQQ?oc=5",
-      "publishedAt": "2026-12-24T05:03:36.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        },
-        {
-          "id": "kakao",
-          "name": "카카오",
-          "ticker": "035720"
-        }
-      ],
-      "summary": "묶는 네이버 vs 쪼개는 카카오…엇갈린 ‘AI 생존법’ [정지은의 테크킥] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "096e775a5b9e146a",
-      "title": "네이버 AI비서 '버드', 구글 무료 앱 순위 1위…뮤즈·피클 제쳐",
-      "source": "아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VcTQ2b3c2U3B5Z1g3ZnhtQVFiTTVMTDRVTDRPNzZPMm45UlZDNDV3YW9XZEJmYzYwOU1hUENkbXhwWFNJeTdkbXZtQWJtVWNYQzhRX0tNSVZzT3otUjIydQ?oc=5",
-      "publishedAt": "2026-12-24T02:31:56.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버 AI비서 '버드', 구글 무료 앱 순위 1위…뮤즈·피클 제쳐 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "eb76a3652efc3ee2",
-      "title": "네이버 AI 에이전트 ‘버드’, 구글·애플 앱마켓서 생산성 ‘선두권’ 진입…출시 일주일만",
-      "source": "문화일보",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84OVBZZjZsQ3h6Qy1JdGk1YUM5ZlV2TVFfdFV2YzZLNzFrYVBfUzV5TUVRR0UtSkxfWDd3Y0FIRGJ0cEd0cEFkeFRsdjdDRUU3?oc=5",
-      "publishedAt": "2026-12-24T02:29:28.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버 AI 에이전트 ‘버드’, 구글·애플 앱마켓서 생산성 ‘선두권’ 진입…출시 일주일만 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "a06079761160b645",
-      "title": "네이버 AI 비서 '버드', 구글 플레이 무료 앱 전체 1위",
-      "source": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVekNHNUhYc1JnU3ZnT196dDRIOGp1M1pZMV9rMW9iM2JqNFJRTEpfSHRlOFgtaDRqVXdIYWNJYldMV0ZNcGJiZ1BxNWFpYUU0dmNzTFhDcVpseTJpMC1YSdIBeEFVX3lxTE1YQXppQ2EzaHJLdDRQRjUxVHlmTzd5VHZTZmRCaGVrVGhySmJGSU1FMGEtczZTamxrYjZmLWpTcGJtVWZJMjd2RVlka3R0M1F5bmNIMWVmT2xsZVZYZ3lhbldhcXN4Tm1MVjJsNnRFbGhUMkQtUnEyVA?oc=5",
-      "publishedAt": "2026-12-24T01:52:25.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버 AI 비서 '버드', 구글 플레이 무료 앱 전체 1위 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "167dd8df67742e68",
-      "title": "[장중수급포착] NAVER, 외국인 5일 연속 순매수행진... 주가 +2.30%",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45MEdwTnBJUlZabmxUbng4eW9xUTJWZlhDUEhVLXp3WTV5cWlGZ1FlVEFWang1NWgtOENTU3RyQU5CSi0xM2ZNcUJOZEFWOTNjaFpCY3dYdFdTckpy?oc=5",
-      "publishedAt": "2026-12-24T01:15:00.000Z",
-      "collectedAt": "2026-12-29T04:31:00.672Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "[장중수급포착] NAVER, 외국인 5일 연속 순매수행진... 주가 +2.30% 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
       "sentiment": {
         "label": "neutral",
         "score": 0,
