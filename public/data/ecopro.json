@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:48:43.527Z",
+  "generatedAt": "2026-12-31T03:16:06.118Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,76 @@
     "name": "에코프로",
     "ticker": "086520"
   },
-  "dailyBrief": "오늘은 기업 및 수급 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 수급 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
-    "에코프로비엠 10조 계약 1.5조로 뚝…SK온 납품 84% 줄었다",
-    "에코프로머티, 폐장일 18.42% 급등…이틀간 주가 34% 상승"
+    "[주간 코스닥 기관] 에코프로 형제부터 대주전자재료까지…2차전지 소재주에 '쏠린 눈'",
+    "에코프로 4형제 연말 동반 급등…2027년은 이차전지의 시간이 될까",
+    "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]"
   ],
   "articles": [
+    {
+      "id": "5aa2471fa5cb7f4a",
+      "title": "[주간 코스닥 기관] 에코프로 형제부터 대주전자재료까지…2차전지 소재주에 '쏠린 눈'",
+      "source": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91MzNvR3hCYzBvTGltaUZhY2cydkZvQnVaUmF2WHF3bnBpa1Q4ZjJET2JSLUVwdWtDQ2FVcTI5czM5WlJBUS01MjNjLUlxWmd0dEpRUmpvRHFqTlJPMVlMaEh4NjNyRVluWDBPb1JFQ2RUdVk?oc=5",
+      "publishedAt": "2026-12-30T20:12:34.000Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "stockId": "ecopro",
+      "stock": "에코프로",
+      "ticker": "086520",
+      "relatedStocks": [
+        {
+          "id": "ecopro",
+          "name": "에코프로",
+          "ticker": "086520"
+        }
+      ],
+      "summary": "[주간 코스닥 기관] 에코프로 형제부터 대주전자재료까지…2차전지 소재주에 '쏠린 눈' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "149386d37e47e645",
+      "title": "에코프로 4형제 연말 동반 급등…2027년은 이차전지의 시간이 될까",
+      "source": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtNldNYkZFV2cxMHgxQTRkR2w5MDlzSDBDRmNRTzZ6YklLUm5QZjVxZEgxTmExcXh5RXRNSUlHZlV6Q3J2RTlydWxrYlBZXzFGLTRXTDIwMVZrQQ?oc=5",
+      "publishedAt": "2026-12-30T15:23:00.000Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "stockId": "ecopro",
+      "stock": "에코프로",
+      "ticker": "086520",
+      "relatedStocks": [
+        {
+          "id": "ecopro",
+          "name": "에코프로",
+          "ticker": "086520"
+        }
+      ],
+      "summary": "에코프로 4형제 연말 동반 급등…2027년은 이차전지의 시간이 될까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.55,
+        "confidence": 0.76,
+        "positiveTerms": [
+          "급등"
+        ],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "0c6741d78002f099",
       "title": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvRUx3clBRckgxOE9TTnI0bVoxdExsWVZlcXl1b0hydEZHbWw0UXd4SS1sdlIxSjRRTE5aZmZ4cnZoUnV4QU51Mnp5aVZPcHh0R2xGX0RWWEJHUQ?oc=5",
       "publishedAt": "2026-12-30T13:00:01.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -47,7 +103,7 @@
       "source": "리드경제",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uYnp4c3hEQV9lTElYOGxxaHpoMWdOSGhHN0FmbHZPVk9nRlpnNHlXLWdHYVppSXBjT3lhZUZzLUphRVBqLXhXaktHMDVLS2dkTTR3U2xvUHkzMTlKM25JX2NBT2lKOEdwd1BWNEpGb1U?oc=5",
       "publishedAt": "2026-12-30T08:47:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -69,12 +125,68 @@
       }
     },
     {
+      "id": "30c2fd863d6bc15b",
+      "title": "에코프로, 7만9000원 마감…연말 반등에도 올해 13% 하락",
+      "source": "thecommoditiesnews.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tMUh6OENvbGZSYzdUNEtJNy1OeTViOWNpZ1F6UmJpRW8wUUh3T1RzRUJPLUVQRXRmZDlEQmtuem5JUmVnTXBtUGI3dUw4cU4xcEpRN1YwdElLb25DclJyMk9WM2h3ZFgtV0Ztb3lwcC1ydw?oc=5",
+      "publishedAt": "2026-12-30T07:30:00.000Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "stockId": "ecopro",
+      "stock": "에코프로",
+      "ticker": "086520",
+      "relatedStocks": [
+        {
+          "id": "ecopro",
+          "name": "에코프로",
+          "ticker": "086520"
+        }
+      ],
+      "summary": "에코프로, 7만9000원 마감…연말 반등에도 올해 13% 하락 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.38,
+        "confidence": 0.67,
+        "positiveTerms": [
+          "반등"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "81b0443218a0bd62",
+      "title": "2026년 12/30(수) - 데일리포인트",
+      "source": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkFOQXZSbDdIN2EzS0dSM0xqZXR2cHk1ZUkzQVQzR19SdXIyNUIzZXhEbkIyV0l0MTU5bzBEV0RGc2NNMjJCX0ttaGhsR1lXOV9GV1JHNDFfMHVkMUE0NHpIVlBXekw1a1k1QnFXWnhRNHBEX2h2ekpkazBuLXFiajdtcXdva2dWN28w?oc=5",
+      "publishedAt": "2026-12-30T07:23:00.000Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "stockId": "ecopro",
+      "stock": "에코프로",
+      "ticker": "086520",
+      "relatedStocks": [
+        {
+          "id": "ecopro",
+          "name": "에코프로",
+          "ticker": "086520"
+        }
+      ],
+      "summary": "2026년 12/30(수) 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "a565180bcb4dc673",
       "title": "에코프로머티, 폐장일 18.42% 급등…이틀간 주가 34% 상승",
       "source": "제민일보",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EcDE0dWxwX3lLdE1oNm5kZjA1YlpZczNxM3p1ckM4cGFPWkVmTDhxQXk0c196VG9DWnp6dTE5UWtIWXdTVkp5d3l6Z2NTd1QzT2lGRFVmbnBtTGl0aTlCRGhkcFN4QkU?oc=5",
       "publishedAt": "2026-12-30T07:20:43.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -103,7 +215,7 @@
       "source": "남도일보",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96dmp2UlJ4OFpVSThDem13aEtnVExfNGJkZTlKS0Qza2lGRXAxTEgxOUFMTEY3d2FpcmNOR212bEJfNzY3TkxRaVRKeExqd2x5OHBzSjVMSFk3WDVOTkM0bVFISnNHSTlnQ0tZNtIBcEFVX3lxTE9kM1AyYUZ5TWJBbm4zak5keHJfb2dIQVB1RTlvcWJmNE50OVM1UzhQVXB2aENSa2xBZDJWV2ducTJrcjZhTllLT3ZMc3ZwWm1Cbm40eTdrM3p1bEx4XzFJbG1SOHdyZldDbXV6Mkd5S3M?oc=5",
       "publishedAt": "2026-12-30T06:55:10.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -127,12 +239,68 @@
       }
     },
     {
+      "id": "611e802d6cc5442d",
+      "title": "에코프로머티 주가, 급등세... 무슨 회사길래?",
+      "source": "금강일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CcnBXNjhlamNrSGczVmNuTFRscHhGc2hBNy1qYmxyeXpyaGZ2X3RPSFVNQzJ5cmxQOU1WRWE5aGNuMHZaTG9QVG93T0V2RHhXb3dqekhpOXJsY0hSRFAwZ1BJZTY1NzgzLUE?oc=5",
+      "publishedAt": "2026-12-30T05:21:28.000Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "stockId": "ecopro",
+      "stock": "에코프로",
+      "ticker": "086520",
+      "relatedStocks": [
+        {
+          "id": "ecopro",
+          "name": "에코프로",
+          "ticker": "086520"
+        }
+      ],
+      "summary": "에코프로머티 주가, 급등세... 무슨 회사길래? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "수급",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.55,
+        "confidence": 0.76,
+        "positiveTerms": [
+          "급등"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "339077e58ddf7fc2",
+      "title": "겉은 30년 영구채, 속은 초단기 빚…'BBB+' 에코프로 차환 시험대",
+      "source": "인베스트조선",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblpBUWlkWDdHZjYwcDNubi1NaWdwTlNWSnhpUzBYUUF2TVl0WDRVVDJiRmJBVkl6MFE0YVpDZE5KNUpYLWEtOGNDbXhHUmhZTlpIVmlyUV83TDVwT1BIZjg1QWxjTGFRQnd4OHdobi01by1fdmhZeFRhZUcxUlg2UU1Obw?oc=5",
+      "publishedAt": "2026-12-30T04:57:00.000Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "stockId": "ecopro",
+      "stock": "에코프로",
+      "ticker": "086520",
+      "relatedStocks": [
+        {
+          "id": "ecopro",
+          "name": "에코프로",
+          "ticker": "086520"
+        }
+      ],
+      "summary": "겉은 30년 영구채, 속은 초단기 빚…'BBB+' 에코프로 차환 시험대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "347d8e2080fc432a",
       "title": "[특징주] 에코프로머티, 中 배터리 공급과잉 완화 기대·그룹주 강세에 17%대 급등",
       "source": "와이드경제",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnZU1uODJKNVB6QUxJdVNVMEpsS0dIY1dLYXMwQktleVZzSDIwMS1OX3J0UWxRX2JEMW5BbHdSREtDTVJjbFFXN1RNUlpxcTNzZE4wME82X3VVRThDUUVSdkc4YWMwQ1h1TE9mWQ?oc=5",
       "publishedAt": "2026-12-30T04:19:50.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -162,7 +330,7 @@
       "source": "경북매일",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yQm5NQ1JJU0l2TXFzRXZBS3VhTFZnLU02UFV3MmljbjFldUFzMkpXT0VpbDhzTVVRVm1HM1Jub0g1UzZmdFk5emU1S1p4V3ZpekFfSFoxejBTdw?oc=5",
       "publishedAt": "2026-12-30T04:16:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -189,7 +357,7 @@
       "source": "이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IR0ppNVQ1YTVxby1ia3U3dDhndm5Ob05VZ1NYS2NGdUlvdXhDTWg2blNKM3VCREZrbEFCdUJhWkRMQndpb1ZBZzZ6Q19JdUZhcDVnNA?oc=5",
       "publishedAt": "2026-12-30T00:26:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -218,7 +386,7 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuWE1MR2x3WElzQ09xM3huWXB5eG9ULUtwTE1KVlBUdTU5aVB3bDRTQXlsWDRud2h5dlZJWjg4c2VtY013dFhFUmR5MFRIWU5oNEUxaFNCcU5kdw?oc=5",
       "publishedAt": "2026-12-29T08:56:18.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -245,7 +413,7 @@
       "source": "그린포스트코리아",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TLVhLd1VUQjlfMU9NcUppR1FiN3lxYUxiQlNhMlU5N1J6LWNpaElJc3FNZ2ZHdUoxbXllenhVRHpEUmlfelRkcFFKZzhLTDBoQ1YzT0ZIY09heUxqQ1d1ZS1zX1ZweS1ZVFViWmdIQk5wa2xJWlHSAXpBVV95cUxPQmc2bjd2NExINF9iNDJzZGFJdHBaUF9IM05HbGU3UWZDcl9EOWlPRmpoVDRQQnNuRm1oZ2xhQkJpeF9RM1dQN1dUWFZieExta3JXMFZ0cEtNMFdLLThUNEM2c1Y5aktfZVRNSzhKM0l2RUtJcm1zTGRlZw?oc=5",
       "publishedAt": "2026-12-29T08:35:25.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -272,7 +440,7 @@
       "source": "오피니언뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoYi1oclFMbzFqTDY2Yk5Hb0dBMXBpVE1vaXo4dVRIVGJKY0Zlbm9DaE5uYXhEMElMVVFhb3Q3WnFpNzVpMjRzbTdtRk1JbUdDZmRKbmF1RzVpM3RoWjM0YzB5YUpMcngwNXNPd2pGdVVnQQ?oc=5",
       "publishedAt": "2026-12-29T07:02:47.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -301,7 +469,7 @@
       "source": "더팩트",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZXpnQzI5emZUX2MwSzB0cGVyaDhabGxMUlpCdXE0eWN5dzdYUDJrY2dIdEo3T0IybjdCRXFYSGNtYlg5SnZpem44MDQ2NGNVZTk4MUxPeTZJZ9IBVEFVX3lxTFBfRTVyUndaN3J4Y1NYaF9KWnVOVVI4WDh1MVNoTFJfVHdncTk3Tlozb1JGSmg3cms2Y1dqcmRocG1pcTJicDFjYW1fREVhTjY4NVBuSw?oc=5",
       "publishedAt": "2026-12-29T06:59:38.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -328,7 +496,7 @@
       "source": "이데일리",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWUozalhGc1dyNU5LSXpBeDhfZ0lvYXQ5R2tRSUJLemRINEJwR3FCclo0ZHNSMmdzUWVhVkNDWExWSm83dGptaFJDeWYwZkJwRE5BaUVaMXdUX3hyTjYtUDJHcHlEV3kwVzVIMENFakpMaVZFRVowWWNEVGhzS0w4RA?oc=5",
       "publishedAt": "2026-12-29T05:24:46.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -355,7 +523,7 @@
       "source": "https://www.theconnectmoney.com/",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5Q2pLM21wQ2wxWEVORUszWjhTYXlnckg4ODlyZno0MFBDTHpIQ0d1RllSWGRnWE9zQzVnS3VtYlgzQWN3b0pSaWVyQldZQzJYTDIzdnZodTZxY2hDMjR4Qw?oc=5",
       "publishedAt": "2026-12-29T03:37:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -382,7 +550,7 @@
       "source": "자본시장뉴스",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45U2FwR0g1Nm16RVBWc1VtT0p2Q3NhMHZzZTM2VjkyQ0p4X2RpOTJCTGhMd3l6ZjJwZ2NPN2JlWG9sWXUtNHRsMDFHQlU2OHQxMlEwbU11R2pSSm9kU2ZNQWFBajdaX3Zk?oc=5",
       "publishedAt": "2026-12-29T02:50:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T03:16:06.118Z",
       "stockId": "ecopro",
       "stock": "에코프로",
       "ticker": "086520",
@@ -401,170 +569,6 @@
         "confidence": 0.35,
         "positiveTerms": [],
         "negativeTerms": []
-      }
-    },
-    {
-      "id": "20894856ee79e438",
-      "title": "[장중수급포착] 에코프로, 외국인/기관 동시 순매수… 주가 +2.34%",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aWHM1a21xb3B6MkFvQTRTMEJ2Sk0yWm9JMEdhaGNjMU5pcGoxVHZCQ0NsQWphZkY1SDh2WUlRdjlSdkJ5TUJiN29MNFhxMGhmQ0VibW9JVVVxQlNr?oc=5",
-      "publishedAt": "2026-12-29T01:17:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
-      "stockId": "ecopro",
-      "stock": "에코프로",
-      "ticker": "086520",
-      "relatedStocks": [
-        {
-          "id": "ecopro",
-          "name": "에코프로",
-          "ticker": "086520"
-        }
-      ],
-      "summary": "[장중수급포착] 에코프로, 외국인/기관 동시 순매수… 주가 +2.34% 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "4627645227fffa1e",
-      "title": "에코프로비엠, CB 200억원 규모 취득… 사채권자 추가 풋옵션 실행 가능성↑",
-      "source": "굿모닝경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HN0NiYlNQSDkwZlFGblV4QjAxUnludlg0TmFCYmVRSkRmV0NTbWpiTm5JUGVOeU5oWGVvaEpXX2FUOWhEOTdRZHo1Zl81bko5VU1Gc0JjS3RjYV9GU2ZhVHo3T3V4NWVzcTFxTw?oc=5",
-      "publishedAt": "2026-12-28T09:43:25.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
-      "stockId": "ecopro",
-      "stock": "에코프로",
-      "ticker": "086520",
-      "relatedStocks": [
-        {
-          "id": "ecopro",
-          "name": "에코프로",
-          "ticker": "086520"
-        }
-      ],
-      "summary": "에코프로비엠, CB 200억원 규모 취득… 사채권자 추가 풋옵션 실행 가능성↑ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "e45ab34b651b1f63",
-      "title": "“이제는 배터리 차례”... 에코프로비엠·포스코퓨처엠 들썩이자 매수 버튼 과열",
-      "source": "핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XaENLdks4Qkc5TWNKRTMwR1NtZE5QcHFncmM3QVpQWE4yQnM3QkRqbS1uZ2NTY3FBX2FnTGstY2JjYV9XVjByNlhRSHh5MGtmQ0R0S0Q2MlRJREZYWmp1RlhDY2IxNVcwWW54OF9FOTFZZ28?oc=5",
-      "publishedAt": "2026-12-28T04:46:18.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
-      "stockId": "ecopro",
-      "stock": "에코프로",
-      "ticker": "086520",
-      "relatedStocks": [
-        {
-          "id": "ecopro",
-          "name": "에코프로",
-          "ticker": "086520"
-        }
-      ],
-      "summary": "“이제는 배터리 차례”... 에코프로비엠·포스코퓨처엠 들썩이자 매수 버튼 과열 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "f2abf4a28aad38f6",
-      "title": "에코프로, 국내 양극재 기업 첫 유럽 진출",
-      "source": "다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04Mi1RdkE5czVYS2xnUDFialNrUGFtdndRTGVvdlNpdXc2b3diVjMxNGd1SGV5OUNZV3Z4bWZlTl9zcVc4bHpZVGxLMnQ4amdsaTNkUTU1QkZsNzZ6aXc?oc=5",
-      "publishedAt": "2026-12-26T07:13:31.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
-      "stockId": "ecopro",
-      "stock": "에코프로",
-      "ticker": "086520",
-      "relatedStocks": [
-        {
-          "id": "ecopro",
-          "name": "에코프로",
-          "ticker": "086520"
-        }
-      ],
-      "summary": "에코프로, 국내 양극재 기업 첫 유럽 진출 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "4f4026cfeeacefe4",
-      "title": "에코프로비엠, 포항 4732억원 투자계획 유지…시황 관리 속도 조절",
-      "source": "경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yd2JZY0g3NlQ5MS01dlNmOFNfTl9Vck1qS2tmM0ZHSDM1aFVzenllS1hLM29TZ2stdFVQTFlEMFZSeVZXMDJBRHA1QVUxb2ZOQi1BZ0dvSXFrdw?oc=5",
-      "publishedAt": "2026-12-26T06:05:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
-      "stockId": "ecopro",
-      "stock": "에코프로",
-      "ticker": "086520",
-      "relatedStocks": [
-        {
-          "id": "ecopro",
-          "name": "에코프로",
-          "ticker": "086520"
-        }
-      ],
-      "summary": "에코프로비엠, 포항 4732억원 투자계획 유지…시황 관리 속도 조절 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "05be2d4e109006a1",
-      "title": "[단독]에코프로비엠, 헝가리 제재 이력 빼고 8861억 유증…투자설명서엔 '해당사항 없음'",
-      "source": "더트래커",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4TVNwNjE2UXJwdjM4cmdEbzBfTU92ZVNOZUlMc2pNcXlISjlTZmhDUDBsUlBfREotTnU5ZnB1WkFrbi0tWkhYQTBNckNaNy1IcDQwUmY5ZTI?oc=5",
-      "publishedAt": "2026-12-26T04:34:38.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
-      "stockId": "ecopro",
-      "stock": "에코프로",
-      "ticker": "086520",
-      "relatedStocks": [
-        {
-          "id": "ecopro",
-          "name": "에코프로",
-          "ticker": "086520"
-        }
-      ],
-      "summary": "[단독]에코프로비엠, 헝가리 제재 이력 빼고 8861억 유증…투자설명서엔 '해당사항 없음' 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.35,
-        "confidence": 0.66,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "지연·실패"
-        ]
       }
     }
   ]
