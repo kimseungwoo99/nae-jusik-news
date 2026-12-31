@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:16:06.118Z",
+  "generatedAt": "2026-12-31T14:59:20.823Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,101 @@
     "name": "기아",
     "ticker": "000270"
   },
-  "dailyBrief": "오늘은 자동차 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 자동차 및 투자 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "현대차·기아 '주춤'… 새해 승부수 '신차'",
-    "천체사진가 권오철과 별을 찾아가는 이동형 관측 스테이션, 기아 EV9 | 영상미디어 |…",
-    "현대차·기아, 포드 '턱밑' 맹추격…美 자동차 시장 '지각변동'"
+    "기아 EV3, 네덜란드 1분기 ‘가장 많이 팔린 전기차’",
+    "공간형 모빌리티, 기아 PV5의 디자인",
+    "[르포] 현대기아 R&D 모터쇼, ‘요즘 화두는 경량화죠’"
   ],
   "articles": [
+    {
+      "id": "b7ecf8886615fc38",
+      "title": "기아 EV3, 네덜란드 1분기 ‘가장 많이 팔린 전기차’",
+      "source": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80VXdkc1lfWWxOQ09Vek1LdEF4cmxPTFEzNjlvVGpoZTBYX3hUVEdlT25vRGFnZ25aeGZDNEpIcTNqZzdnRVJJNWh2VTY?oc=5",
+      "publishedAt": "2026-12-31T03:52:59.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "기아 EV3, 네덜란드 1분기 ‘가장 많이 팔린 전기차’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "43be38cad88f5a0b",
+      "title": "공간형 모빌리티, 기아 PV5의 디자인",
+      "source": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHdFBfc1JEdkFnU3VDdUNuWTdxRUtRd21HVUlEWENGRGpJUG10cGd4YlNHTmtLYW5oOWhhSDZxYWhhaFBBcXhoRUFqNjg?oc=5",
+      "publishedAt": "2026-12-31T00:26:14.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "공간형 모빌리티, 기아 PV5의 디자인 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "c68ebc7e0e2877aa",
+      "title": "[르포] 현대기아 R&D 모터쇼, ‘요즘 화두는 경량화죠’",
+      "source": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sMVBFclV3TXdzUjFxMFhUZEVuWTRUQlpUbmdWT1dWYVg5aHNOYTF4bXhJWHBsLW1JN2xlbDViYWdDVk9MZFM4MzJKdldLMDQ4NjhUTjFsS1p6RFhmUlE?oc=5",
+      "publishedAt": "2026-12-30T20:03:45.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "[르포] 현대기아 R&D 모터쇼, ‘요즘 화두는 경량화죠’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "75b5e28406cb39b7",
       "title": "현대차·기아 '주춤'… 새해 승부수 '신차'",
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92bURuX20xX3NwdTFUY0VKX1l0aExjenJYNDFlODdyU05nb0pUcGNLRWRyWV9SRm1DUXlxcGtFOGZsS250UXE0MGhQTGRKZVpKamR6bHdyYWJEWVJKTHZFZkNNY29fTzV4QXdOeNIBckFVX3lxTFBFdVhDRndnWU5BbVRoa2ZZWEIxVEJKRkRNdFhacDIxdnNmY2FWSnZlYy1VazN6UWZSVG11UXhWUWx3UGozMUFKMDd0T3RfTS1nRmc0RWczY2JKbVhUSDRpaVBoS3BoUndZamJIMFNHZXEwUQ?oc=5",
       "publishedAt": "2026-12-30T19:10:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -42,12 +123,39 @@
       }
     },
     {
+      "id": "c6f18fb815c54f79",
+      "title": "EU 1월 신차 판매 3.9% 감소, 현대차 22.2% 급감 기아와 순위 역전",
+      "source": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmt5Wll3OThCbGVMVGdTbVdxMFVFM2RBbUNkYXhTenZ0aXE1d0o1eHVxcjJKRnAtMUlvaWRoRkpaOWtPT0VzVHU5X090anpidFg2amdlR0ZMb0UtSkJ1NjhWR2FVSVZNUjUzdENZOEdvZDdoMUt4RVBldVp6aGo0R01mNWljUURqUS03eEJ1ZGFZQkdQYnlNR3hyMnBKamMtTWtuRA?oc=5",
+      "publishedAt": "2026-12-30T16:22:12.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "EU 1월 신차 판매 3.9% 감소, 현대차 22.2% 급감 기아와 순위 역전 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "a08902d5d8e82339",
       "title": "천체사진가 권오철과 별을 찾아가는 이동형 관측 스테이션, 기아 EV9 | 영상미디어 | 현대자동차그룹",
       "source": "Hyundai Motor Group",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdWdRNzBEdGRFbWhheTk0cURlc3p3VFdxVm03ekVkN1RETEwwV0dGWUZPNnQ1X2ZjZWZTTDdJLUN3YzM2X3hrWXlMMDJzMkhkYlpyb3Zsd2lIZE1rTUlCVmMycDNERHA4bFU3ZVdCZTRxcHFhTnhSaDRHMWE4dk1QQTUzNG5pOXRLWFhhUTlKRW9yV2oyTGVR?oc=5",
       "publishedAt": "2026-12-30T07:15:35.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -69,16 +177,48 @@
       }
     },
     {
+      "id": "7021ac65786601d7",
+      "title": "중국 BYD 유럽 공장 가동 전에 판매에서 현대차와 기아 추월, 현대차그룹 '현지 생산' 경쟁력 불안",
+      "source": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rZHZScWFoN0F2UDNPZi15SlBzcDVJdDIyUDk2ZHNzeVJuLTVkb1hqLUd5RUpZaHJRejZCYkFHUzMzRU9jQUttZ2lNZ2lhaUU1c25ScEVHWmRPNEpRdXRUVGRubGgwb2s5NWdTZ3JLOFU0cFk?oc=5",
+      "publishedAt": "2026-12-30T05:30:05.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "중국 BYD 유럽 공장 가동 전에 판매에서 현대차와 기아 추월, 현대차그룹 '현지 생산' 경쟁력 불안 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "c7a61992ca8e23e2",
       "title": "현대차·기아, 포드 '턱밑' 맹추격…美 자동차 시장 '지각변동'",
       "source": "더구루",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yNkw1ZkFoemhNUGphZEREcWhYOTVOMDNuSHhrYU9wdFVPS0toYkVqUUhsYmZ2SlR4VzhkdHBRd241NjdwR1JwSl90THd6by1YYmdxSy14a3lMdlVfR040MDNVUQ?oc=5",
       "publishedAt": "2026-12-30T03:32:36.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
       "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        },
         {
           "id": "kia",
           "name": "기아",
@@ -96,12 +236,46 @@
       }
     },
     {
+      "id": "62370d31dc5759fe",
+      "title": "현대차·기아, 미 50개 주·워싱턴DC와 '엔진결함' 1천억 원 합의",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83UzBPX0gzNkhQa1JfQnVSdkFFOUJtSlNRSG13RFBCQTI2dG9VRUtxdGZxc25rZjV3NlRseDZwbFJydXlMMDBCS3NRZEhETjlENnlIYjVEX3F6YnowZjN3N29CblRKZDdwRjBPZEtXUnlER3EzUEHSAXZBVV95cUxQQnFWbmdPWHp0VjJKbmdycGJpbEpYdGRPMHJ0eUNZc0tZcTBpbGo5eHcwenJjZzZqelVrQ1dLMkRZYVhHZnpkQUZMNXJ4ZDVsaHRIYkg2TUhfUU9HWTkxMzFZVHhZVmlDejM0ekdmTE0zRUtSQ2VB?oc=5",
+      "publishedAt": "2026-12-30T00:07:28.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "hyundai",
+      "stock": "현대차",
+      "ticker": "005380",
+      "relatedStocks": [
+        {
+          "id": "hyundai",
+          "name": "현대차",
+          "ticker": "005380"
+        },
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "현대차·기아, 미 50개 주·워싱턴DC와 '엔진결함' 1천억 원 합의 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.4,
+        "confidence": 0.68,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "리콜·결함"
+        ]
+      }
+    },
+    {
       "id": "3876e40f9bd77f0d",
       "title": "현대자동차·기아, ‘대구 국제 미래자동차 엑스포 2021’ 참가",
       "source": "다나와 자동차",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NMGlUUDFyUUYwaVVsc00wRGRlRzgySzkwTFZFQmx6MEhUZF9ycFU3aWs1bEt5elp1NnpLLThpX2JFU0NuTlktUXBQSFZYNWduZjNXcWtuNk5Ka0tod1E?oc=5",
       "publishedAt": "2026-12-29T21:45:08.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "hyundai",
       "stock": "현대차",
       "ticker": "005380",
@@ -128,21 +302,16 @@
       }
     },
     {
-      "id": "3e6411598c93a820",
+      "id": "566f4429684fdced",
       "title": "현대차ㆍ기아 내년 신차 감소…SDV 출시 앞두고 ‘숨고르기’",
       "source": "대한경제",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmR09NczV2Z21CM1pYbDRWQmtsaG9KVmVHeEFhWlBFaEZ5cWVlOHV5UnFMYk55Ym5OdU9pTGxDd2x4aWdYMmwzMHhkLThxbHA1aXllNGRzWWlVOWs1N1k2M216V0M1U1dWTk1MakJpWmJzX2M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWVG5qWU9iVnBwN1FUcHpQSjlWWk9fbExQMGlQZjBUYl9fb0s3bnpjeG9CMU9HX1JCdndDR2d1aVJ0SnZNQmtIUjAxNjBPTlkwaXBPbUFvSGpTTUQwYjRHUkdCVDBYVjN4bEhsRm0xVnY1a25KNWc?oc=5",
       "publishedAt": "2026-12-29T20:20:28.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "hyundai",
-      "stock": "현대차",
-      "ticker": "005380",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
       "relatedStocks": [
-        {
-          "id": "hyundai",
-          "name": "현대차",
-          "ticker": "005380"
-        },
         {
           "id": "kia",
           "name": "기아",
@@ -165,7 +334,7 @@
       "source": "다나와 자동차",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4ck92NFdNM1A4bnpPOUNoQkNvdkcwTXhGSGdDbFpjS1VKRmM4ZENLLTBjenliNDFtZ3lLbWEwM0ZWNHFTdDEtd0g4M3h3TWlOSlprVHJUVVJQOEpYOFE?oc=5",
       "publishedAt": "2026-12-29T20:01:30.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -192,7 +361,7 @@
       "source": "다나와 자동차",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDeEdDQWhrbk5TRTdYenZaSFdLTnhnYldCRWQ4Z3dQbzNrNmVIRWswMEMzc1BCbE93dXBuVFlxQ2dfaU9ENlNlXzBEREV0LUFDTGJEYnpKeG92UWJFMXc?oc=5",
       "publishedAt": "2026-12-29T15:47:08.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -219,7 +388,7 @@
       "source": "매일경제",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wVUdUWmlXcTNXc1lHSklhRkpPclNJUzdwemVOZFFfWnY5SjZmMDdOMEp2d0ZkNXRiaGQ0UDN1aWRhUzBxYko2MkNtaUtmY0dwQy04bTdB?oc=5",
       "publishedAt": "2026-12-29T07:01:43.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -241,66 +410,12 @@
       }
     },
     {
-      "id": "ac29bb5640bee802",
-      "title": "11월 수출 95%가 폴스타…르노코리아, 신차 공백에 위탁생산 의존 심화",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nNVJwNmZGbmNaYnVuWHhhV3E2OXNERFY4NTB3RVhwM1VObmNmcGlUVkNySUcySm8yYVVKRGtiZmZoa0ppdk81cUc5akE3VERmUUhpcklDN3pmTFNY?oc=5",
-      "publishedAt": "2026-12-29T06:13:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "11월 수출 95%가 폴스타…르노코리아, 신차 공백에 위탁생산 의존 심화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "7e1b6e075d1dc699",
-      "title": "현대차그룹, 내년 신차·SDV·로봇 사업화 시험대",
-      "source": "매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhMlozZkllT1hyUGNRT1gzQm0yaE9nc2FvTklxTlhMUnRXN2lhU2RoT25IRVZtSkVxOTExczFObl9hRmVfZlc4M0paVjlhNTN3NlZ1SFp2cFhBdkliVUpBempOcGc?oc=5",
-      "publishedAt": "2026-12-29T05:19:30.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "현대차그룹, 내년 신차·SDV·로봇 사업화 시험대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "a4d9e424e6ba24cf",
       "title": "2027년 신차 대전 열린다…전동화·SDV 가속",
       "source": "시사오늘",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05NXliZGVuelluOHhlTjlDQkVGdEpSZjZ6ZjI4RENQQXJKZHhoQXNNNGlSRmltV2JVMDktN2xVOXRhVnZqaXVxUVZlWGZpOXlCRmZ2WVZoMXlYOTFkV3hGMUE1OGk3T0htc0ww?oc=5",
       "publishedAt": "2026-12-28T08:22:46.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -327,7 +442,7 @@
       "source": "IT조선",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13Ylg1WDVOdDBpOG9tSE1KanZFUlU1TFFPSS1tMnZaeG9mV05ESDN1RVRGY1N4S1loWktGYUp3WXhIbE1vNTBka0hpMXFGeWp1RWVkUC03ek9OZTNuNENoeFNxdG5EWXRtekhpWnFJZlLSAXRBVV95cUxOMjE0MWtWbWtCaDNGcGVEZWRlOFZaZjJsQm9mUzQ5dEszUDY1bG1vNFhFcVBUZjJFVXY1UWctcXZ5TFZoUlB2T25UVG9ZMG1tTGlsMUhKTWhBTzFlLVl4TU9BV0FDTE52akJlMjFQd2dBOFhKbA?oc=5",
       "publishedAt": "2026-12-28T07:24:42.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -349,12 +464,66 @@
       }
     },
     {
+      "id": "69346839e1172c6a",
+      "title": "현대 ‘더 뉴 싼타페’ 신차 견적 1위...KGM 렉스턴 PHEV 4위",
+      "source": "지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45X3VMQW5NLWM4Ty14VkoyMnAzalpCTDVUY2kyV0p6WGZQM25YN3pseU1NNENTS2ZxNEJjRHBiT1NYSFNELUJ5RFRYMV9Yc2dpLXluM2d3?oc=5",
+      "publishedAt": "2026-12-28T06:16:58.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "현대 ‘더 뉴 싼타페’ 신차 견적 1위...KGM 렉스턴 PHEV 4위 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "3d746d286aa34476",
+      "title": "현대차·기아, ‘글로벌 통합 탄소 배출 정보 시스템’ 구축",
+      "source": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvTWdfUFQxNk13Vmo4Y3J6U3F0N256R3RQNXo5NkI3ZzJFNXQzVXRGQnBSOENRRDZyY1EzVF8zZkw3MnlpWnVwU1oydUY?oc=5",
+      "publishedAt": "2026-12-27T22:10:24.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "kia",
+      "stock": "기아",
+      "ticker": "000270",
+      "relatedStocks": [
+        {
+          "id": "kia",
+          "name": "기아",
+          "ticker": "000270"
+        }
+      ],
+      "summary": "현대차·기아, ‘글로벌 통합 탄소 배출 정보 시스템’ 구축 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "993f495ee2a13c8c",
       "title": "[자동차 인사이드] 기아 EV2, 네덜란드 올해의 차로 선정돼...프랑스 르노4 제치고 유럽 소형 EV 돌풍",
       "source": "글로벌이코노믹",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2lTMmJoRGJ3eERqeHJ4Z0hEdzJDV0dXbkhvcjU0SXV5cDAxaFZSWnpfcWFjQ05WMXBHZDFDSXB6Nlg0NjdSWFlNVm5Ka3phTFFnbzVMaVBDZW9WODJIN1NxZlppMnFnRGVHNkJOLXlmdTk4Q1JvMEo4ZFRZY3RWSWVn?oc=5",
       "publishedAt": "2026-12-27T21:25:35.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -376,120 +545,12 @@
       }
     },
     {
-      "id": "a8cf6f5e97656b4d",
-      "title": "'현대냐? 삼성이냐?'…파산 직전 기업을 둘러싼 인수 전쟁",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQVdMc0liVEY2SW5qUmJIamhCNWFNaTk1TFR0SXY4LXdYb2FRQUFObGNZUFJjbFRRQVZVd3VPcldIQ1pjOWZRbnd4RlQzZzBrcnVfUUVZSGRWZw?oc=5",
-      "publishedAt": "2026-12-27T07:58:29.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "'현대냐? 삼성이냐?'…파산 직전 기업을 둘러싼 인수 전쟁 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "79a6b79c1a2fd3da",
-      "title": "중국차 누가 사냐더니 BYD 4위⋯ 현대차·기아 내년 반격 신차는",
-      "source": "브릿지경제",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TQjd4S2NXV1RJTHh6RXUtQng3VkF1N3pnR0cxZVlBdmpabHRHMGZYZWpfN0pzREhuWWkxWE82aW5ZUWdhMlVTSVdvaG5sVGt1bldIaGdVOA?oc=5",
-      "publishedAt": "2026-12-27T00:39:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "중국차 누가 사냐더니 BYD 4위⋯ 현대차·기아 내년 반격 신차는 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "c10fe2e93184c21e",
-      "title": "현대차·기아·KGM, 내년 신차 경쟁 본격화...‘코나·스포티지·렉스턴 PHEV’ 출격",
-      "source": "CWN",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UeU9oM0xiTHBadHVXbXhrWXVCcDNzZUZnbTZmVTdFd1YtaS1fRTZBanlfWWJmTzJMVGR5ZjNWVFk0NVEzNi1xNFpPV3kzZjZwd1lwN0JaS3lHN3VjQ2hlMVVB?oc=5",
-      "publishedAt": "2026-12-26T22:05:54.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "현대차·기아·KGM, 내년 신차 경쟁 본격화...‘코나·스포티지·렉스턴 PHEV’ 출격 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "13ab49602398883b",
-      "title": "코나·스포티지·렉스턴 PHEV…중국차 공세 맞설 내년 신차는",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xSlBPS0w3QUxza0xLYnc1RlVHN21YdHR1bnhXZ2VpWHg3MXNka0Q5VkdjS2hGQjRVZVNiVllueW5idHFsTmVYNklOSlNaajNDbDZJSGZFdl9XODTSAWBBVV95cUxNd29Fczk5c1hVQ1B6eXZyVHYtS3c3QXR2OXlsSzdkTFdHbV9zcDgzdjRrWDRlTlpwQy1xU1l6dEx1NXNBUHo4YS1kcWQweGdya3RVa1N5MHJ3Rk1pYUt1Zko?oc=5",
-      "publishedAt": "2026-12-26T22:01:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "코나·스포티지·렉스턴 PHEV…중국차 공세 맞설 내년 신차는 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "964a0f854e0de02a",
-      "title": "[한국차 유럽 경쟁력의 이면①] 기아, 유럽 판매 늘었지만 비야디와 격차 반토막",
+      "id": "a7a70bd7bcdf17fd",
+      "title": "[한국차 유럽 경쟁력의 이면②] 기아, 유럽 판매 증가분 92%가 EU에 쏠렸다",
       "source": "글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdW9tRWo1c0hrLWdBYmtRTDJROVAzWGx2a0ppR3l1WVkwVlVyOXZIWE5qdjFYYTNYd01VeXdxd0dnVVl6MWlCeEp0NmZ3ZkJacUN2YWFvd0JzWWRmZHA0R09wcHcwU2tEeUh0cWJxcVU0Rlh0bi05a0pwaG9KdFZSVnh3?oc=5",
-      "publishedAt": "2026-12-26T18:00:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHVhYnRib2xDbW91OEpYSmdOVDg2N0w0TlRKdENIek52NVdGSkc5YVBWSmJQejdNQnJQbXc1Qndsbzg4emhHeTN6MHNGci1sNG5GcGlKdXJGbDVlUXRDVVVadi0wT1ZhRnBTbGdKVi1pNWtsdlhBa0NGNXluYTh2aVpn?oc=5",
+      "publishedAt": "2026-12-27T18:00:00.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "kia",
       "stock": "기아",
       "ticker": "000270",
@@ -500,61 +561,7 @@
           "ticker": "000270"
         }
       ],
-      "summary": "[한국차 유럽 경쟁력의 이면①] 기아, 유럽 판매 늘었지만 비야디와 격차 반토막 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "e1776674cf158171",
-      "title": "동영상",
-      "source": "다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV2xiS19reWk0dnFDVUp3SEZ4WmNzVVFtb2xhbmw2Nk8xMGJITnJuMURHTmxVeGtTeUlKZDVqLXEyTTFsbG5NN1FPMEtwMk5sbF9kUmFJWm1BdloxVl84YW9PakR5RmU0a3Zmcl9NZE5HQk16NmxxZEpnSko4Y2ozVmtnelJiU1k5LWxNYWNVenVVM0FsRDJMOW85WXI1OTU3bUZsTHhCMnZtUjdrdVVWSkxMUlVxYzJORV9zdE9sdFMza3lWeGpMNDJfN0lBMWJiVWhsajZERG5ZRTZqOFgwRFlpd1Qta3RxZ2dBc1pMY0JDeVdYYmM2dFRFbmF6YzhqR25JZWQtdXU?oc=5",
-      "publishedAt": "2026-12-26T15:55:56.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "동영상 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "자동차",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "cff6e27c9383f52c",
-      "title": "상상력이 현실로, 현대차∙기아 ‘2024 아이디어 페스티벌’",
-      "source": "다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vNE8waEVhc0dTYVJ4N0xTcVh0VEtWODlGRFpfUGpwOXBZdWxod2dPVzQ2aEFLaTJTdk1uMXdJNnlxT1g3Y0pWZDFLMXpaMG9kX1lfSjBGaGJmbE5IWXc?oc=5",
-      "publishedAt": "2026-12-26T15:10:04.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "kia",
-      "stock": "기아",
-      "ticker": "000270",
-      "relatedStocks": [
-        {
-          "id": "kia",
-          "name": "기아",
-          "ticker": "000270"
-        }
-      ],
-      "summary": "상상력이 현실로, 현대차∙기아 ‘2024 아이디어 페스티벌’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "[한국차 유럽 경쟁력의 이면②] 기아, 유럽 판매 증가분 92%가 EU에 쏠렸다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "자동차",
       "sentiment": {
         "label": "neutral",

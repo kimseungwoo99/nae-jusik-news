@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:16:06.118Z",
+  "generatedAt": "2026-12-31T14:59:20.823Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,128 @@
     "name": "NAVER",
     "ticker": "035420"
   },
-  "dailyBrief": "오늘은 기술 및 실적 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 실적 및 기술 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "\"매장 관리도 AI 비서에 맡겨\"...네이버 버드에 스마트플레이스 연동",
-    "네이버, AI 에이전트 ‘버드’로 소상공인 매장 관리 지원한다",
-    "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다"
+    "네이버 AI ‘버드’, 소상공인 매장 관리까지…쿠폰·매출 분석 지원",
+    "네이버, AI 에이전트 ‘버드’에 스마트플레이스 연동…대화로 매장 관리",
+    "네이버, AI 기술력 '버드'에 집중...출시 15일 만에 사업주 AI 에이전트 기능 추가"
   ],
   "articles": [
+    {
+      "id": "6c8f4234fa02f175",
+      "title": "네이버 AI ‘버드’, 소상공인 매장 관리까지…쿠폰·매출 분석 지원",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTlF4UkdBRDRubEF3Ql9wNkU3RmtJNjJWNldPSk5GWDRmS19sb3dObmpDVHF5bzQ4N0cwM1dWNGpVMmRJMldTck9jWHBUdTNUTEJPWVU1ME5UUy05UGRkbEtNbGszUERHOGFKc3MtWjNaUlBjSXE1VXlHRkQ5WlJlY0d30gGWAUFVX3lxTE53SUNlNWVwRHFKWWJnMjB3eTE5LWtNRV9SX1d5U29jdHcwUVhMYkpUS0NjWlJoMmJ4c3V0UlU1Tkhvbk42cDFqMEVIUEloNlJVc0Z1NlExZi1wNG5vZEdmSE1ubkNhTmlmdlAwVEl1cDBjVE03NlZVSnpNaGYtWVJsXzBqdFlNT0JMeGRjd0ktYlk4TFE5QQ?oc=5",
+      "publishedAt": "2026-12-31T07:33:00.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버 AI ‘버드’, 소상공인 매장 관리까지…쿠폰·매출 분석 지원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "be2519112f045d06",
+      "title": "네이버, AI 에이전트 ‘버드’에 스마트플레이스 연동…대화로 매장 관리",
+      "source": "이코노미스트",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3VkJOT2pWeU11dFY0MU1vamxqdHdxTWt4bmltY1B6UFlhT1hHUGxEQ1BSMEdJRDRUb3JjaG1MMlFWU2xfV3B1N3JQdVZYNnN1RWpUQlFpQmRqaFA2dkY3QmFB?oc=5",
+      "publishedAt": "2026-12-31T07:07:00.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버, AI 에이전트 ‘버드’에 스마트플레이스 연동…대화로 매장 관리 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "0f4b45f36758a5da",
+      "title": "네이버, AI 기술력 '버드'에 집중...출시 15일 만에 사업주 AI 에이전트 기능 추가",
+      "source": "글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQjBVaFl1Ulg0Q3Q0OU5RS3ZVSl9zODVvVi1vTDJWWUZZalo0Q2t0cVBacktMNFpwVG9na3dfd3FMWkxJZkVoUGxJSURhTWVobXJ0SzR1aWRqempuVnFTMDd6eXFBOTZvbjdBT3BlTkRLMHExYzNQVldXSS03SlZkR2g2OVF0Q0pV?oc=5",
+      "publishedAt": "2026-12-31T06:24:19.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버, AI 기술력 '버드'에 집중...출시 15일 만에 사업주 AI 에이전트 기능 추가 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "a3f8bc00677ae03d",
+      "title": "네이버, AI ‘버드’ 활용 영역 확대…매장 운영까지 지원",
+      "source": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nT2VtdF9aNG1Nd1FiYXNhemc2cTFPNlZ3RFJxTDBvYTROb2J4VGFzeVBoV0g0UW9SY1lrUVBUZFRuVGRXTFcyYTl5TDhmeTloSUNHMzNCQTh3YUFRbmlGREZUemw?oc=5",
+      "publishedAt": "2026-12-31T04:59:08.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버, AI ‘버드’ 활용 영역 확대…매장 운영까지 지원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "684047115d9f0607",
       "title": "\"매장 관리도 AI 비서에 맡겨\"...네이버 버드에 스마트플레이스 연동",
       "source": "AI타임스",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAybm9EUjFkZFF6QXlOZXRQYVZyVy0zVWJJNEYtQXYybS1ENkJtWVAwU3pHc21ERjNnY3gxS3IzdHhOX3JhWnhJalJxSzJHaFZzekl0UnotM29WNVQydlFQSHVLUHF1bVpfMVE?oc=5",
       "publishedAt": "2026-12-31T02:34:40.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -42,39 +150,12 @@
       }
     },
     {
-      "id": "289228af68683bb1",
-      "title": "네이버, AI 에이전트 ‘버드’로 소상공인 매장 관리 지원한다",
-      "source": "테크월드",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3TEUzaW5ZLWZCLVdyc09fanlubVBrWjdlUVJ4S3BlXzdUTzVBQzEyQnBnVUJlWUJCeTdVVWN0UzE0UzJpLUdlNWdXWmUzTFYyYjVxaC1MT3pjZ0lTQ3Yzbnd0dklzalRS?oc=5",
-      "publishedAt": "2026-12-31T01:45:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버, AI 에이전트 ‘버드’로 소상공인 매장 관리 지원한다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "22d8c1d412ad8721",
+      "id": "9d40c86e8a4f7094",
       "title": "네이버 '버드' 소상공인 AI 비서로 변신…매장 관리 돕는다",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhVWtKLUpCN2FuUHBGTHJYcEgwbVkwQTZHNFJTcFlqbEJtNzRmdy1ETE9VVGMxaGZlVXpKNVZpd3JCU2xiblhuSUhWZ3Vub1dDQV9vdEt0NDRmY1XSAWBBVV95cUxOZFlXUDQ3UkZ6dFJVSEI4WjJrS25YYjU4Qy1UNk52UVA3ZHAwanBuYjV2c2lHY1V5NVFGNjBkQ050OTFoeE1MSl9GZU9Bd3hYSjFsTnFqYXpfZGlnS3RWRnE?oc=5",
-      "publishedAt": "2026-12-31T01:00:55.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "source": "SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lcjZCYUVsQ0Jfem5QZDV4and3SVRRcU5OUzlpQ1RSSDJpclFiUFlPVDF6eFJQZFZ0VTlGZi1mZEc3cHNQNmhpUGRlZjZNWVVHRXl6dGJ6cW9ZQThjRjZZbUV1enMxeXc5S3c?oc=5",
+      "publishedAt": "2026-12-31T01:50:22.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -96,12 +177,12 @@
       }
     },
     {
-      "id": "81e53cf96fc32700",
-      "title": "네이버 AI 에이전트 '버드', 매장 운영 비서로 변신",
-      "source": "파이낸셜포스트",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Bb1M5dFc5Z2VkNGQ0RVRQbTRhMldXVFc3TGZxU3pyRmc4NmRuNnBUd3lGaVJMTFdGQnRVaHRvdE1vZnNUSlB6ZVZhbkFzY0RQNmhBcUJOYV9WcXVUSDh2d1Fsbi1hTXZBcU12clV4eHV3Y1Qt?oc=5",
-      "publishedAt": "2026-12-31T00:31:18.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "id": "84f0282deb78b4d5",
+      "title": "\"요즘 리뷰 반응 요약해줘\" 사장님도 네이버 AI 비서 '버드' 쓴다",
+      "source": "한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZWjZrMGhVdDlfeVVTUzBfXzBaaGhZREtCSU9Jb3FIOHlfUVV4SE1jZDdNSHFQR3c2aHM1RUkwaEdrVmJDT2plNHVpZTNnZlVlVnJ3bnkxUnRUSm91WFZmSWpnYVdkSDhuamkzakpn0gFzQVVfeXFMTTF3NDNiVWMycnk3NEFPcEpDUE5DS2pPMFVIU1FyMGZJd2dhYlRJa0tUUXhpb0ItZzVJSHZLT0d1bGw4OFh2ME5Bdk5ib3lOb2Fsd3JNb2RrLUN2MFVNOFNUZ3U5cU54Z0hjUFJVelk2N2E5SQ?oc=5",
+      "publishedAt": "2026-12-31T01:47:00.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -112,7 +193,34 @@
           "ticker": "035420"
         }
       ],
-      "summary": "네이버 AI 에이전트 '버드', 매장 운영 비서로 변신 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "\"요즘 리뷰 반응 요약해줘\" 사장님도 네이버 AI 비서 '버드' 쓴다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "289228af68683bb1",
+      "title": "네이버, AI 에이전트 ‘버드’로 소상공인 매장 관리 지원한다",
+      "source": "테크월드",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3TEUzaW5ZLWZCLVdyc09fanlubVBrWjdlUVJ4S3BlXzdUTzVBQzEyQnBnVUJlWUJCeTdVVWN0UzE0UzJpLUdlNWdXWmUzTFYyYjVxaC1MT3pjZ0lTQ3Yzbnd0dklzalRS?oc=5",
+      "publishedAt": "2026-12-31T01:45:00.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버, AI 에이전트 ‘버드’로 소상공인 매장 관리 지원한다 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기술",
       "sentiment": {
         "label": "neutral",
@@ -128,7 +236,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EbTQ5alBXekIzdXpWNF9vMElTeHJPM2xmZ3RsR2RrckIyNHNEVU5YREdWUDdfaDRDU0lGYU5qcnZQT0ptMFc5SUdCOW5MNnRLUEo0UEFYLUJYZzNu?oc=5",
       "publishedAt": "2026-12-31T00:31:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -150,12 +258,39 @@
       }
     },
     {
+      "id": "9ac67d8557a5da94",
+      "title": "네이버 AI '버드', 자영업자 비서로 변신…매장 관리 업무 지원",
+      "source": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1va2VMYlZwRDI4MVZMUG84emdRa0JwQ2ZjRXZyWlIxeGdEdTB2ejFtLW9kMnViRTJxN2dLa1puOENlYjFSWlJfM1F3OUlvY0JYY2tLU0ItYm9WbXBfWFh2WNIBeEFVX3lxTFBSdWN4SUZXRnhiN2xRTjlneWFYY1haZGRMbWRFcE9Rd0I3UnRiVHRkQmRIcWYzN2taeGJ5ZDc1Tzdxd090Rlp5WU1rdjA2TC1NMkVBdHNzZF9JRjQxSmlna1RsQW9BckZWamtqNWt1UDY5VEdDTTdRSA?oc=5",
+      "publishedAt": "2026-12-31T00:24:22.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "네이버 AI '버드', 자영업자 비서로 변신…매장 관리 업무 지원 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기술",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "ab5e14d18d3bcfda",
       "title": "네이버, AI 에이전트 ‘버드’가 매장 운영 비서로…쿠폰 발급부터 매출 분석까지",
       "source": "인공지능신문",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HRFptM2VSRklZZXZmLUhITXlrY0NXTV9ZRkw2RTRkRTVBMWhKOV8tQzh3RnFnTzZIZm02ckY0QkFQMWNhNG8xZlVJUkpheUNuSkVyaUNJYlNWX2otbGhwY2lueDZvZGc?oc=5",
       "publishedAt": "2026-12-31T00:22:13.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -182,7 +317,7 @@
       "source": "Navercorp",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00NlFHRjVQU2xETUFtemxZMXhpUVJpTUZLN0o1cXhPZzE1bXd0SzJlemh5NGNDTVMzZ0hQRm1NMDd2T1VxMHVfV0hqalNUbDNvelpyV1JqZ0ZSSEZyakhWaXFtWWlpRGxVYTBaLUp2aDVLUQ?oc=5",
       "publishedAt": "2026-12-31T00:05:30.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -204,12 +339,39 @@
       }
     },
     {
+      "id": "561e752a942cd3ff",
+      "title": "BNK證 \"NAVER, 내년 자본 회수 관건…목표가 30만원\"",
+      "source": "이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iTlFXdWJnSWdMWXhjT2drZGV2My1rb3V1eE9JcXY1UEh4dHBLd1VYYXAtS2tBYm9VTU81dWJneVhkX3dEY2dNanlzS28tYVFaWUVKZw?oc=5",
+      "publishedAt": "2026-12-30T23:28:00.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "naver",
+      "stock": "NAVER",
+      "ticker": "035420",
+      "relatedStocks": [
+        {
+          "id": "naver",
+          "name": "NAVER",
+          "ticker": "035420"
+        }
+      ],
+      "summary": "BNK證 \"NAVER, 내년 자본 회수 관건…목표가 30만원\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "de9fa691548caa72",
       "title": "사이드카 107회 뚫은 코스피 5천 선, 1월 반도체 주목",
       "source": "네이버페이 머니스토리",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85cUp6U2NhOGg3LUs5OV9JeEI2emVjWG5GMUlVNXpwNVdvQ2c4NHVaazRHbV9yNDVpTFl1V1lVaW80SmExblNSY1FGeVZkZUFoOHc?oc=5",
       "publishedAt": "2026-12-30T10:21:02.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -236,7 +398,7 @@
       "source": "네이버페이 머니스토리",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qZHhGdW1oMlRQNWhBdjF5cGl1d2xFenRYblE4WGl5MTZhRlJOYTFONTgtNk45UEl1Z0J2MGJrNV9vR0dQWXd2MUw2Q0M4bWh6ZlNOWXd2UUI?oc=5",
       "publishedAt": "2026-12-30T05:57:11.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -263,7 +425,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ySGNmRkJpM0JjdVBnVWVDUTV3anhtUndfMF9nS1V1M3RCbk5vZ2NFUkZTSWV1STA0RlYyTkY4ejFKZTNiNno1c3lNUE0xS0JPTkJzV05UNXVFUzNR?oc=5",
       "publishedAt": "2026-12-30T05:41:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -290,7 +452,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YeEVUYXprTmJxOXNZT1RtcTNzWldxNHJtMnNIOG85OFBnc25jZmcwV1FxVUlMaFdVY2V4UUJLNWVSLWxvZm9LYzlLRGRSNnVuX3lEZmxlcnJuQmRQ?oc=5",
       "publishedAt": "2026-12-30T05:03:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -321,7 +483,7 @@
       "source": "CBC뉴스",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KMTZsLWpPWi1VWkR5UWlKUUgxMUxrSkw4UGJWSHN1eUh0MHBFdlB1c2VIY1htZEZSV01NcC1mYWlrZ21lZjUxV0kzSV9EMWpBb3JDWk9pcTIzZHpQVUtfTzBQLTFrOGN3?oc=5",
       "publishedAt": "2026-12-30T04:12:27.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -345,68 +507,12 @@
       }
     },
     {
-      "id": "b2b33158613229ce",
-      "title": "\"독과점 우려가 발목\"… 네이버, AI·금융 빅픽처 흔들리나 [IT클로즈업]",
-      "source": "디지털데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kczJqa3c3RlFEZkFrd25nYmF4TlJxTUFDV0puNXNreE52M0tkZ1RDUmNwXzJXS0Y0UmVwalhkeTNBXzZzWkJRTGdwWDh2N0tpcDlKRVJFbVY4TXlyV2NseW5VSFg?oc=5",
-      "publishedAt": "2026-12-30T04:06:45.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "\"독과점 우려가 발목\"… 네이버, AI·금융 빅픽처 흔들리나 [IT클로즈업] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기술",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.3,
-        "confidence": 0.63,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "우려"
-        ]
-      }
-    },
-    {
-      "id": "13c8898b8f926a61",
-      "title": "안랩 주가 5개월새 5배 뛰어…안철수 재산 4200억 ‘수직 상승’",
-      "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BbmtxaG4yTDV5WHo5REVxMGdBVkpSTkJfMWNkM3MwNXl4NTg5cGUzOHN3c3lWRjJTUHQyRDdrVmg4RFdRR0ZMeXZqbEN2RUFoMDNhdFZ3YUhnaFR3THJtZHUwSURTQW5sc2c?oc=5",
-      "publishedAt": "2026-12-30T02:11:45.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "안랩 주가 5개월새 5배 뛰어…안철수 재산 4200억 ‘수직 상승’ 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "수급",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "7e7debc24aabf535",
       "title": "NAVER 주가 상승 중",
       "source": "아시아뉴스통신",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Tdzg0RWhOWnV5Ulh5cGx0dklLTnhhdjljcnRfRGFpbi1UVFphMnpTRzFTVTJHSDlISzZYMnB2emR0Y2cxbEVkVUpUQS1FOEk3Vk5VaWhBYURrVUhxcjMydEwycjJvSVVFQlJtNUw0eXNmdHlx?oc=5",
       "publishedAt": "2026-12-30T00:14:07.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -433,7 +539,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3kyMFl2TXFFd0ZlM2JPT1lqejRoQW5sY3RaYTB4TThlWDJ4TW92eTNvM21qLXBydXVRZjM5SEl2TGdTcHU5YjlhNHM0Y2RiajVyVzZBSnZTX3VuQ3diS3RfNk5IZGZibWE2ZU1mSENwNFdBUl9aSnJPLWVOZE12ejViYXhHVy1lQ1B5Wmx6Tml6bXNG?oc=5",
       "publishedAt": "2026-12-29T05:22:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "naver",
       "stock": "NAVER",
       "ticker": "035420",
@@ -446,114 +552,6 @@
       ],
       "summary": "[종목 분석] AI 회사가 돈을 미리 낸 회사, 주가는 왜 빠졌을까: 코닝 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "수급",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "11adc7e9ee5ff70d",
-      "title": "[투자 공부] 실적은 좋았는데 주가가 빠진 이유: 장전·장후 발표 읽는 법",
-      "source": "네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZF9pc1FLcTZnQUpWdDFDNDFKd1lmbjFvcTRHekxkV29iTlV5WDJzbVlYVnBwNHNUc29NcmJnTEFDUDVMa1N0SVVoaHI0UjdPVkRqN3RvQ3MtNTB1MHVFcDZ5Q1Rxb2huc1Q3U1cyNndmakdOM1ZlRk5qcF9EQXFVaXNXMWpBWWNUakIyNHZWMHRZX182?oc=5",
-      "publishedAt": "2026-12-29T02:34:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "[투자 공부] 실적은 좋았는데 주가가 빠진 이유: 장전·장후 발표 읽는 법 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "1fe8074ad8908aba",
-      "title": "네이버 D2SF, ‘피지컬 AI 데이터’ 오픈그래프랩스·‘기업 AX’ 리추얼리 신규 투자 l NAVER Corp.",
-      "source": "Navercorp",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MZ29BWk9wcXVoOVJkRGJlak5YeWFEUzZxTDdScE16ZlIzenpMWU5ZR2NrWDhLemJQX05VdXJSSnVWaUE3Q2pfWU4wYTFZVWQ0eHFoaS1OUy1IZnBYWk1IdlFvTlhzWWR5dVdJXzA5UWtpUQ?oc=5",
-      "publishedAt": "2026-12-29T01:48:29.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버 D2SF, ‘피지컬 AI 데이터’ 오픈그래프랩스·‘기업 AX’ 리추얼리 신규 투자 l NAVER Corp. 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "5fe9815ae6a32283",
-      "title": "[계좌인증] 주식 공부 안 하고 5,300만원 수익 본 방법",
-      "source": "네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTU8xRHJUeHdQNGg5SVU3by1YLVRpc0h6a2JhanpMZWo3ZFFRYmtfWEg3LVhQVVFUSnRhSEttZDUwU19WTHdJbUxwSXU5VjcySzlhdzFJeDQ1cjZJQmFlc2ZqRmZkOFIwT0o2UlN5V3ZiVmJBTGYycDRBbmVYYXFzM20tU2Z6RXJJTk9F?oc=5",
-      "publishedAt": "2026-12-29T01:06:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "[계좌인증] 주식 공부 안 하고 5,300만원 수익 본 방법 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "c892c28f48a20d81",
-      "title": "네이버 D2SF, 로봇 AI·업무 자동화 스타트업 투자",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5keXp5eTBaYkU5Y25JemNucHZEVzBZTGxiaHVlYy1RbTgwcGpaZWxzUnZyN0tTcm5CMkc3dG1hZ0gwZ2ljVS11b2JzRTBDOWJmeW5uTDMwSFg4ZnY3?oc=5",
-      "publishedAt": "2026-12-29T00:54:00.000Z",
-      "collectedAt": "2026-12-31T03:16:06.118Z",
-      "stockId": "naver",
-      "stock": "NAVER",
-      "ticker": "035420",
-      "relatedStocks": [
-        {
-          "id": "naver",
-          "name": "NAVER",
-          "ticker": "035420"
-        }
-      ],
-      "summary": "네이버 D2SF, 로봇 AI·업무 자동화 스타트업 투자 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
       "sentiment": {
         "label": "neutral",
         "score": 0,

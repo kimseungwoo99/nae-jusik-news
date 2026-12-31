@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:16:06.118Z",
+  "generatedAt": "2026-12-31T14:59:20.823Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,131 @@
     "name": "LG에너지솔루션",
     "ticker": "373220"
   },
-  "dailyBrief": "오늘은 투자 및 기업 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 투자 및 실적 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
-    "LG에너지솔루션: 태양광과 함께 커지는 ESS 시장, 북미 공장에 2028년 물량까지 쌓이는…",
-    "LG에너지솔루션, 4분기에 안겨줄 두 가지 선물은",
-    "코스피, 2% 상승에 5200선 회복...LG에너지솔루션, SK스퀘어 등 상승"
+    "LG에너지솔루션, GM 합작 배터리 공장 인수 완료… 미국 시장 공략 박차",
+    "LG에너지솔루션, 전기차 캐즘 뚫고 3년 만에 매출 반등 성공...ESS '동아줄' 잡고…",
+    "현대차·기아, LG엔솔 등과 E-GMP 사용 후 배터리 활용 UBESS 실증 본격화"
   ],
   "articles": [
+    {
+      "id": "6cc946477b1e4703",
+      "title": "LG에너지솔루션, GM 합작 배터리 공장 인수 완료… 미국 시장 공략 박차",
+      "source": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxMDN6QUVsYkQtby1JUnplb2tZU0lxNnM5QTd6eWRrU2JoMklXOVRmaFYtQ3JLU1JCUGpKLURRc2Zpak50bnlYRy1CMkVwRU1jejlqeEQ1aFYtajFJdjUw?oc=5",
+      "publishedAt": "2026-12-31T02:21:38.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        }
+      ],
+      "summary": "LG에너지솔루션, GM 합작 배터리 공장 인수 완료… 미국 시장 공략 박차 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "883c5cb9445c81c9",
+      "title": "LG에너지솔루션, 전기차 캐즘 뚫고 3년 만에 매출 반등 성공...ESS '동아줄' 잡고 극적 회복",
+      "source": "소비자가 만드는 신문",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BVERTbjhWY3p5RGR3bHlwVmJUb2pGZktZdkx5TUNNM2JXRy1wcGprREdURU1iendoWVBwSU85NzlvaTA1QlMxWlNFak4wdW5HUUp3QW1ONFF5NngtSUhjUVgwUGMtMTJzMEJyVDNkbnRzdEE?oc=5",
+      "publishedAt": "2026-12-30T21:10:00.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        }
+      ],
+      "summary": "LG에너지솔루션, 전기차 캐즘 뚫고 3년 만에 매출 반등 성공...ESS '동아줄' 잡고 극적 회복 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "실적",
+      "sentiment": {
+        "label": "positive",
+        "score": 0.73,
+        "confidence": 0.84,
+        "positiveTerms": [
+          "반등",
+          "성과"
+        ],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "b945ecc4728efca1",
+      "title": "현대차·기아, LG엔솔 등과 E-GMP 사용 후 배터리 활용 UBESS 실증 본격화",
+      "source": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUktoamdTTUpxZ19CdEJuS0lmSG9Td3h5ZDJlVjJobUQ1ZnVYSkFGUGoxOVBCZ0dSTWhJeWhMaUFYVkVUSDlHWmE2dmdQRjFkZXJKOXdXWnlCSTd1QXpVU0Z6MTdha0FnUUN3azlsY2lZOENKei1Fdmtoc29VZzVESHRqOWtjdnZpdV92ejNwbDdJQWx4c0ItM0dLaVl5UFBGeTlyMVJsZDREdVBXNk1ZTEhJWXZmTWR4SGI2bXVxcG5iNkpGNTRWTDZPeS1mcmh1V3hhRDFLbw?oc=5",
+      "publishedAt": "2026-12-30T12:36:35.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        }
+      ],
+      "summary": "현대차·기아, LG엔솔 등과 E-GMP 사용 후 배터리 활용 UBESS 실증 본격화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "자동차",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "20429d03e4d15da3",
+      "title": "LG에너지솔루션 김동명 북미 ESS 주도권 잡나, 미국의 중국산 견제에 중국 수출환급 폐지까지",
+      "source": "허프포스트코리아",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnc1MxOFF0bEFtYVBPNmVva2luVWowejJWR0U5cVNYTnB0ZUU1WFo1bnVQQThOa0VBMmNacTMycmNBYXdXbjFsUnd4NklfbTgzTzhsRzVIVQ?oc=5",
+      "publishedAt": "2026-12-30T08:01:44.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
+      "stockId": "lgenergy",
+      "stock": "LG에너지솔루션",
+      "ticker": "373220",
+      "relatedStocks": [
+        {
+          "id": "lgenergy",
+          "name": "LG에너지솔루션",
+          "ticker": "373220"
+        }
+      ],
+      "summary": "LG에너지솔루션 김동명 북미 ESS 주도권 잡나, 미국의 중국산 견제에 중국 수출환급 폐지까지 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "산업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "34c3e63ab2c58889",
       "title": "LG에너지솔루션: 태양광과 함께 커지는 ESS 시장, 북미 공장에 2028년 물량까지 쌓이는 중",
       "source": "데일리바이트",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92QjBPYUphc3hSLW00c0pXcEc0WXVmYzZBVDduS0FfMXhvWjg0bF9MNjNjd3AxbkRFa0Z0UFBaNC1iN0ZpZjZkNURFcW02YlVmTm12RWUyLWhUWGRmMTdMeEJIUHM5UGdoX2RSU19UV05mWVI4c2RMMHpNMA?oc=5",
       "publishedAt": "2026-12-30T04:44:55.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -52,7 +163,7 @@
       "source": "연합인포맥스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5cTB3Zmk5dHhxVGdYNWdSVS15X2o4cElVU1ctaDhUOHVuT2xnTVE4cXhvU2NwOWxFaHpsaWNta1dHYzVVcDNZNFdKdEVUSVRhOV9aNExQQzh0c3R3RWRXWkFFYjdVZkVpWjI5a0RTMG0?oc=5",
       "publishedAt": "2026-12-29T23:52:20.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -74,12 +185,12 @@
       }
     },
     {
-      "id": "628724a3077651c8",
-      "title": "코스피, 2% 상승에 5200선 회복...LG에너지솔루션, SK스퀘어 등 상승",
-      "source": "이코노뉴스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YZjhQU3hEdDdXc0ZRVUNkSkFtRW9KRXFKb21LR0JCanFYanBPb3h2akx6ZkdodHRtT2VsN18tSkJEZ3NHVTRrbkdocGVyUVJ2b0RXWmJjRTlWX1d4VmFxOExCTGlHTUVKX0g5U3hZMA?oc=5",
-      "publishedAt": "2026-12-29T12:30:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "id": "b5dbcdfa50c9acbd",
+      "title": "LG에너지솔루션, 12월 전기제품 상장기업 브랜드평판 빅데이터 1위...삼성SDI 뒤이어",
+      "source": "빅데이터뉴스",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QU3hhd25QdXA2VlVfRnFDTm1zanZPME8zekFvRzA2S2RBMXQ3R2JUQTk2WG15YUFId2N0cTRYN2gwbHhyTmlHQU0zd1VQU3lKZkhyVXM4YnQ3eXJ3dGpic1ZuVFpFRW1WSFI4cjNxaDBwUXIzSk9YVk9WdjY?oc=5",
+      "publishedAt": "2026-12-29T22:52:41.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -90,7 +201,7 @@
           "ticker": "373220"
         }
       ],
-      "summary": "코스피, 2% 상승에 5200선 회복...LG에너지솔루션, SK스퀘어 등 상승 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "LG에너지솔루션, 12월 전기제품 상장기업 브랜드평판 빅데이터 1위...삼성SDI 뒤이어 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "기업",
       "sentiment": {
         "label": "neutral",
@@ -106,7 +217,7 @@
       "source": "비즈한국",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDUwU19HWC1pTDE2LXB6MjdkNGg0MjZ1YkRrVmtCVXI4anlvMVFIYUh1eE8yOGwyTUg4anNOSFdYdVg0ZXFtUzRuLXVKS01nVzRBNENGRklwZ3k5WDdkRm1ETnpkVk5ndU9RUnVxTnI1eFpYOFZGd3hZNmUtNXZMWXcwMlZNWG8?oc=5",
       "publishedAt": "2026-12-29T08:03:09.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -133,7 +244,7 @@
       "source": "필드뉴스",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aX2RRNkM2OGQxc0l2Q3RDTFBmMVR0MVlScmF3TnB4TFRRR3BmS1FxalpWWWhqT3hUOWNjaUllaVh4LTJERjNRbWx0WWZNeTNKVTBlMWdmOWFaXzFBazFHUUctN2lrZkFK0gFsQVVfeXFMTU5GTzNGd0hSZUY0dFowSUhtUVplM0RWZW1vUEM2SGgwaEJ5S04zTXBxN0JZR1BwOVhIZUpZak9LTUgwNl9qT1p4WkRYd05QS2gzUElGMG41TkxaNXhPOGk1UGMtUTFsaWN4ZWNO?oc=5",
       "publishedAt": "2026-12-29T06:41:38.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -162,7 +273,7 @@
       "source": "디지털데일리",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96ekJMckdqMTF3cThfRnNqVFQ2eDlZcnhTWGJ4UU9JTm1faG9OcEdicGM4SVFTUjloN0w3OXJsZkFGMVdlczJwMFloWkVfVGNKdDlhX0pQZzAxUHNQY1REc3ZFOC0?oc=5",
       "publishedAt": "2026-12-29T04:48:58.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -189,7 +300,7 @@
       "source": "네이버 프리미엄콘텐츠",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2h6eF82bjl1elkyOXFrWE1FWDJIME02YUVBdWotLUo5Sm9ORTZKM3VPWXVTOVlpX3duM1Z0NExJU2pSQWRULWRQdUpjQWt6aXJyS21zS2dxTlRVYmpDZ0M4cVFIdXdiWTlXbmkyaTlhNWZScHp6VTJlTHJ5VlBJZ1UzRWlQeWhoQ1l6VURKaHRNalQwUUEw?oc=5",
       "publishedAt": "2026-12-29T04:41:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -216,7 +327,7 @@
       "source": "한국금융신문",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mYW1VWkpnWmVoaGc5bkdZMkgydTRzVjdIYWJfMmhvYmw0SDhTTHgxQ1c5dWFpV0VwNXFiT01FQTd2aEJ6dTRWQmdBVW9EUk5IUkg0bDQ5VVZPY1U0d191UVJPdGE2NHFhTldHWGtMd1VNazU2LXhjalBCZW4?oc=5",
       "publishedAt": "2026-12-29T04:22:11.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -225,11 +336,6 @@
           "id": "lgenergy",
           "name": "LG에너지솔루션",
           "ticker": "373220"
-        },
-        {
-          "id": "lgchem",
-          "name": "LG화학",
-          "ticker": "051910"
         }
       ],
       "summary": "[THE COMPASS] LFP서 한발 늦었던 LG엔솔, 소듐에서는 다를까 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
@@ -248,7 +354,7 @@
       "source": "폴리뉴스 Polinews",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZelhzQm91NU1aQTA2elpOeEdPYkpGdUxpUFkwQVFRYmFkSTVIMzk0bl9KbWpWdHBDQ1hPSEFFMGNlems3clFmM29yc01pV0VpMmxDT0Z1bEtMSzZpbmhwbHpHYzZiREN3MXFMSnVR?oc=5",
       "publishedAt": "2026-12-28T08:30:38.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -275,7 +381,7 @@
       "source": "비즈니스포스트",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAteVNvVlpEOFJTZDhNdFVVZlZFRXcwdDFLYUhucDBWWm00YWNSV09tOUU1YzlqaHE3T09nYW9nWGJyVngxZ3NCU2FDVzRqTVhEcnE5R21RWWw4MG9aS2xudW9RQzA0WjZFUlhuSWdlbFQzeVk?oc=5",
       "publishedAt": "2026-12-28T05:57:07.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -307,7 +413,7 @@
       "source": "블로터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mVnc5WFpqeEZxTTJpX1prMkoyS2J4Nm1fUzVTQjcyUlFVbUVwSm0tWkhLLTVvWU5PUnpVREVXZ3VqZDJoeG9XMGNrZ3FpV2JKd1prWTRRZkJ6QS1xeW9HVWhfY2YyTXpp0gFsQVVfeXFMUFkyVGlEQ0JrTi1wTlFCQVlpVUZETWNYN3gtd3dTcTJvR2VweWthamhlQnBmRzdBRFZzb3BOUjQ2aUZ0MG93RHlWZlAxWHRwbUV1a1o1UnNSUm13YTM0S0twUmNlV2FaN0Q4aDZq?oc=5",
       "publishedAt": "2026-12-28T02:17:52.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -334,7 +440,7 @@
       "source": "이코노미트리뷴",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yQ211Q29sZnQ1M2tKclBaSnJQYmNJMDl4enVGTTBza1EyMHRHSEhKcUFEdnlsTktscTBWbFNaQ25FRklULXRJWXNKTWtiWHBIMG8yS2xRUUJ5ek8wLWY2aHdBSHVVbnFic3Bhakw2QnNoTDhlOW9z?oc=5",
       "publishedAt": "2026-12-28T02:03:10.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -356,12 +462,12 @@
       }
     },
     {
-      "id": "02cd86b8afbe84ca",
-      "title": "LG에너지솔루션·LG유플러스가 이끈다…지주사 LG의 실적 개선 기대",
-      "source": "핀포인트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UT2hqUnVBZ3hRQ1pjUXg1amVNVnRJWG9EbUtueFdSdlRVdDctZmpQc3lrbWhhY3Vuc3ZhbjBtUGlMVHFWVVk5c1hUTzcxQkdzVm5nMjhXWXhjRHZmQUF0WWgzZUhKOVdPd2syTThVV2tmWXfSAXdBVV95cUxPRkhhMFMwNGd4bXRaVHZOaUlwOTJ5TWpCR3hfcUZZbC1HNjJtWlljeld1UlpjOXBVMl8wMTY4cVJKTk9mSkpHTy1CUGdqYVQ3R29HZDcwMFdZc1UtT19lM0l3ZkdkMjRfaDJTVmdjQ1Z5V2x4MERGTQ?oc=5",
-      "publishedAt": "2026-12-27T15:05:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "id": "3927d8d383a456c4",
+      "title": "[LG에너지솔루션 리스크] 공장 재가동에도 사내망 복구 지연… 배터리 리콜·특허 공방",
+      "source": "뉴스클레임",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NVXZQR0hTM2RZdHUtVGgxVjI3UlpzbG5kaUxLTWZDRUVBampiVDk1NU4tLU80bWRmNVJfLWVaU2t2YmZtZjJjXzhBNEVwUngxY205R3hxWktNZzBycHMxcXhBM1YzeERyc2tYZnQ5TmbSAXRBVV95cUxQRnBLS1M2cHNoTXpxMHgwMDlva2xlTE1wOUs3TVUtM3lrOENWaUxoODA3YTNGcWlpdERqeDdPVm1YMGtYZVFyd09oOUNpUFptTk1QT0hnN3BZMVRTUHE4TVFYTll2Z3ViSFh6VVBDUnllblVaTQ?oc=5",
+      "publishedAt": "2026-12-27T22:13:33.000Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -372,16 +478,17 @@
           "ticker": "373220"
         }
       ],
-      "summary": "LG에너지솔루션·LG유플러스가 이끈다…지주사 LG의 실적 개선 기대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "실적",
+      "summary": "[LG에너지솔루션 리스크] 공장 재가동에도 사내망 복구 지연… 배터리 리콜·특허 공방 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
       "sentiment": {
-        "label": "positive",
-        "score": 0.43,
-        "confidence": 0.69,
-        "positiveTerms": [
-          "실적 개선"
-        ],
-        "negativeTerms": []
+        "label": "negative",
+        "score": -0.75,
+        "confidence": 0.86,
+        "positiveTerms": [],
+        "negativeTerms": [
+          "리콜·결함",
+          "지연·실패"
+        ]
       }
     },
     {
@@ -390,7 +497,7 @@
       "source": "뉴스클레임",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sem9FWGNFNE83RTVUNGpKMTNOWEdfUHd2aDQtaHB1cHNRdVZTLVR1aTAwWHJmQl9GOU12UGgxWjFMeVdlT0FBTzdfMnE4ejVXc2JNcVdZU3F2dVNxeGVSaDQ5cVlDaFNDdVNJMzNWdVPSAXRBVV95cUxQS2NCSE5mbVBTMU0yNmR3OW1CN1h5OTZIdG5maldXUUFEVnd1MTBhUUhmcjIzN04yZ2RrWVItdlU2S1lvRDAxdzFpcXcwci0tUndjcU1ORVdqcGRGS1F6a0xOR1ZGY0tzV1dtVjNmMURKY0lrSQ?oc=5",
       "publishedAt": "2026-12-27T15:00:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -414,39 +521,12 @@
       }
     },
     {
-      "id": "b23e768208204840",
-      "title": "LG 엔솔, GM 합작 美 미시간 랜싱 배터리 공장 지분 10억 달러 인수",
-      "source": "다나와 자동차",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hYk1hT3A1dkk2M3JhYzQ0QmthVU5JcWRueEVDbnA2Wjd1dTFiNXZ5YzVqMGNrU0J5aUROWkJROGxIZ2dWbXJkZE5TVDE?oc=5",
-      "publishedAt": "2026-12-27T13:29:06.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
-      "stockId": "lgenergy",
-      "stock": "LG에너지솔루션",
-      "ticker": "373220",
-      "relatedStocks": [
-        {
-          "id": "lgenergy",
-          "name": "LG에너지솔루션",
-          "ticker": "373220"
-        }
-      ],
-      "summary": "LG 엔솔, GM 합작 美 미시간 랜싱 배터리 공장 지분 10억 달러 인수 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "투자",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "dd1c5f50371cfa42",
       "title": "LG에너지솔루션, 3분기 흑자전환... 분기 기준 최대 매출 달성",
       "source": "다나와 자동차",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxNkJncDN5Y0ltR0l1LTNfS1ZKYXFiYzJjeGxlUmhjajRoUEM3OGR3WDdocUJyMDhSZWZhMmhTVzV2dmxYS2ljajBEeDJ4R1RDX056NjhZdVlJRm9sVEE?oc=5",
       "publishedAt": "2026-12-27T13:13:36.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -475,7 +555,7 @@
       "source": "SBS Biz",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Ra3pGaWdzOVI2UEU1WTFYaFVVMmI3TmQ5Q2pFSjVxcmNlYjBOZHpuTmJrUHR0UUlxeDJRRjFZOXBvSVZsRi12cnEtcVYzdUZvVUVn0gFYQVVfeXFMTjVMUnpKMUszdklpTWkwa0xpV2ZCUl95cDNvX2VXdERkMlpib2V5TkJrbm11UHBWOFVMM0d5OTZUMnFuMWwtMm1PWEpCZTNZbjFFWG1STUItOQ?oc=5",
       "publishedAt": "2026-12-27T08:00:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
+      "collectedAt": "2026-12-31T14:59:20.823Z",
       "stockId": "lgenergy",
       "stock": "LG에너지솔루션",
       "ticker": "373220",
@@ -488,94 +568,6 @@
       ],
       "summary": "LG엔솔,한화·OCI 등 '촉각'…中, 태양광·배터리 생산량 조절 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "산업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "e566a11882ecf7d3",
-      "title": "[배터리 인사이드] 알루코, SK온 헝가리 계약 85% 축소…LG엔솔 납품 일정도 5개월 지연",
-      "source": "글로벌이코노믹",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRm0zQWhvdHJGZm9vRFJZUjkzWVVFazc1MXF4OEpJTjdPTzJ3dUV3end5N19BcTAyMzJ4ck42Y3ZjR1I0a1h6R0xFeHd0bXV6cjM4Rk9kcFo1WnN2RnhCLTFlTUl1LUFUemQ0V3RpaTkxSlFVejFrZVpGWjctNTZlYkVn?oc=5",
-      "publishedAt": "2026-12-26T21:28:46.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
-      "stockId": "lgenergy",
-      "stock": "LG에너지솔루션",
-      "ticker": "373220",
-      "relatedStocks": [
-        {
-          "id": "lgenergy",
-          "name": "LG에너지솔루션",
-          "ticker": "373220"
-        }
-      ],
-      "summary": "[배터리 인사이드] 알루코, SK온 헝가리 계약 85% 축소…LG엔솔 납품 일정도 5개월 지연 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "negative",
-        "score": -0.35,
-        "confidence": 0.66,
-        "positiveTerms": [],
-        "negativeTerms": [
-          "지연·실패"
-        ]
-      }
-    },
-    {
-      "id": "6e2bfa6c7f8e916f",
-      "title": "LG엔솔·파나소닉, 원통형 배터리 특허 분쟁 美 이어 독일까지 확대",
-      "source": "엠투데이",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tSzZ4QXNzRjFFMXRhVnhVSm15MmpRZTlYMHd6QWhWMXFmS1BwTGw0eGs5a1M3V2pXRmxGa0Zib0c5R0tyVWhybnFiaEVtYjNPZ251SW5zRlNPRllZQkxFSzNKUXVxaW8ycHdtaF96dw?oc=5",
-      "publishedAt": "2026-12-25T09:01:43.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
-      "stockId": "lgenergy",
-      "stock": "LG에너지솔루션",
-      "ticker": "373220",
-      "relatedStocks": [
-        {
-          "id": "lgenergy",
-          "name": "LG에너지솔루션",
-          "ticker": "373220"
-        }
-      ],
-      "summary": "LG엔솔·파나소닉, 원통형 배터리 특허 분쟁 美 이어 독일까지 확대 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "8d6eb0907ad16e87",
-      "title": "K배터리, ESS로 버티고 LFP로 바꾼다…삼성SDI·SK온·LG엔솔 총력전 By FinancialPost",
-      "source": "Investing.com 한국어",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IODBLWnljMG1QSHZvWnNVeFFjWXRlczZEa0oxS0Vnd1ViSjJSYkM0YUNtMVZ1SWVQaVRqT0d2SUZ6N01IaW9NM2dycW1wY1h5S1djN0txcFI2Nmd0c1FNU1lKTTRzY2cwanJUM0FLXzQ?oc=5",
-      "publishedAt": "2026-12-24T22:57:00.000Z",
-      "collectedAt": "2026-12-30T14:48:43.527Z",
-      "stockId": "lgenergy",
-      "stock": "LG에너지솔루션",
-      "ticker": "373220",
-      "relatedStocks": [
-        {
-          "id": "lgenergy",
-          "name": "LG에너지솔루션",
-          "ticker": "373220"
-        },
-        {
-          "id": "samsungsdi",
-          "name": "삼성SDI",
-          "ticker": "006400"
-        }
-      ],
-      "summary": "K배터리, ESS로 버티고 LFP로 바꾼다…삼성SDI·SK온·LG엔솔 총력전 By FinancialPost 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
