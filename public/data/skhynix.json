@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:25:35.548Z",
+  "generatedAt": "2027-01-01T15:29:09.458Z",
   "source": "google-news-rss",
   "isMock": false,
   "stock": {
@@ -7,20 +7,47 @@
     "name": "SK하이닉스",
     "ticker": "000660"
   },
-  "dailyBrief": "오늘은 기업 및 반도체 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
+  "dailyBrief": "오늘은 기업 및 투자 관련 보도가 주요 소식입니다. 아래 기사에서 내용을 확인해 보세요.",
   "dailySummary": [
+    "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
     "용인 SK하이닉스서 셔터박스 추락…40대 부상",
-    "삼성전자·SK하이닉스 내년 대박?…구글 AI칩 증산에 ‘HBM 새 특수’ 기대",
-    "SK하이닉스, ASML서 9.3조 규모 DUV 노광장비 도입…올해만 21조 베팅"
+    "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯"
   ],
   "articles": [
+    {
+      "id": "ce1a54a7a68b0f9d",
+      "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QY21rQ2pMS2RFeXB1NElSM191Y0d2dzIwSzIxUFhCSTQxa0NDclpNNlctRFlpbmdHWlc2cjVDUE5CdnRhaDJiNjIxSzhBaUlSOVo4amRBWXdjdw?oc=5",
+      "publishedAt": "2027-01-01T08:00:02.000Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터] 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "기업",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
     {
       "id": "b829def7e4f4669b",
       "title": "용인 SK하이닉스서 셔터박스 추락…40대 부상",
       "source": "OBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51Z3lSSlljaTNBNHZacndCb0c1aUpEa0Ixd1hESG1QbnJ4NXFrR2ZKc2taT25qamdtTlcyMi1KamFYNGRFOTJPZjNLSWpFV01wVmlhaHVVOVczUTZhYkxyVkJYMEhNQXlHYnc?oc=5",
       "publishedAt": "2026-12-31T10:17:05.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -42,12 +69,39 @@
       }
     },
     {
+      "id": "942aac9b5bc958ed",
+      "title": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZS1CWlpHUnEwTXg0aDJGa29TLWhqS0lKc05CbjIwZC1MLWNHUG9wb19GZXdpdGFuU3p2V281ZXNoT194N0dCcVBsQjdwVUNMdi13S0dvdDQybnfSAWBBVV95cUxOZmRZeUdSdDFoaVRSM1A3dlpGNUYtalVuMDhidHNUbHp0TW1SRkxHdHhkNE5oTmxqeFdvVGcyRUN5aGstOVFKUHpKVldkN0c1MkdIZjNGeEZZalVrSDRWcnM?oc=5",
+      "publishedAt": "2026-12-31T07:44:24.000Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "투자",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "6a6d57bcfe40b395",
       "title": "삼성전자·SK하이닉스 내년 대박?…구글 AI칩 증산에 ‘HBM 새 특수’ 기대",
       "source": "경북매일",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00bHBlTWRUcGI5Y3dfeWh2OF9iTmJKc1VEN0RjX1FhV2RzM0M2WFZsVERtVXRKX3ZlaTJ4czZ3c2VlLW56aU1DZWUzTVZkNmR0WVNVOS11RDNwdw?oc=5",
       "publishedAt": "2026-12-30T10:37:00.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -74,7 +128,7 @@
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FandLSkg3b1M4b3lLamdmOHp1Q0pwN1VuUUxuZU5rRzF6NVVHcWg0eVFxWk4zWUluYS1nWjlfY2p5QkFFZ3NybzJNbUhwQQ?oc=5",
       "publishedAt": "2026-12-30T08:28:32.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -101,7 +155,7 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CaUdsTl9Xdk8tazhFcGRzMkx3MHhSYlBITTh0VlFOcUVNWk9ONEFrcG84bFNHOS1lN0ZaTEhFczc3WGY1MWhfcTllVE02T1FBcDhidG1kbmhINGdf?oc=5",
       "publishedAt": "2026-12-30T08:12:00.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -123,39 +177,12 @@
       }
     },
     {
-      "id": "72cd3e6ba5709e79",
-      "title": "SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ma3RpMXRxNzA4Vm4wMU9SWDR1dFpISkFVRi1rdU5DYUFzSEF6WVZXSzBHNm11WVBNZEJXWHlzV0J5YUVPNVNuYTUzam1uVGhEb2RVXzFuUEd1LXPSAWBBVV95cUxOQzhlR3pJMFF3enQ5NzViYjNjd1lGNEpkS1VlWmpTMldjOGdaWjZ3N29LRTNpUnN0UExBZjIyb2sxMVlFclpTSHNhZnZsMHpPX0NOdlJ5bHNlYTBmaGpsY3c?oc=5",
-      "publishedAt": "2026-12-30T08:10:21.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "SK하이닉스, ASML과 9.3조 규모 DUV 노광장비 구매 계약 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "7608aed9e62afe8e",
       "title": "[2026 결산] 삼성전자 부활의 1년…SK하이닉스 HBM 독주에 제동②",
       "source": "녹색경제신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LRkZia3V3ZFhSZF9GQUkzMERHZlRmUkd3YzhYNU5xeUZTWmhyeUU1bmtXTUpqY0Q2RXE4UWVIbEFlNmVBVXhxY21reW9zQjE5TTNZaXJKdG1XNThMLUk2MVpiUjhkNzY2?oc=5",
       "publishedAt": "2026-12-30T07:00:08.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -177,39 +204,12 @@
       }
     },
     {
-      "id": "e886b33b00f657b9",
-      "title": "삼성·SK하이닉스 HBM 승부, 속도 다음은 용량…2028년 ASIC 수요 35배 전망",
-      "source": "테크수다",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGdiLVk5T2ttS3VlRDR0R1lXRENabU4yeVNVY3hCQi1iTk1UUllycC1BZTRKVDl1WWkxaTBidldKTm9iOFdTUmRfR3pFalE3VUU3SlRfd3lFVnJReG9tekdDQUxIWkVDY3M5RFdJRTd6STRFQm9JWjVhR0M0UDNRUkJ5Q3NfMWQ4bzZmLXkyaHBYXzDSAZgBQVVfeXFMTnhrNllQTFdiNWJETVUyaVlqMUY0dF9oQVZVTEt3dENiSGxidU5vVXMyX1RJMlM5UU92UVpxdFJULVJ4QlVEZ1hXbmh0WkE3bmFjQTdHenFNeklEUHhGbzRhOVBEckQzaWhIb0ZvNjdfTHJwMzNSVU8tMElvd3hQOER3Vjd1Y0NCRDBrblV5RXhYUTlaQVNqSW4?oc=5",
-      "publishedAt": "2026-12-29T12:42:53.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "삼성·SK하이닉스 HBM 승부, 속도 다음은 용량…2028년 ASIC 수요 35배 전망 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "5d0cbfeb5e619788",
       "title": "SK하이닉스 2026년 3분기 실적발표 컨퍼런스콜 전문",
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KUXdTSkZRMnV2SHJlWEx1N1N2Mlk5UjdCb3o0QnNLSkVZY0JJcS1KdW1hRnpDUm9hRW1tREVUU1RfNTRtRTljaVgwcEdSdjN4Tmw0MEpidWw3Z19ZUVB1Mjh6LVQ3dw?oc=5",
       "publishedAt": "2026-12-29T08:00:00.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -236,7 +236,7 @@
       "source": "블로터",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MU2M1UEJjZVF3aHN5bHF4YXp6M0tNblNXX1ZodWdPM2pyeHVkbUJ6a1pjbVc2bkstTlByRDVnQlA1Sm1XbzNubE1BbWtwa0p2QUkxaWtzMGcwYV9MelMyaXVGRGJ5ZHU00gFsQVVfeXFMT1d1TFRTZEk5MzhiWUktQy0tRVNNdEctQVc2ejdkX19HQWJNZkNXUW9td19RS2xHQVVVWnFEOWROTFpjd2daOW1tLXRGOWdhLWQ2d0hBWlR5LXN2RUVqRlU1d0p0TTNBZXI5VkpT?oc=5",
       "publishedAt": "2026-12-29T04:49:22.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -258,12 +258,39 @@
       }
     },
     {
+      "id": "e74d98b7db4784b3",
+      "title": "\"삼성·SK하이닉스 HBM, ASIC향 수요 폭증…용량이 경쟁 핵심 될 것\"",
+      "source": "디지털데일리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QX3F3YzRPaGJqZXRlekhvbThFVDQ0MEFSTG5PSl9sS0d0dlJlZl9vVWotXzFIQnA1bHhLajA1OHRLaHdOYThzajRjZ3VxY0xiU2tMdjlPQXYzdUw4MDZLbjZ3?oc=5",
+      "publishedAt": "2026-12-29T04:48:45.000Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "\"삼성·SK하이닉스 HBM, ASIC향 수요 폭증…용량이 경쟁 핵심 될 것\" 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "1bfab6503a10a2c3",
       "title": "HBM 높이 쌓아야 좋다?··· SK하이닉스, 12단 대신 8단 양산 돌입",
       "source": "그린포스트코리아",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmaXdrazRIUll1S1dqWjdINWxBZjhtX2UzV01qbTJSSXNsWG5HZU9RYVRSNjNFZkgzbGI4QlNZaXpxX21nam01X3pyWE5sMTNTcVYzeVM4b3M1Ym9OM0dDLU1rRWxfUDhIVUZQVWNCVVpmR2g3dmfSAXpBVV95cUxOV2VlZG1jNERLMzhJcThKbVRpa0JSN0VKVDNncUlPclB0eG00TTZ0Zmo0cTk5Y2lBLXFvZjhwbVk2ZU5qcTlaM2duaFo3Tnk3ZERnWjBrNkYyYm1XNUJnazRhTVBNRkFBVmRURTJXaXBBTmMwN2pvQ3hTUQ?oc=5",
       "publishedAt": "2026-12-28T07:38:53.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -285,12 +312,12 @@
       }
     },
     {
-      "id": "09bc84541ac004b8",
-      "title": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52WUlwR3hfeno2bjBQdUhMU2pVWUN3aTMtdHRjUEFpaWFqajVTdWFMWGFHNjlXel94TkZ1MG9mWllkd252ankwT2JIUTMwMnJBVExNWmVoLXcyZw?oc=5",
-      "publishedAt": "2026-12-28T06:01:43.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "id": "9efea9b1ffb5af78",
+      "title": "[단독] 최태원의 반도체 승부수…SK하이닉스 핵심조직, 서린빌딩으로",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jdW5VUURBNUVkSzQ1TEFNbk82d1pIRWlUd3d3X3dFTl9aYlY2dDEyaE5GRmlMaHdCQnRzcC10YjAtT0F6RWVzcjAzVEJTOXdyOEtTXzRn?oc=5",
+      "publishedAt": "2026-12-28T05:39:20.000Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -301,7 +328,34 @@
           "ticker": "000660"
         }
       ],
-      "summary": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "summary": "[단독] 최태원의 반도체 승부수…SK하이닉스 핵심조직, 서린빌딩으로 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
+      "id": "9d7e86e9416c7120",
+      "title": "SK하이닉스, HBM4E 세계 최초 양산…삼성 추격에 맞불",
+      "source": "비즈워치",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYThwTTBTdDh4a1JtUDhYLWxoekNrbjdCakUzTjZ3M0JnazF4RndTWTFjY0twTUU3UEJ5VjJxMGxaaVBpc2ZXbkV5RjFrNEhJUVZJaTJUQmUxYXYxVm5WWlZIVjVXNloyV3djLQ?oc=5",
+      "publishedAt": "2026-12-27T23:43:03.000Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스, HBM4E 세계 최초 양산…삼성 추격에 맞불 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "반도체",
       "sentiment": {
         "label": "neutral",
@@ -317,7 +371,7 @@
       "source": "비즈워치",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WaFNGa2dEeUl1MW5WUHY0VnNwYWhFSW5FQzlaREsxM2Zya2lJYVcxd2hqOVRJYmpZQ0l1T0JadXU1bW9SNGRMWUFLZzhKdVc3bmRBTkZobWw0eTVLQWt6MDZ3X1VYMk1ZWVd6Sw?oc=5",
       "publishedAt": "2026-12-27T21:50:02.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -339,12 +393,39 @@
       }
     },
     {
+      "id": "1c7612ccf9618dad",
+      "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNU0xQV2MySVlNaHZMQ1VndWV5QS1MVmNnUTl5Y01JS2lmUGc0aVdtcDlVZmxtcEZCdE9Za1RQMXFlQ0pDaFhFam8tUjlKUQ?oc=5",
+      "publishedAt": "2026-12-27T08:32:00.000Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
+      "stockId": "skhynix",
+      "stock": "SK하이닉스",
+      "ticker": "000660",
+      "relatedStocks": [
+        {
+          "id": "skhynix",
+          "name": "SK하이닉스",
+          "ticker": "000660"
+        }
+      ],
+      "summary": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
+      "category": "반도체",
+      "sentiment": {
+        "label": "neutral",
+        "score": 0,
+        "confidence": 0.35,
+        "positiveTerms": [],
+        "negativeTerms": []
+      }
+    },
+    {
       "id": "a6e7409fd59f0caf",
       "title": "\"1위 못 뺏겨\"…SK하이닉스, HBM 속도전",
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56a25UOHRPbFRvWWFIb21RS0t1eTJGc0xlczdneklnVkJGVmYwd1R1SEZsaTRGaTdYME5EQlMxb2NDazBXSDdabkw3YjllY2Y4ejlfLXpYaHlzQQ?oc=5",
       "publishedAt": "2026-12-27T08:02:21.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -371,7 +452,7 @@
       "source": "대한경제",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TUDJob3ZzeXR1VUw0bG5NakpjN1RXWmI1dTFoY1FBeGQzZHZlTjJXeEtsblZzZXktT1JNLXpYcGttdnJhemNsVlNjMEtIeE4zOFhFbTV1SGR4cHRLNm12SWNxSF9Lb1BJYXpacHNCcDJ0a0sy?oc=5",
       "publishedAt": "2026-12-27T08:00:17.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -393,39 +474,12 @@
       }
     },
     {
-      "id": "5c90da37631ab01f",
-      "title": "SK하이닉스, 7세대 HBM4E 8단 조기 양산...삼성 추격에 대응",
-      "source": "AI타임스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MSjM5N19RYjFlZ3RJUFNYMXFydExZdXJQY3RMbVItMzljbDZ5SzVGc094WkUyeDRBOFItcE9hd1kwQ2R1dXRPeGl0VDVMRVBDZ0pMbEd0eGZkc0szSUkwRUltNFVBVHloSkE?oc=5",
-      "publishedAt": "2026-12-27T07:05:00.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "SK하이닉스, 7세대 HBM4E 8단 조기 양산...삼성 추격에 대응 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "98a026dc1b34c2c7",
       "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조",
       "source": "디일렉",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xdmxWR2ZyNmJqUDRZSXZCMGV2N2lBekRsZlROUGk0Vk1meGo5Z2pSV1dFcHh5c1hJU3Q3NUUtN2xqX2lnNExtZ3JXaDQ0U0dnRk52VFhxa1BENVZIRzhiZ3NVOHJEZw?oc=5",
       "publishedAt": "2026-12-27T03:44:20.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -447,39 +501,12 @@
       }
     },
     {
-      "id": "8b62f923727ca5ad",
-      "title": "HBM 시장 판도 바뀌나… 삼성전자·SK하이닉스 주도권 경쟁 격화",
-      "source": "천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80dlVIY1N1NDdzRHhZMmlIcnoxdElhNy1jLVNBZ3A5c0xNVWRWd2drVTJwakZxU0c1Y1gyUWliV3hQX0VXcmRUbXVpT185VXczWDZJQmJjS3VibFFCTVAxWE1YUUNVRXJENlE?oc=5",
-      "publishedAt": "2026-12-27T03:00:00.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "HBM 시장 판도 바뀌나… 삼성전자·SK하이닉스 주도권 경쟁 격화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
       "id": "d7083bd3865b6004",
       "title": "SK하이닉스, HBM 선두 사수...'HBM4E 8단' 조기 양산",
       "source": "테크M",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NMWpScXBJWVFSNnpGQ0ZZQk1mZWwwYms1YkJheTJSR0RFd01XVU5KNU1GWkgzTHZza3JadkszNmVMTWw4SlIwV21WQVFNM08xaFVORlBWVWZRS2lpblIwaDNHZUlSd9IBakFVX3lxTE1TRDlXY0VfTEo5aUxtVksxRDZsYUd3MkFIbnhaaUh3LXdLQ3JySnl5NWtUa1ZKbEtUTlRzbU1RU2xLNGN6RnN5ZjFPNmpXTlppcFZrY2hEYXdyYVp0b09GYkVYdG04dTNRQVE?oc=5",
       "publishedAt": "2026-12-27T01:57:39.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -506,7 +533,7 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdUhWRG1FNkktWmg3bXVjV21kc2ZFdDNKNXF1cFRGalhiQjhucm9lRnMxWFYzUHA0RTdRamgwVGJ5YlpRNElPcFUwUXJOSlNJTHR0MVRiS1NiVFNkQjBiTGtIWm84YU5ockwwZHZXczM4VXJYZUZKejdYRG5kQWlmQkRn0gGWAUFVX3lxTFB0RkJkWm9PdEh2QVY2b2FqVnVaOUZfbnRRSWt3TnJDRm1Zb1B5NTU2dHRaQnJZVkJ4aVRjNkE3NUJ2SzBMSEY3eUJ1MWpOVVQzZmstRDVOcTVPTUI4NEJkcnFTU1IxTzBFNzNaQ1Q0NGdkTUU5NEJIbE8tc3pkVHFBT1Q2OUlmWlRDT2tTT1BsQWRaaDBFdw?oc=5",
       "publishedAt": "2026-12-27T01:19:00.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
+      "collectedAt": "2027-01-01T15:29:09.458Z",
       "stockId": "skhynix",
       "stock": "SK하이닉스",
       "ticker": "000660",
@@ -519,33 +546,6 @@
       ],
       "summary": "“내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
       "category": "반도체",
-      "sentiment": {
-        "label": "neutral",
-        "score": 0,
-        "confidence": 0.35,
-        "positiveTerms": [],
-        "negativeTerms": []
-      }
-    },
-    {
-      "id": "bab75df544b099a6",
-      "title": "하이닉스가 166만원이라고?...같은 하이닉스 맞아?",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhemYzOF9xSEJvam94ZTJlUi1YUmxhSHBOOWdKbE9vcWlzMFNPYkJaRjJOc3lVaHdSTTIxekZMVUhNcElUUFJHTjU0dUd6V3dWTU9jNQ?oc=5",
-      "publishedAt": "2026-12-27T01:10:45.000Z",
-      "collectedAt": "2027-01-01T03:25:35.548Z",
-      "stockId": "skhynix",
-      "stock": "SK하이닉스",
-      "ticker": "000660",
-      "relatedStocks": [
-        {
-          "id": "skhynix",
-          "name": "SK하이닉스",
-          "ticker": "000660"
-        }
-      ],
-      "summary": "하이닉스가 166만원이라고?...같은 하이닉스 맞아? 관련 내용이 보도됐습니다. 기사에서 자세한 내용을 확인할 수 있습니다.",
-      "category": "기업",
       "sentiment": {
         "label": "neutral",
         "score": 0,
